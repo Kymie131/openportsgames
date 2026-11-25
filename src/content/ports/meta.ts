@@ -3290,4 +3290,12 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "demons-souls-ps3-recomp-troler": ["PlayStation 3"],
   "demons-souls-ps3-recomp-leonardo": ["PlayStation 3"],
   "boletaria-reborn-decomp": ["PlayStation 3"],
+  "open-lara-gba": ["PlayStation", "Sega Saturn"],
+  "tyrian-gba": ["MS-DOS"],
+  "cosmore-advance-gba": ["MS-DOS"],
+  "openjazz-advance-gba": ["MS-DOS"],
+  "bloxorz-gba": ["Web"],
+  "cave-story-gba": ["Microsoft Windows"],
+  "diablo-gba": ["Microsoft Windows"],
+  "another-world-gba": ["Amiga"],
 };

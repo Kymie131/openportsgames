@@ -65,6 +65,8 @@ describe("catalog ports", () => {
   it("shares a source across ports only where one repository covers both", () => {
     // Deliberate shared sources (one repository covering several ports).
     const intentional: Record<string, string[]> = {
+      // OpenLara ships the desktop and GBA builds from the same repository.
+      "https://github.com/XProger/OpenLara": ["open-lara", "open-lara-gba"],
       "https://github.com/spacestate1/namco22-decompile": [
         "namco-system-22-dirt-dash",
         "namco-system-22-prop-cycle",

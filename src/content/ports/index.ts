@@ -3291,6 +3291,14 @@ import { demonsSoulsRegaliantPc } from "./demons-souls-regaliant-pc";
 import { demonsSoulsPs3RecompTroler } from "./demons-souls-ps3-recomp-troler";
 import { demonsSoulsPs3RecompLeonardo } from "./demons-souls-ps3-recomp-leonardo";
 import { boletariaRebornDecomp } from "./boletaria-reborn-decomp";
+import { openLaraGba } from "./open-lara-gba";
+import { tyrianGba } from "./tyrian-gba";
+import { cosmoreAdvanceGba } from "./cosmore-advance-gba";
+import { openjazzAdvanceGba } from "./openjazz-advance-gba";
+import { bloxorzGba } from "./bloxorz-gba";
+import { caveStoryGba } from "./cave-story-gba";
+import { diabloGba } from "./diablo-gba";
+import { anotherWorldGba } from "./another-world-gba";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6581,4 +6589,12 @@ export const portCases: Port[] = [
   demonsSoulsPs3RecompTroler,
   demonsSoulsPs3RecompLeonardo,
   boletariaRebornDecomp,
+  openLaraGba,
+  tyrianGba,
+  cosmoreAdvanceGba,
+  openjazzAdvanceGba,
+  bloxorzGba,
+  caveStoryGba,
+  diabloGba,
+  anotherWorldGba,
 ];
