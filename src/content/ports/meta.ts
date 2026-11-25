@@ -3298,4 +3298,12 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "cave-story-gba": ["Microsoft Windows"],
   "diablo-gba": ["Microsoft Windows"],
   "another-world-gba": ["Amiga"],
+  "gba-doom": ["MS-DOS"],
+  "minicraft-gba": ["Windows"],
+  "hero-core-gba": ["Windows"],
+  "portal-advance-gba": ["Microsoft Windows"],
+  "elite-the-new-kind-gba": ["Other"],
+  "luminesweeper-gba": ["PlayStation Portable"],
+  "canabalt-gba": ["Web"],
+  "downwell-gba": ["Microsoft Windows"],
 };

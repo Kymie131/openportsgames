@@ -3299,6 +3299,14 @@ import { bloxorzGba } from "./bloxorz-gba";
 import { caveStoryGba } from "./cave-story-gba";
 import { diabloGba } from "./diablo-gba";
 import { anotherWorldGba } from "./another-world-gba";
+import { gbaDoom } from "./gba-doom";
+import { minicraftGba } from "./minicraft-gba";
+import { heroCoreGba } from "./hero-core-gba";
+import { portalAdvanceGba } from "./portal-advance-gba";
+import { eliteTheNewKindGba } from "./elite-the-new-kind-gba";
+import { luminesweeperGba } from "./luminesweeper-gba";
+import { canabaltGba } from "./canabalt-gba";
+import { downwellGba } from "./downwell-gba";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6597,4 +6605,12 @@ export const portCases: Port[] = [
   caveStoryGba,
   diabloGba,
   anotherWorldGba,
+  gbaDoom,
+  minicraftGba,
+  heroCoreGba,
+  portalAdvanceGba,
+  eliteTheNewKindGba,
+  luminesweeperGba,
+  canabaltGba,
+  downwellGba,
 ];
