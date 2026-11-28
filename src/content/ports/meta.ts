@@ -3306,4 +3306,7 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "luminesweeper-gba": ["PlayStation Portable"],
   "canabalt-gba": ["Web"],
   "downwell-gba": ["Microsoft Windows"],
+  "oot2-native": ["Nintendo Switch 2"],
+  "echora": ["Nintendo Switch 2"],
+  "heylisten": ["Nintendo Switch 2"],
 };

@@ -3307,6 +3307,9 @@ import { eliteTheNewKindGba } from "./elite-the-new-kind-gba";
 import { luminesweeperGba } from "./luminesweeper-gba";
 import { canabaltGba } from "./canabalt-gba";
 import { downwellGba } from "./downwell-gba";
+import { oot2Native } from "./oot2-native";
+import { echora } from "./echora";
+import { heylisten } from "./heylisten";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6613,4 +6616,7 @@ export const portCases: Port[] = [
   luminesweeperGba,
   canabaltGba,
   downwellGba,
+  oot2Native,
+  echora,
+  heylisten,
 ];
