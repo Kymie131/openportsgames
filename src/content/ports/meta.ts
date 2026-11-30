@@ -3323,4 +3323,5 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "super-mario-world-3ds": ["Super Nintendo"],
   "ibara-xbox360": ["Arcade"],
   "astro-bot-pc": ["PlayStation 5"],
+  "mario-party-2-recomp": ["Nintendo 64"],
 };
