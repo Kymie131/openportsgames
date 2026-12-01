@@ -1,33 +1,33 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **150** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **145** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
 | Xbox 360 | 19 |
-| PS2 | 19 |
+| PS2 | 18 |
 | Switch | 13 |
 | PS1 | 13 |
-| Arcade | 12 |
+| Arcade | 11 |
 | Xbox | 10 |
 | DS | 8 |
 | SNES | 7 |
 | GameCube | 7 |
 | Mobile | 6 |
-| Wii | 5 |
 | PSP | 5 |
 | N64 | 5 |
 | 3DS | 4 |
+| Wii | 4 |
 | Switch 2 | 3 |
 | PS4 | 3 |
-| NES | 3 |
+| NES | 2 |
 | Genesis | 2 |
-| PS3 | 2 |
 | PS5 | 1 |
 | Wii U | 1 |
 | Dreamcast | 1 |
+| PS3 | 1 |
 | Other | 1 |
 
 ## Candidatos
@@ -62,19 +62,14 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Earthbound Companion | SNES | static-recomp | v1.0.35 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
 | FINAL FANTASY VII (FF7Recomp) | Mobile | static-recomp | v2.0.10 | [bhuiyah/ff7-recomp-android](https://github.com/bhuiyah/ff7-recomp-android) | 3.95 |
 | Grand Theft Auto: Chinatown Wars (Chinatown Wars PSP recomp) | DS | static-recomp | v0.1.5 | [highcmd/chinatown-wars-psp-recomp](https://github.com/highcmd/chinatown-wars-psp-recomp) | 3.95 |
-| Harvest Moon: Animal Parade (HarvestMoonAnimalParadeRecomp) | Wii | static-recomp | v0.2.7 | [RodoLy/HarvestMoonAnimalParadeRecomp](https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp) | 3.95 |
 | Luigi's Mansion 3 (Hotel Luigi) | Switch | static-recomp | v0.2.16 | [Zexyen/Hotel-Luigi](https://github.com/Zexyen/Hotel-Luigi) | 3.95 |
 | Mario Strikers: Battle League (strikers-recomp) | Switch | static-recomp | v0.2.3 | [MTG9T4/strikers-recomp](https://github.com/MTG9T4/strikers-recomp) | 3.95 |
 | Max Payne 3 (Max Payne 3 RePrescribed) | Xbox 360 | static-recomp | 1.0.5 | [ChaosTheory1075/mp3-ps5](https://github.com/ChaosTheory1075/mp3-ps5) | 3.95 |
 | Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp) | Switch | static-recomp | v0.4.23 | [jaigner-hub/metroid-prime-4-recomp](https://github.com/jaigner-hub/metroid-prime-4-recomp) | 3.95 |
 | Metroid Prime 4: Beyond (salsburysteaks) | Switch | static-recomp | v2026.11.36 | [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) | 3.95 |
-| ModNation Racers (ModNation Racers PC) | PS3 | static-recomp | v2026.11.25.0817 | [quackmeansquack/mnr-pc-public](https://github.com/quackmeansquack/mnr-pc-public) | 3.95 |
 | Need for Speed: High Stakes (nfs4-recomp) | PS1 | static-recomp | v0.1.4 | [mayhemdotcpp/nfs4-recomp](https://github.com/mayhemdotcpp/nfs4-recomp) | 3.95 |
 | PCSX2 (PCSX2 Reliquary) | PS2 | static-recomp | v1.10.0-reliquary | [DiscoStarslayer/pcsx2-reliquary](https://github.com/DiscoStarslayer/pcsx2-reliquary) | 3.95 |
 | Pokémon Scarlet (Tera Recomp) | Switch | static-recomp | v0.5.1 | [tukidev-lgtm/Tera-recomp](https://github.com/tukidev-lgtm/Tera-recomp) | 3.95 |
-| Saint Seiya: The Hades (SaintSeiyaRecomp) | PS2 | static-recomp | v0.2.12 | [matpdev/SaintSeiyaRecomp](https://github.com/matpdev/SaintSeiyaRecomp) | 3.95 |
-| Senjin Aleste (Senjin Aleste native port) | Arcade | static-recomp | v0.6.21 | [kazuyette/senjin-recomped](https://github.com/kazuyette/senjin-recomped) | 3.95 |
-| The Lion King (TLKRecomp) | NES | static-recomp | v0.3.5 | [kinduff/TLKRecomp](https://github.com/kinduff/TLKRecomp) | 3.95 |
 | Digimon World 3 (dw3 (Digimon World 2003 handheld port)) | PS1 | source-port | v0.9.3 | [al4xdev/digimon-world-3-definitive-edition](https://github.com/al4xdev/digimon-world-3-definitive-edition) | 3.95 |
 | Dragon Quest IX: Sentinels of the Starry Skies (dqix-enhanced) | DS | source-port | v36.3 | [sackchief/dqix-enhanced](https://github.com/sackchief/dqix-enhanced) | 3.95 |
 | Mario Kart Wii - Service Pack (mkw-sp) | Wii | source-port | v0.1.12 | [mkw-sp/mkw-sp](https://github.com/mkw-sp/mkw-sp) | 3.95 |

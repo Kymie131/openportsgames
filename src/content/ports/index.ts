@@ -3533,6 +3533,11 @@ import { shadowOfRomeRecomp } from "./shadow-of-rome-recomp";
 import { shiningForce3Native } from "./shining-force-3-native";
 import { bourneConspiracyRecomp } from "./bourne-conspiracy-recomp";
 import { witcher2SwitchRecomp } from "./witcher-2-switch-recomp";
+import { harvestMoonAnimalParadePc } from "./harvest-moon-animal-parade-pc";
+import { modnationRacersPc } from "./modnation-racers-pc";
+import { saintSeiyaTheHadesRecomp } from "./saint-seiya-the-hades-recomp";
+import { senjinAlesteRecomp } from "./senjin-aleste-recomp";
+import { lionKingSnesRecomp } from "./lion-king-snes-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7065,4 +7070,9 @@ export const portCases: Port[] = [
   shiningForce3Native,
   bourneConspiracyRecomp,
   witcher2SwitchRecomp,
+  harvestMoonAnimalParadePc,
+  modnationRacersPc,
+  saintSeiyaTheHadesRecomp,
+  senjinAlesteRecomp,
+  lionKingSnesRecomp,
 ];

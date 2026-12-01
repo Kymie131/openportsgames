@@ -3532,4 +3532,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "shining-force-3-native": ["Sega Saturn"],
   "bourne-conspiracy-recomp": ["Xbox 360"],
   "witcher-2-switch-recomp": ["Xbox 360"],
+  "harvest-moon-animal-parade-pc": ["Wii"],
+  "modnation-racers-pc": ["PlayStation 3"],
+  "saint-seiya-the-hades-recomp": ["PlayStation 2"],
+  "senjin-aleste-recomp": ["Arcade"],
+  "lion-king-snes-recomp": ["Super Nintendo"],
 };
