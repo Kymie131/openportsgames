@@ -1,22 +1,22 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **298** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **293** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 71 |
+| Xbox 360 | 69 |
 | PS2 | 32 |
 | Switch | 31 |
-| PS1 | 21 |
+| PS1 | 20 |
 | Xbox | 17 |
 | GameCube | 17 |
 | PS4 | 12 |
-| PS3 | 11 |
 | DS | 11 |
-| Arcade | 10 |
+| PS3 | 10 |
 | N64 | 9 |
+| Arcade | 9 |
 | SNES | 8 |
 | 3DS | 7 |
 | PSP | 7 |
@@ -118,16 +118,11 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Chrono Trigger (Egg of Time) | DS | static-recomp | v1.6.2 | [power-pudu/egg-of-time](https://github.com/power-pudu/egg-of-time) | 3.95 |
 | Daytona USA (Daytona USA ReXGlue Recompilation) | Xbox 360 | static-recomp | v1.1.10 | [springah/daytona_recomp](https://github.com/springah/daytona_recomp) | 3.95 |
 | Dead or Alive Xtreme 2 (DOAX2 Recomp) | Xbox 360 | static-recomp | v1.2.2 | [hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation](https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation) | 3.95 |
-| Disruptor (DisruptorRecomp) | PS1 | static-recomp | v0.18.0 | [RecompTeam/DisruptorRecomp](https://github.com/RecompTeam/DisruptorRecomp) | 3.95 |
-| DonPachi (Donpachi Arcade port) | Arcade | static-recomp | v0.17.0 | [CapsLock4284/DonPachi-Recomp](https://github.com/CapsLock4284/DonPachi-Recomp) | 3.95 |
 | Dragon Ball Z: Budokai HD Collection (DBZ-Budokai-1-HD-Collection) | PS3 | static-recomp | v1.0.0 | [novapowers0/DBZ-Budokai-1-HD-Collection](https://github.com/novapowers0/DBZ-Budokai-1-HD-Collection) | 3.95 |
-| Dynasty Warriors: Gundam 2 (DWG2Recomp) | Xbox 360 | static-recomp | v0.8.8-alpha | [Adeelshah001/DWG2Recomp](https://github.com/Adeelshah001/DWG2Recomp) | 3.95 |
 | Earthbound Companion | SNES | static-recomp | v1.0.33 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
 | F-Zero (FZeroSNESRecomp) | SNES | static-recomp | v2.1.2 | [RetroPortingToolKit/F-ZeroForever](https://github.com/RetroPortingToolKit/F-ZeroForever) | 3.95 |
 | Far Cry Instincts: Predator (Far Cry Instincts Predator: static recompilation for Windows) | Xbox 360 | static-recomp | v0.9.1 | [bassobr/Far-Cry-Instincts-Predator-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp) | 3.95 |
-| Gran Turismo 5 Prologue (Project Tourline Prologue) | PS3 | static-recomp | v0.2.5 | [mathewdouglas/Tourline-Prologue](https://github.com/mathewdouglas/Tourline-Prologue) | 3.95 |
 | Grand Theft Auto: Liberty City Stories (LCS-Recomp) | PSP | static-recomp | v0.1.14 | [theurbanninja1993-sketch/lcs-recomp](https://github.com/theurbanninja1993-sketch/lcs-recomp) | 3.95 |
-| Guardian Heroes (Guardian Heroes recompilation) | Xbox 360 | static-recomp | v0.118.8c36d23 | [rashevskyv/guardian-heroes-recomp-public](https://github.com/rashevskyv/guardian-heroes-recomp-public) | 3.95 |
 | Hydro Thunder Hurricane (HydroThunderPORT) | Xbox 360 | static-recomp | v1.3.0-finalbuild | [monscriser/HydroThunderPORT](https://github.com/monscriser/HydroThunderPORT) | 3.95 |
 | Hyrule Warriors: Definitive Edition (HWDER) | Switch | static-recomp | v0.3.6 | [blocker-3/HWDER](https://github.com/blocker-3/HWDER) | 3.95 |
 | inFAMOUS 2 (infamous2-recomp) | PS3 | static-recomp | v0.2.23 | [erikomis/infamous2-recomp](https://github.com/erikomis/infamous2-recomp) | 3.95 |

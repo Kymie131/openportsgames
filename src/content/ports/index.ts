@@ -3349,6 +3349,11 @@ import { virtuaFighter4FinalTunedRecomp } from "./virtua-fighter-4-final-tuned-r
 import { godOfWarSonsOfSpartaPc } from "./god-of-war-sons-of-sparta-pc";
 import { dbzBudokaiTenkaichi4Recomp } from "./dbz-budokai-tenkaichi-4-recomp";
 import { diablo3SanctuaryPort } from "./diablo-3-sanctuary-port";
+import { dynastyWarriorsGundam2Recomp } from "./dynasty-warriors-gundam-2-recomp";
+import { disruptorRecomp } from "./disruptor-recomp";
+import { donpachiRecomp } from "./donpachi-recomp";
+import { guardianHeroesRecomp } from "./guardian-heroes-recomp";
+import { granTurismo5PrologueRecomp } from "./gran-turismo-5-prologue-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6697,4 +6702,9 @@ export const portCases: Port[] = [
   godOfWarSonsOfSpartaPc,
   dbzBudokaiTenkaichi4Recomp,
   diablo3SanctuaryPort,
+  dynastyWarriorsGundam2Recomp,
+  disruptorRecomp,
+  donpachiRecomp,
+  guardianHeroesRecomp,
+  granTurismo5PrologueRecomp,
 ];

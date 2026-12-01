@@ -3348,4 +3348,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "god-of-war-sons-of-sparta-pc": ["PlayStation 5"],
   "dbz-budokai-tenkaichi-4-recomp": ["PlayStation 2"],
   "diablo-3-sanctuary-port": ["PlayStation 4"],
+  "dynasty-warriors-gundam-2-recomp": ["Xbox 360"],
+  "disruptor-recomp": ["PlayStation"],
+  "donpachi-recomp": ["Arcade"],
+  "guardian-heroes-recomp": ["Xbox 360"],
+  "gran-turismo-5-prologue-recomp": ["PlayStation 3"],
 };
