@@ -22,6 +22,13 @@ export const andersfischernielsenSsx3Decomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Xbox"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/andersfischernielsen/ssx3-decomp/HEAD/docs/images/screenshots.jpg",
+      alt: "SSX 3 port screenshot",
+      credit: "andersfischernielsen/ssx3-decomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
     alt: "SSX 3 (box art)",

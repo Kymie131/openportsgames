@@ -25,6 +25,18 @@ export const outrunSwitch: Port = {
   summaryEs: "OutRun es el arcade de carreras de 1986 con un Ferrari Testarossa, rutas ramificadas y banda sonora seleccionable.",
   notes: "CannonBall (OutRun engine) ported to the Nintendo Switch. Bring your own game data.",
   notesEs: "CannonBall (motor de OutRun) portado a Nintendo Switch. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Cannonball-NX-Modern/HEAD/screenshots/Cannonball_vita_1.jpg",
+      alt: "OutRun port screenshot",
+      credit: "Thorhax/Cannonball-NX-Modern",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Cannonball-NX-Modern/HEAD/screenshots/Cannonball_vita_2.jpg",
+      alt: "OutRun port screenshot",
+      credit: "Thorhax/Cannonball-NX-Modern",
+    },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/3187540/header.jpg",
     alt: "OutRun (box art)",

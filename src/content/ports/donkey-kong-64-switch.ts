@@ -27,6 +27,18 @@ export const donkeyKong64Switch: Port = {
       size: "6.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Trinalord777/DK64Recomp-NX/HEAD/docs/screenshots/tag-anywhere.gif",
+      alt: "Donkey Kong 64 port screenshot",
+      credit: "Trinalord777/DK64Recomp-NX",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Trinalord777/DK64Recomp-NX/HEAD/docs/screenshots/caves.jpg",
+      alt: "Donkey Kong 64 port screenshot",
+      credit: "Trinalord777/DK64Recomp-NX",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg",
     alt: "Donkey Kong 64 (box art)",

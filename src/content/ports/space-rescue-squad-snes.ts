@@ -29,6 +29,13 @@ export const spaceRescueSquadSnes: Port = {
       size: "59 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/undisbeliever/space-rescue-squad/HEAD/screenshot.jpeg",
+      alt: "Space Rescue Squad port screenshot",
+      credit: "undisbeliever/space-rescue-squad",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/space-rescue-squad.svg",
     alt: "Space Rescue Squad (generated cover)",

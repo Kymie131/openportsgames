@@ -43,6 +43,18 @@ export const newSuperMarioBrosWiiRecomp: Port = {
       size: "49.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation/HEAD/docs/screenshots/android-title.webp",
+      alt: "New Super Mario Bros. Wii port screenshot",
+      credit: "WitherBlitz/NSMB-Wii-Multiplayer-Recompilation",
+    },
+    {
+      src: "https://raw.githubusercontent.com/WitherBlitz/NSMB-Wii-Multiplayer-Recompilation/HEAD/docs/screenshots/windows-lan-couch-toggle.png",
+      alt: "New Super Mario Bros. Wii port screenshot",
+      credit: "WitherBlitz/NSMB-Wii-Multiplayer-Recompilation",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
     alt: "New Super Mario Bros. Wii (cover)",

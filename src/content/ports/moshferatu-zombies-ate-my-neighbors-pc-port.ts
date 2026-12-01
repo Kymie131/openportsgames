@@ -33,6 +33,13 @@ export const moshferatuZombiesAteMyNeighborsPcPort: Port = {
       size: "1.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/moshferatu/zombies-ate-my-neighbors-pc-port/HEAD/docs/images/video_preview.png",
+      alt: "Zombies Ate My Neighbors port screenshot",
+      credit: "moshferatu/zombies-ate-my-neighbors-pc-port",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Zombies_Ate_My_Neighbors_box.jpg",
     alt: "Zombies Ate My Neighbors (box art)",

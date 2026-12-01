@@ -38,6 +38,18 @@ export const mother3RecompAndroid: Port = {
       size: "32.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Mother3Recomp/HEAD/docs/img/screenshot_gameplay.png",
+      alt: "MOTHER 3 port screenshot",
+      credit: "josiahg2502-glitch/Mother3Recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Mother3Recomp/HEAD/docs/img/screenshot_title.png",
+      alt: "MOTHER 3 port screenshot",
+      credit: "josiahg2502-glitch/Mother3Recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ee/Deluxe_package.jpg",
     alt: "MOTHER 3 (box art)",

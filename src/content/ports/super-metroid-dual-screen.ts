@@ -20,6 +20,18 @@ export const superMetroidDualScreen: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Super Nintendo"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Raekwon1603/super_metroid-android/HEAD/docs/screenshots/main-gameplay-hud-hidden.png",
+      alt: "Super Metroid port screenshot",
+      credit: "Raekwon1603/super_metroid-android",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Raekwon1603/super_metroid-android/HEAD/docs/screenshots/main-gameplay.png",
+      alt: "Super Metroid port screenshot",
+      credit: "Raekwon1603/super_metroid-android",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Smetroidbox.jpg",
     alt: "Super Metroid (box art)",

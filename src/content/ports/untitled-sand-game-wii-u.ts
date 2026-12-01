@@ -23,6 +23,13 @@ export const untitledSandGameWiiU: Port = {
   originalSystems: ["Wii U"],
   summary: "Untitled Sand Game (Wii U) is a 2025 homebrew simulation game for the Wii U, developed by Crementif.",
   summaryEs: "Untitled Sand Game (Wii U) es un juego de simulación homebrew de 2025 para Wii U, desarrollado por Crementif.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Crementif/UntitledSandGame/HEAD/dist/screenshot.png",
+      alt: "Untitled Sand Game port screenshot",
+      credit: "Crementif/UntitledSandGame",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/untitled-sand-game.svg",
     alt: "Untitled Sand Game (generated cover)",

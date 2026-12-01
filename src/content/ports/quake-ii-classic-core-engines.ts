@@ -32,6 +32,18 @@ export const quakeIiClassicCoreEngines: Port = {
       size: "151.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      alt: "Quake II port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      alt: "Quake II port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Quake2box.jpg",
     alt: "Quake II (box art)",

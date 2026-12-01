@@ -29,6 +29,18 @@ export const bottomlessBlockBarrage3ds: Port = {
       size: "694 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/TricksterGuy/bottomless-block-barrage/HEAD/screenshots/config_wip.png",
+      alt: "Bottomless Block Barrage port screenshot",
+      credit: "TricksterGuy/bottomless-block-barrage",
+    },
+    {
+      src: "https://raw.githubusercontent.com/TricksterGuy/bottomless-block-barrage/HEAD/screenshots/endless_wip.png",
+      alt: "Bottomless Block Barrage port screenshot",
+      credit: "TricksterGuy/bottomless-block-barrage",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/bottomless-block-barrage.svg",
     alt: "Bottomless Block Barrage (generated cover)",

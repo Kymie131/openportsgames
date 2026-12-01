@@ -21,6 +21,18 @@ export const secondaryliferStarhaven: Port = {
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/SecondaryLifer/StarHaven/HEAD/port/3ds/docs/screenshots/battle.png",
+      alt: "Paper Mario port screenshot",
+      credit: "SecondaryLifer/StarHaven",
+    },
+    {
+      src: "https://raw.githubusercontent.com/SecondaryLifer/StarHaven/HEAD/port/3ds/docs/screenshots/field.png",
+      alt: "Paper Mario port screenshot",
+      credit: "SecondaryLifer/StarHaven",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Paper%20Mario%20(USA).png",
     alt: "Paper Mario (box art)",

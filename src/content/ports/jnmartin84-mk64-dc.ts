@@ -26,6 +26,18 @@ export const jnmartin84Mk64Dc: Port = {
   summaryEs: "Mario Kart 64 es un videojuego de carreras para la Nintendo 64 (N64). Desarrollado y publicado por Nintendo, es la segunda entrega de la serie Mario Kart tras Super Mario Kart de 1992. Conserva la mecánica de su predecesor: el jugador, que controla a un personaje de la franquicia Mario, compite contra sus rivales en circuitos basados en escenarios de los plataformas de Super Mario. Contienen obstáculos para frenarlo y cajas de objetos que le proporcionan potenciadores para ayudarle a avanzar.",
   notes: "Mario Kart 64: decompilation by jnmartin84 for Windows. Bring your own copy of the game.",
   notesEs: "Mario Kart 64: decompilación de jnmartin84 para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/jnmartin84/mk64-dc/HEAD/media/screenshot1.png",
+      alt: "Mario Kart 64 port screenshot",
+      credit: "jnmartin84/mk64-dc",
+    },
+    {
+      src: "https://raw.githubusercontent.com/jnmartin84/mk64-dc/HEAD/media/screenshot2.png",
+      alt: "Mario Kart 64 port screenshot",
+      credit: "jnmartin84/mk64-dc",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg",
     alt: "Mario Kart 64 (box art)",

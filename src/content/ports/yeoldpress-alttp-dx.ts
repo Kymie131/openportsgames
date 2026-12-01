@@ -32,6 +32,18 @@ export const yeoldpressAlttpDx: Port = {
       size: "3.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/YeOldPress/alttp-dx/HEAD/docs/screenshots/crt-arcade.png",
+      alt: "The Legend of Zelda: A Link to the Past port screenshot",
+      credit: "YeOldPress/alttp-dx",
+    },
+    {
+      src: "https://raw.githubusercontent.com/YeOldPress/alttp-dx/HEAD/docs/screenshots/crt-composite.png",
+      alt: "The Legend of Zelda: A Link to the Past port screenshot",
+      credit: "YeOldPress/alttp-dx",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg",
     alt: "The Legend of Zelda: A Link to the Past (box art)",

@@ -25,6 +25,18 @@ export const spiderMan2Switch: Port = {
   summaryEs: "Spider-Man 2 es un videojuego de acción y aventura de 2004 basado en la película, desarrollado por Treyarch y publicado por Activision. Permite balancearse por Nueva York.",
   notes: "Unofficial Nintendo Switch port of the original Xbox version, statically recompiled. Bring your own disc.",
   notesEs: "Port no oficial para Nintendo Switch de la versión de Xbox original, recompilado estáticamente. Aporta tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/HEAD/docs/images/screenshots/city.jpg",
+      alt: "Spider-Man 2 port screenshot",
+      credit: "SantiBros/SpiderMan2-2004-NX",
+    },
+    {
+      src: "https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/HEAD/docs/images/screenshots/menu.jpg",
+      alt: "Spider-Man 2 port screenshot",
+      credit: "SantiBros/SpiderMan2-2004-NX",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/spider-man-2.svg",
     alt: "Spider-Man 2 (generated cover)",

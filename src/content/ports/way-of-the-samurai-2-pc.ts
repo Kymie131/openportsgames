@@ -27,6 +27,13 @@ export const wayOfTheSamurai2Pc: Port = {
       size: "1.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/acklavidian/decomp_wots2/HEAD/docs/gameplay_shell_native.png",
+      alt: "Way of the Samurai 2 port screenshot",
+      credit: "acklavidian/decomp_wots2",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f9/Way_of_the_Samurai_2_cover.jpg",
     alt: "Way of the Samurai 2 (box art)",

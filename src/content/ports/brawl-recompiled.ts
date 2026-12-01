@@ -29,6 +29,18 @@ export const brawlRecompiled: Port = {
     "Native recompilation of Super Smash Bros. Brawl built with WiiCompiled. Ships no game files: you must supply your own disc image.",
   notesEs:
     "Recompilación nativa de Super Smash Bros. Brawl creada con WiiCompiled. No incluye archivos del juego: debes aportar tu propia imagen de disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/BrawlRecompiled/HEAD/wiicompiled/docs/screenshots/android-title.webp",
+      alt: "Super Smash Bros. Brawl port screenshot",
+      credit: "josiahg2502-glitch/BrawlRecompiled",
+    },
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/BrawlRecompiled/HEAD/wiicompiled/docs/screenshots/windows-lan-couch-toggle.png",
+      alt: "Super Smash Bros. Brawl port screenshot",
+      credit: "josiahg2502-glitch/BrawlRecompiled",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f3/SSBB_Cover.jpg",
     alt: "Super Smash Bros. Brawl (box art)",

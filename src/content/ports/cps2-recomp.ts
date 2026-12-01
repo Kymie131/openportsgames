@@ -43,6 +43,18 @@ export const cps2Recomp: Port = {
       size: "117.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/cps2recomp/HEAD/docs/screenshots/msh/model-viewer-psylocke.gif",
+      alt: "CPS-2 arcade collection port screenshot",
+      credit: "tmcleroy/cps2recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/cps2recomp/HEAD/docs/screenshots/mvsc/input-history-timeline.gif",
+      alt: "CPS-2 arcade collection port screenshot",
+      credit: "tmcleroy/cps2recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/cps-2-arcade-collection.svg",
     alt: "CPS-2 arcade collection (generated cover)",

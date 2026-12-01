@@ -25,6 +25,13 @@ export const metroidPrime2Vr: Port = {
   summaryEs: "Metroid Prime 2: Echoes es un juego de acción y aventura en primera persona de 2004 en el que Samus explora las versiones de luz y oscuridad de Aether.",
   notes: "Native VR port for PC and Quest built from the PrimeDecomp decompilation. No game assets; bring your own disc image.",
   notesEs: "Port VR nativo para PC y Quest creado desde la descompilación PrimeDecomp. Sin recursos del juego; aporta tu propia imagen del disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/HEAD/extern/aurora/assets/screenshot.png",
+      alt: "Metroid Prime 2: Echoes port screenshot",
+      credit: "iChris4/MetroidPrime2PortVR",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6e/Echoesboxart_%28Large%29.jpg",
     alt: "Metroid Prime 2: Echoes (box art)",

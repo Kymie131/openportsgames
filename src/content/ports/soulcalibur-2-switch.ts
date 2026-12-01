@@ -25,6 +25,18 @@ export const soulcalibur2Switch: Port = {
   summaryEs: "Soulcalibur II es el juego de lucha con armas de 2002, con personajes invitados y el modo Edge Master.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/markaurel13/soulcalibur2-nx/HEAD/docs/screenshots/android-touch.jpg",
+      alt: "Soulcalibur II port screenshot",
+      credit: "markaurel13/soulcalibur2-nx",
+    },
+    {
+      src: "https://raw.githubusercontent.com/markaurel13/soulcalibur2-nx/HEAD/docs/screenshots/art-gallery.jpg",
+      alt: "Soulcalibur II port screenshot",
+      credit: "markaurel13/soulcalibur2-nx",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/37/Soulcalibur_II_flyer.png",
     alt: "Soulcalibur II (box art)",

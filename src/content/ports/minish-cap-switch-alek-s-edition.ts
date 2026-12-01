@@ -27,6 +27,18 @@ export const minishCapSwitchAlekSEdition: Port = {
       size: "14.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/HEAD/docs/screenshots/gameplay/02_dual_gameplay.jpg",
+      alt: "The Legend of Zelda: The Minish Cap port screenshot",
+      credit: "Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition/HEAD/docs/screenshots/gameplay/03_normal.jpg",
+      alt: "The Legend of Zelda: The Minish Cap port screenshot",
+      credit: "Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0a/TLOZ-_Minish_Cap_NA_Box_art.png",
     alt: "The Legend of Zelda: The Minish Cap (box art)",

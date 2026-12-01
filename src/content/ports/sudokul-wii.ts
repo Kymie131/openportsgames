@@ -54,6 +54,18 @@ export const sudokulWii: Port = {
       size: "1.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Mode8fx/SuDokuL/HEAD/screenshots/screenshot-1920-1080_1.png",
+      alt: "SuDokuL port screenshot",
+      credit: "Mode8fx/SuDokuL",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Mode8fx/SuDokuL/HEAD/screenshots/screenshot-240-240-sdl1_1.png",
+      alt: "SuDokuL port screenshot",
+      credit: "Mode8fx/SuDokuL",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/sudokul.svg",
     alt: "SuDokuL (generated cover)",

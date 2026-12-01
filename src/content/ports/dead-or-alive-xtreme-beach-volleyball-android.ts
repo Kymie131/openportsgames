@@ -27,6 +27,18 @@ export const deadOrAliveXtremeBeachVolleyballAndroid: Port = {
       size: "49.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Wannamingo/DoAXBV/HEAD/docs/images/screenshots/settings.png",
+      alt: "Dead or Alive: Xtreme Beach Volleyball port screenshot",
+      credit: "Wannamingo/DoAXBV",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Wannamingo/DoAXBV/HEAD/docs/images/screenshots/title-screen.png",
+      alt: "Dead or Alive: Xtreme Beach Volleyball port screenshot",
+      credit: "Wannamingo/DoAXBV",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Doaxbvbox.jpg",
     alt: "Dead or Alive: Xtreme Beach Volleyball (box art)",

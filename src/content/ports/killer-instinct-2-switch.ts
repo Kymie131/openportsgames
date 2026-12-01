@@ -25,6 +25,18 @@ export const killerInstinct2Switch: Port = {
   summaryEs: "Killer Instinct 2 es la secuela de 1996 con nuevos personajes y el mismo combate cargado de combos.",
   notes: "Arcade game running natively on the Nintendo Switch. Bring your own game data.",
   notesEs: "Juego arcade ejecutándose de forma nativa en Nintendo Switch. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-2-NX-Modern/HEAD/3rdparty/bgfx/examples/00-helloworld/screenshot.png",
+      alt: "Killer Instinct 2 port screenshot",
+      credit: "Thorhax/Killer-Instinct-2-NX-Modern",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-2-NX-Modern/HEAD/3rdparty/bgfx/examples/01-cubes/screenshot.png",
+      alt: "Killer Instinct 2 port screenshot",
+      credit: "Thorhax/Killer-Instinct-2-NX-Modern",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a7/KI2_flyer.jpg",
     alt: "Killer Instinct 2 (box art)",

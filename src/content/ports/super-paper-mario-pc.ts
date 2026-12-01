@@ -32,6 +32,18 @@ export const superPaperMarioPc: Port = {
       size: "334.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/NewSuperPaperBros/HEAD/wiicompiled/docs/screenshots/android-title.webp",
+      alt: "Super Paper Mario port screenshot",
+      credit: "josiahg2502-glitch/NewSuperPaperBros",
+    },
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/NewSuperPaperBros/HEAD/wiicompiled/docs/screenshots/windows-lan-couch-toggle.png",
+      alt: "Super Paper Mario port screenshot",
+      credit: "josiahg2502-glitch/NewSuperPaperBros",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Super_Paper_Mario_cover.jpg",
     alt: "Super Paper Mario (box art)",

@@ -22,6 +22,18 @@ export const faligameParasiteEve2HdRemaster: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/faligame/Parasite-Eve-2-HD-Remaster/HEAD/media/screenshots/01_title_screen.png",
+      alt: "Parasite Eve II port screenshot",
+      credit: "faligame/Parasite-Eve-2-HD-Remaster",
+    },
+    {
+      src: "https://raw.githubusercontent.com/faligame/Parasite-Eve-2-HD-Remaster/HEAD/media/screenshots/02_akropolis.png",
+      alt: "Parasite Eve II port screenshot",
+      credit: "faligame/Parasite-Eve-2-HD-Remaster",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Parasite%20Eve%20II%20(USA).png",
     alt: "Parasite Eve II (box art)",

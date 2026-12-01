@@ -26,6 +26,13 @@ export const pokemonHgss3ds: Port = {
   summaryEs: "Pokémon HeartGold y SoulSilver son remakes de 2009 de Oro y Plata para Nintendo DS, ambientados en la región de Johto. El jugador consigue medallas y Pokémon mientras el Pokégear registra el viaje.",
   notes: "Native New Nintendo 3DS port built on the HGSS decompilation, with stereoscopic 3D, Wide View and a touch-screen Pokégear. Bring your own ROM.",
   notesEs: "Port nativo para New Nintendo 3DS basado en la descompilación de HGSS, con 3D estereoscópico, Wide View y Pokégear táctil. Aporta tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/HEAD/assets/readme/gameplay.gif",
+      alt: "Pokémon HeartGold and SoulSilver port screenshot",
+      credit: "unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cb/PokemonHGSSBox.jpg",
     alt: "Pokémon HeartGold and SoulSilver (box art)",

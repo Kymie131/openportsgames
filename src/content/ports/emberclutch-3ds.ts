@@ -29,6 +29,18 @@ export const emberclutch3ds: Port = {
       size: "98.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/RedLynx101/emberclutch/HEAD/docs/release/screenshots/battle.png",
+      alt: "Emberclutch port screenshot",
+      credit: "RedLynx101/emberclutch",
+    },
+    {
+      src: "https://raw.githubusercontent.com/RedLynx101/emberclutch/HEAD/docs/release/screenshots/den.png",
+      alt: "Emberclutch port screenshot",
+      credit: "RedLynx101/emberclutch",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/emberclutch.svg",
     alt: "Emberclutch (generated cover)",

@@ -27,6 +27,18 @@ export const zeldaClassic: Port = {
   notesEs:
     "Motor y editor 2D gratuito que recrea The Legend of Zelda. No necesita los datos del juego original.",
   noOriginalGameRequired: true,
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ArmageddonGames/ZeldaClassic/HEAD/screenshots/demo.png",
+      alt: "The Legend of Zelda port screenshot",
+      credit: "ArmageddonGames/ZeldaClassic",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ArmageddonGames/ZeldaClassic/HEAD/screenshots/di.png",
+      alt: "The Legend of Zelda port screenshot",
+      credit: "ArmageddonGames/ZeldaClassic",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/Legend_of_zelda_cover_%28with_cartridge%29_gold.png",
     alt: "The Legend of Zelda (cover)",

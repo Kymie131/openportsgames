@@ -28,6 +28,18 @@ export const tetrisMdMegaDrive: Port = {
       size: "139 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/NeroJin/TetrisMD/HEAD/screenshot/ss1.png",
+      alt: "Tetris port screenshot",
+      credit: "NeroJin/TetrisMD",
+    },
+    {
+      src: "https://raw.githubusercontent.com/NeroJin/TetrisMD/HEAD/screenshot/ss2.png",
+      alt: "Tetris port screenshot",
+      credit: "NeroJin/TetrisMD",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20(Japan)%20(En).png",
     alt: "Tetris (box art)",

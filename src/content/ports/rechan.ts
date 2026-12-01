@@ -27,6 +27,18 @@ export const rechan: Port = {
       size: "10.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/deivid22srk/ReChan-Android/HEAD/res/screenshots/hub.png",
+      alt: "Jackie Chan: Stuntmaster port screenshot",
+      credit: "deivid22srk/ReChan-Android",
+    },
+    {
+      src: "https://raw.githubusercontent.com/deivid22srk/ReChan-Android/HEAD/res/screenshots/level.png",
+      alt: "Jackie Chan: Stuntmaster port screenshot",
+      credit: "deivid22srk/ReChan-Android",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg",
     alt: "Jackie Chan: Stuntmaster (box art)",

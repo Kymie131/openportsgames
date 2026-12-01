@@ -36,6 +36,18 @@ export const doomPlaystationClassicCoreEngines: Port = {
       size: "151.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      alt: "Doom (PlayStation) port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      alt: "Doom (PlayStation) port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/doom-playstation.svg",
     alt: "Doom (PlayStation) (generated cover)",

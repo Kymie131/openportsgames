@@ -23,6 +23,18 @@ export const threeDstris: Port = {
   originalSystems: ["Nintendo 3DS"],
   summary: "3DStris is a 2020 homebrew falling-block puzzle game for the Nintendo 3DS with 3D graphics, a level editor and custom themes.",
   summaryEs: "3DStris es un juego de puzles de bloques casero de 2020 para Nintendo 3DS con gráficos 3D, editor de niveles y temas personalizados.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/3DStris/3DStris/HEAD/data/screenshots/ingame.png",
+      alt: "3DStris port screenshot",
+      credit: "3DStris/3DStris",
+    },
+    {
+      src: "https://raw.githubusercontent.com/3DStris/3DStris/HEAD/data/screenshots/mainmenu.png",
+      alt: "3DStris port screenshot",
+      credit: "3DStris/3DStris",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/3dstris.svg",
     alt: "3DStris (generated cover)",

@@ -20,6 +20,18 @@ export const starFox64Xbox: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Team-Resurgent/Star-Fox-64-X/HEAD/media/screenshot1.png",
+      alt: "Star Fox 64 port screenshot",
+      credit: "Team-Resurgent/Star-Fox-64-X",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Team-Resurgent/Star-Fox-64-X/HEAD/media/screenshot2.png",
+      alt: "Star Fox 64 port screenshot",
+      credit: "Team-Resurgent/Star-Fox-64-X",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/63/StarFox64_N64_Game_Box.jpg",
     alt: "Star Fox 64 (box art)",

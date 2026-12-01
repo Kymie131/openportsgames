@@ -25,6 +25,18 @@ export const newSuperPaperBrosSwitch: Port = {
   summaryEs: "Super Paper Mario es un videojuego de plataformas y rol de 2007 desarrollado por Intelligent Systems y publicado por Nintendo para Wii. Mezcla plataformas de desplazamiento lateral con puzles de cambio de dimensión.",
   notes: "Nintendo Switch homebrew port of the Super Paper Mario recompilation, running as a deko3d app. Bring your own Wii disc.",
   notesEs: "Port homebrew para Nintendo Switch de la recompilación de Super Paper Mario, ejecutado como app de deko3d. Aporta tu propio disco de Wii.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Eladerino/spm-nx/HEAD/wiicompiled/docs/screenshots/android-title.webp",
+      alt: "Super Paper Mario port screenshot",
+      credit: "Eladerino/spm-nx",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Eladerino/spm-nx/HEAD/wiicompiled/docs/screenshots/windows-lan-couch-toggle.png",
+      alt: "Super Paper Mario port screenshot",
+      credit: "Eladerino/spm-nx",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Super_Paper_Mario_cover.jpg",
     alt: "Super Paper Mario (box art)",

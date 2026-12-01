@@ -33,6 +33,18 @@ export const ctrHighOctane: Port = {
       size: "2.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Rinnegatamante/Crash-Team-Racing-High-Octane/HEAD/screenshots/game1.jpg",
+      alt: "Crash Team Racing port screenshot",
+      credit: "Rinnegatamante/Crash-Team-Racing-High-Octane",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Rinnegatamante/Crash-Team-Racing-High-Octane/HEAD/screenshots/game2.jpg",
+      alt: "Crash Team Racing port screenshot",
+      credit: "Rinnegatamante/Crash-Team-Racing-High-Octane",
+    },
+  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/thumb/afa10814865d47b74741b44d8fcbb37b.jpg",
     alt: "Crash Team Racing (cover)",

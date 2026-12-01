@@ -32,6 +32,18 @@ export const starWarsBattlefrontRenegadeSquadronPc: Port = {
       size: "27.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/StarWars-RenegadeSquadron-PC/HEAD/docs/screenshots/echo-base.png",
+      alt: "Star Wars Battlefront: Renegade Squadron port screenshot",
+      credit: "GTTeancum/StarWars-RenegadeSquadron-PC",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/StarWars-RenegadeSquadron-PC/HEAD/docs/screenshots/hoth.png",
+      alt: "Star Wars Battlefront: Renegade Squadron port screenshot",
+      credit: "GTTeancum/StarWars-RenegadeSquadron-PC",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Star_Wars_Battlefront_-_Renegade_Squadron_Coverart.png",
     alt: "Star Wars Battlefront: Renegade Squadron (box art)",

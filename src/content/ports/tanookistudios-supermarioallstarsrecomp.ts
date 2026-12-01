@@ -40,6 +40,18 @@ export const tanookistudiosSupermarioallstarsrecomp: Port = {
       size: "6.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/TanookiStudios/SuperMarioAllStarsRecomp/HEAD/docs/screenshots/gameplay-1.png",
+      alt: "Super Mario All-Stars port screenshot",
+      credit: "TanookiStudios/SuperMarioAllStarsRecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/TanookiStudios/SuperMarioAllStarsRecomp/HEAD/docs/screenshots/gameplay-2.png",
+      alt: "Super Mario All-Stars port screenshot",
+      credit: "TanookiStudios/SuperMarioAllStarsRecomp",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20All-Stars%20(USA).png",
     alt: "Super Mario All-Stars (box art)",

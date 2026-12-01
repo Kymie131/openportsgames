@@ -26,6 +26,18 @@ export const residentEvilOutbreakRecomp: Port = {
     "Static recompilation of Resident Evil Outbreak (PlayStation 2) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación estática de Resident Evil Outbreak (PlayStation 2) para Windows. Necesita tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sp00nznet/reo/HEAD/docs/screenshots/hero.gif",
+      alt: "Resident Evil Outbreak port screenshot",
+      credit: "sp00nznet/reo",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sp00nznet/reo/HEAD/docs/screenshots/js_bar.png",
+      alt: "Resident Evil Outbreak port screenshot",
+      credit: "sp00nznet/reo",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20(USA)%20(v2.00).png",
     alt: "Resident Evil Outbreak (box art)",

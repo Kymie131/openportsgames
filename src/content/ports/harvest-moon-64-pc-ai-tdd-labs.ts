@@ -20,6 +20,18 @@ export const harvestMoon64PcAiTddLabs: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ai-tdd-labs/harvest-moon-64-recompiled/HEAD/docs/screenshots/in-game.png",
+      alt: "Harvest Moon 64 port screenshot",
+      credit: "ai-tdd-labs/harvest-moon-64-recompiled",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ai-tdd-labs/harvest-moon-64-recompiled/HEAD/docs/screenshots/intro.png",
+      alt: "Harvest Moon 64 port screenshot",
+      credit: "ai-tdd-labs/harvest-moon-64-recompiled",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6a/Harvest_Moon_64_Coverart.png",
     alt: "Harvest Moon 64 (box art)",

@@ -32,6 +32,18 @@ export const AlexbeavsPs1RecompsPsxrecompPorts: Port = {
       size: "16 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/alexbeavs-ps1-ports/psxrecomp-ports/HEAD/screenshots/v0.2.0/alien-resurrection/alien_resurrection_game.jpg",
+      alt: "PlayStation port screenshot",
+      credit: "alexbeavs-ps1-ports/psxrecomp-ports",
+    },
+    {
+      src: "https://raw.githubusercontent.com/alexbeavs-ps1-ports/psxrecomp-ports/HEAD/screenshots/v0.2.0/alien-resurrection/alien_resurrection_menu.jpg",
+      alt: "PlayStation port screenshot",
+      credit: "alexbeavs-ps1-ports/psxrecomp-ports",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/alexbeav-s-ps1-recomps-psxrecomp-ports.svg",
     alt: "Alexbeav's PS1 recomps (generated cover)",

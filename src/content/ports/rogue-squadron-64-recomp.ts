@@ -22,6 +22,18 @@ export const rogueSquadron64Recomp: Port = {
   originalSystems: ["Nintendo 64"],
   related: ["rogue-squadron-decomp"],
   aiDisclosure: {"source":"https://github.com/MikeSemicolonD/RogueSquadron64Recomp","quote":"A fully playable (AI assisted) static recompilation"},
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/MikeSemicolonD/RogueSquadron64Recomp/HEAD/screenshots/Capture1.png",
+      alt: "Star Wars: Rogue Squadron port screenshot",
+      credit: "MikeSemicolonD/RogueSquadron64Recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/MikeSemicolonD/RogueSquadron64Recomp/HEAD/screenshots/Capture2.png",
+      alt: "Star Wars: Rogue Squadron port screenshot",
+      credit: "MikeSemicolonD/RogueSquadron64Recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Star-wars-rogue-squadron.jpg",
     alt: "Star Wars: Rogue Squadron (box art)",

@@ -25,6 +25,18 @@ export const killerInstinctSwitch: Port = {
   summaryEs: "Killer Instinct es el juego de lucha arcade de 1994 famoso por su sistema de combos y los finales Ultra.",
   notes: "Arcade game running natively on the Nintendo Switch. Bring your own game data.",
   notesEs: "Juego arcade ejecutándose de forma nativa en Nintendo Switch. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-NX-Modern/HEAD/3rdparty/bgfx/examples/00-helloworld/screenshot.png",
+      alt: "Killer Instinct port screenshot",
+      credit: "Thorhax/Killer-Instinct-NX-Modern",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Thorhax/Killer-Instinct-NX-Modern/HEAD/3rdparty/bgfx/examples/01-cubes/screenshot.png",
+      alt: "Killer Instinct port screenshot",
+      credit: "Thorhax/Killer-Instinct-NX-Modern",
+    },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/577940/header.jpg",
     alt: "Killer Instinct (box art)",

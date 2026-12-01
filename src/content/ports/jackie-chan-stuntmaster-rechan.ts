@@ -28,6 +28,18 @@ export const jackieChanStuntmasterRechan: Port = {
       size: "7.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/SilverwireGames/ReChan/HEAD/res/screenshots/hub.png",
+      alt: "Jackie Chan Stuntmaster port screenshot",
+      credit: "SilverwireGames/ReChan",
+    },
+    {
+      src: "https://raw.githubusercontent.com/SilverwireGames/ReChan/HEAD/res/screenshots/level.png",
+      alt: "Jackie Chan Stuntmaster port screenshot",
+      credit: "SilverwireGames/ReChan",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg",
     alt: "Jackie Chan Stuntmaster (box art)",

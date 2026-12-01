@@ -28,6 +28,13 @@ export const defJamVendettaRecomp: Port = {
       size: "130.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/jcsix694/def-jam-vendetta-recomp/HEAD/images/settings-gameplay.png",
+      alt: "Def Jam Vendetta port screenshot",
+      credit: "jcsix694/def-jam-vendetta-recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/Def_Jam_Vendetta_-_Front_Cover_-_NTSC_-_Gamecube.jpg",
     alt: "Def Jam Vendetta (box art)",

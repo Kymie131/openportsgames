@@ -32,6 +32,18 @@ export const the3rdBirthdayRecomp: Port = {
       size: "48.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/BasedYuki/the-3rd-birthday-recomp/HEAD/docs/screenshots/boss-crossfire.png",
+      alt: "The 3rd Birthday port screenshot",
+      credit: "BasedYuki/the-3rd-birthday-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/BasedYuki/the-3rd-birthday-recomp/HEAD/docs/screenshots/exit-corridor.png",
+      alt: "The 3rd Birthday port screenshot",
+      credit: "BasedYuki/the-3rd-birthday-recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/The_3rd_Birthday_Cover.png",
     alt: "The 3rd Birthday (box art)",

@@ -21,6 +21,18 @@ export const godOfWarNativePort: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   related: ["god-of-war-2-hd-recomp","god-of-war-3-android"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Waffle565/God-Of-War-Native-Port/HEAD/docs/captures/cliffs.jpg",
+      alt: "God of War port screenshot",
+      credit: "Waffle565/God-Of-War-Native-Port",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Waffle565/God-Of-War-Native-Port/HEAD/docs/captures/desert.jpg",
+      alt: "God of War port screenshot",
+      credit: "Waffle565/God-Of-War-Native-Port",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/God_of_War_%282005%29_cover.jpg",
     alt: "God of War (box art)",

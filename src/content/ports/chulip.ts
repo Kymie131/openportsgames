@@ -20,6 +20,13 @@ export const Chulip: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/aaaaaaaaaaway/chulip-decomp/HEAD/docs/chulip-gameplay.webp",
+      alt: "Chulip port screenshot",
+      credit: "aaaaaaaaaaway/chulip-decomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6e/Coverchulip.jpg",
     alt: "Chulip (cover)",

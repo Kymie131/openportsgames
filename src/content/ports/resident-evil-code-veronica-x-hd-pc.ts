@@ -36,6 +36,18 @@ export const residentEvilCodeVeronicaXHdPc: Port = {
       size: "303.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/HEAD/docs/images/gameplay-chris.jpg",
+      alt: "Resident Evil Code: Veronica X port screenshot",
+      credit: "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
+    },
+    {
+      src: "https://raw.githubusercontent.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC/HEAD/docs/images/gameplay-claire-corridor.jpg",
+      alt: "Resident Evil Code: Veronica X port screenshot",
+      credit: "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/44/RECV_boxart.jpg",
     alt: "Resident Evil: Code Veronica X (box art)",

@@ -22,6 +22,18 @@ export const rayman3PcGbaVersion: Port = {
   originalSystems: ["Game Boy Advance"],
   summary: "Rayman 3 is a platform game.",
   summaryEs: "Rayman 3 es un videojuego de plataformas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/RayCarrot/Rayman3Readvanced/HEAD/screenshots/game_options.png",
+      alt: "Rayman 3 port screenshot",
+      credit: "RayCarrot/Rayman3Readvanced",
+    },
+    {
+      src: "https://raw.githubusercontent.com/RayCarrot/Rayman3Readvanced/HEAD/screenshots/title_screen.png",
+      alt: "Rayman 3 port screenshot",
+      credit: "RayCarrot/Rayman3Readvanced",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/rayman-3.svg",
     alt: "Rayman 3 (generated cover)",

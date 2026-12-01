@@ -26,6 +26,13 @@ export const twilightPrincess3ds: Port = {
   summaryEs: "The Legend of Zelda: Twilight Princess es un juego de acción y aventura de 2006 en el que Link alterna entre Hyrule y el Reino del Crepúsculo como lobo.",
   notes: "Experimental native New Nintendo 3DS port work based on Dusklight, distributed as source only. Bring your own game data.",
   notesEs: "Trabajo de port nativo experimental para New Nintendo 3DS basado en Dusklight, distribuido solo como código. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/EstebanPdN/dusklight-3ds/HEAD/Source/extern/aurora/assets/screenshot.png",
+      alt: "The Legend of Zelda: Twilight Princess port screenshot",
+      credit: "EstebanPdN/dusklight-3ds",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-twilight-princess.svg",
     alt: "The Legend of Zelda: Twilight Princess (generated cover)",

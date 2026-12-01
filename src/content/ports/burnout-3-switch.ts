@@ -25,6 +25,18 @@ export const burnout3Switch: Port = {
   summaryEs: "Burnout 3: Takedown es el juego de carreras arcade de 2004 centrado en la conducción agresiva y los modos de choques espectaculares.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/antoxa2584x/burnout3-sw/HEAD/docs/screenshots/hero_race.gif",
+      alt: "Burnout 3: Takedown port screenshot",
+      credit: "antoxa2584x/burnout3-sw",
+    },
+    {
+      src: "https://raw.githubusercontent.com/antoxa2584x/burnout3-sw/HEAD/docs/screenshots/hero_splitscreen.gif",
+      alt: "Burnout 3: Takedown port screenshot",
+      credit: "antoxa2584x/burnout3-sw",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
     alt: "Burnout 3: Takedown (box art)",

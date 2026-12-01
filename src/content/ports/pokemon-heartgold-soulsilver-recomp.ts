@@ -28,6 +28,18 @@ export const pokemonHeartgoldSoulsilverRecomp: Port = {
       size: "16.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ClickingMaster/ssrecomp/HEAD/docs/screenshots/battle-commands.png",
+      alt: "Pokémon HeartGold and SoulSilver port screenshot",
+      credit: "ClickingMaster/ssrecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ClickingMaster/ssrecomp/HEAD/docs/screenshots/battle-moves.png",
+      alt: "Pokémon HeartGold and SoulSilver port screenshot",
+      credit: "ClickingMaster/ssrecomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cb/PokemonHGSSBox.jpg",
     alt: "Pokémon HeartGold and SoulSilver (box art)",

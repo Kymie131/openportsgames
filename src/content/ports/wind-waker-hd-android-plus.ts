@@ -28,6 +28,18 @@ export const windWakerHdAndroidPlus: Port = {
       size: "62.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Nycolazs/WindWakerHD-Android-Plus/HEAD/docs/screenshots/01-outset-touch-controls.jpg",
+      alt: "The Legend of Zelda: The Wind Waker HD port screenshot",
+      credit: "Nycolazs/WindWakerHD-Android-Plus",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Nycolazs/WindWakerHD-Android-Plus/HEAD/docs/screenshots/02-windfall.jpg",
+      alt: "The Legend of Zelda: The Wind Waker HD port screenshot",
+      credit: "Nycolazs/WindWakerHD-Android-Plus",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
     alt: "The Legend of Zelda: The Wind Waker HD (box art)",

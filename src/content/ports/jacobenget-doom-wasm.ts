@@ -25,6 +25,13 @@ export const jacobengetDoomWasm: Port = {
   summaryEs: "Doom es un videojuego de disparos en primera persona desarrollado y publicado por id Software. Lanzado el 10 de diciembre de 1993 para DOS, es la primera entrega de la franquicia Doom. El jugador asume el papel de un marine espacial, más tarde conocido extraoficialmente como Doomguy, que lucha contra hordas de humanos no muertos y demonios invasores. El juego comienza en las lunas de Marte y termina en el infierno, y el jugador atraviesa cada nivel para encontrar la salida o derrotar a su jefe final.",
   notes: "Doom: browser port by jacobenget for the browser. Bring your own copy of the game.",
   notesEs: "Doom: port de navegador de jacobenget para el navegador. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/jacobenget/doom.wasm/HEAD/doomgeneric/screenshots/sdl.png",
+      alt: "Doom port screenshot",
+      credit: "jacobenget/doom.wasm",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/Doom_cover_art.jpg",
     alt: "Doom (box art)",

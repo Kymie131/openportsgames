@@ -54,6 +54,18 @@ export const trogdorReburninatedWii: Port = {
       size: "5.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Mode8fx/Trogdor-Reburninated/HEAD/screenshots/gameplay_v1.0.png",
+      alt: "Trogdor port screenshot",
+      credit: "Mode8fx/Trogdor-Reburninated",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Mode8fx/Trogdor-Reburninated/HEAD/screenshots/gameplay_v1.0_3ds.png",
+      alt: "Trogdor port screenshot",
+      credit: "Mode8fx/Trogdor-Reburninated",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/trogdor.svg",
     alt: "Trogdor (generated cover)",

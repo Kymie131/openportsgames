@@ -30,6 +30,13 @@ export const dr89TimeCrisisVr: Port = {
       size: "23.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/DR-89/time-crisis-vr/HEAD/docs/images/gameplay.png",
+      alt: "Time Crisis port screenshot",
+      credit: "DR-89/time-crisis-vr",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/time-crisis.svg",
     alt: "Time Crisis (generated cover)",

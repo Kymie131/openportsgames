@@ -27,6 +27,18 @@ export const scoobyDooUnmaskedPc: Port = {
       size: "138.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Scooby-Doo-ReMasked/HEAD/docs/screenshots/aquarium.jpg",
+      alt: "Scooby-Doo! Unmasked port screenshot",
+      credit: "josiahg2502-glitch/Scooby-Doo-ReMasked",
+    },
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Scooby-Doo-ReMasked/HEAD/docs/screenshots/chinatown.jpg",
+      alt: "Scooby-Doo! Unmasked port screenshot",
+      credit: "josiahg2502-glitch/Scooby-Doo-ReMasked",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a0/SD_Unmasked.jpg",
     alt: "Scooby-Doo! Unmasked (box art)",

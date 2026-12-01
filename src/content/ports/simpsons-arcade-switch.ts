@@ -25,6 +25,18 @@ export const simpsonsArcadeSwitch: Port = {
   summaryEs: "The Simpsons Arcade Game es un beat 'em up de 1991 desarrollado y publicado por Konami. La familia Simpson recorre Springfield para rescatar a Maggie.",
   notes: "Native port of the arcade game to Switch, Android, desktop and iOS, built from your own ROM set. No game files are included.",
   notesEs: "Port nativo del juego arcade a Switch, Android, escritorio e iOS, creado a partir de tu propio conjunto de ROMs. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/cheviman/simpsons-port/HEAD/docs/screenshots/boss_rush_card.png",
+      alt: "The Simpsons Arcade Game port screenshot",
+      credit: "cheviman/simpsons-port",
+    },
+    {
+      src: "https://raw.githubusercontent.com/cheviman/simpsons-port/HEAD/docs/screenshots/boss_rush_krusty.png",
+      alt: "The Simpsons Arcade Game port screenshot",
+      credit: "cheviman/simpsons-port",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-simpsons-arcade-game.svg",
     alt: "The Simpsons Arcade Game (generated cover)",

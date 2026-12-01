@@ -52,6 +52,18 @@ export const fZeroX3ds: Port = {
       size: "2.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/cruxxxxxx/gdx-3ds/HEAD/docs/media/gameplay-handheld.gif",
+      alt: "F-Zero X port screenshot",
+      credit: "cruxxxxxx/gdx-3ds",
+    },
+    {
+      src: "https://raw.githubusercontent.com/cruxxxxxx/gdx-3ds/HEAD/docs/media/gameplay-race.gif",
+      alt: "F-Zero X port screenshot",
+      credit: "cruxxxxxx/gdx-3ds",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/F-Zero_X_box_art.jpg",
     alt: "F-Zero X (box art)",

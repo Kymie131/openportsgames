@@ -52,6 +52,13 @@ export const Sonic3AndKnuckles: Port = {
       size: "9.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/mstan/Sonic3AndKnucklesRecomp/HEAD/docs/images/zones/showcase.png",
+      alt: "Sonic 3 & Knuckles port screenshot",
+      credit: "mstan/Sonic3AndKnucklesRecomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/07/Sonic3-box-us-225.jpg",
     alt: "Sonic 3 & Knuckles (box art)",

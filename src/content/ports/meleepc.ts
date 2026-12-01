@@ -36,6 +36,18 @@ export const Meleepc: Port = {
       size: "12.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/999sian/melee-pc/HEAD/docs/screenshots/gameplay-4p.png",
+      alt: "Super Smash Bros. Melee port screenshot",
+      credit: "999sian/melee-pc",
+    },
+    {
+      src: "https://raw.githubusercontent.com/999sian/melee-pc/HEAD/docs/screenshots/gameplay-onett.png",
+      alt: "Super Smash Bros. Melee port screenshot",
+      credit: "999sian/melee-pc",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Super_Smash_Bros_Melee_box_art.png",
     alt: "Super Smash Bros. Melee (box art)",

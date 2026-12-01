@@ -26,6 +26,13 @@ export const xive080DW3Recomp: Port = {
   summaryEs: "Digimon World 3 es el tercer videojuego lanzado por Bandai para continuar la saga DW.",
   notes: "Digimon World 3: static recompilation by Xive080 for Windows. Bring your own copy of the game.",
   notesEs: "Digimon World 3: recompilación estática de Xive080 para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Xive080/D-W-3-Recomp/HEAD/bug-reports/issue-24/0_Screenshot_2.png",
+      alt: "Digimon World 3 port screenshot",
+      credit: "Xive080/D-W-3-Recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/Digimonworld3boxart.jpg",
     alt: "Digimon World 3 (box art)",

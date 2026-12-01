@@ -25,6 +25,18 @@ export const pokemonEmeraldVita: Port = {
   summaryEs: "Pokémon Edición Esmeralda es un videojuego de rol de 2004 desarrollado por Game Freak y publicado por Nintendo para Game Boy Advance. Amplía Hoenn con el Frente de Batalla.",
   notes: "Native PS Vita port of pokeemerald, built on the emerald-3ds feature set. No ROM is included.",
   notesEs: "Port nativo para PS Vita de pokeemerald, basado en las funciones de emerald-3ds. No incluye la ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/HEAD/docs/screenshots/camera_25deg_grass.jpg",
+      alt: "Pokémon Emerald port screenshot",
+      credit: "HctrRB/pokeemerald-vita-3ds",
+    },
+    {
+      src: "https://raw.githubusercontent.com/HctrRB/pokeemerald-vita-3ds/HEAD/docs/screenshots/camera_25deg_route119.jpg",
+      alt: "Pokémon Emerald port screenshot",
+      credit: "HctrRB/pokeemerald-vita-3ds",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/PokemonEmeraldBox.jpg",
     alt: "Pokémon Emerald (box art)",

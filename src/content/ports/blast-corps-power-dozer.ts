@@ -32,6 +32,13 @@ export const blastCorpsPowerDozer: Port = {
       size: "13.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/djultra64/Power-Dozer/HEAD/assets/screenshots/simian-acres-gameplay.png",
+      alt: "Blast Corps port screenshot",
+      credit: "djultra64/Power-Dozer",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/83/Blast_Corps_Coverart.png",
     alt: "Blast Corps (box art)",

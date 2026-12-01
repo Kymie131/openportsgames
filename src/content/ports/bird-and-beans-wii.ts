@@ -27,6 +27,18 @@ export const birdAndBeansWii: Port = {
       size: "2.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/cmyksoda/Bird-and-Beans-GX/HEAD/assets/screenshots/graphics.png",
+      alt: "Bird & Beans port screenshot",
+      credit: "cmyksoda/Bird-and-Beans-GX",
+    },
+    {
+      src: "https://raw.githubusercontent.com/cmyksoda/Bird-and-Beans-GX/HEAD/assets/screenshots/pause.png",
+      alt: "Bird & Beans port screenshot",
+      credit: "cmyksoda/Bird-and-Beans-GX",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/62/Bird_%26_Beans_Cover.png",
     alt: "Bird & Beans (box art)",

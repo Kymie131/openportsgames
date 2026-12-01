@@ -26,6 +26,18 @@ export const haloCeWiiu: Port = {
   summaryEs: "Halo: Combat Evolved es un shooter en primera persona de 2001 de Bungie en el que el Jefe Maestro lucha contra el Covenant en el mundo anillo Halo.",
   notes: "Wii U port based on OpenCE, preserving upstream history and credits. Bring your own game data.",
   notesEs: "Port para Wii U basado en OpenCE, conservando el historial y créditos originales. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Roastedd/OpenCE-WiiU/HEAD/docs/assets/screenshots/campaign.png",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "Roastedd/OpenCE-WiiU",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Roastedd/OpenCE-WiiU/HEAD/docs/assets/screenshots/menu.png",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "Roastedd/OpenCE-WiiU",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
     alt: "Halo: Combat Evolved (box art)",

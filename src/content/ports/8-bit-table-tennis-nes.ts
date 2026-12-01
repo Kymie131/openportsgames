@@ -23,6 +23,18 @@ export const _8BitTableTennisNes: Port = {
   originalSystems: ["Nintendo Entertainment System"],
   summary: "8-bit Table Tennis is a 2020 homebrew table tennis game for the NES, developed by mike42. It recreates the look of early 8-bit sports games with simple two-player rallies and pixel-art presentation.",
   summaryEs: "8-bit Table Tennis es un juego casero de tenis de mesa de 2020 para NES, desarrollado por mike42. Recrea el aspecto de los primeros juegos deportivos de 8 bits con peloteos simples para dos jugadores y estética de píxeles.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/mike42/8bit-table-tennis/HEAD/screenshot/table_tennis_gameplay_00.png",
+      alt: "8-bit Table Tennis port screenshot",
+      credit: "mike42/8bit-table-tennis",
+    },
+    {
+      src: "https://raw.githubusercontent.com/mike42/8bit-table-tennis/HEAD/screenshot/table_tennis_start_screen.png",
+      alt: "8-bit Table Tennis port screenshot",
+      credit: "mike42/8bit-table-tennis",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/8-bit-table-tennis.svg",
     alt: "8-bit Table Tennis (generated cover)",

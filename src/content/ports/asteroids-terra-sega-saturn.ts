@@ -54,6 +54,18 @@ export const asteroidsTerraSegaSaturn: Port = {
       size: "10.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/mxfolken/AsteroidsTerra/HEAD/screenshots/1.png",
+      alt: "Asteroids Terra port screenshot",
+      credit: "mxfolken/AsteroidsTerra",
+    },
+    {
+      src: "https://raw.githubusercontent.com/mxfolken/AsteroidsTerra/HEAD/screenshots/2.png",
+      alt: "Asteroids Terra port screenshot",
+      credit: "mxfolken/AsteroidsTerra",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/asteroids-terra.svg",
     alt: "Asteroids Terra (generated cover)",

@@ -26,6 +26,18 @@ export const nyanCatVsDomoAndroid: Port = {
   summaryEs: "Nyan Cat vs Domo-kun es un shoot-'em-up homebrew de PSP protagonizado por personajes meme de internet. El jugador esquiva y dispara entre oleadas de enemigos.",
   notes: "Android port of the PSP homebrew game for Android 4.4 and newer. No game files are included.",
   notesEs: "Port para Android del juego homebrew de PSP, para Android 4.4 o superior. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/McL0v1n-therealone/nyan-vs-domo-android/HEAD/docs/screenshots/gameplay.png",
+      alt: "Nyan Cat vs Domo-kun port screenshot",
+      credit: "McL0v1n-therealone/nyan-vs-domo-android",
+    },
+    {
+      src: "https://raw.githubusercontent.com/McL0v1n-therealone/nyan-vs-domo-android/HEAD/docs/screenshots/boss.png",
+      alt: "Nyan Cat vs Domo-kun port screenshot",
+      credit: "McL0v1n-therealone/nyan-vs-domo-android",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/nyan-cat-vs-domo-kun.svg",
     alt: "Nyan Cat vs Domo-kun (generated cover)",

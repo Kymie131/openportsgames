@@ -20,6 +20,18 @@ export const godOfWarPs2Pc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/YYOzcan/Tobiichi-Port/HEAD/docs/waffle/captures/cliffs.jpg",
+      alt: "God of War port screenshot",
+      credit: "YYOzcan/Tobiichi-Port",
+    },
+    {
+      src: "https://raw.githubusercontent.com/YYOzcan/Tobiichi-Port/HEAD/docs/waffle/captures/desert.jpg",
+      alt: "God of War port screenshot",
+      credit: "YYOzcan/Tobiichi-Port",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/God_of_War_%282005%29_cover.jpg",
     alt: "God of War (box art)",

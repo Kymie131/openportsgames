@@ -32,6 +32,18 @@ export const doomClassicCoreEngines: Port = {
       size: "151.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      alt: "Doom port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sandstranger/com.mobilerpgpack.phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      alt: "Doom port screenshot",
+      credit: "sandstranger/com.mobilerpgpack.phone",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/Doom_cover_art.jpg",
     alt: "Doom (box art)",

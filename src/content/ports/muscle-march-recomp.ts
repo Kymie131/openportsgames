@@ -20,6 +20,18 @@ export const muscleMarchRecomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/muscle-march-recomp/HEAD/docs/screenshots/android-menu.jpg",
+      alt: "Muscle March port screenshot",
+      credit: "tmcleroy/muscle-march-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/muscle-march-recomp/HEAD/docs/screenshots/android-pause.jpg",
+      alt: "Muscle March port screenshot",
+      credit: "tmcleroy/muscle-march-recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c7/Muscle_March_Coverart.png",
     alt: "Muscle March (box art)",

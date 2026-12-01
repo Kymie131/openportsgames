@@ -30,6 +30,18 @@ export const chanseyisthebestSa2Nx: Port = {
       size: "46.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ChanseyIsTheBest/sa2-nx/HEAD/sdk/thirdparty/tracy/manual/images/screenshot-hi.png",
+      alt: "Sonic Adventure 2: Battle port screenshot",
+      credit: "ChanseyIsTheBest/sa2-nx",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ChanseyIsTheBest/sa2-nx/HEAD/sdk/thirdparty/tracy/manual/images/screenshot-lo.png",
+      alt: "Sonic Adventure 2: Battle port screenshot",
+      credit: "ChanseyIsTheBest/sa2-nx",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217900/header.jpg?t=1762753202",
     alt: "Sonic Adventure 2: Battle (Steam header)",

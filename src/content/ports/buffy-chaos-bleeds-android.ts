@@ -35,6 +35,18 @@ export const buffyChaosBleedsAndroid: Port = {
       size: "31.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/KaikoClanworth1/buffy-chaos-bleeds-pc/HEAD/docs/screenshots/gameplay-1080p.jpg",
+      alt: "Buffy the Vampire Slayer: Chaos Bleeds port screenshot",
+      credit: "KaikoClanworth1/buffy-chaos-bleeds-pc",
+    },
+    {
+      src: "https://raw.githubusercontent.com/KaikoClanworth1/buffy-chaos-bleeds-pc/HEAD/docs/screenshots/coop-join.jpg",
+      alt: "Buffy the Vampire Slayer: Chaos Bleeds port screenshot",
+      credit: "KaikoClanworth1/buffy-chaos-bleeds-pc",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Buffy%20the%20Vampire%20Slayer%20-%20Chaos%20Bleeds%20(USA).png",
     alt: "Buffy the Vampire Slayer: Chaos Bleeds (box art)",

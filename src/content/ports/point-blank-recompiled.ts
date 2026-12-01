@@ -29,6 +29,18 @@ export const pointBlankRecompiled: Port = {
       size: "37.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/TekRantGaming/point-blank-recompiled/HEAD/docs/images/gameplay-2.jpg",
+      alt: "Point Blank port screenshot",
+      credit: "TekRantGaming/point-blank-recompiled",
+    },
+    {
+      src: "https://raw.githubusercontent.com/TekRantGaming/point-blank-recompiled/HEAD/docs/images/gameplay-3.jpg",
+      alt: "Point Blank port screenshot",
+      credit: "TekRantGaming/point-blank-recompiled",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Point%20Blank%20(USA).png",
     alt: "Point Blank (box art)",

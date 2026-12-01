@@ -27,6 +27,13 @@ export const wwfSmackdown2KnowYourRolePc: Port = {
       size: "9.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/fabioap-cpu/WWF-SmackDown-2-Recomp/HEAD/docs/wwf_gameplay.png",
+      alt: "WWF SmackDown! 2: Know Your Role port screenshot",
+      credit: "fabioap-cpu/WWF-SmackDown-2-Recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0a/WWFSmackDown2KnowYourRole.jpg",
     alt: "WWF SmackDown! 2: Know Your Role (box art)",

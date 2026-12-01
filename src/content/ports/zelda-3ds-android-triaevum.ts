@@ -27,6 +27,13 @@ export const zelda3dsAndroidTriaevum: Port = {
       size: "109.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/WINDROID-EMU/RECOMP-ZELDA-3DS-ANDROID/HEAD/docs/images/alpha2-mounted-linux.png",
+      alt: "The Legend of Zelda: Ocarina of Time 3D port screenshot",
+      credit: "WINDROID-EMU/RECOMP-ZELDA-3DS-ANDROID",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/30/The_Legend_of_Zelda_Ocarina_of_Time_3D_box_art.png",
     alt: "The Legend of Zelda: Ocarina of Time 3D (box art)",

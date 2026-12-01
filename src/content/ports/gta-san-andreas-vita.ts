@@ -25,6 +25,18 @@ export const gtaSanAndreasVita: Port = {
   summaryEs: "Grand Theft Auto: San Andreas es un juego de acción de mundo abierto de 2004 desarrollado por Rockstar North y publicado por Rockstar Games. CJ regresa a San Andreas para salvar a su familia y reconstruir su banda.",
   notes: "PS Vita wrapper and port of the Android version, with custom patches. No game data is included.",
   notesEs: "Envoltorio y port para PS Vita de la versión de Android, con parches propios. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/TinyRetroWarehouse/gtasa_vita/HEAD/screenshots/game.png",
+      alt: "Grand Theft Auto: San Andreas port screenshot",
+      credit: "TinyRetroWarehouse/gtasa_vita",
+    },
+    {
+      src: "https://raw.githubusercontent.com/TinyRetroWarehouse/gtasa_vita/HEAD/screenshots/layout.png",
+      alt: "Grand Theft Auto: San Andreas port screenshot",
+      credit: "TinyRetroWarehouse/gtasa_vita",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg",
     alt: "Grand Theft Auto: San Andreas (box art)",

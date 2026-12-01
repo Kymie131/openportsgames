@@ -30,6 +30,18 @@ export const recompCodeStreetRecompV3: Port = {
       size: "17.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/recomp-code/street-recomp-v3/HEAD/docs/screenshots/court.jpg",
+      alt: "NBA Street V3 port screenshot",
+      credit: "recomp-code/street-recomp-v3",
+    },
+    {
+      src: "https://raw.githubusercontent.com/recomp-code/street-recomp-v3/HEAD/docs/screenshots/loading.jpg",
+      alt: "NBA Street V3 port screenshot",
+      credit: "recomp-code/street-recomp-v3",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/NBA%20Street%20V3%20(USA).png",
     alt: "NBA Street V3 (box art)",

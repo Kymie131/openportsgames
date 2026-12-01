@@ -25,6 +25,18 @@ export const haloCeVita: Port = {
   summaryEs: "Halo: Combat Evolved es un shooter en primera persona de 2001 desarrollado por Bungie y publicado por Microsoft Game Studios. El Jefe Maestro lucha contra el Covenant en el anillo Halo.",
   notes: "Native PS Vita decompilation port. Bring your own game files.",
   notesEs: "Port nativo para PS Vita basado en decompilación. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/BirchWoodGod/halo-ce-vita/HEAD/docs/screenshots/beach-landing.png",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "BirchWoodGod/halo-ce-vita",
+    },
+    {
+      src: "https://raw.githubusercontent.com/BirchWoodGod/halo-ce-vita/HEAD/docs/screenshots/pelicans.png",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "BirchWoodGod/halo-ce-vita",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
     alt: "Halo: Combat Evolved (box art)",

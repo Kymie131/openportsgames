@@ -28,6 +28,13 @@ export const superKawaiBreakupSim3ds: Port = {
       size: "29.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Dangerbites/BreakupSimulator3DS/HEAD/breakup-screenshot.png",
+      alt: "Super Kawai Breakup Sim port screenshot",
+      credit: "Dangerbites/BreakupSimulator3DS",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-kawai-breakup-sim.svg",
     alt: "Super Kawai Breakup Sim (generated cover)",

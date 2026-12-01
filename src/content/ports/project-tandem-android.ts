@@ -30,6 +30,13 @@ export const projectTandemAndroid: Port = {
   notesEs:
     "Continuación para Android ARM64 de la recompilación Project Tandem de Mario Kart: Double Dash!!, con OpenGL ES, audio y controles táctiles en pantalla. No incluye archivos del juego: debes aportar tu propia copia.",
   related: ["mkdd"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/slex2jf/Project-Tandem--ANDROID/HEAD/docs/screenshots/android-title-screen-k217.png",
+      alt: "Mario Kart: Double Dash!! port screenshot",
+      credit: "slex2jf/Project-Tandem--ANDROID",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/78/Mario_Kart_Double_Dash.jpg",
     alt: "Mario Kart: Double Dash!! (box art)",

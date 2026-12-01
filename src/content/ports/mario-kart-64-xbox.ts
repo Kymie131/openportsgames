@@ -20,6 +20,18 @@ export const marioKart64Xbox: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Team-Resurgent/Mario-Kart-64-X/HEAD/media/screenshot1.png",
+      alt: "Mario Kart 64 port screenshot",
+      credit: "Team-Resurgent/Mario-Kart-64-X",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Team-Resurgent/Mario-Kart-64-X/HEAD/media/screenshot2.png",
+      alt: "Mario Kart 64 port screenshot",
+      credit: "Team-Resurgent/Mario-Kart-64-X",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg",
     alt: "Mario Kart 64 (box art)",

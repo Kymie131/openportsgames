@@ -28,6 +28,18 @@ export const raccoonrecompResidenteviloutbreakrecompiled: Port = {
       size: "232.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/RaccoonRecomp/ResidentEvilOutbreakRecompiled/HEAD/docs/screenshots/main-menu.png",
+      alt: "Resident Evil Outbreak port screenshot",
+      credit: "RaccoonRecomp/ResidentEvilOutbreakRecompiled",
+    },
+    {
+      src: "https://raw.githubusercontent.com/RaccoonRecomp/ResidentEvilOutbreakRecompiled/HEAD/docs/screenshots/preparing-your-game.png",
+      alt: "Resident Evil Outbreak port screenshot",
+      credit: "RaccoonRecomp/ResidentEvilOutbreakRecompiled",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20(USA)%20(v2.00).png",
     alt: "Resident Evil Outbreak (box art)",

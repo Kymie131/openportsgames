@@ -32,6 +32,18 @@ export const sonicSecretRingsReignition: Port = {
       size: "1264.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/kumapauz/project-reignition/HEAD/Project/interface/gameplay/countdown/texture/1.png",
+      alt: "Sonic and the Secret Rings port screenshot",
+      credit: "kumapauz/project-reignition",
+    },
+    {
+      src: "https://raw.githubusercontent.com/kumapauz/project-reignition/HEAD/Project/interface/gameplay/countdown/texture/2.png",
+      alt: "Sonic and the Secret Rings port screenshot",
+      credit: "kumapauz/project-reignition",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Sonic%20and%20the%20Secret%20Rings%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
     alt: "Sonic and the Secret Rings (box art)",

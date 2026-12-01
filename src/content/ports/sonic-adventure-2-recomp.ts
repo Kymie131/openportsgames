@@ -21,6 +21,18 @@ export const sonicAdventure2Recomp: Port = {
   sourceVerified: true,
   originalSystems: ["Dreamcast"],
   related: ["sonic-adventure-recomp"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/kittycache9/OpenSA2/HEAD/docs/screenshots/city-escape-android.png",
+      alt: "Sonic Adventure 2 port screenshot",
+      credit: "kittycache9/OpenSA2",
+    },
+    {
+      src: "https://raw.githubusercontent.com/kittycache9/OpenSA2/HEAD/docs/screenshots/city-escape-windows.png",
+      alt: "Sonic Adventure 2 port screenshot",
+      credit: "kittycache9/OpenSA2",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
     alt: "Sonic Adventure 2 (box art)",

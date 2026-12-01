@@ -21,6 +21,13 @@ export const StarfoxRecomp: Port = {
       size: "6.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/mstan/StarFoxSNESRecomp/HEAD/docs/images/starfox-enhanced-21-9-corneria.png",
+      alt: "Star Fox 64 port screenshot",
+      credit: "mstan/StarFoxSNESRecomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/starfox-recomp.svg",
     alt: "Starfox Recomp (generated cover)",

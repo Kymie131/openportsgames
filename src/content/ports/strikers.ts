@@ -58,6 +58,13 @@ export const strikers: Port = {
       size: "11.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/new-coke/strikers/HEAD/smstrikers-port/extern/aurora/assets/screenshot.png",
+      alt: "Super Mario Strikers port screenshot",
+      credit: "new-coke/strikers",
+    },
+  ],
   cover: {
     src: "https://raw.githubusercontent.com/new-coke/strikers/refs/heads/main/smstrikers-port/assets/icon/strikers.ico",
     alt: "Super Mario Strikers (cover)",

@@ -27,6 +27,18 @@ export const crashTwinsanityPc: Port = {
       size: "14.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GioPixelGH/Crash-Twinsanity-Windows/HEAD/docs/screenshots/autosave.jpg",
+      alt: "Crash Twinsanity port screenshot",
+      credit: "GioPixelGH/Crash-Twinsanity-Windows",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GioPixelGH/Crash-Twinsanity-Windows/HEAD/docs/screenshots/beach.jpg",
+      alt: "Crash Twinsanity port screenshot",
+      credit: "GioPixelGH/Crash-Twinsanity-Windows",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Crash_Twinsanity_North_American_PS2_cover.jpg",
     alt: "Crash Twinsanity (box art)",

@@ -28,6 +28,18 @@ export const burnout2Recompilation: Port = {
       size: "1.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/timftw21/burnout2-recompilation/HEAD/screenshots/airport-terminal.jpg",
+      alt: "Burnout 2: Point of Impact port screenshot",
+      credit: "timftw21/burnout2-recompilation",
+    },
+    {
+      src: "https://raw.githubusercontent.com/timftw21/burnout2-recompilation/HEAD/screenshots/driving-lesson.jpg",
+      alt: "Burnout 2: Point of Impact port screenshot",
+      credit: "timftw21/burnout2-recompilation",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Burnout_2_-_Point_of_Impact.jpg",
     alt: "Burnout 2: Point of Impact (box art)",

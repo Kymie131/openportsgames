@@ -33,6 +33,18 @@ export const pikmin3Recomp: Port = {
     minimum:
       "Windows 10/11 64-bit, a Vulkan 1.1 GPU, Visual Studio 2022, the Vulkan SDK, Python 3.9+ and about 15 GB free",
   },
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/CrOwOleyy/pikmin3/HEAD/decompile/recomp/docs/screenshots/gameplay.png",
+      alt: "Pikmin 3 port screenshot",
+      credit: "CrOwOleyy/pikmin3",
+    },
+    {
+      src: "https://raw.githubusercontent.com/CrOwOleyy/pikmin3/HEAD/decompile/recomp/docs/screenshots/landing.png",
+      alt: "Pikmin 3 port screenshot",
+      credit: "CrOwOleyy/pikmin3",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/53/Pikmin_3_box_artwork.png",
     alt: "Pikmin 3 (box art)",

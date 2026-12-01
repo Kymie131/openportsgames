@@ -25,6 +25,18 @@ export const tmntArcadeSwitch: Port = {
   summaryEs: "Teenage Mutant Ninja Turtles es el beat 'em up arcade de 1989 en el que cuatro jugadores recorren Nueva York.",
   notes: "Arcade game running natively on the Nintendo Switch. Bring your own game data.",
   notesEs: "Juego arcade ejecutándose de forma nativa en Nintendo Switch. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/cheviman/tmnt-port/HEAD/docs/screenshots/burning_apartment.png",
+      alt: "Teenage Mutant Ninja Turtles port screenshot",
+      credit: "cheviman/tmnt-port",
+    },
+    {
+      src: "https://raw.githubusercontent.com/cheviman/tmnt-port/HEAD/docs/screenshots/console_four_turtles_wide.png",
+      alt: "Teenage Mutant Ninja Turtles port screenshot",
+      credit: "cheviman/tmnt-port",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/teenage-mutant-ninja-turtles.svg",
     alt: "Teenage Mutant Ninja Turtles (generated cover)",

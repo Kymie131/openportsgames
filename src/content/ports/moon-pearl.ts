@@ -27,6 +27,18 @@ export const moonPearl: Port = {
       size: "10.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/DoutorRaposo/moonpearl/HEAD/docs/screenshots/demo.webp",
+      alt: "The Legend of Zelda: A Link to the Past port screenshot",
+      credit: "DoutorRaposo/moonpearl",
+    },
+    {
+      src: "https://raw.githubusercontent.com/DoutorRaposo/moonpearl/HEAD/docs/screenshots/game.webp",
+      alt: "The Legend of Zelda: A Link to the Past port screenshot",
+      credit: "DoutorRaposo/moonpearl",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg",
     alt: "The Legend of Zelda: A Link to the Past (box art)",

@@ -25,6 +25,18 @@ export const madagascarSwitch: Port = {
   summaryEs: "Madagascar es un juego de plataformas de 2005 basado en la película animada, lanzado para consolas como Xbox. El jugador controla a los animales del zoo en su huida a la naturaleza.",
   notes: "Nintendo Switch static recompilation of the Xbox game through XboxSwitchPortKit with Vulkan. No game files are included.",
   notesEs: "Recompilación estática para Nintendo Switch del juego de Xbox mediante XboxSwitchPortKit con Vulkan. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/gerisson1996/MADAGASCAR-NX-PORT/HEAD/docs/img/gameplay-1.png",
+      alt: "Madagascar port screenshot",
+      credit: "gerisson1996/MADAGASCAR-NX-PORT",
+    },
+    {
+      src: "https://raw.githubusercontent.com/gerisson1996/MADAGASCAR-NX-PORT/HEAD/docs/img/gameplay-2.png",
+      alt: "Madagascar port screenshot",
+      credit: "gerisson1996/MADAGASCAR-NX-PORT",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/madagascar.svg",
     alt: "Madagascar (generated cover)",

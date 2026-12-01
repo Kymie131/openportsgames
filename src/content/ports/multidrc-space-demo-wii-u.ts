@@ -23,6 +23,18 @@ export const multidrcSpaceDemoWiiU: Port = {
   originalSystems: ["Wii U"],
   summary: "MultiDRC Space Demo (Wii U) is a 2022 homebrew shooter game for the Wii U, developed by GaryOderNichts.",
   summaryEs: "MultiDRC Space Demo (Wii U) es un juego de disparos homebrew de 2022 para Wii U, desarrollado por GaryOderNichts.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GaryOderNichts/MultiDRCSpaceDemo/HEAD/screenshot0.png",
+      alt: "MultiDRC Space Demo port screenshot",
+      credit: "GaryOderNichts/MultiDRCSpaceDemo",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GaryOderNichts/MultiDRCSpaceDemo/HEAD/screenshot1.png",
+      alt: "MultiDRC Space Demo port screenshot",
+      credit: "GaryOderNichts/MultiDRCSpaceDemo",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/multidrc-space-demo.svg",
     alt: "MultiDRC Space Demo (generated cover)",

@@ -39,6 +39,18 @@ export const heartOfDarknessPort: Port = {
       size: "2.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/MaximLopez/HeartOfDarkness-SDL/HEAD/.github/Screenshots/hode_1.thumb.jpg",
+      alt: "Heart of Darkness port screenshot",
+      credit: "MaximLopez/HeartOfDarkness-SDL",
+    },
+    {
+      src: "https://raw.githubusercontent.com/MaximLopez/HeartOfDarkness-SDL/HEAD/.github/Screenshots/hode_8.thumb.jpg",
+      alt: "Heart of Darkness port screenshot",
+      credit: "MaximLopez/HeartOfDarkness-SDL",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Blackwood%27s_Magazine_-_1899_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     alt: "Heart of Darkness (box art)",

@@ -48,6 +48,18 @@ export const chupathingyceChupathingyce: Port = {
       size: "24.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ChupathingyCE/chupathingyce/HEAD/docs/screenshots/carnage-report.jpg",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "ChupathingyCE/chupathingyce",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ChupathingyCE/chupathingyce/HEAD/docs/screenshots/danger-canyon.jpg",
+      alt: "Halo: Combat Evolved port screenshot",
+      credit: "ChupathingyCE/chupathingyce",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
     alt: "Halo: Combat Evolved (box art)",

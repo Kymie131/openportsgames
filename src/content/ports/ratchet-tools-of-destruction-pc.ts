@@ -36,6 +36,18 @@ export const ratchetToolsOfDestructionPc: Port = {
       size: "71.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Re-TeRo17/ratchet-tod-recomp/HEAD/docs/screenshots/01_metropolis_kerwan.jpg",
+      alt: "Ratchet & Clank Future: Tools of Destruction port screenshot",
+      credit: "Re-TeRo17/ratchet-tod-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Re-TeRo17/ratchet-tod-recomp/HEAD/docs/screenshots/02_meridian_city.jpg",
+      alt: "Ratchet & Clank Future: Tools of Destruction port screenshot",
+      credit: "Re-TeRo17/ratchet-tod-recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/92/Ratchet_%26_Clank_Future_Tools_of_Destruction_North_American_cover.png",
     alt: "Ratchet & Clank Future: Tools of Destruction (box art)",

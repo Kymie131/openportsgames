@@ -27,6 +27,18 @@ export const scoobyDooNightOf100FrightsPc: Port = {
       size: "661.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Scooby-Doo-Refrightened/HEAD/docs/screenshots/cinematic.jpg",
+      alt: "Scooby-Doo! Night of 100 Frights port screenshot",
+      credit: "josiahg2502-glitch/Scooby-Doo-Refrightened",
+    },
+    {
+      src: "https://raw.githubusercontent.com/josiahg2502-glitch/Scooby-Doo-Refrightened/HEAD/docs/screenshots/courtyard.jpg",
+      alt: "Scooby-Doo! Night of 100 Frights port screenshot",
+      credit: "josiahg2502-glitch/Scooby-Doo-Refrightened",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Scooby-Doo%21_Night_of_100_Frights_Coverart.png",
     alt: "Scooby-Doo! Night of 100 Frights (box art)",

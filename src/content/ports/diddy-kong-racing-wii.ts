@@ -27,6 +27,18 @@ export const diddyKongRacingWii: Port = {
       size: "3.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Ch1nguya/DKR-R-WII/HEAD/docs/screenshots/dkrr-1.png",
+      alt: "Diddy Kong Racing port screenshot",
+      credit: "Ch1nguya/DKR-R-WII",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Ch1nguya/DKR-R-WII/HEAD/docs/screenshots/dkrr-2.png",
+      alt: "Diddy Kong Racing port screenshot",
+      credit: "Ch1nguya/DKR-R-WII",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png",
     alt: "Diddy Kong Racing (box art)",

@@ -21,6 +21,18 @@ export const sonicAdvanceWeb: Port = {
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/NahuelGenchi/onsoku-advance/HEAD/docs/assets/gameplay/air-moves.webp",
+      alt: "Sonic Advance port screenshot",
+      credit: "NahuelGenchi/onsoku-advance",
+    },
+    {
+      src: "https://raw.githubusercontent.com/NahuelGenchi/onsoku-advance/HEAD/docs/assets/gameplay/combo.webp",
+      alt: "Sonic Advance port screenshot",
+      credit: "NahuelGenchi/onsoku-advance",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sonic%20Advance%20(USA)%20(En,Ja).png",
     alt: "Sonic Advance (box art)",

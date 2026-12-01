@@ -20,6 +20,18 @@ export const PokemonPinballRubyAndSapphire: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/pret/pokepinballrs/HEAD/graphics/stage/main/capture_screen_absorb_fx.png",
+      alt: "Pokemon Pinball Ruby & Sapphire port screenshot",
+      credit: "pret/pokepinballrs",
+    },
+    {
+      src: "https://raw.githubusercontent.com/pret/pokepinballrs/HEAD/graphics/stage/main/capture_screen_absorb_fx_frame_0.png",
+      alt: "Pokemon Pinball Ruby & Sapphire port screenshot",
+      credit: "pret/pokepinballrs",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/82/Pokemonpinballrubyandsapphire.png",
     alt: "Pokemon Pinball Ruby & Sapphire (box art)",

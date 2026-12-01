@@ -46,6 +46,13 @@ export const clashOfNinjaRecomp: Port = {
       size: "2.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/mapleleafjack/ClashOfNinja-recomp/HEAD/docs/screenshots/players.png",
+      alt: "Naruto: Clash of Ninja port screenshot",
+      credit: "mapleleafjack/ClashOfNinja-recomp",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Naruto%20-%20Clash%20of%20Ninja%20(USA).png",
     alt: "Naruto: Clash of Ninja (box art)",

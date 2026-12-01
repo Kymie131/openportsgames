@@ -30,6 +30,18 @@ export const craigshawFzerorecomp: Port = {
       size: "4.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/craigshaw/FZeroRecomp/HEAD/assets/screenshots/aspect-16x9.png",
+      alt: "F-Zero port screenshot",
+      credit: "craigshaw/FZeroRecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/craigshaw/FZeroRecomp/HEAD/assets/screenshots/aspect-32x9.png",
+      alt: "F-Zero port screenshot",
+      credit: "craigshaw/FZeroRecomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/f-zero.svg",
     alt: "F-Zero (generated cover)",

@@ -22,6 +22,18 @@ export const starshipMadnessNintendo64: Port = {
   originalSystems: ["Nintendo 64"],
   summary: "Starship Madness (Nintendo 64) is a 2015 homebrew shooter game for the Nintendo 64, developed by SpookyIluha.",
   summaryEs: "Starship Madness (Nintendo 64) es un juego de disparos homebrew de 2015 para Nintendo 64, desarrollado por SpookyIluha.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/SpookyIluha/StarshipMadness64/HEAD/docs/screenshots/screenshot1.png",
+      alt: "Starship Madness port screenshot",
+      credit: "SpookyIluha/StarshipMadness64",
+    },
+    {
+      src: "https://raw.githubusercontent.com/SpookyIluha/StarshipMadness64/HEAD/docs/screenshots/screenshot2.png",
+      alt: "Starship Madness port screenshot",
+      credit: "SpookyIluha/StarshipMadness64",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/starship-madness.svg",
     alt: "Starship Madness (generated cover)",

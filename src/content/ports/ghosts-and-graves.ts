@@ -22,6 +22,18 @@ export const GhostsAndGraves: Port = {
   originalSystems: ["Nintendo Entertainment System"],
   summary: "Ghosts and Graves is a 2024 NES homebrew demake of Tents and Trees, written in 6502 assembly by AnthonyBongers.",
   summaryEs: "Ghosts and Graves es una versión casera para NES de 2024 de Tents and Trees, escrita en ensamblador 6502 por AnthonyBongers.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/AnthonyBongers/GhostsAndGraves/HEAD/reference/gameplay.gif",
+      alt: "Ghosts and Graves port screenshot",
+      credit: "AnthonyBongers/GhostsAndGraves",
+    },
+    {
+      src: "https://raw.githubusercontent.com/AnthonyBongers/GhostsAndGraves/HEAD/reference/gameplay.png",
+      alt: "Ghosts and Graves port screenshot",
+      credit: "AnthonyBongers/GhostsAndGraves",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/ghosts-and-graves.svg",
     alt: "Ghosts And Graves (generated cover)",

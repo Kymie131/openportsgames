@@ -35,6 +35,18 @@ export const warOfTheMonstersRecomp: Port = {
       size: "89.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/yanm1103/War_of_the_Monsters_recomp/HEAD/docs/screenshots/2026-10-10/2026-10-10_fase_em_aramado_monstros_e_helicopteros.png",
+      alt: "War of the Monsters port screenshot",
+      credit: "yanm1103/War_of_the_Monsters_recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/yanm1103/War_of_the_Monsters_recomp/HEAD/docs/screenshots/2026-10-10/alpha_4800.png",
+      alt: "War of the Monsters port screenshot",
+      credit: "yanm1103/War_of_the_Monsters_recomp",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/War%20of%20the%20Monsters%20(USA).png",
     alt: "War of the Monsters (box art)",

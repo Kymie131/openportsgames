@@ -25,6 +25,18 @@ export const wcwNwoRevengeRecomp: Port = {
     "Native recompilation of WCW/nWo Revenge (Nintendo 64). The player supplies their own legally obtained ROM; the repository ships no game content.",
   notesEs:
     "Recompilación nativa de WCW/nWo Revenge (Nintendo 64). El jugador aporta su propio material obtenido legalmente (ROM); el repositorio no incluye contenido del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/jessetbh/WCWnWoRevengeRecomp/HEAD/docs/screenshots/gameplay.png",
+      alt: "WCW/nWo Revenge port screenshot",
+      credit: "jessetbh/WCWnWoRevengeRecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/jessetbh/WCWnWoRevengeRecomp/HEAD/docs/screenshots/title.png",
+      alt: "WCW/nWo Revenge port screenshot",
+      credit: "jessetbh/WCWnWoRevengeRecomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1d/WCWnWoRevengebox.jpg",
     alt: "WCW/nWo Revenge (box art)",

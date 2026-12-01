@@ -33,6 +33,18 @@ export const bomberman64Switch: Port = {
       size: "11.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/paulodiasred/BM64Switch/HEAD/docs/screenshots/adventure.png",
+      alt: "Bomberman 64 port screenshot",
+      credit: "paulodiasred/BM64Switch",
+    },
+    {
+      src: "https://raw.githubusercontent.com/paulodiasred/BM64Switch/HEAD/docs/screenshots/battle.png",
+      alt: "Bomberman 64 port screenshot",
+      credit: "paulodiasred/BM64Switch",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Bomberman%2064%20(USA).png",
     alt: "Bomberman 64 (box art)",

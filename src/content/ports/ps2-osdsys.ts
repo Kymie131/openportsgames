@@ -23,6 +23,18 @@ export const Ps2Osdsys: Port = {
   originalSystems: ["PlayStation 2"],
   summary: "PS2 OSDSYS is a native C++ and Vulkan reimplementation of the PlayStation 2 system menu, clock and browser. It is system software, not a game.",
   summaryEs: "PS2 OSDSYS es una reimplementación nativa en C++ y Vulkan del menú de sistema, reloj y navegador de PlayStation 2. Es software de sistema, no un juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/JeanxPereira/CrystalOSD/HEAD/docs/screenshots/native-4x-detail.png",
+      alt: "PlayStation 2 OSDSYS port screenshot",
+      credit: "JeanxPereira/CrystalOSD",
+    },
+    {
+      src: "https://raw.githubusercontent.com/JeanxPereira/CrystalOSD/HEAD/docs/screenshots/native-4x-msaa4.png",
+      alt: "PlayStation 2 OSDSYS port screenshot",
+      credit: "JeanxPereira/CrystalOSD",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/ps2-osdsys.svg",
     alt: "PS2 OSDSYS (generated cover)",

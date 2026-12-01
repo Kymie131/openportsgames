@@ -25,6 +25,18 @@ export const jackieChanStuntmasterSwitch: Port = {
   summaryEs: "Jackie Chan Stuntmaster es el juego de lucha de PlayStation de 2000 en el que Jackie recorre niveles de rodaje con combos de acrobacias.",
   notes: "Nintendo Switch port of the mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/CostelaCNX/ReChan-Switch/HEAD/res/screenshots/hub.png",
+      alt: "Jackie Chan Stuntmaster port screenshot",
+      credit: "CostelaCNX/ReChan-Switch",
+    },
+    {
+      src: "https://raw.githubusercontent.com/CostelaCNX/ReChan-Switch/HEAD/res/screenshots/level.png",
+      alt: "Jackie Chan Stuntmaster port screenshot",
+      credit: "CostelaCNX/ReChan-Switch",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg",
     alt: "Jackie Chan Stuntmaster (box art)",

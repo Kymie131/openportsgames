@@ -21,6 +21,18 @@ export const Openspideyps1: Port = {
       size: "171.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/SpideyPS1recomp/HEAD/docs/screenshots/gallery/sm1-last-stand-gameplay.png",
+      alt: "Spider-Man port screenshot",
+      credit: "GTTeancum/SpideyPS1recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/SpideyPS1recomp/HEAD/docs/screenshots/gallery/sm1-miles-gameplay.png",
+      alt: "Spider-Man port screenshot",
+      credit: "GTTeancum/SpideyPS1recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/openspideyps1.svg",
     alt: "OpenSpideyPS1 (generated cover)",

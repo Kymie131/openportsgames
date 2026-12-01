@@ -28,6 +28,18 @@ export const unchigaYugiohforbiddenmemoriesrecomp: Port = {
       size: "33.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/HEAD/docs/screenshots/card-effects-time-wizard.png",
+      alt: "Yu-Gi-Oh! Forbidden Memories port screenshot",
+      credit: "Unchiga/YuGiOhForbiddenMemoriesRecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Unchiga/YuGiOhForbiddenMemoriesRecomp/HEAD/docs/screenshots/card-manager-time-wizard.png",
+      alt: "Yu-Gi-Oh! Forbidden Memories port screenshot",
+      credit: "Unchiga/YuGiOhForbiddenMemoriesRecomp",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
     alt: "Yu-Gi-Oh! Forbidden Memories (box art)",

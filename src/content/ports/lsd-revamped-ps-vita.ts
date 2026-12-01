@@ -27,6 +27,18 @@ export const lsdRevampedPsVita: Port = {
       size: "154.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/arielxflores/LSDRevamped-Vita/HEAD/docs/screenshots/bright-moon-cottage.png",
+      alt: "LSD: Dream Emulator port screenshot",
+      credit: "arielxflores/LSDRevamped-Vita",
+    },
+    {
+      src: "https://raw.githubusercontent.com/arielxflores/LSDRevamped-Vita/HEAD/docs/screenshots/flesh-tunnels.png",
+      alt: "LSD: Dream Emulator port screenshot",
+      credit: "arielxflores/LSDRevamped-Vita",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a9/LSD_Coverart.png",
     alt: "LSD: Dream Emulator (box art)",

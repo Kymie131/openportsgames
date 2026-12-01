@@ -34,6 +34,18 @@ export const sp00nznetRacer: Port = {
       size: "18.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sp00nznet/racer/HEAD/docs/screenshots/hero.gif",
+      alt: "Star Wars Episode I: Racer port screenshot",
+      credit: "sp00nznet/racer",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sp00nznet/racer/HEAD/docs/screenshots/menu.png",
+      alt: "Star Wars Episode I: Racer port screenshot",
+      credit: "sp00nznet/racer",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/808910/header.jpg?t=1741811672",
     alt: "Star Wars Episode I: Racer (Steam header)",

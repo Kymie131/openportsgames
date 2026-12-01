@@ -28,6 +28,18 @@ export const zeldaWwhdRecompAndroid: Port = {
       size: "73.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GreenNaugahyde/ZeldaWWHDRecompAndroid/HEAD/docs/screenshots/album-pages.jpg",
+      alt: "The Legend of Zelda: The Wind Waker HD port screenshot",
+      credit: "GreenNaugahyde/ZeldaWWHDRecompAndroid",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GreenNaugahyde/ZeldaWWHDRecompAndroid/HEAD/docs/screenshots/item-ring.jpg",
+      alt: "The Legend of Zelda: The Wind Waker HD port screenshot",
+      credit: "GreenNaugahyde/ZeldaWWHDRecompAndroid",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
     alt: "The Legend of Zelda: The Wind Waker HD (box art)",

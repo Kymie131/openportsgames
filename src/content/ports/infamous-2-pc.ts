@@ -20,6 +20,18 @@ export const infamous2Pc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 3"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/ThiagoFraga761/infamous2-pc/HEAD/docs/screenshots/social-preview.jpg",
+      alt: "inFAMOUS 2 port screenshot",
+      credit: "ThiagoFraga761/infamous2-pc",
+    },
+    {
+      src: "https://raw.githubusercontent.com/ThiagoFraga761/infamous2-pc/HEAD/docs/screenshots/01-pier.jpg",
+      alt: "inFAMOUS 2 port screenshot",
+      credit: "ThiagoFraga761/infamous2-pc",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/db/Infamous_2.png",
     alt: "inFAMOUS 2 (box art)",

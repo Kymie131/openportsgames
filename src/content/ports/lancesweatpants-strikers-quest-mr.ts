@@ -28,6 +28,13 @@ export const lancesweatpantsStrikersQuestMr: Port = {
       size: "219.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/LanceSweatpants/Strikers-Quest-MR/HEAD/smstrikers-port/extern/aurora/assets/screenshot.png",
+      alt: "Super Mario Strikers port screenshot",
+      credit: "LanceSweatpants/Strikers-Quest-MR",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Supermariostrikersbox.jpg",
     alt: "Super Mario Strikers (box art)",

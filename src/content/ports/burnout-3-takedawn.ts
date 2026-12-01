@@ -28,6 +28,18 @@ export const burnout3Takedawn: Port = {
       size: "64.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/xenophobentx/takedawn/HEAD/docs/screenshots/takedawn-030-menu-film-blurred-sides.gif",
+      alt: "Burnout 3: Takedown port screenshot",
+      credit: "xenophobentx/takedawn",
+    },
+    {
+      src: "https://raw.githubusercontent.com/xenophobentx/takedawn/HEAD/docs/screenshots/takedawn-02-race-ultrawide-21x9.jpg",
+      alt: "Burnout 3: Takedown port screenshot",
+      credit: "xenophobentx/takedawn",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
     alt: "Burnout 3: Takedown (box art)",

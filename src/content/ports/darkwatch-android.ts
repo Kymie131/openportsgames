@@ -26,6 +26,18 @@ export const darkwatchAndroid: Port = {
   summaryEs: "Darkwatch es un shooter en primera persona de 2005 con temática de terror y western, lanzado para Xbox y PlayStation 2. Jericho Cross se une a una organización cazavampiros tras ser mordido.",
   notes: "Android static recompilation of Darkwatch: Darker Edition based on the PC port. Bring your own disc.",
   notesEs: "Recompilación estática para Android de Darkwatch: Darker Edition basada en el port de PC. Aporta tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/CowKillers/darkwatch-android/HEAD/docs/screenshots/cemetery.jpg",
+      alt: "Darkwatch port screenshot",
+      credit: "CowKillers/darkwatch-android",
+    },
+    {
+      src: "https://raw.githubusercontent.com/CowKillers/darkwatch-android/HEAD/docs/screenshots/menu.jpg",
+      alt: "Darkwatch port screenshot",
+      credit: "CowKillers/darkwatch-android",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/95/Darkwatch.jpg",
     alt: "Darkwatch (box art)",

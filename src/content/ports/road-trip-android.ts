@@ -35,6 +35,18 @@ export const roadTripAndroid: Port = {
       size: "9.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/q-factory.jpg",
+      alt: "Road Trip port screenshot",
+      credit: "silentsudin/RoadTripAdventure-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/quick-race.jpg",
+      alt: "Road Trip port screenshot",
+      credit: "silentsudin/RoadTripAdventure-recomp",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998390/header.jpg?t=1653589274",
     alt: "Road Trip (Steam header)",

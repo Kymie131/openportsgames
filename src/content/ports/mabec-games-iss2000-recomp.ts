@@ -34,6 +34,18 @@ export const mabecGamesIss2000Recomp: Port = {
       size: "12.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Mabec-games/iss2000-recomp/HEAD/docs/screenshot-international-cup.jpg",
+      alt: "International Superstar Soccer 2000 port screenshot",
+      credit: "Mabec-games/iss2000-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Mabec-games/iss2000-recomp/HEAD/docs/screenshot-player-detail.jpg",
+      alt: "International Superstar Soccer 2000 port screenshot",
+      credit: "Mabec-games/iss2000-recomp",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5c/International_Superstar_Soccer_2000_Coverart.png",
     alt: "International Superstar Soccer 2000 (box art)",

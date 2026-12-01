@@ -28,6 +28,13 @@ export const mabecGamesTekken3ForLinux: Port = {
       size: "77.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Mabec-games/Tekken-3-for-Linux/HEAD/img/Screenshot_20261021_072534.png",
+      alt: "Tekken 3 port screenshot",
+      credit: "Mabec-games/Tekken-3-for-Linux",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Tekken_3_flyer.jpg",
     alt: "Tekken 3 (box art)",

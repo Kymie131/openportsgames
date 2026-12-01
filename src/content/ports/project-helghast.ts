@@ -25,6 +25,18 @@ export const projectHelghast: Port = {
   summaryEs: "Killzone 3 es un shooter en primera persona de 2011 desarrollado por Guerrilla Games y publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "PS3 static recompilation in progress. No game data included.",
   notesEs: "Recompilación estática de PS3 en desarrollo. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/undecuple/project-helghast/HEAD/docs/screenshots/20261007-163127Z_first-d3d12-frame.png",
+      alt: "Killzone 3 port screenshot",
+      credit: "undecuple/project-helghast",
+    },
+    {
+      src: "https://raw.githubusercontent.com/undecuple/project-helghast/HEAD/docs/screenshots/20261007-212019Z_kz3-setup-controller-mapping.png",
+      alt: "Killzone 3 port screenshot",
+      credit: "undecuple/project-helghast",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Killzone_3_Box_Art.jpg",
     alt: "Killzone 3 (box art)",

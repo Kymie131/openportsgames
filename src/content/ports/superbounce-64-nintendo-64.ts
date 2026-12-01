@@ -23,6 +23,13 @@ export const superbounce64Nintendo64: Port = {
   originalSystems: ["Nintendo 64"],
   summary: "Superbounce 64 (Nintendo 64) is a 2026 homebrew puzzle game for the Nintendo 64, developed by Cyd0n1a.",
   summaryEs: "Superbounce 64 (Nintendo 64) es un juego de puzles homebrew de 2026 para Nintendo 64, desarrollado por Cyd0n1a.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Cyd0n1a/Superbounce64/HEAD/Screenshot_20260619_075921.png",
+      alt: "Superbounce 64 port screenshot",
+      credit: "Cyd0n1a/Superbounce64",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/superbounce-64.svg",
     alt: "Superbounce 64 (generated cover)",

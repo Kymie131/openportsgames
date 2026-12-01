@@ -29,6 +29,18 @@ export const ibaraXbox360: Port = {
     "Port for RGH/JTAG Xbox 360 that recompiles the arcade game and also includes Ibara Kuro: Black Label and the PS2 Arrange mode. It reproduces arcade slowdown and adds save states, replays, training, autofire, achievements and a launcher. Requires a PS2 ISO for assets.",
   notesEs:
     "Port para Xbox 360 con RGH/JTAG que recompila el juego de arcade e incluye también Ibara Kuro: Black Label y el modo Arrange de PS2. Reproduce el slowdown arcade y añade save states, repeticiones, entrenamiento, autofire, logros y un launcher. Requiere un ISO de PS2 para los recursos.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/PaulAtreides67/ibara360/HEAD/docs/screenshots/arrange.jpg",
+      alt: "Ibara port screenshot",
+      credit: "PaulAtreides67/ibara360",
+    },
+    {
+      src: "https://raw.githubusercontent.com/PaulAtreides67/ibara360/HEAD/docs/screenshots/arrange_title.jpg",
+      alt: "Ibara port screenshot",
+      credit: "PaulAtreides67/ibara360",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/ibara.svg",
     alt: "Ibara (generated cover)",
