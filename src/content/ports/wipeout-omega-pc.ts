@@ -20,8 +20,8 @@ export const wipeoutOmegaPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.59",
-    "date": "2026-11-04"
+    "version": "0.2.77",
+    "date": "2026-11-28"
   },
   "sources": [
     "https://github.com/AbdelmoumenDeghbouche/wipeout_pc"

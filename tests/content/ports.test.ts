@@ -73,6 +73,11 @@ describe("catalog ports", () => {
         "elite-agb",
         "the-lords-of-midnight-gba",
       ],
+      // One Wii U port repository ships both Mario Galaxy and Sunshine.
+      "https://github.com/utsnik/mario-wiiu-ports": [
+        "super-mario-galaxy-wiiu",
+        "super-mario-sunshine-wiiu",
+      ],
       "https://github.com/spacestate1/namco22-decompile": [
         "namco-system-22-dirt-dash",
         "namco-system-22-prop-cycle",

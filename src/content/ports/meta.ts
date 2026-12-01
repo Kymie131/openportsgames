@@ -3316,4 +3316,10 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "super-crate-box-gba": ["Microsoft Windows"],
   "gbafreedoom": ["Other"],
   "chex-quest-gba": ["MS-DOS"],
+  "yo-kai-watch-4-recomp": ["Nintendo Switch"],
+  "dead-space-mobile-pc": ["Mobile"],
+  "super-mario-galaxy-wiiu": ["Wii"],
+  "super-mario-sunshine-wiiu": ["GameCube"],
+  "super-mario-world-3ds": ["Super Nintendo"],
+  "ibara-xbox360": ["Arcade"],
 };

@@ -3317,6 +3317,12 @@ import { sonicTheHedgehogGba } from "./sonic-the-hedgehog-gba";
 import { superCrateBoxGba } from "./super-crate-box-gba";
 import { gbafreedoom } from "./gbafreedoom";
 import { chexQuestGba } from "./chex-quest-gba";
+import { yoKaiWatch4Recomp } from "./yo-kai-watch-4-recomp";
+import { deadSpaceMobilePc } from "./dead-space-mobile-pc";
+import { superMarioGalaxyWiiu } from "./super-mario-galaxy-wiiu";
+import { superMarioSunshineWiiu } from "./super-mario-sunshine-wiiu";
+import { superMarioWorld3ds } from "./super-mario-world-3ds";
+import { ibaraXbox360 } from "./ibara-xbox360";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6633,4 +6639,10 @@ export const portCases: Port[] = [
   superCrateBoxGba,
   gbafreedoom,
   chexQuestGba,
+  yoKaiWatch4Recomp,
+  deadSpaceMobilePc,
+  superMarioGalaxyWiiu,
+  superMarioSunshineWiiu,
+  superMarioWorld3ds,
+  ibaraXbox360,
 ];
