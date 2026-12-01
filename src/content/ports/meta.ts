@@ -3324,4 +3324,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "ibara-xbox360": ["Arcade"],
   "astro-bot-pc": ["PlayStation 5"],
   "mario-party-2-recomp": ["Nintendo 64"],
+  "arceuszada": ["Nintendo Switch"],
+  "monado-reborn": ["Nintendo Switch"],
+  "fire-emblem-engage-pc": ["Nintendo Switch"],
+  "gallian-chronicles": ["PlayStation Portable"],
+  "pokepark-2-wonders-beyond-pc": ["Wii"],
 };

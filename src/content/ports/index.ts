@@ -3325,6 +3325,11 @@ import { superMarioWorld3ds } from "./super-mario-world-3ds";
 import { ibaraXbox360 } from "./ibara-xbox360";
 import { astroBotPc } from "./astro-bot-pc";
 import { marioParty2Recomp } from "./mario-party-2-recomp";
+import { arceuszada } from "./arceuszada";
+import { monadoReborn } from "./monado-reborn";
+import { fireEmblemEngagePc } from "./fire-emblem-engage-pc";
+import { gallianChronicles } from "./gallian-chronicles";
+import { pokepark2WondersBeyondPc } from "./pokepark-2-wonders-beyond-pc";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6649,4 +6654,9 @@ export const portCases: Port[] = [
   ibaraXbox360,
   astroBotPc,
   marioParty2Recomp,
+  arceuszada,
+  monadoReborn,
+  fireEmblemEngagePc,
+  gallianChronicles,
+  pokepark2WondersBeyondPc,
 ];
