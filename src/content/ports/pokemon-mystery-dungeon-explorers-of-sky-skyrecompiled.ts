@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonMysteryDungeonExplorersOfSkySkyrecompiled: Port = {
+  schema: "port",
+  id: "pokemon-mystery-dungeon-explorers-of-sky-skyrecompiled",
+  title: "Pokémon Mystery Dungeon: Explorers of Sky (SkyRecompiled)",
+  game: "Pokémon Mystery Dungeon: Explorers of Sky",
+  developers: ["DarthMDev"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.3", date: "2026-11-12" },
+  sources: ["https://github.com/DarthMDev/pmd-sky-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokémon Mystery Dungeon: Explorers of Sky is a 2009 roguelike role-playing game developed by Chunsoft and published by Nintendo for the Nintendo DS. It expands Explorers of Time and Darkness with new dungeons, special episodes and the ability to play as Riolu or Eevee.",
+  summaryEs: "Pokémon Mystery Dungeon: Explorers of Sky es un juego de rol roguelike de 2009 desarrollado por Chunsoft y publicado por Nintendo para Nintendo DS. Amplía Explorers of Time y Darkness con nuevas mazmorras, episodios especiales y la opción de jugar como Riolu o Eevee.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-explorers-of-sky.svg",
+    alt: "Pokémon Mystery Dungeon: Explorers of Sky (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

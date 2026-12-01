@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const alundraAlundraRecompiled: Port = {
+  schema: "port",
+  id: "alundra-alundra-recompiled",
+  title: "Alundra (Alundra Recompiled)",
+  game: "Alundra",
+  developers: ["aitorcachero"],
+  publisher: "Psygnosis",
+  originalYear: 1997,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-25" },
+  sources: ["https://github.com/aitorcachero/alundra-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Alundra , released in Europe as The Adventures of Alundra, is an action-adventure video game developed by Matrix Software and published by Sony Computer Entertainment for the PlayStation. It was originally released in 1997 in Japan, January 1998 in North America by Working Designs and June 1998 in PAL territories by Sony-owned Psygnosis. A standalone sequel, Alundra 2, was released in 1999.",
+  summaryEs: "The Adventures of Alundra, comúnmente conocido como Alundra , es un videojuego, de aventuras, lanzado para PlayStation en el año 1997 en Japón y Estados Unidos y en 1998 en Europa. Fue desarrollado por Matrix Software y editado por Psygnosis. Obtuvo una acogida a priori polémica debido a su gran similitud con la famosa y mediática saga de videojuegos The Legend of Zelda. La versión de la PlayStation Store europea está en inglés y contiene el castellano.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/alundra.svg",
+    alt: "Alundra (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

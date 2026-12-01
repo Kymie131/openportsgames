@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jetForceGeminiJetForceGeminiRecompiled: Port = {
+  schema: "port",
+  id: "jet-force-gemini-jet-force-gemini-recompiled",
+  title: "Jet Force Gemini (Jet Force Gemini: Recompiled)",
+  game: "Jet Force Gemini",
+  developers: ["VibinToast"],
+  publisher: "Rare Ltd.",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.2", date: "2026-10-30" },
+  sources: ["https://github.com/VibinToast/JetForceGemini-Recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo 64"],
+  summary: "Jet Force Gemini is a 1999 third-person shooter game developed and published by Rare for the Nintendo 64. The game follows the story of three members of a galactic law enforcement team as they try to stop a horde of drones led by an insectoid called Mizar. It features a single-player mode where the player must explore a galaxy and save Tribals, a race of survivors who have been enslaved and imprisoned by Mizar, and places strong emphasis on shooting large numbers of enemies while dodging their attacks.",
+  summaryEs: "Jet Force Gemini es un juego de ciencia ficción de acción en tercera persona lanzado para Nintendo 64, desarrollado por Rare, apoyado por Nintendo y publicado por la misma el 11 de octubre de 1999. En la aventura, el jugador atraviesa numerosos y variados planetas eliminando hormigas alienígenas e intentando salvar una raza llamada Tribals, la cual ha sido esclavizada por Mizar, quien representa el enemigo final y líder del ejército de Drones.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jet-force-gemini.svg",
+    alt: "Jet Force Gemini (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

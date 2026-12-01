@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadSpace2Ds2Nx: Port = {
+  schema: "port",
+  id: "dead-space-2-ds2-nx",
+  title: "Dead Space 2 (ds2-nx)",
+  game: "Dead Space 2",
+  developers: ["VasilkovND"],
+  publisher: "Electronic Arts",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.0", date: "2026-10-27" },
+  sources: ["https://github.com/VasilkovND/ds2-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Dead Space 2 is a 2011 survival horror game developed by Visceral Games and published by Electronic Arts. It was released for PlayStation 3, Windows, and Xbox 360 in January. The second mainline entry in the Dead Space series, set on the Titan-based Sprawl space station, follows series protagonist Isaac Clarke as he fights against both an outbreak of the monstrous Necromorphs and debilitating mental illness induced by the alien Markers. Gameplay features Isaac exploring a series of levels, solving puzzles to progress, and finding resources while fighting off Necromorphs.",
+  summaryEs: "Dead Space 2 es un videojuego de horror de supervivencia de disparos en tercera persona secuela de Dead Space, desarrollado por Visceral Games y publicado por Electronic Arts para Xbox 360, PC y PlayStation 3. Situado tres años después de los acontecimientos del primer Dead Space, el juego sigue la lucha del protagonista Isaac Clarke contra un nuevo brote de necromorfos en Sprawl, una estación espacial sobre la luna más grande de Saturno, Titán, sin embargo la lucha de Isaac no se limita solamente a detener a los Necromorfos, sino también para salvarse a sí mismo de una demencia mortal.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-space-2.svg",
+    alt: "Dead Space 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

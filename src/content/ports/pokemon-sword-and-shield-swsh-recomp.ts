@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonSwordAndShieldSwshRecomp: Port = {
+  schema: "port",
+  id: "pokemon-sword-and-shield-swsh-recomp",
+  title: "Pokémon Sword and Shield (SwSh Recomp)",
+  game: "Pokémon Sword and Shield",
+  developers: ["voerasdotcom"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-14" },
+  sources: ["https://github.com/voerasdotcom/swsh-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Sword and Pokémon Shield are 2019 role-playing video games developed by Game Freak and published by The Pokémon Company and Nintendo for the Nintendo Switch console. They are the first instalments in the 8th generation of the Pokémon video game series. First teased at E3 2017 and announced in February 2019, the games were released on 15 November 2019.",
+  summaryEs: "Pokémon Sword es un videojuego de rol publicado por Nintendo en 2019.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-sword-and-shield.svg",
+    alt: "Pokémon Sword and Shield (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

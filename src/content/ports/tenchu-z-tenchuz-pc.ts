@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tenchuZTenchuzPc: Port = {
+  schema: "port",
+  id: "tenchu-z-tenchuz-pc",
+  title: "Tenchu Z (TenchuZ-PC)",
+  game: "Tenchu Z",
+  developers: ["8bitninja64"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.8", date: "2026-11-29" },
+  sources: ["https://github.com/8bitninja64/TenchuZ-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Tenchu Z is an action-adventure stealth video game developed by Kei-Two and published by FromSoftware in Japan and Microsoft Game Studios worldwide for the Xbox 360 in 2006.",
+  summaryEs: "Tenchu Z es un videojuego de acción y aventura publicado por FromSoftware en 2006.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tenchu-z.svg",
+    alt: "Tenchu Z (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

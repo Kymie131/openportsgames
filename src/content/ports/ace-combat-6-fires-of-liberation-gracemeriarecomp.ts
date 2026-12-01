@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aceCombat6FiresOfLiberationGracemeriarecomp: Port = {
+  schema: "port",
+  id: "ace-combat-6-fires-of-liberation-gracemeriarecomp",
+  title: "Ace Combat 6: Fires of Liberation (GracemeriaRecomp)",
+  game: "Ace Combat 6: Fires of Liberation",
+  developers: ["Dipshet"],
+  publisher: "Namco Bandai Games",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.2", date: "2026-11-25" },
+  sources: ["https://github.com/Dipshet/GracemeriaRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Ace Combat 6: Fires of Liberation is a 2007 combat flight simulator by Project Aces, with large-scale battles over the fictional nation of Emmeria.",
+  summaryEs: "Ace Combat 6: Fires of Liberation es un simulador de vuelo de combate de 2007 de Project Aces, con batallas a gran escala sobre la nación ficticia de Emmeria.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ace-combat-6-fires-of-liberation.svg",
+    alt: "Ace Combat 6: Fires of Liberation (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

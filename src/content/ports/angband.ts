@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const angband: Port = {
+  schema: "port",
+  id: "angband",
+  title: "Angband",
+  game: "Angband",
+  developers: ["angband"],
+  publisher: "Angband contributors",
+  originalYear: 1990,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "4.2.6", date: "2025-12-16" },
+  sources: ["https://github.com/angband/angband"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["MS-DOS"],
+  summary: "Angband is a free roguelike dungeon crawler inspired by Tolkien's legendarium, with deep item and monster systems.",
+  summaryEs: "Angband es un roguelike de mazmorras gratuito inspirado en el legendarium de Tolkien, con sistemas profundos de objetos y monstruos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/angband.svg",
+    alt: "Angband (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

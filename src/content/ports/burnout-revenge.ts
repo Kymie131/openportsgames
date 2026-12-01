@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnoutRevenge: Port = {
+  schema: "port",
+  id: "burnout-revenge",
+  title: "Burnout Revenge",
+  game: "Burnout Revenge",
+  developers: ["secretpray"],
+  publisher: "Electronic Arts",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.29", date: "2026-10-29" },
+  sources: ["https://github.com/secretpray/burnout-revenge"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Burnout Revenge is a 2005 racing video game developed by Criterion Games and published by Electronic Arts for PlayStation 2, Xbox and Xbox 360. The game was also made backwards compatible with the Xbox One in May 2018, and the Xbox Series X/S upon the console's launch.",
+  summaryEs: "Burnout Revenge es un videojuego de carreras de la serie Burnout. Fue lanzado para PlayStation 2 y Xbox el 13 de septiembre de 2005 junto al juego para PlayStation Portable Burnout Legends. El 7 de marzo de 2006 fue lanzado también para XBOX 360. Desde del éxito de Burnout 3: Takedown, Revenge alardea de varias mejoras de gráfica, la física del juego, al rival, así como la capacidad de utilizar el tráfico como un arma.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/burnout-revenge.svg",
+    alt: "Burnout Revenge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

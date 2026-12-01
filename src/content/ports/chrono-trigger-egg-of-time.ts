@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const chronoTriggerEggOfTime: Port = {
+  schema: "port",
+  id: "chrono-trigger-egg-of-time",
+  title: "Chrono Trigger (Egg of Time)",
+  game: "Chrono Trigger",
+  developers: ["power-pudu"],
+  publisher: "Square",
+  originalYear: 1995,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.2", date: "2026-11-30" },
+  sources: ["https://github.com/power-pudu/egg-of-time"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Super Nintendo"],
+  summary: "Chrono Trigger is a 1995 role-playing video game developed and published by Square for the Super Nintendo Entertainment System. It is the first installment of the Chrono series. The game's plot follows a group of adventurers who travel through time to prevent a global catastrophe.",
+  summaryEs: "Chrono Trigger es un videojuego de rol desarrollado y publicado por Square para la videoconsola Super Nintendo Entertainment System (SNES). Es el primero de los títulos que componen la saga Chrono. Fue lanzado por primera vez el 11 de marzo de 1995 en Japón y el 22 de agosto de 1995 en Estados Unidos. La historia del juego sigue a un grupo de jóvenes aventureros que fueron transportados a través del tiempo accidentalmente y descubrieron que el mundo iba a ser destruido en un futuro lejano.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/chrono-trigger.svg",
+    alt: "Chrono Trigger (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

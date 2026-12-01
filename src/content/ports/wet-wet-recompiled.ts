@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wetWetRecompiled: Port = {
+  schema: "port",
+  id: "wet-wet-recompiled",
+  title: "WET (WET Recompiled)",
+  game: "WET",
+  developers: ["zonehammer"],
+  publisher: "Bethesda Softworks",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-07" },
+  sources: ["https://github.com/zonehammer/wet-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Wet is a 2009 third-person shooter action game, developed by Artificial Mind & Movement and published by Bethesda Softworks for the PlayStation 3 and Xbox 360. A PlayStation Portable version was planned, but ultimately cancelled.",
+  summaryEs: "WET es un videojuego de acción y disparos en tercera persona programado por la empresa Artificial Mind and Movement y publicado por Bethesda Softworks para las consolas PlayStation 3 y Xbox 360. Fue puesto a la venta en América del Norte el 15 de septiembre de 2009 y en Europa el 18 de septiembre de 2009. Una versión para Japón salió al mercado el 17 de septiembre de 2009.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wet.svg",
+    alt: "WET (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

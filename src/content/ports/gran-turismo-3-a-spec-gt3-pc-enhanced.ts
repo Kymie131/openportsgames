@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo3ASpecGt3PcEnhanced: Port = {
+  schema: "port",
+  id: "gran-turismo-3-a-spec-gt3-pc-enhanced",
+  title: "Gran Turismo 3: A-Spec (GT3 PC Enhanced)",
+  game: "Gran Turismo 3: A-Spec",
+  developers: ["Silentwarior112"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-11-24" },
+  sources: ["https://github.com/Silentwarior112/GT3-PC-ENHANCED"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Gran Turismo 3: A-Spec is a 2001 racing game developed by Polyphony Digital and published by Sony Computer Entertainment for the PlayStation 2. It features more than 180 cars, rally and circuit events, and the Gran Turismo Mode career.",
+  summaryEs: "Gran Turismo 3: A-Spec es un juego de carreras de 2001 desarrollado por Polyphony Digital y publicado por Sony Computer Entertainment para PlayStation 2. Incluye más de 180 coches, pruebas de rally y circuito, y el modo carrera Gran Turismo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-3-a-spec.svg",
+    alt: "Gran Turismo 3: A-Spec (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

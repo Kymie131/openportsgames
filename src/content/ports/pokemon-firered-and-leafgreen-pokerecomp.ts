@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonFireredAndLeafgreenPokerecomp: Port = {
+  schema: "port",
+  id: "pokemon-firered-and-leafgreen-pokerecomp",
+  title: "Pokémon FireRed and LeafGreen (PokeRecomp)",
+  game: "Pokémon FireRed and LeafGreen",
+  developers: ["sonsegajp"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.1.3", date: "2026-10-14" },
+  sources: ["https://github.com/sonsegajp/PokeRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Pokémon FireRed and LeafGreen are 2004 remakes of the original Pokémon games for the Game Boy Advance, set in the Kanto region.",
+  summaryEs: "Pokémon Rojo Fuego y Verde Hoja son remakes de 2004 de los juegos originales de Pokémon para Game Boy Advance, ambientados en la región de Kanto.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-firered-and-leafgreen.svg",
+    alt: "Pokémon FireRed and LeafGreen (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

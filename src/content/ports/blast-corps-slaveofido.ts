@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blastCorpsSlaveofido: Port = {
+  schema: "port",
+  id: "blast-corps-slaveofido",
+  title: "Blast Corps (SlaveOfIDO)",
+  game: "Blast Corps",
+  developers: ["SlaveOfIDO"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-10-29" },
+  sources: ["https://github.com/SlaveOfIDO/blastcorps-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo 64"],
+  summary: "Blast Corps is a 1997 action game developed by Rare and published by Nintendo for the Nintendo 64. The player uses vehicles to destroy buildings in the path of a runaway nuclear missile carrier. In the game's 57 levels, the player solves puzzles by transferring between vehicles to move objects and bridge gaps. It was released in March 1997 in Japan and North America. A wider release followed at the end of that year.",
+  summaryEs: "Blast Corps es un videojuego de 1997 para la Nintendo 64, siendo la mecánica principal del juego utilizar vehículos para destruir y limpiar el camino de un vehículo con misiles nucleares. El juego contiene un total de 57 niveles en el cual utilizaremos diversas mecánicas para la resolución de diversos puzles como mover objetos con los distintos vehículos para rellenar huecos para que hagan de puente. Fue desarrollado por Rare, publicado por Nintendo y lanzado en marzo de 1997 en Japón y Norteamérica.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/blast-corps.svg",
+    alt: "Blast Corps (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

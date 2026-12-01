@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rumbleRosesXxRumbleRosesXxPcRecomp: Port = {
+  schema: "port",
+  id: "rumble-roses-xx-rumble-roses-xx-pc-recomp",
+  title: "Rumble Roses XX (Rumble Roses XX PC recomp)",
+  game: "Rumble Roses XX",
+  developers: ["JesusTaylo"],
+  publisher: "Konami",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2", date: "2026-10-26" },
+  sources: ["https://github.com/JesusTaylo/rumble-roses-xx-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Rumble Roses XX is a professional wrestling fighting game developed by Yuke's for the Xbox 360 as the sequel to the 2004 PlayStation 2 game Rumble Roses. The game was released by Konami in 2006.",
+  summaryEs: "Rumble Roses XX es un videojuego de lucha lucha libre femenina del 2006, exclusivamente para la Xbox 360. Fue desarrollado por Konami y YUKE's Future Media Creators.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rumble-roses-xx.svg",
+    alt: "Rumble Roses XX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

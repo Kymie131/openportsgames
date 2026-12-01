@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunter4UltimateMh4ultimatedc: Port = {
+  schema: "port",
+  id: "monster-hunter-4-ultimate-mh4ultimatedc",
+  title: "Monster Hunter 4 Ultimate (MH4UltimateDC)",
+  game: "Monster Hunter 4 Ultimate",
+  developers: ["CompaLarios18"],
+  publisher: "Unknown",
+  originalYear: 2014,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-11-03" },
+  sources: ["https://github.com/CompaLarios18/MH4UltimateDC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Monster Hunter 4 Ultimate is a action-adventure game in 2014.",
+  summaryEs: "Monster Hunter 4 Ultimate es un videojuego de acción y aventura en 2014.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-4-ultimate.svg",
+    alt: "Monster Hunter 4 Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

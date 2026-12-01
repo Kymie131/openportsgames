@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port007NightfireNightfireNativePcPort: Port = {
+  schema: "port",
+  id: "007-nightfire-nightfire-native-pc-port",
+  title: "007: Nightfire (Nightfire — native PC port)",
+  game: "007: Nightfire",
+  developers: ["Jeffsteelflex"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-10-15" },
+  sources: ["https://github.com/Jeffsteelflex/nightfire-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "007: Nightfire is a 2002 first-person shooter developed by Eurocom and published by Electronic Arts, featuring James Bond in a original spy story.",
+  summaryEs: "007: Nightfire es un shooter en primera persona de 2002 desarrollado por Eurocom y publicado por Electronic Arts, con James Bond en una historia de espionaje original.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/007-nightfire.svg",
+    alt: "007: Nightfire (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

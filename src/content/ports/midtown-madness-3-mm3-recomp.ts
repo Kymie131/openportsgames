@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const midtownMadness3Mm3Recomp: Port = {
+  schema: "port",
+  id: "midtown-madness-3-mm3-recomp",
+  title: "Midtown Madness 3 (mm3-recomp)",
+  game: "Midtown Madness 3",
+  developers: ["MattSG"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.21.27.1", date: "2026-11-21" },
+  sources: ["https://github.com/MattSG/midtown-madness-3-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Midtown Madness 3 is a 2003 racing video game developed by Digital Illusions CE and published by Microsoft Game Studios for the Xbox. It is the third and currently to date, final game in the Midtown Madness series. A version for mobile phones, developed by BeTomorrow and published by In-Fusio, was released in 2004. This marked a change from the developer of the first two games, Angel Studios, which had moved on to work on the Midnight Club series.",
+  summaryEs: "Midtown Madness 3 es un videojuego para Xbox, publicado en 2003. Es parte de la serie de videojuegos Midtown Madness. Por primera vez en la serie, el juego fue exclusivo de Xbox, con una versión de Windows rumoreada para un lanzamiento posterior, pero fue desechada en última instancia.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/midtown-madness-3.svg",
+    alt: "Midtown Madness 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

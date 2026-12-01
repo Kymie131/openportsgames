@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guitarHeroIiGhClassic: Port = {
+  schema: "port",
+  id: "guitar-hero-ii-gh-classic",
+  title: "Guitar Hero II (GH Classic)",
+  game: "Guitar Hero II",
+  developers: ["noahbaxter"],
+  publisher: "Unknown",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.2", date: "2026-11-26" },
+  sources: ["https://github.com/noahbaxter/GHClassic"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Guitar Hero II is a 2006 rhythm game developed by Harmonix and published by RedOctane for the PlayStation 2 and Activision for the Xbox 360. It is the sequel to Guitar Hero (2005) and the second installment in the Guitar Hero series. The game was first released for the PlayStation 2 in November 2006, and then for the Xbox 360 in April 2007, with additional content not originally in the PlayStation 2 version.",
+  summaryEs: "Guitar Hero II es un videojuego de música y secuela de Guitar Hero. Fue lanzado para PlayStation 2 en noviembre de 2006 y después para Xbox 360 en abril de 2007 con contenido adicional no publicado originalmente en la versión de PlayStation 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/guitar-hero-ii.svg",
+    alt: "Guitar Hero II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

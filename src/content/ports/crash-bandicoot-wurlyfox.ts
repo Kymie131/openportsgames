@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashBandicootWurlyfox: Port = {
+  schema: "port",
+  id: "crash-bandicoot-wurlyfox",
+  title: "Crash Bandicoot",
+  game: "Crash Bandicoot",
+  developers: ["wurlyfox"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1996,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-11-20" },
+  sources: ["https://github.com/wurlyfox/c1"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Crash Bandicoot is a video game franchise created by Naughty Dog as a flagship title for Sony's PlayStation console. The series began with the development of the first game in 1994, inspired by the emerging capabilities of 3D consoles and games like Donkey Kong Country (1994). The protagonist, initially conceived as \\\"Willy the Wombat\\\", evolved into Crash Bandicoot, a goofy, genetically mutated eastern barred bandicoot who escapes the clutches of the mad scientist Doctor Neo Cortex.",
+  summaryEs: "Crash Bandicoot es una franquicia de videojuegos creada por Naughty Dog como título insignia para la consola PlayStation de Sony. La serie comenzó con el desarrollo del primer juego en 1994, inspirado en las capacidades emergentes de las consolas 3D y en juegos como Donkey Kong Country (1994). El protagonista, concebido inicialmente como «Willy the Wombat», evolucionó hasta convertirse en Crash Bandicoot, un bandicoot rayado oriental, torpe y genéticamente mutado, que escapa de las garras del científico loco Doctor Neo Cortex.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-bandicoot.svg",
+    alt: "Crash Bandicoot (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

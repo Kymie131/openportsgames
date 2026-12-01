@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const buffyTheVampireSlayer: Port = {
+  schema: "port",
+  id: "buffy-the-vampire-slayer",
+  title: "Buffy the Vampire Slayer",
+  game: "Buffy the Vampire Slayer",
+  developers: ["FallenAzazel"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-29" },
+  sources: ["https://github.com/FallenAzazel/BtVS_recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Buffy the Vampire Slayer is the 2002 Xbox action game with martial-arts combat, stakes and Sunnydale locations.",
+  summaryEs: "Buffy the Vampire Slayer es el juego de acción de 2002 para Xbox con artes marciales, estacas y localizaciones de Sunnydale.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/buffy-the-vampire-slayer.svg",
+    alt: "Buffy the Vampire Slayer (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

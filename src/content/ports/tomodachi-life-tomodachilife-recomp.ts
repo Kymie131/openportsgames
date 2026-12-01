@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tomodachiLifeTomodachilifeRecomp: Port = {
+  schema: "port",
+  id: "tomodachi-life-tomodachilife-recomp",
+  title: "Tomodachi Life (TomodachiLife Recomp)",
+  game: "Tomodachi Life",
+  developers: ["josiahg2502-glitch"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-11-06" },
+  sources: ["https://github.com/josiahg2502-glitch/TomodachiLife-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Tomodachi Life, known in Japan as Tomodachi Collection: New Life, is a 2013 social simulation video game developed and published by Nintendo for the Nintendo 3DS. It is the second entry in the Tomodachi Life series following the Japan-exclusive Nintendo DS title Tomodachi Collection (2009). The game follows the day-to-day interactions of Miis, customizable avatars, residing on an island as they build relationships and request help with problems, all overseen by the player. Tomodachi Life is nonlinear, the player's only goal being to maintain their Miis' happiness.",
+  summaryEs: "Tomodachi Life, llamado en Japón Colección Tomodachi: Nueva Vida es un videojuego de simulación social desarrollado y publicado por Nintendo para la consola Nintendo 3DS. Se trata de la secuela del juego Tomodachi Collection para Nintendo DS, que salió a la venta exclusivamente en Japón.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tomodachi-life.svg",
+    alt: "Tomodachi Life (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

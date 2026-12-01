@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hyruleWarriorsDefinitiveEditionHwder: Port = {
+  schema: "port",
+  id: "hyrule-warriors-definitive-edition-hwder",
+  title: "Hyrule Warriors: Definitive Edition (HWDER)",
+  game: "Hyrule Warriors: Definitive Edition",
+  developers: ["blocker-3"],
+  publisher: "Nintendo",
+  originalYear: 2018,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.6", date: "2026-11-21" },
+  sources: ["https://github.com/blocker-3/HWDER"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Hyrule Warriors: Definitive Edition is a action-adventure game published by Nintendo in 2018.",
+  summaryEs: "Hyrule Warriors: Definitive Edition es un videojuego de acción y aventura publicado por Nintendo en 2018.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hyrule-warriors-definitive-edition.svg",
+    alt: "Hyrule Warriors: Definitive Edition (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaCurseOfDarkness: Port = {
+  schema: "port",
+  id: "castlevania-curse-of-darkness",
+  title: "Castlevania: Curse of Darkness",
+  game: "Castlevania: Curse of Darkness",
+  developers: ["Neguchads"],
+  publisher: "Konami",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-03" },
+  sources: ["https://github.com/Neguchads/ccod-xbox-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Castlevania: Curse of Darkness is the 2005 3D action game with Devil Forgemaster crafting and a large castle.",
+  summaryEs: "Castlevania: Curse of Darkness es el juego de acción 3D de 2005 con creación de Devil Forgemaster y un gran castillo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-curse-of-darkness.svg",
+    alt: "Castlevania: Curse of Darkness (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

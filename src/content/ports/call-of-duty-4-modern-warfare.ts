@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDuty4ModernWarfare: Port = {
+  schema: "port",
+  id: "call-of-duty-4-modern-warfare",
+  title: "Call of Duty 4: Modern Warfare",
+  game: "Call of Duty 4: Modern Warfare",
+  developers: ["yassinsolim"],
+  publisher: "Activision",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.12", date: "2026-11-30" },
+  sources: ["https://github.com/yassinsolim/cod4-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Windows"],
+  summary: "Call of Duty 4: Modern Warfare is a 2007 first-person shooter game developed by Infinity Ward and published by Activision. It is the fourth main installment in the Call of Duty series. The game breaks away from the World War II setting of previous entries and is instead set in modern times. Developed over two years, Modern Warfare was released in November 2007 for the PlayStation 3, Xbox 360, and Microsoft Windows. A Wii port, developed by Treyarch and subtitled Reflex Edition, was released in 2009.",
+  summaryEs: "Call of Duty 4: Modern Warfare es un videojuego de disparos en primera persona bélica desarrollado por Infinity Ward y distribuido por Activision. Es la cuarta entrega principal de la serie Call of Duty. El juego se aleja de la ambientación de la Segunda Guerra Mundial de las entregas anteriores y se ambienta en la época actual. Desarrollado durante dos años, Modern Warfare se lanzó en noviembre de 2007 para PlayStation 3, Xbox 360 y Microsoft Windows. Una versión para Wii, desarrollada por Treyarch y subtitulada Reflex Edition, se lanzó en 2009.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-4-modern-warfare.svg",
+    alt: "Call of Duty 4: Modern Warfare (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const asuraSWrathOtavix010: Port = {
+  schema: "port",
+  id: "asura-s-wrath-otavix010",
+  title: "Asura's Wrath (otavix010)",
+  game: "Asura's Wrath",
+  developers: ["otavix010"],
+  publisher: "Capcom",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.25", date: "2026-11-25" },
+  sources: ["https://github.com/otavix010/asuras-wrath-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Asura's Wrath is a 2012 action video game developed by CyberConnect2 and published by Capcom for the PlayStation 3 and Xbox 360. Taking elements from Hindu and Buddhist mythologies and blending them with science fiction, the game follows the titular character, the demigod Asura, as he seeks revenge on the pantheon of other demigods who betrayed him.",
+  summaryEs: "Asura's Wrath es un videojuego de acción en colaboración de CyberConnect2 y Capcom, fue anunciado en el Tokyo Game Show 2010. Fue lanzado el 24 de febrero de 2012 para Xbox360 y PlayStation 3. Según el productor del videojuego Kazuhiro Tsuchiya, Asura's Wrath toma elementos del hinduismo y el budismo y los mezcla con la ciencia ficción. El protagonista y otros personajes del videojuego están basados en los asuras de la cosmología hinduista y la cosmogonía budista.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/asura-s-wrath.svg",
+    alt: "Asura's Wrath (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

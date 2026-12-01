@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const parasiteEveParasiteEvePc: Port = {
+  schema: "port",
+  id: "parasite-eve-parasite-eve-pc",
+  title: "Parasite Eve (parasite-eve-pc)",
+  game: "Parasite Eve",
+  developers: ["khasinski"],
+  publisher: "Square",
+  originalYear: 1998,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.16", date: "2026-11-27" },
+  sources: ["https://github.com/khasinski/parasite-eve-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Parasite Eve is a 1998 role-playing video game developed and published by Square. The game is a sequel to the novel Parasite Eve, written by Hideaki Sena; it is the first game in the Parasite Eve video game series. The story follows New York City police officer Aya Brea over a six-day span in 1997 as she attempts to stop Eve, a woman who plans to destroy the human race through spontaneous human combustion. Players explore levels set in areas of New York while utilizing a pausable real-time combat system along with several role-playing elements.",
+  summaryEs: "Parasite Eve es un videojuego de terror de estrategia y acción, con algunos toques de videojuego de rol. Fue desarrollado por la empresa Squaresoft basándose en el libro homónimo de Hideaki Sena. Su banda sonora está compuesta por Yōko Shimomura.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/parasite-eve.svg",
+    alt: "Parasite Eve (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarIiiRemasteredGow3rehooked: Port = {
+  schema: "port",
+  id: "god-of-war-iii-remastered-gow3rehooked",
+  title: "God of War III Remastered (GOW3rehooked)",
+  game: "God of War III Remastered",
+  developers: ["cuesta4"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.3.1-alpha", date: "2026-11-30" },
+  sources: ["https://github.com/cuesta4/GOW3rehooked"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 4"],
+  summary: "God of War III Remastered is a action-adventure game in 2015.",
+  summaryEs: "God of War III Remastered es un videojuego de acción y aventura en 2015.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-iii-remastered.svg",
+    alt: "God of War III Remastered (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

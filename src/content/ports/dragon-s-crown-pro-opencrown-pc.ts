@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonSCrownProOpencrownPc: Port = {
+  schema: "port",
+  id: "dragon-s-crown-pro-opencrown-pc",
+  title: "Dragon's Crown Pro (OpenCrown PC)",
+  game: "Dragon's Crown Pro",
+  developers: ["Nezara"],
+  publisher: "Vanillaware",
+  originalYear: 2018,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3", date: "2026-11-26" },
+  sources: ["https://github.com/Nezara/OpenCrown-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 4"],
+  summary: "Dragon's Crown is a 2013 action role-playing game developed by Vanillaware for the PlayStation 3 and PlayStation Vita. The game was published in Japan and North America by Atlus and in PAL regions by NIS America. A high-definition port for PlayStation 4, Dragon's Crown Pro, was released by Atlus in 2018. Players navigate environments from a side-scrolling perspective, choosing from six character classes to fight in the style of a beat 'em up and acquiring loot through repeated dungeon exploration.",
+  summaryEs: "El término null, nulo o nil es a menudo utilizado en la computación para hacer referencia a la nada. Su significado y uso varía según el lenguaje de programación.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-s-crown-pro.svg",
+    alt: "Dragon's Crown Pro (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnout3TakedownBurnout3recomp: Port = {
+  schema: "port",
+  id: "burnout-3-takedown-burnout3recomp",
+  title: "Burnout 3: Takedown (Burnout3Recomp)",
+  game: "Burnout 3: Takedown",
+  developers: ["mxmstr"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/mxmstr/Burnout3Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Burnout 3: Takedown is a 2004 racing game developed by Criterion Games and published by Electronic Arts. It focuses on aggressive racing and spectacular crashes.",
+  summaryEs: "Burnout 3: Takedown es un juego de carreras de 2004 desarrollado por Criterion Games y publicado por Electronic Arts. Se centra en las carreras agresivas y los choques espectaculares.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/burnout-3-takedown.svg",
+    alt: "Burnout 3: Takedown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

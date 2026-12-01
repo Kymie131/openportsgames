@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetClankOpenrac: Port = {
+  schema: "port",
+  id: "ratchet-clank-openrac",
+  title: "Ratchet & Clank (OpenRAC)",
+  game: "Ratchet & Clank",
+  developers: ["OpenRAC"],
+  publisher: "Insomniac Games",
+  originalYear: 2002,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-18" },
+  sources: ["https://github.com/OpenRAC/OpenRAC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ratchet & Clank is a series of action-adventure platform and third-person shooter video games created and developed by Insomniac Games and published by Sony Interactive Entertainment as a flagship title for Sony's PlayStation 2. High Impact Games developed two installments for the PlayStation Portable while other studios were involved in remasters and ports.",
+  summaryEs: "Ratchet & Clank es una serie de videojuegos de acción y aventura, plataformas y disparos en tercera persona creados y desarrollados por Insomniac Games y publicados por Sony Interactive Entertainment para consolas PlayStation, como PlayStation 2, PlayStation 3, PlayStation 4 y PlayStation 5, con excepción de Size Matters y Secret Agent Clank, ambos desarrollados por High Impact Games para PlayStation Portable. La serie era exclusiva de las plataformas Sony hasta que Rift Apart recibió un puerto de Windows en 2023. En 2016 se lanzó una adaptación cinematográfica animada.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ratchet-clank.svg",
+    alt: "Ratchet & Clank (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

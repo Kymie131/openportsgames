@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ninjaGaidenIiOpenng2: Port = {
+  schema: "port",
+  id: "ninja-gaiden-ii-openng2",
+  title: "Ninja Gaiden II (openNG2)",
+  game: "Ninja Gaiden II",
+  developers: ["KamiTK2"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-05" },
+  sources: ["https://github.com/KamiTK2/openNG2"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Ninja Gaiden II is a 2008 action-adventure game developed by Team Ninja and published by Microsoft Game Studios for the Xbox 360. It was the last game directed by Tomonobu Itagaki before his departure from Tecmo. An alternative version, Ninja Gaiden Sigma 2, was released by Tecmo Koei for the PlayStation 3 in 2009, and for the PlayStation Vita in 2013. A remaster, Ninja Gaiden 2 Black, was released for PlayStation 5, Windows and Xbox Series X/S on 23 January 2025.",
+  summaryEs: "Ninja Gaiden II es el segundo videojuego en tercera persona de la famosa y aclamada serie Ninja Gaiden. El juego fue creado por Tomonobu Itagaki y por Tecmo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ninja-gaiden-ii.svg",
+    alt: "Ninja Gaiden II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

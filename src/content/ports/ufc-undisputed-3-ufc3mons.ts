@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ufcUndisputed3Ufc3mons: Port = {
+  schema: "port",
+  id: "ufc-undisputed-3-ufc3mons",
+  title: "UFC Undisputed 3 (UFC3MONS)",
+  game: "UFC Undisputed 3",
+  developers: ["monscriser"],
+  publisher: "THQ",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.15-UFC3MONS", date: "2026-11-25" },
+  sources: ["https://github.com/monscriser/UFC3MONS"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "UFC Undisputed 3 is a mixed martial arts video game featuring Ultimate Fighting Championship properties and fighters developed by Yuke's and published by THQ. It was released for PlayStation 3 and Xbox 360. It is a sequel to UFC Undisputed 2010, making it the third and last game to be released under THQ's 2007 agreement with the UFC.",
+  summaryEs: "UFC Undisputed 3 es un videojuego de artes marciales mixtas desarrollado por Yuke's para PlayStation 3 y Xbox 360. Se basa en la marca Ultimate Fighting Championship (UFC) y fue lanzado el 14 de febrero de 2012 en Norteamérica y el 17 en Europa. El 5 de junio de 2012, se anunció que THQ había vendido la licencia de UFC a Electronic Arts y cerró el taller que trabajó en la franquicia.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ufc-undisputed-3.svg",
+    alt: "UFC Undisputed 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

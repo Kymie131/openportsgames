@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaBreathOfTheWildBotwrecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-breath-of-the-wild-botwrecomp",
+  title: "The Legend of Zelda: Breath of the Wild (BOTWRecomp)",
+  game: "The Legend of Zelda: Breath of the Wild",
+  developers: ["vasist15-source"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-11-24" },
+  sources: ["https://github.com/vasist15-source/BOTWRecomp"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Breath of the Wild is a 2017 action-adventure game developed by Nintendo EPD and published by Nintendo for the Wii U and Nintendo Switch. It follows Link as he explores the open world of Hyrule and tries to stop Calamity Ganon.",
+  summaryEs: "The Legend of Zelda: Breath of the Wild es un videojuego de acción y aventura de 2017 desarrollado por Nintendo EPD y publicado por Nintendo para Wii U y Nintendo Switch. Sigue a Link mientras explora el mundo abierto de Hyrule e intenta detener a Calamity Ganon.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-breath-of-the-wild.svg",
+    alt: "The Legend of Zelda: Breath of the Wild (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

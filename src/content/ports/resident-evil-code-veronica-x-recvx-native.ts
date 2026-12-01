@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilCodeVeronicaXRecvxNative: Port = {
+  schema: "port",
+  id: "resident-evil-code-veronica-x-recvx-native",
+  title: "Resident Evil - Code: Veronica X (RECVX Native)",
+  game: "Resident Evil - Code: Veronica X",
+  developers: ["Patt92"],
+  publisher: "Capcom",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Patt92/recvx-native"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Resident Evil – Code: Veronica is a 2000 survival horror video game developed and published by Capcom for the Dreamcast. It was the first Resident Evil game to debut on a platform other than PlayStation. The story takes place three months after the events of Resident Evil 2 (1998) and the concurrent destruction of Raccoon City as seen in Resident Evil 3: Nemesis (1999). It follows Claire Redfield and her brother Chris Redfield in their efforts to survive a viral outbreak at a remote prison island in the Southern Ocean and a research facility in Antarctica.",
+  summaryEs: "Resident Evil - Code: Veronica, —cuyo título original es Biohazard - Code: Veronica es un videojuego de acción y aventura de terror y supervivencia del año 2000 desarrollado y publicado por Capcom y lanzado originalmente para la Dreamcast. Es la cuarta entrega principal de la serie Resident Evil y la tercera en debutar en una plataforma fuera de PlayStation ya que el primer Resident Evil salió también en Sega Saturn y el segundo en Nintendo 64.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil-code-veronica-x.svg",
+    alt: "Resident Evil - Code: Veronica X (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

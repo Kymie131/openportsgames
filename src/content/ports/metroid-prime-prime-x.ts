@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidPrimePrimeX: Port = {
+  schema: "port",
+  id: "metroid-prime-prime-x",
+  title: "Metroid Prime (Prime-X)",
+  game: "Metroid Prime",
+  developers: ["TechProGabe"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0-beta4", date: "2026-11-03" },
+  sources: ["https://github.com/TechProGabe/Prime-X"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["GameCube"],
+  summary: "Metroid Prime is a 2002 action-adventure game developed by Retro Studios and published by Nintendo for the GameCube. It is the fifth main Metroid game, and the first to use 3D computer graphics and a first-person perspective. It was released in North America in November 2002 and in Japan and Europe the following year. Along with the Game Boy Advance game Metroid Fusion, released simultaneously in North America, Prime marked the return of the Metroid series after an eight-year hiatus following Super Metroid (1994).",
+  summaryEs: "Metroid Prime es un videojuego de acción-aventura en primera persona con componentes de disparos y plataformas, desarrollado por Retro Studios y distribuido por Nintendo para la consola Nintendo GameCube, fue lanzado el 19 de noviembre de 2002 en América, el 28 de febrero de 2003 en Japón y el 21 de marzo de 2003 en Europa. Es el primero de la serie Metroid en ser tridimensional y usar la vista en primera persona, también fue el primer videojuego de la serie Metroid en no haber sido desarrollado en Japón.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-prime.svg",
+    alt: "Metroid Prime (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

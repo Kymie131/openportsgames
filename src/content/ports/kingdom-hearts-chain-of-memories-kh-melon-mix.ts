@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingdomHeartsChainOfMemoriesKhMelonMix: Port = {
+  schema: "port",
+  id: "kingdom-hearts-chain-of-memories-kh-melon-mix",
+  title: "Kingdom Hearts: Chain of Memories (KH Melon Mix)",
+  game: "Kingdom Hearts: Chain of Memories",
+  developers: ["vitor251093"],
+  publisher: "Square Enix",
+  originalYear: 2004,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-08-13" },
+  sources: ["https://github.com/vitor251093/KHMelonMix"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Kingdom Hearts: Chain of Memories is a 2004 action role-playing game developed by Square Enix and Jupiter and published by Square Enix in collaboration with Disney Interactive for the Game Boy Advance (GBA). The second game in the Kingdom Hearts series, it is a direct sequel to Kingdom Hearts whose ending is set about a year before the events of Kingdom Hearts II. Chain of Memories follows Sora and his friends as they explore Castle Oblivion while battling Organization XIII, a new group of antagonists.",
+  summaryEs: "Kingdom Hearts: Chain of Memories es un videojuego japonés creado exclusivamente para Game Boy Advance por Square Enix. El juego retoma la historia donde acaba Kingdom Hearts para PlayStation 2 y los primeros 50-60 días de Kingdom Hearts 358/2 Days. Su secuela inmediata es Kingdom Hearts II.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kingdom-hearts-chain-of-memories.svg",
+    alt: "Kingdom Hearts: Chain of Memories (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

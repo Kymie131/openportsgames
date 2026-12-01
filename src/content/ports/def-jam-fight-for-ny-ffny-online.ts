@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const defJamFightForNyFfnyOnline: Port = {
+  schema: "port",
+  id: "def-jam-fight-for-ny-ffny-online",
+  title: "Def Jam: Fight for NY (FFNY Online)",
+  game: "Def Jam: Fight for NY",
+  developers: ["sweeax-exe"],
+  publisher: "EA",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.13.0-remaster.112", date: "2026-11-26" },
+  sources: ["https://github.com/sweeax-exe/ffny-online"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Def Jam: Fight for NY is a 3D fighting video game developed by AKI Corporation and EA Canada and published by EA Games. It was released for the GameCube, PlayStation 2, and Xbox on September 21, 2004. The game is the second main installment in EA's Def Jam-licensed hip-hop video game series, and the direct sequel to Def Jam Vendetta. It was ported to the PlayStation Portable under the title Def Jam Fight for NY: The Takeover in 2006, and was followed up by Def Jam: Icon in 2007.",
+  summaryEs: "Def Jam: Fight for NY es un videojuego desarrollado por EA en colaboración con THX, cuyo juego es basado en la lucha callejera. Este juego de lucha también incorpora cantantes y actores famosos como por ejemplo Snoop Dogg, Sean Paul, Ice-T, Xzibit, Danny Trejo, etc. Se tenía planeada una versión para Game Boy Advance pero esta terminó siendo cancelada.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/def-jam-fight-for-ny.svg",
+    alt: "Def Jam: Fight for NY (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const battlefieldBadCompanyBattlefieldRecompilationProject: Port = {
+  schema: "port",
+  id: "battlefield-bad-company-battlefield-recompilation-project",
+  title: "Battlefield: Bad Company (Battlefield Recompilation Project)",
+  game: "Battlefield: Bad Company",
+  developers: ["papand7"],
+  publisher: "Electronic Arts",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.2", date: "2026-11-30" },
+  sources: ["https://github.com/papand7/Battlefield-1943-BC-Recompilation"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Battlefield: Bad Company is a 2008 first-person shooter game developed by DICE and published by Electronic Arts for the PlayStation 3 and Xbox 360. It is the sixth installment in the Battlefield series. It was released in North America on 23 June 2008, followed by a European release on 26 June.",
+  summaryEs: "Battlefield: Bad Company es un videojuego de acción en primera persona desarrollado por EA Digital Illusions CE y distribuido por Electronic Arts. Bad Company es el primer juego de la serie Battlefield desarrollado para Xbox 360 y PlayStation 3. Fue lanzado en Norteamérica el 23 de junio de 2008, seguido de un lanzamiento en Europa el 26 de junio. El juego fue insinuado justo antes del lanzamiento de Battlefield 2, y anunciado dieciséis meses más tarde. Una secuela, Battlefield: Bad Company 2 fue lanzada para PlayStation 3, Xbox 360 y Windows.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/battlefield-bad-company.svg",
+    alt: "Battlefield: Bad Company (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo4Gt4recomp: Port = {
+  schema: "port",
+  id: "gran-turismo-4-gt4recomp",
+  title: "Gran Turismo 4 (GT4Recomp)",
+  game: "Gran Turismo 4",
+  developers: ["moesuito"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.5", date: "2026-10-26" },
+  sources: ["https://github.com/moesuito/gt4-staticrecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Gran Turismo 4 is a 2004 racing simulator by Polyphony Digital with hundreds of cars, license tests and endurance events.",
+  summaryEs: "Gran Turismo 4 es un simulador de carreras de 2004 de Polyphony Digital con cientos de coches, pruebas de licencia y eventos de resistencia.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-4.svg",
+    alt: "Gran Turismo 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyModernWarfare2: Port = {
+  schema: "port",
+  id: "call-of-duty-modern-warfare-2",
+  title: "Call of Duty: Modern Warfare 2",
+  game: "Call of Duty: Modern Warfare 2",
+  developers: ["yassinsolim"],
+  publisher: "Activision",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.17", date: "2026-11-30" },
+  sources: ["https://github.com/yassinsolim/mw2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty: Modern Warfare 2 is a 2009 first-person shooter game developed by Infinity Ward and published by Activision. It is the sixth installment in the Call of Duty series and the direct sequel to Call of Duty 4: Modern Warfare. It was released worldwide on November 10, 2009, for Windows, PlayStation 3, and Xbox 360. A separate version for the Nintendo DS, titled Modern Warfare: Mobilized, was also released on the same day. A version for OS X was developed by Aspyr and released in May 2014, and the Xbox 360 version was made backward compatible for the Xbox One in 2018.",
+  summaryEs: "Call of Duty: Modern Warfare 2 es un videojuego de acción de disparos en primera persona desarrollado por Infinity Ward y publicado por Activision. Es la sexta entrega de la serie Call of Duty y la secuela directa de Call of Duty 4: Modern Warfare. Fue lanzado en todo el mundo el 10 de noviembre de 2009 para Windows, PlayStation 3 y Xbox 360. Una versión separada para la Nintendo DS, titulada Modern Warfare: Mobilized, también se lanzó el mismo día.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-modern-warfare-2.svg",
+    alt: "Call of Duty: Modern Warfare 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

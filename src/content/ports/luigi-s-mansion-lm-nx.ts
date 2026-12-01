@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const luigiSMansionLmNx: Port = {
+  schema: "port",
+  id: "luigi-s-mansion-lm-nx",
+  title: "Luigi's Mansion (LM-NX)",
+  game: "Luigi's Mansion",
+  developers: ["StevensND"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-01" },
+  sources: ["https://github.com/StevensND/lm-nx"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo GameCube"],
+  summary: "Luigi's Mansion is a 2001 action-adventure game developed and published by Nintendo. The game was a launch title for the GameCube and was the first game in the Mario franchise to be released for the console; it was released in Japan on September 14, 2001, in North America on November 18, 2001, in Europe on May 3, 2002, and in Australia on May 17, 2002. It is the third video game in which Luigi is the main character instead of Mario, after Mario Is Missing! and Luigi's Hammer Toss.",
+  summaryEs: "Luigi's Mansion, conocido como Luigi Mansion en Japón es un videojuego de acción y aventura de 2001 desarrollado y publicado por Nintendo. El juego fue un título de lanzamiento para GameCube y fue el primer juego de la franquicia de Mario en ser lanzado para la consola; fue lanzado en Japón el 14 de septiembre de 2001, en América del Norte el 18 de noviembre de 2001, en Europa el 3 de mayo de 2002 y en Australia el 17 de mayo de 2002. Es el tercer videojuego en el que Luigi es el protagonista en lugar de Mario, tras Mario Is Missing!",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/luigi-s-mansion.svg",
+    alt: "Luigi's Mansion (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yuGiOhForbiddenMemoriesYuGiOhForbiddenMemoriesRecompiled: Port = {
+  schema: "port",
+  id: "yu-gi-oh-forbidden-memories-yu-gi-oh-forbidden-memories-recompiled",
+  title: "Yu-Gi-Oh! Forbidden Memories (Yu-Gi-Oh-Forbidden-Memories-Recompiled)",
+  game: "Yu-Gi-Oh! Forbidden Memories",
+  developers: ["krystalgamer"],
+  publisher: "Konami",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-10-11" },
+  sources: ["https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Yu-Gi-Oh! Forbidden Memories is a 1999 digital collectible card game developed and published by Konami for the PlayStation. It is based on the Kazuki Takahashi manga Yu-Gi-Oh! and operates on a modified version of the Yu-Gi-Oh! Trading Card Game. The single-player campaign follows an ancient Egyptian prince, an ancestor of series protagonist Yugi Mutou, who must recover the Millennium Items and thwart the scheme of the evil high priest Heishin. The game was originally released in Japan in 1999, followed by releases in North America in 2002 and in Europe in 2003.",
+  summaryEs: "Yu-Gi-Oh! Forbidden Memories, es un videojuego basado en el manga y series de anime Yu-Gi-Oh!.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yu-gi-oh-forbidden-memories.svg",
+    alt: "Yu-Gi-Oh! Forbidden Memories (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const klonoaEmpireOfDreamsDreamAtelier: Port = {
+  schema: "port",
+  id: "klonoa-empire-of-dreams-dream-atelier",
+  title: "Klonoa: Empire of Dreams (Dream-Atelier)",
+  game: "Klonoa: Empire of Dreams",
+  developers: ["Dream-Atelier"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Dream-Atelier/kl-eod-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Unknown"],
+  summary: "Klonoa: Empire of Dreams is a 2001 puzzle-platform game published by Namco for the Game Boy Advance. Falling somewhere between Klonoa: Door to Phantomile and Klonoa 2: Lunatea's Veil, Empire of Dreams takes place in the new realm in the Klonoa series, the Empire of Jillius.",
+  summaryEs: "Klonoa: Empire of Dreams es un videojuego de acción y aventura publicado por Bandai Namco Entertainment en 2001.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/klonoa-empire-of-dreams.svg",
+    alt: "Klonoa: Empire of Dreams (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

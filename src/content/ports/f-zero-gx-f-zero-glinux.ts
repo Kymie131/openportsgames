@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fZeroGxFZeroGlinux: Port = {
+  schema: "port",
+  id: "f-zero-gx-f-zero-glinux",
+  title: "F-Zero GX (F-ZERO GLINUX)",
+  game: "F-Zero GX",
+  developers: ["Mabec-games"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.5", date: "2026-11-27" },
+  sources: ["https://github.com/Mabec-games/F-ZERO-GLINUX"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["GameCube"],
+  summary: "F-Zero GX is a 2003 racing game developed by Amusement Vision and published by Nintendo for the GameCube. It features high-speed anti-gravity racing and a story mode.",
+  summaryEs: "F-Zero GX es un videojuego de carreras de 2003 desarrollado por Amusement Vision y publicado por Nintendo para GameCube. Destaca por sus carreras antigravedad a alta velocidad y su modo historia.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/f-zero-gx.svg",
+    alt: "F-Zero GX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

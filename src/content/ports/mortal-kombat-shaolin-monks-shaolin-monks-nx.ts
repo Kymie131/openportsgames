@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mortalKombatShaolinMonksShaolinMonksNx: Port = {
+  schema: "port",
+  id: "mortal-kombat-shaolin-monks-shaolin-monks-nx",
+  title: "Mortal Kombat: Shaolin Monks (Shaolin Monks NX)",
+  game: "Mortal Kombat: Shaolin Monks",
+  developers: ["Thorhax"],
+  publisher: "Midway Games",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-11-23" },
+  sources: ["https://github.com/Thorhax/ShaolinMonks-NX"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Mortal Kombat: Shaolin Monks is a 2005 action-adventure game developed and published by Midway for the PlayStation 2 and Xbox. A spin-off of the Mortal Kombat franchise, it is a retelling of the events of Mortal Kombat II (1993). Players control the eponymous Shaolin monks Liu Kang and Kung Lao in either single player or cooperative play as they protect Earthrealm from the forces of Outworld.",
+  summaryEs: "Mortal Kombat: Shaolin Monks es un videojuego beat 'em up de acción y aventuras desarrollado y publicado por Midway para la PlayStation 2 y Xbox en 2005. El tercer spin-off de la franquicia Mortal Kombat, es un recuento de los eventos del segundo juego, comenzando después del final del primero. El juego se centra en los epónimos monjes Shaolin: Liu Kang y Kung Lao, en sus aventuras por los reinos en un intento de detener los planes de Shang Tsung de dominar el reino de la Tierra.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mortal-kombat-shaolin-monks.svg",
+    alt: "Mortal Kombat: Shaolin Monks (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

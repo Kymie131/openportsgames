@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const forzaMotorsport4Hl360Forza4: Port = {
+  schema: "port",
+  id: "forza-motorsport-4-hl360-forza4",
+  title: "Forza Motorsport 4 (hl360-forza4)",
+  game: "Forza Motorsport 4",
+  developers: ["0herculabs"],
+  publisher: "Microsoft Studios",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.11", date: "2026-11-10" },
+  sources: ["https://github.com/0herculabs/hl360-forza4"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Forza Motorsport 4 is a 2011 racing video game developed by Turn 10 Studios and published by Microsoft Studios for the Xbox 360. It is the fourth installment in the Forza series. It is the first title in the series to support the Kinect sensor alongside the traditional controller-based gameplay. It is the last Forza Motorsport released for Xbox 360; 2012's Forza Horizon and its 2014 sequel were the last two Forza games for the platform, while 2013's Forza Motorsport 5 was released as an Xbox One exclusive.",
+  summaryEs: "Forza Motorsport 4 es un videojuego de carreras desarrollado por Turn 10 Studios para la Xbox 360.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/forza-motorsport-4.svg",
+    alt: "Forza Motorsport 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

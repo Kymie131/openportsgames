@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonYellowPokemonyellowrecomp: Port = {
+  schema: "port",
+  id: "pokemon-yellow-pokemonyellowrecomp",
+  title: "Pokémon Yellow (PokemonYellowRecomp)",
+  game: "Pokemon Yellow",
+  developers: ["mstan"],
+  publisher: "Nintendo",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.4", date: "2026-06-26" },
+  sources: ["https://github.com/mstan/PokemonYellowRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Unknown"],
+  summary: "Pokémon Red Version and Pokémon Blue Version are popular 1996 role-playing video games (RPGs) developed by Game Freak and published by Nintendo for the Game Boy. They are the first installments of the Pokémon video game series and were first released in Japan as Pocket Monsters Red and Pocket Monsters Green, followed by the special edition Pocket Monsters Blue later that year.",
+  summaryEs: "Pokémon Yellow: Special Pikachu Edition, conocido en Japón como: Pocket Monsters Pikachu , es la tercera edición de los primeros videojuegos de Pokémon del género RPG para Game Boy. Es muy similar a Pokémon Red y Blue. Fue lanzado el 12 de septiembre de 1998 en Japón, y conocido como Pocket Monsters: Pikachu, sin utilizar el color amarillo como identificativo. Popularmente es conocido como \\\"Pokémon Show\\\" por basarse algo más a la serie de televisión, que salió después de los primeros videojuegos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-yellow.svg",
+    alt: "Pokemon Yellow (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

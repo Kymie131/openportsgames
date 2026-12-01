@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const trialsHdTrialsHdRecomp: Port = {
+  schema: "port",
+  id: "trials-hd-trials-hd-recomp",
+  title: "Trials HD (Trials HD Recomp)",
+  game: "Trials HD",
+  developers: ["trev82usa"],
+  publisher: "Xbox Game Studios",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-11-16" },
+  sources: ["https://github.com/trev82usa/TrialsHD-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Trials HD is an Xbox Live Arcade game developed by RedLynx and published by Microsoft Game Studios. It was released on August 12, 2009 as part of the second annual Xbox Live Summer of Arcade and was later re-released in a retail pack alongside Limbo and 'Splosion Man in April 2011. It is a 2.5D puzzle/racing game. The player must guide a trial motorcycle with exaggerated physics through various obstacles to reach each stage's finish line.",
+  summaryEs: "Trials HD es un videojuego del Xbox Live Arcade desarrollado por RedLynx y distribuido por Microsoft Game Studios. Fue lanzado el 12 de agosto de 2009 como parte del segundo Xbox Live Summer of Arcade. Es un videojuego de puzle/carreras representado en 2.5 dimensiones. El jugador debe guiar una motocicleta de trial a través de escenarios con varios obstáculos intentando llegar a la línea de meta.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/trials-hd.svg",
+    alt: "Trials HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

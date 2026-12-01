@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halo3Halo3PcPort: Port = {
+  schema: "port",
+  id: "halo-3-halo-3-pc-port",
+  title: "Halo 3 (Halo 3 PC Port)",
+  game: "Halo 3",
+  developers: ["summers-aaron"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.15", date: "2026-11-29" },
+  sources: ["https://github.com/summers-aaron/halo-3"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Halo 3 is a 2007 first-person shooter video game developed by Bungie for the Xbox 360 console. The third installment in the Halo franchise following Halo: Combat Evolved (2001) and Halo 2 (2004), the game's story centers on the interstellar war between 26th-century humanity, a collection of alien races known as the Covenant, and the alien parasite known as the Flood. The player assumes the role of the Master Chief, a cybernetically enhanced supersoldier, as he battles the Covenant and the Flood. In cooperative play, other human players assume the role of allied alien soldiers.",
+  summaryEs: "Halo 3 es un videojuego de disparos en primera persona desarrollado por Bungie Studios exclusivamente para la videoconsola Xbox 360 y posteriormente para Xbox One y PC en el recopilatorio Halo: The Master Chief Collection.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/halo-3.svg",
+    alt: "Halo 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

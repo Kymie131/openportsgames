@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKart8DeluxeMk8Online: Port = {
+  schema: "port",
+  id: "mario-kart-8-deluxe-mk8-online",
+  title: "Mario Kart 8 Deluxe (MK8-online)",
+  game: "Mario Kart 8 Deluxe",
+  developers: ["Vnnc1"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.3", date: "2026-11-23" },
+  sources: ["https://github.com/Vnnc1/MK8-online"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Wii U"],
+  summary: "Mario Kart 8 is a 2014 kart racing game developed and published by Nintendo for the Wii U. It retains the gameplay of previous Mario Kart games, with players controlling characters from the Mario series and other Nintendo characters in races around tracks. Tracks are themed around locales from the Super Mario series populated with power-ups that help players gain advantages in races. Different difficulties are selectable prior to a race; harder difficulties make gameplay faster. In the new anti-gravity sequences, players drive on walls and ceilings.",
+  summaryEs: "Mario Kart 8 Deluxe es un videojuego de carreras desarrollado y publicado por Nintendo para la consola Nintendo Switch. Es la undécima entrega de la serie Mario Kart, novena en consolas de Nintendo, y hasta el momento, el videojuego más vendido de la consola, lanzado mundialmente el 28 de abril de 2017. Cuenta con todo lo visto previamente en Mario Kart 8. Aunque no incluye nuevas pistas de carreras incluye nuevos personajes y un mejorado modo batalla..",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-kart-8-deluxe.svg",
+    alt: "Mario Kart 8 Deluxe (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyBlackOpsIiBo2360Nx: Port = {
+  schema: "port",
+  id: "call-of-duty-black-ops-ii-bo2-360-nx",
+  title: "Call of Duty: Black Ops II (bo2-360-nx)",
+  game: "Call of Duty: Black Ops II",
+  developers: ["AlvaroEPena"],
+  publisher: "Activision",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-04" },
+  sources: ["https://github.com/AlvaroEPena/bo2-360-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Windows"],
+  summary: "Call of Duty: Black Ops II is a 2012 first-person shooter developed by Treyarch and published by Activision. Its campaign spans the Cold War and a 2025 drone war.",
+  summaryEs: "Call of Duty: Black Ops II es un shooter en primera persona de 2012 desarrollado por Treyarch y publicado por Activision. Su campaña abarca la Guerra Fría y una guerra de drones en 2025.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops-ii.svg",
+    alt: "Call of Duty: Black Ops II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

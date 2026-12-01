@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metalGearRisingRevengeanceMetalGearRisingRevengeanceReplatinum: Port = {
+  schema: "port",
+  id: "metal-gear-rising-revengeance-metal-gear-rising-revengeance-replatinum",
+  title: "Metal Gear Rising: Revengeance (Metal Gear Rising: Revengeance RePlatinum)",
+  game: "Metal Gear Rising: Revengeance",
+  developers: ["ChaosTheory1075"],
+  publisher: "Konami",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-11-07" },
+  sources: ["https://github.com/ChaosTheory1075/mgr-ps5"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Metal Gear Rising: Revengeance is a 2013 action game developed by PlatinumGames and published by Konami. Raiden, a cyborg ninja, fights private military companies across a near-future world in a fast, parry-driven combat system.",
+  summaryEs: "Metal Gear Rising: Revengeance es un juego de acción de 2013 desarrollado por PlatinumGames y publicado por Konami. Raiden, un ninja cibernético, se enfrenta a compañías militares privadas con un combate rápido basado en paradas.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metal-gear-rising-revengeance.svg",
+    alt: "Metal Gear Rising: Revengeance (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

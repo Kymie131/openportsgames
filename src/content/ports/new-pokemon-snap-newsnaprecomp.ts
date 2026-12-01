@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const newPokemonSnapNewsnaprecomp: Port = {
+  schema: "port",
+  id: "new-pokemon-snap-newsnaprecomp",
+  title: "New Pokémon Snap (NewSnapRecomp)",
+  game: "New Pokémon Snap",
+  developers: ["MatyMeatBoy"],
+  publisher: "Nintendo",
+  originalYear: 2021,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.35", date: "2026-11-20" },
+  sources: ["https://github.com/MatyMeatBoy/NewSnapRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "New Pokémon Snap is a 2021 photography game where players ride through Pokémon habitats and score photos of wild behaviour.",
+  summaryEs: "New Pokémon Snap es un juego de fotografía de 2021 en el que el jugador recorre hábitats Pokémon y puntúa fotos de comportamientos salvajes.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/new-pokemon-snap.svg",
+    alt: "New Pokémon Snap (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

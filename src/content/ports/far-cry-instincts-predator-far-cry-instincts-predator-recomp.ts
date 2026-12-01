@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const farCryInstinctsPredatorFarCryInstinctsPredatorRecomp: Port = {
+  schema: "port",
+  id: "far-cry-instincts-predator-far-cry-instincts-predator-recomp",
+  title: "Far Cry Instincts: Predator (Far Cry Instincts Predator Recomp)",
+  game: "Far Cry Instincts: Predator",
+  developers: ["bugcoder00"],
+  publisher: "Ubisoft",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-20" },
+  sources: ["https://github.com/bugcoder00/FarCryInstinctsPredatorRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Far Cry Instincts: Predator is a 2006 first-person shooter developed by Ubisoft Montreal and published by Ubisoft for Xbox 360. It combines the Instincts campaign with Predator multiplayer.",
+  summaryEs: "Far Cry Instincts: Predator es un shooter en primera persona de 2006 desarrollado por Ubisoft Montreal y publicado por Ubisoft para Xbox 360. Combina la campaña de Instincts con el multijugador Predator.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/far-cry-instincts-predator.svg",
+    alt: "Far Cry Instincts: Predator (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

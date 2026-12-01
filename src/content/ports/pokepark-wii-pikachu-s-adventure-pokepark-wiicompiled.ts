@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokeparkWiiPikachuSAdventurePokeparkWiicompiled: Port = {
+  schema: "port",
+  id: "pokepark-wii-pikachu-s-adventure-pokepark-wiicompiled",
+  title: "PokePark Wii: Pikachu's Adventure (PokePark Wiicompiled)",
+  game: "Pokepark Wii: Pikachu's Adventure",
+  developers: ["MildRain479"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-beta", date: "2026-11-23" },
+  sources: ["https://github.com/MildRain479/PokePark-Wiicompiled"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Wii"],
+  summary: "PokéPark Wii: Pikachu's Adventure is a spin-off video game in the Pokémon series for the Wii, developed by Creatures Inc. and published by The Pokémon Company and Nintendo. It was released on December 5, 2009, in Japan, on July 9, 2010, in Europe, on September 23, 2010, in Australia, and on November 1, 2010, in North America. It was re-released on the Wii U's eShop service in Europe and Australia on July 16, 2015.",
+  summaryEs: "PokéPark Wii: Pikachu's Adventure es un videojuego spin-off de la serie Pokémon para Wii, desarrollado por Creatures Inc. y publicado por The Pokémon Company y distribuido por Nintendo. Fue lanzado el 5 de diciembre de 2009, en Japón, el 9 de julio de 2010, en Europa, el 23 de septiembre de 2010, en Australia, y el 1 de noviembre de 2010, en América del Norte.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokepark-wii-pikachu-s-adventure.svg",
+    alt: "Pokepark Wii: Pikachu's Adventure (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

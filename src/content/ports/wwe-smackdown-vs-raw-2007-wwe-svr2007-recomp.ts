@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweSmackdownVsRaw2007WweSvr2007Recomp: Port = {
+  schema: "port",
+  id: "wwe-smackdown-vs-raw-2007-wwe-svr2007-recomp",
+  title: "WWE SmackDown vs. Raw 2007 (WWE-SVR2007-RECOMP)",
+  game: "WWE SmackDown vs. Raw 2007",
+  developers: ["nefariousjosiah"],
+  publisher: "THQ",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "3.0", date: "2026-11-28" },
+  sources: ["https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "WWE SmackDown vs. Raw 2007 is a professional wrestling video game developed by Yuke's and published by THQ in 2006. It is the third game under the WWE SmackDown vs Raw name, the eighth game overall in the video game series based on the World Wrestling Entertainment (WWE) professional wrestling promotion, and is the successor to 2005's WWE SmackDown! vs. Raw 2006. The game was released worldwide in November 2006 for PlayStation 2 and Xbox 360, and a month later for PlayStation Portable.",
+  summaryEs: "WWE SmackDown vs. Raw 2007 es un videojuego de lucha libre profesional lanzado por THQ y desarrollado por YUKE's Future Media Creators. El juego está basado en la World Wrestling Entertainment. Es el sucesor del juego WWE SmackDown! vs. RAW 2006. Fue lanzado para PlayStation 2 y Xbox 360 en noviembre del 2006 y en diciembre de ese mismo año para PlayStation Portable. Es el primer juego de la serie lanzado para la Xbox 360, haciendo su debut en esta consola.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-smackdown-vs-raw-2007.svg",
+    alt: "WWE SmackDown vs. Raw 2007 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

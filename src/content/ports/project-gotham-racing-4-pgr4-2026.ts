@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGothamRacing4Pgr42026: Port = {
+  schema: "port",
+  id: "project-gotham-racing-4-pgr4-2026",
+  title: "Project Gotham Racing 4 (PGR4_2026)",
+  game: "Project Gotham Racing 4",
+  developers: ["tazzkiller"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.69", date: "2026-11-30" },
+  sources: ["https://github.com/tazzkiller/PGR4_2026"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Project Gotham Racing 4 is a 2007 racing video game developed by Bizarre Creations and published by Microsoft Game Studios. The fourth main title of the Project Gotham Racing series, it was released exclusively for the Xbox 360. New features included weather effects, Bulldog mode, and the inclusion of motorcycles.",
+  summaryEs: "Project Gotham Racing 4 es la secuela del juego lanzado para Xbox 360, Project Gotham Racing 3.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/project-gotham-racing-4.svg",
+    alt: "Project Gotham Racing 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

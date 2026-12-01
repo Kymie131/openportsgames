@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAliveXtreme2Doax2Recomp: Port = {
+  schema: "port",
+  id: "dead-or-alive-xtreme-2-doax2-recomp",
+  title: "Dead or Alive Xtreme 2 (DOAX2 Recomp)",
+  game: "Dead or Alive Xtreme 2",
+  developers: ["hibikifukui22"],
+  publisher: "Tecmo",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.2", date: "2026-11-25" },
+  sources: ["https://github.com/hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Dead or Alive Xtreme 2 is a 2006 sports game developed by Team Ninja and published by Tecmo for the Xbox 360. The Dead or Alive women compete in beach volleyball, jet skiing and casino mini-games on Zack Island.",
+  summaryEs: "Dead or Alive Xtreme 2 es un juego deportivo de 2006 desarrollado por Team Ninja y publicado por Tecmo para Xbox 360. Las luchadoras de Dead or Alive compiten en voleibol de playa, motos de agua y minijuegos de casino en la isla de Zack.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive-xtreme-2.svg",
+    alt: "Dead or Alive Xtreme 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

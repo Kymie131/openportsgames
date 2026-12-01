@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarAscensionAscensionR: Port = {
+  schema: "port",
+  id: "god-of-war-ascension-ascension-r",
+  title: "God of War: Ascension (Ascension-R)",
+  game: "God of War: Ascension",
+  developers: ["rigaz29"],
+  publisher: "SCE Santa Monica Studio",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-11-25" },
+  sources: ["https://github.com/rigaz29/Ascension-R"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 3"],
+  summary: "God of War: Ascension is a 2013 action-adventure game developed by Santa Monica Studio and published by Sony Computer Entertainment for the PlayStation 3. Released in March 2013, it is the seventh installment in the God of War series and the second chronologically. Loosely based on Greek mythology, it is set in ancient Greece with vengeance as its central motif. The player controls the protagonist, Kratos, the former servant of the God of War Ares, who tricked Kratos into killing his own wife and daughter. In response to this tragedy, Kratos renounced Ares, breaking his blood oath to the god.",
+  summaryEs: "God of War: Ascension es un videojuego de acción-aventura hack and slash desarrollado por Santa Monica Studio y publicado por Sony Computer Entertainment para la PlayStation 3. Lanzado en marzo de 2013, es la séptima entrega de la serie God of War, la primera cronológicamente y una precuela de toda la serie. Basado libremente en la mitología griega, está ambientado en la antigua Grecia con la venganza como motivo central. El jugador controla al protagonista, Kratos, el ex sirviente del dios de la guerra Ares, que engañó a Kratos para que matara a su esposa e hija.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-ascension.svg",
+    alt: "God of War: Ascension (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

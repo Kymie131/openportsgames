@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skate2Skate2RustPort: Port = {
+  schema: "port",
+  id: "skate-2-skate2-rust-port",
+  title: "Skate 2 (skate2-rust-port)",
+  game: "Skate 2",
+  developers: ["skate6743"],
+  publisher: "Electronic Arts",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.6", date: "2026-11-23" },
+  sources: ["https://github.com/skate6743/skate2-rust-port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Skate 2 is a 2009 skateboarding video game developed by EA Black Box and published by Electronic Arts. The game was released worldwide in January 2009 for PlayStation 3 and Xbox 360 after the spin-off title Skate It. It is the sequel to 2007's Skate and the third installment in the Skate series overall. A sequel, Skate 3, was released in May 2010.",
+  summaryEs: "Skate 2 es un videojuego de patinaje sobre ruedas desarrollado por la compañía Black Box Games y distribuido por Electronic Arts. Es la secuela del juego de 2007 Skate. Skate 2 fue publicado en enero de 2009 para PlayStation 3 y Xbox 360. El videojuego ha sido calificado con un 16+ en el PEGI por violencia, y con un T en el ESRB por razones bastante más notables que en el juego original, como las actividades delictivas, por los retos de la Sala del Dolor, Campeonatos, Dominar los Spot, Carreras, etc.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/skate-2.svg",
+    alt: "Skate 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

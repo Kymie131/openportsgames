@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fZeroFzerosnesrecomp: Port = {
+  schema: "port",
+  id: "f-zero-fzerosnesrecomp",
+  title: "F-Zero (FZeroSNESRecomp)",
+  game: "F-Zero",
+  developers: ["RetroPortingToolKit"],
+  publisher: "Nintendo",
+  originalYear: 1990,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.1.2", date: "2026-11-25" },
+  sources: ["https://github.com/RetroPortingToolKit/F-ZeroForever"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Super Nintendo"],
+  summary: "F-Zero is a 1990 racing game developed and published by Nintendo for the Super Nintendo Entertainment System (SNES). It was released in Japan on November 21, 1990, in North America in August 1991, and in Europe in 1992. F-Zero is the first game in the F-Zero series and was a launch game for the SNES. F-Zero has been rereleased for the Virtual Console and Nintendo Classics services on various Nintendo platforms, and as part of the Super NES Classic Edition in 2017.",
+  summaryEs: "F-Zero es un videojuego de carreras futurístico desarrollado por Nintendo EAD y publicado por Nintendo para la consola Super Nintendo Entertainment System (SNES). El juego fue lanzado en Japón el 21 de noviembre de 1990, en Estados Unidos el 23 de agosto de 1991 y en Europa el 4 de junio de 1992. F-Zero es el primer título de la serie del mismo nombre y fue uno de los dos principales títulos de lanzamiento de la SNES en Japón, pero también estuvo acompañado de otros juegos durante el lanzamiento de la consola en Estados Unidos y Europa.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/f-zero.svg",
+    alt: "F-Zero (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const infamousSecondSonIssnPc: Port = {
+  schema: "port",
+  id: "infamous-second-son-issn-pc",
+  title: "inFAMOUS Second Son (issn_pc)",
+  game: "inFAMOUS Second Son",
+  developers: ["Liondarkz"],
+  publisher: "Sucker Punch Productions",
+  originalYear: 2014,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.7.4", date: "2026-11-12" },
+  sources: ["https://github.com/Liondarkz/issn_pc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 4"],
+  summary: "Infamous Second Son is a 2014 action-adventure video game developed by Sucker Punch Productions and published by Sony Computer Entertainment for the PlayStation 4. The third installment in the Infamous series, it serves as a standalone sequel to 2011's Infamous 2. The player-controlled protagonist possesses superpower abilities that players use in combat and when traveling across the city. The story follows protagonist Delsin Rowe fighting the Department of Unified Protection (D.U.P.) in a fictionalized Seattle.",
+  summaryEs: "Infamous Second Son es un videojuego de acción-aventura hack & slash de mundo abierto desarrollado por Sucker Punch Productions y publicado por Sony Computer Entertainment. La secuela independiente de inFAMOUS 2 de 2011 y la tercera entrega de la serie inFAMOUS, el juego fue lanzado para PlayStation 4 el 21 de marzo de 2014. El protagonista controlado por el jugador posee habilidades de superpoderes que los jugadores usan en combate y cuando viajan por la ciudad.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/infamous-second-son.svg",
+    alt: "inFAMOUS Second Son (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

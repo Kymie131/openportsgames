@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ridgeRacer6Rr6Nx: Port = {
+  schema: "port",
+  id: "ridge-racer-6-rr6-nx",
+  title: "Ridge Racer 6 (rr6-nx)",
+  game: "Ridge Racer 6",
+  developers: ["ChanseyIsTheBest"],
+  publisher: "Namco",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2.1", date: "2026-11-23" },
+  sources: ["https://github.com/ChanseyIsTheBest/rr6-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Ridge Racer 6 is a 2005 racing video game developed and published by Namco for the Xbox 360. It is an installment in the Ridge Racer series. Unlike the previous mainline entries, which were released for either PlayStation or Nintendo consoles, this entry was released exclusively as a launch title for the Xbox 360 in 2005, marking the series' debut on Xbox consoles, while a European release followed in January 2006 through a co-publishing agreement with Electronic Arts.",
+  summaryEs: "Ridge Racer 6 es el penúltimo videojuego de la serie de videojuegos Ridge Racer, se encuentra disponible solamente para la consola Xbox 360. Cuenta con treinta nuevos circuitos y alrededor de 130 autos. El modo multijugador en línea permite un máximo de 14 jugadores compitiendo simultáneamente. Además se pueden descargar nuevos contenidos mediante el servicio Xbox Live de Microsoft, por ejemplo el replay \\\"fantasma\\\" de otro jugador para intentar batirlo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ridge-racer-6.svg",
+    alt: "Ridge Racer 6 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const daytonaUsaDaytonaUsaRexglueRecompilation: Port = {
+  schema: "port",
+  id: "daytona-usa-daytona-usa-rexglue-recompilation",
+  title: "Daytona USA (Daytona USA ReXGlue Recompilation)",
+  game: "Daytona USA",
+  developers: ["springah"],
+  publisher: "Sega",
+  originalYear: 1994,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.10", date: "2026-11-29" },
+  sources: ["https://github.com/springah/daytona_recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Arcade"],
+  summary: "Daytona USA is a 1994 racing game developed by Sega AM2 and published by Sega for arcades. It is famous for its fast stock-car racing, four-player linked cabinets and the song \\\"Let's Go Away\\\".",
+  summaryEs: "Daytona USA es un juego de carreras de 1994 desarrollado por Sega AM2 y publicado por Sega para arcades. Es conocido por sus rápidas carreras de stock cars, sus cabinas enlazadas para cuatro jugadores y la canción \\\"Let's Go Away\\\".",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/daytona-usa.svg",
+    alt: "Daytona USA (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

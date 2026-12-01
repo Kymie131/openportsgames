@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDuty3Cod3Reborn: Port = {
+  schema: "port",
+  id: "call-of-duty-3-cod3-reborn",
+  title: "Call of Duty 3 (COD3 Reborn)",
+  game: "Call of Duty 3",
+  developers: ["jxnplays"],
+  publisher: "Activision",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/jxnplays/cod3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty 3 is a 2006 first-person shooter game developed by Treyarch and published by Activision. It is the third major installment in the Call of Duty series. It was released for PlayStation 2, Xbox, Xbox 360, PlayStation 3 and Wii. It was a launch title for the PlayStation 3 and Wii in North America, Europe and Australia. It is also the only major installment to not release on PC.",
+  summaryEs: "Call of Duty 3 es la tercera entrega de la serie de videojuegos Call of Duty. El título fue publicado al mercado tanto en las consolas de séptima generación como en Xbox y PlayStation 2. Anteriormente, se tuvo planeado lanzar una versión para Nintendo Gamecube, pero fue cancelada.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-3.svg",
+    alt: "Call of Duty 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

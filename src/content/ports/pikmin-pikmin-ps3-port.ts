@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pikminPikminPs3Port: Port = {
+  schema: "port",
+  id: "pikmin-pikmin-ps3-port",
+  title: "Pikmin (Pikmin-PS3-Port)",
+  game: "Pikmin",
+  developers: ["MattyKen619"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-02" },
+  sources: ["https://github.com/MattyKen619/Pikmin-PS3-Port"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["GameCube"],
+  summary: "Pikmin is a real-time strategy and puzzle video game series created by Shigeru Miyamoto, and developed and published by Nintendo. The games focus on directing a legion of plant-like creatures called Pikmin to collect items by destroying the area around them, avoiding hazards, and fighting fauna that are hazardous to both the player character and the Pikmin.",
+  summaryEs: "Pikmin es una serie de videojuegos creada por Shigeru Miyamoto, lanzada por primera vez en Nintendo GameCube; en la que el protagonista es un astronauta que deberá dirigir sus propios escuadrones de Pikmin, unas criaturas diminutas que le ayudarán a superar una serie de problemas. Los personajes protagónicos de la serie, Capitán Olimar y Luis están probablemente basados en Mario y Luigi, los emblemas de la compañía Nintendo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pikmin.svg",
+    alt: "Pikmin (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

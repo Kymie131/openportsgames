@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokepark2WondersBeyondPokepark2Wiicompiled: Port = {
+  schema: "port",
+  id: "pokepark-2-wonders-beyond-pokepark-2-wiicompiled",
+  title: "PokéPark 2: Wonders Beyond (PokePark 2 Wiicompiled)",
+  game: "PokéPark 2: Wonders Beyond",
+  developers: ["MildRain479"],
+  publisher: "Nintendo",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-beta", date: "2026-11-24" },
+  sources: ["https://github.com/MildRain479/PokePark-2-Wiicompiled"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Wii"],
+  summary: "PokéPark 2: Wonders Beyond is a 2011 action-adventure game developed by Creatures Inc. and published by Nintendo for the Wii. Pikachu and his friends explore PokéPark to rescue missing Pokémon.",
+  summaryEs: "PokéPark 2: Wonders Beyond es un juego de acción y aventura de 2011 desarrollado por Creatures Inc. y publicado por Nintendo para Wii. Pikachu y sus amigos exploran PokéPark para rescatar a Pokémon desaparecidos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokepark-2-wonders-beyond.svg",
+    alt: "PokéPark 2: Wonders Beyond (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

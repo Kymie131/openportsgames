@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLastGuardianTheLastGuardianPcPort: Port = {
+  schema: "port",
+  id: "the-last-guardian-the-last-guardian-pc-port",
+  title: "The Last Guardian (The Last Guardian PC Port)",
+  game: "The Last Guardian",
+  developers: ["SulphurS16"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2016,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.3", date: "2026-11-23" },
+  sources: ["https://github.com/SulphurS16/TLG-Port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 4"],
+  summary: "The Last Guardian is a 2016 action-adventure game developed by Japan Studio and GenDesign and published by Sony Interactive Entertainment for the PlayStation 4. Players control a boy who befriends a giant legendary creature named Trico; the two must work together to escape the dangerous ruins of an ancient civilization.",
+  summaryEs: "The Last Guardian , referido previamente bajo el nombre provisional Project Trico, es un videojuego perteneciente al género de acción-aventura desarrollado por el SIE Japan Studio y publicado por Sony Interactive Entertainment en exclusiva para la consola PlayStation 4. En el juego, los jugadores controlan a un niño que se hace amigo de una criatura gigante mitad pájaro, mitad mamífero, llamada Trico. The Last Guardian se lanzó en todo el mundo en diciembre del año 2016.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-last-guardian.svg",
+    alt: "The Last Guardian (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

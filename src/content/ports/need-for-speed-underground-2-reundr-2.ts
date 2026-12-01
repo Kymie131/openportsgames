@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedUnderground2Reundr2: Port = {
+  schema: "port",
+  id: "need-for-speed-underground-2-reundr-2",
+  title: "Need for Speed: Underground 2 (reUndr 2)",
+  game: "Need for Speed: Underground 2",
+  developers: ["bystritskiy"],
+  publisher: "EA Black Box",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "01.002.000", date: "2026-11-13" },
+  sources: ["https://github.com/bystritskiy/reUndr2-ps5"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["GameCube"],
+  summary: "Need for Speed: Underground 2 is a 2004 racing video game developed by EA Black Box and published by Electronic Arts. It is the eighth installment in the Need for Speed series and the direct sequel to Need for Speed: Underground. It was developed for Windows, GameCube, PlayStation 2, and Xbox. Game Boy Advance and Nintendo DS versions were developed by Pocketeers. Another version for mobile phones was also developed by Ideaworks Game Studio. Like its predecessor, it was a commercial success, selling around 11 million copies worldwide and breaking sales records in the United Kingdom.",
+  summaryEs: "Need for Speed: Underground 2 es un videojuego de carreras publicado por Electronic Arts y desarrollado por EA Black Box. Lanzado en 2004, es la secuela de Need for Speed: Underground, formando parte de la serie Need for Speed, disponible en Nintendo GameCube, PlayStation 2, Xbox, Nintendo DS, Game Boy Advance y Microsoft Windows.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-underground-2.svg",
+    alt: "Need for Speed: Underground 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

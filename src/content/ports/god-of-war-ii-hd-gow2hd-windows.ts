@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarIiHdGow2hdWindows: Port = {
+  schema: "port",
+  id: "god-of-war-ii-hd-gow2hd-windows",
+  title: "God of War II HD (Gow2HD-Windows)",
+  game: "God of War II HD",
+  developers: ["sethlikepie"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-12" },
+  sources: ["https://github.com/sethlikepie/Gow2HD-Windows"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 3"],
+  summary: "God of War II HD is a action-adventure game in 2009.",
+  summaryEs: "God of War II HD es un videojuego de acción y aventura en 2009.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-ii-hd.svg",
+    alt: "God of War II HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

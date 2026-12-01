@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starFoxAdventuresStarFoxAdventuresForPsVita: Port = {
+  schema: "port",
+  id: "star-fox-adventures-star-fox-adventures-for-ps-vita",
+  title: "Star Fox Adventures (Star Fox Adventures for PS Vita)",
+  game: "Star Fox Adventures",
+  developers: ["tchisholm20"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-14" },
+  sources: ["https://github.com/tchisholm20/starfox-adventures-vita"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo GameCube"],
+  summary: "Star Fox Adventures is a 2002 action-adventure game developed by Rare and published by Nintendo for the GameCube. The story is set eight years after the events of Star Fox 64, with players taking control of Fox McCloud, who is sent on a mission to visit the Dinosaur Planet in the Lylat System and prevent its destruction. Gameplay is divided between Adventure Mode, in which players explore environments while defeating enemies, solving puzzles, and collecting items, and Arwing Mode, which features rail shooter segments.",
+  summaryEs: "Star Fox Adventures es un videojuego de acción en tercera persona desarrollado por Rare en el 2002 para la videoconsola GameCube, fue el último juego desarrollado por Rare para esta consola. Es la secuela del juego Star Fox 64 de Nintendo 64, y el predecesor del juego Star Fox: Assault de GameCube, pertenece a la saga de juegos de Star Fox. El nombre completo del juego es Star Fox Adventures: Dinosaur Planet y también es conocido por sus siglas SFA o SFA:DP.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/star-fox-adventures.svg",
+    alt: "Star Fox Adventures (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

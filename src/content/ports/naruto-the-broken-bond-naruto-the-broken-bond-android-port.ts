@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const narutoTheBrokenBondNarutoTheBrokenBondAndroidPort: Port = {
+  schema: "port",
+  id: "naruto-the-broken-bond-naruto-the-broken-bond-android-port",
+  title: "Naruto: The Broken Bond (Naruto: The Broken Bond Android Port)",
+  game: "Naruto: The Broken Bond",
+  developers: ["1nsec"],
+  publisher: "Ubisoft",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.5-android-beta.42", date: "2026-11-10" },
+  sources: ["https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Naruto: The Broken Bond is an action adventure game developed by Ubisoft Montreal and published by Ubisoft for the Xbox 360. It was released worldwide in November 2008. It is a sequel to the 2007 game Naruto: Rise of a Ninja and is the second and final Naruto game to be published by Ubisoft before their rights to the IP expired.",
+  summaryEs: "Naruto: The Broken Bond es un videojuego de Ubisoft Montreal para Xbox360 del 2008. Es la secuela de Naruto: Rise of a Ninja. El juego fue presentado en la edición del E3 de 2008. El juego cuenta con las voces originales en japonés.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/naruto-the-broken-bond.svg",
+    alt: "Naruto: The Broken Bond (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

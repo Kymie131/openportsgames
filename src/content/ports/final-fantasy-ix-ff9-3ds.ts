@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyIxFf93ds: Port = {
+  schema: "port",
+  id: "final-fantasy-ix-ff9-3ds",
+  title: "Final Fantasy IX (ff9-3ds)",
+  game: "Final Fantasy IX",
+  developers: ["maurizi"],
+  publisher: "Square Enix",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-11-29" },
+  sources: ["https://github.com/maurizi/ff9-3ds"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy IX is a 2000 role-playing game by Square, following Zidane and his friends as they uncover a war between kingdoms. This port is based on the Steam version with Memoria and Moguri Mod.",
+  summaryEs: "Final Fantasy IX es un videojuego de rol de 2000 de Square, que sigue a Zidane y sus amigos mientras descubren una guerra entre reinos. Este port se basa en la versión de Steam con Memoria y Moguri Mod.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-ix.svg",
+    alt: "Final Fantasy IX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

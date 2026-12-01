@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarGowNativePc: Port = {
+  schema: "port",
+  id: "god-of-war-gow-native-pc",
+  title: "God of War (GOW Native PC)",
+  game: "God of War",
+  developers: ["Vnnc1"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.1", date: "2026-11-14" },
+  sources: ["https://github.com/Vnnc1/gow-native-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "God of War and God of War II are 2005 and 2007 action-adventure games created by Santa Monica Studio. Kratos carves through Greek mythology on his quest for revenge.",
+  summaryEs: "God of War y God of War II son juegos de acción y aventura de 2005 y 2007 creados por Santa Monica Studio. Kratos atraviesa la mitología griega en su búsqueda de venganza.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war.svg",
+    alt: "God of War (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

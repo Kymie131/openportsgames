@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gearsOfWar3GearsOfWar3PcPort: Port = {
+  schema: "port",
+  id: "gears-of-war-3-gears-of-war-3-pc-port",
+  title: "Gears of War 3 (Gears of War 3 PC port)",
+  game: "Gears of War 3",
+  developers: ["KiltedKernel"],
+  publisher: "Microsoft Studios",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-10-15" },
+  sources: ["https://github.com/KiltedKernel/COGBox-trilogy"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Gears of War 3 is a 2011 third-person shooter video game developed by Epic Games and published by Microsoft Studios for the Xbox 360. It is the third installment of the Gears of War series, and final game in the original trilogy. Originally due for release on April 8, 2011, the game was delayed and eventually released on September 20, 2011. The story was written by science fiction author Karen Traviss.",
+  summaryEs: "Gears of War 3 es un videojuego de disparos en tercera persona, desarrollado por Epic Games y publicado por Microsoft Game Studios exclusivamente para Xbox 360.Es la tercera entrega de la serie Gears of War y el juego final en la historia del arco. Se publicó el 20 de septiembre de 2011. El 31 de mayo de 2012 se dio a conocer una precuela de este juego llamada Gears of War: Judgment.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gears-of-war-3.svg",
+    alt: "Gears of War 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

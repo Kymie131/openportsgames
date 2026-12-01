@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crackdown2Crackdown2Recomp: Port = {
+  schema: "port",
+  id: "crackdown-2-crackdown-2-recomp",
+  title: "Crackdown 2 (Crackdown 2 Recomp)",
+  game: "Crackdown 2",
+  developers: ["pacific-city-recompiled"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-01" },
+  sources: ["https://github.com/pacific-city-recompiled/crackdown-2-recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Crackdown 2 is a 2010 action-adventure game developed by Ruffian Games and published by Microsoft Game Studios. It was released for the Xbox 360 in July 2010 and is a direct sequel to the 2007 video game Crackdown. A sequel, Crackdown 3, was released for the Xbox One and Microsoft Windows in February 2019.",
+  summaryEs: "Crackdown 2 es un videojuego desarrollado en exclusiva para Xbox 360, es la secuela del aclamado título de 2007 Crackdown. Gracias a su jugabilidad totalmente nueva e innovadora, su gigantesco mundo lleno de vida, sus mejorados gráficos cell shading e insuperables opciones multijugador, “Crackdown 2” está llamado a convertirse en el juego de acción más completo para Xbox 360. Han pasado 10 años desde que los Agentes genéticamente mejorados acabaran con la guerra de bandas en Pacific City.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crackdown-2.svg",
+    alt: "Crackdown 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

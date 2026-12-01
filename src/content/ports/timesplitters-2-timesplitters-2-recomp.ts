@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const timesplitters2Timesplitters2Recomp: Port = {
+  schema: "port",
+  id: "timesplitters-2-timesplitters-2-recomp",
+  title: "TimeSplitters 2 (TimeSplitters 2 Recomp)",
+  game: "TimeSplitters 2",
+  developers: ["Destinity13"],
+  publisher: "Eidos Interactive",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.3", date: "2026-11-30" },
+  sources: ["https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "TimeSplitters 2 is a first-person shooter video game, developed by Free Radical Design, published by Eidos Interactive, and released in October 2002 for PlayStation 2, Xbox and GameCube. The game's story focuses on the efforts of a space marine who seeks to recover powerful time crystals from a race of alien mutants called TimeSplitters, which leads them to taking on the form of an individual dealing with their own problems across different time periods between the 19th and 25th century.",
+  summaryEs: "TimeSplitters 2 es la segunda entrega de la saga TimeSplitters, dándole a la saga un tremendo cambio respecto a su antecesor, TimeSplitters. Su sucesor fue TimeSplitters Future Perfect. Este videojuego, lanzado en 2002 continúa con la acción directa a la que incitaba TimeSplitters pero mejorada en diversos aspectos:- Los gráficos mejoraban y aparecián escenas de video en consecuencia. - El listado de niveles y personajes aumentaba conservando antiguos y creando nuevos. - Los modos de juego también aumentaban dándole al juego multijugador más posibilidades.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/timesplitters-2.svg",
+    alt: "TimeSplitters 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

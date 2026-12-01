@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZBudokaiHdCollectionDbzBudokai1HdCollection: Port = {
+  schema: "port",
+  id: "dragon-ball-z-budokai-hd-collection-dbz-budokai-1-hd-collection",
+  title: "Dragon Ball Z: Budokai HD Collection (DBZ-Budokai-1-HD-Collection)",
+  game: "Dragon Ball Z: Budokai HD Collection",
+  developers: ["novapowers0"],
+  publisher: "Bandai Namco",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-09-11" },
+  sources: ["https://github.com/novapowers0/DBZ-Budokai-1-HD-Collection"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Dragon Ball Z: Budokai, known as in Japan as simply Dragon Ball Z, is a series of fighting video games based on the anime series Dragon Ball Z, itself part of the larger Dragon Ball franchise.",
+  summaryEs: "Dragon Ball Z Budokai HD Collection es una recopilación remasterizada que contiene los títulos Dragon Ball Z Budokai y Dragon Ball Z Budokai 3 que aparecieron originalmente en PlayStation 2 en los años 2002 y 2004, respectivamente. Este recopilatorio está disponible para las consolas PlayStation 3 y Xbox 360, con los dos juegos remasterizados en alta definición a 720p y soporte para logros y trofeos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-hd-collection.svg",
+    alt: "Dragon Ball Z: Budokai HD Collection (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superSmashBrosUltimateOpensmashUltimateOpensmashUltimate: Port = {
+  schema: "port",
+  id: "super-smash-bros-ultimate-opensmash-ultimate-opensmash-ultimate",
+  title: "Super Smash Bros. Ultimate (OpenSmash-Ultimate) (OpenSmash-Ultimate)",
+  game: "Super Smash Bros. Ultimate",
+  developers: ["OpenSmash-Ultimate"],
+  publisher: "Nintendo",
+  originalYear: 2018,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.4", date: "2026-11-27" },
+  sources: ["https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Smash Bros. Ultimate is a 2018 crossover fighting game developed by Bandai Namco Studios and Sora Ltd. and published by Nintendo for the Nintendo Switch. It is the fifth installment in the Super Smash Bros. series, succeeding Super Smash Bros. for Nintendo 3DS and Wii U (2014). The game follows the series' traditional style of gameplay, in which players control one of the various characters and use attacks to weaken their opponents and knock them out of an arena. It features a wide variety of game modes, including a single-player campaign and multiplayer versus modes.",
+  summaryEs: "Super Smash Bros. Ultimate es un videojuego de lucha desarrollado por Sora Ltd. y Bandai Namco Entertainment y distribuido por Nintendo para la consola Nintendo Switch. Fue lanzado a nivel mundial el 7 de diciembre de 2018 y se trata del quinto título de la serie Super Smash Bros.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros-ultimate.svg",
+    alt: "Super Smash Bros. Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

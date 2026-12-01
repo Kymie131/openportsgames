@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const r4RidgeRacerType4Ridgeracertype4recomp: Port = {
+  schema: "port",
+  id: "r4-ridge-racer-type-4-ridgeracertype4recomp",
+  title: "R4: Ridge Racer Type 4 (RidgeRacerType4Recomp)",
+  game: "R4: Ridge Racer Type 4",
+  developers: ["RidgeRacerForever"],
+  publisher: "Namco",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4", date: "2026-11-19" },
+  sources: ["https://github.com/RidgeRacerForever/RidgeRacerType4Modernized"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "R4: Ridge Racer Type 4, released without the 'R4' prefix in PAL territories, is a 1998 racing video game developed and published by Namco for the PlayStation. It is the fourth home title in the Ridge Racer series after Rage Racer (1996) and was initially released on December 3, 1998 in Japan, with global releases following in 1999.",
+  summaryEs: "R4: Ridge Racer Type 4 , lanzado sin el prefijo «R4» en territorios PAL, es un videojuego de carreras de 1998 desarrollado y publicado por Namco para la PlayStation. Es la cuarta entrega para consolas domésticas de la serie Ridge Racer. Se lanzó inicialmente el 3 de diciembre de 1998 en Japón, seguido de lanzamientos globales en 1999.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/r4-ridge-racer-type-4.svg",
+    alt: "R4: Ridge Racer Type 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

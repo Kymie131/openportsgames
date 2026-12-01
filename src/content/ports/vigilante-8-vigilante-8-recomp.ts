@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vigilante8Vigilante8Recomp: Port = {
+  schema: "port",
+  id: "vigilante-8-vigilante-8-recomp",
+  title: "Vigilante 8 (Vigilante-8-recomp)",
+  game: "Vigilante 8",
+  developers: ["GTTeancum"],
+  publisher: "Activision",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-11-28" },
+  sources: ["https://github.com/GTTeancum/Vigilante-8-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Vigilante 8 is a 1998 vehicular combat game developed by Luxoflux and published by Activision for PlayStation, Nintendo 64, and Game Boy Color. V8 began life as a port of Interstate '76, but soon spun off into its own entity. Console versions received favorable reviews, and its sequel, Vigilante 8: 2nd Offense, was quickly commissioned and released just over a year later. A remake, Vigilante 8 Arcade, was released in 2008 exclusively for Xbox 360 through Xbox Live Arcade.",
+  summaryEs: "Vigilante 8 es un videojuego de combate vehicular desarrollado por Luxoflux y publicado por Activision para PlayStation, Nintendo 64 y Game Boy Color. Es una serie derivada del videojuego Interstate '76, presentando varios de sus conceptos temáticos. El mismo tuvo su posterior secuela, llamada Vigilante 8: 2nd Offense.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/vigilante-8.svg",
+    alt: "Vigilante 8 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

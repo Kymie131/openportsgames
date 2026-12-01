@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoVGtavRecomp: Port = {
+  schema: "port",
+  id: "grand-theft-auto-v-gtav-recomp",
+  title: "Grand Theft Auto V (gtav-recomp)",
+  game: "Grand Theft Auto V",
+  developers: ["andrewnakas"],
+  publisher: "Rockstar Games",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-02" },
+  sources: ["https://github.com/andrewnakas/gtav-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Grand Theft Auto V is a 2013 open-world action game developed by Rockstar North and published by Rockstar Games. It follows three criminals in Los Santos as they plan heists.",
+  summaryEs: "Grand Theft Auto V es un juego de acción de mundo abierto de 2013 desarrollado por Rockstar North y publicado por Rockstar Games. Sigue a tres criminales en Los Santos mientras planean atracos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-v.svg",
+    alt: "Grand Theft Auto V (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

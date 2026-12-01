@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunter4Ultimate4uNative: Port = {
+  schema: "port",
+  id: "monster-hunter-4-ultimate-4u-native",
+  title: "Monster Hunter 4 Ultimate (4u-native)",
+  game: "Monster Hunter 4 Ultimate",
+  developers: ["khorne-hub"],
+  publisher: "Unknown",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-11-21" },
+  sources: ["https://github.com/khorne-hub/4u-native"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Monster Hunter 4 Ultimate is a action-adventure game in 2014.",
+  summaryEs: "Monster Hunter 4 Ultimate es un videojuego de acción y aventura en 2014.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-4-ultimate.svg",
+    alt: "Monster Hunter 4 Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

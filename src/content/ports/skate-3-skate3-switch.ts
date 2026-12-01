@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skate3Skate3Switch: Port = {
+  schema: "port",
+  id: "skate-3-skate3-switch",
+  title: "Skate 3 (skate3-switch)",
+  game: "Skate 3",
+  developers: ["andrewnakas"],
+  publisher: "Electronic Arts",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-10-06" },
+  sources: ["https://github.com/andrewnakas/skate3-switch"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox 360"],
+  summary: "Skate 3 is a 2010 skateboarding video game, the third installment in the Skate series and the sequel to 2009's Skate 2, developed by EA Black Box and published by Electronic Arts. It was released worldwide in May 2010 for PlayStation 3 and Xbox 360. The game takes place in the fictional city of Port Carverton, which embraces skateboarding, unlike considering it a crime in the second game. The player character goes by the alias \\\"The Legend\\\". After failing to \\\"Jump The Shark\\\", their goal becomes creating a successful skateboarding team.",
+  summaryEs: "Skate 3 es la tercera entrega de la serie de videojuegos Skate, desarrollado por EA Black Box y distribuido por Electronic Arts. Publicado el 11 de mayo de 2010, es la secuela del juego del 2009, Skate 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/skate-3.svg",
+    alt: "Skate 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

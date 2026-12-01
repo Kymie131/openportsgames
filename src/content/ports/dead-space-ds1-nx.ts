@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadSpaceDs1Nx: Port = {
+  schema: "port",
+  id: "dead-space-ds1-nx",
+  title: "Dead Space (ds1-nx)",
+  game: "Dead Space",
+  developers: ["VasilkovND"],
+  publisher: "Electronic Arts",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-29" },
+  sources: ["https://github.com/VasilkovND/ds1-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Mobile"],
+  summary: "Dead Space is a 2011 mobile survival-horror shooter developed by IronMonkey Studios and published by Electronic Arts. It is a prequel set before the events of the original Dead Space.",
+  summaryEs: "Dead Space es un shooter de terror y supervivencia de 2011 para móviles desarrollado por IronMonkey Studios y publicado por Electronic Arts. Es una precuela ambientada antes de los eventos del Dead Space original.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-space.svg",
+    alt: "Dead Space (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

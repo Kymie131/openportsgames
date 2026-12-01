@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const parasiteEveIiParasiteEveIiPc: Port = {
+  schema: "port",
+  id: "parasite-eve-ii-parasite-eve-ii-pc",
+  title: "Parasite Eve II (Parasite Eve II PC)",
+  game: "Parasite Eve II",
+  developers: ["khasinski"],
+  publisher: "Square Enix",
+  originalYear: 1999,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.9", date: "2026-11-23" },
+  sources: ["https://github.com/khasinski/parasite-eve-ii-pc"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation"],
+  summary: "Parasite Eve II is a 1999 action role-playing game released for the PlayStation. The game was developed and published by Square, published in Japan in 1999 and in both North America and, unlike the previous game, in PAL regions in 2000. It is the sequel to Parasite Eve and the second game in the series of the same name.",
+  summaryEs: "Parasite Eve II es un videojuego de terror de un jugador publicado en el año 1999 por la compañía japonesa Squaresoft para la videoconsola PlayStation de Sony. A diferencia de su predecesor, Parasite Eve, que es un videojuego de rol o RPG, Parasite Eve II pertenece al género de videojuegos de terror.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/parasite-eve-ii.svg",
+    alt: "Parasite Eve II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

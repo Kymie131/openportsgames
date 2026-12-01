@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilOutbreakReOutbreakRecomp: Port = {
+  schema: "port",
+  id: "resident-evil-outbreak-re-outbreak-recomp",
+  title: "Resident Evil Outbreak (RE: Outbreak Recomp)",
+  game: "Resident Evil Outbreak",
+  developers: ["Ninjacornix"],
+  publisher: "Capcom",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.20", date: "2026-11-04" },
+  sources: ["https://github.com/Ninjacornix/reo"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["PlayStation 2"],
+  summary: "Resident Evil Outbreak is a survival horror video game developed and published by Capcom for the PlayStation 2. It was released on December 11, 2003 in Japan, on March 30, 2004 in North America, and on September 17, 2004 in PAL regions. It was the first entry in the Resident Evil video game series to feature cooperative gameplay and online multiplayer support, although online support was not available for the PAL versions of the game.",
+  summaryEs: "Resident Evil Outbreak conocido en Japón como Biohazard Outbreak es un videojuego de acción-aventura de terror y supervivencia desarrollado por Capcom y producido por Tsuyoshi Tanaka para PlayStation 2. Es la primera entrega de la franquicia que incluye la opción para jugar en línea. Fue publicado por primera vez el 11 de diciembre de 2003 en Japón; posteriormente, el 31 de marzo de 2004 en Norteamérica y el 17 de septiembre de 2004 en Europa.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil-outbreak.svg",
+    alt: "Resident Evil Outbreak (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

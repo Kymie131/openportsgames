@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tomClancySSplinterCellDoubleAgentScdaNx: Port = {
+  schema: "port",
+  id: "tom-clancy-s-splinter-cell-double-agent-scda-nx",
+  title: "Tom Clancy's Splinter Cell: Double Agent (scda-nx)",
+  game: "Tom Clancy's Splinter Cell: Double Agent",
+  developers: ["itouchdennis"],
+  publisher: "Ubisoft",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.9", date: "2026-11-04" },
+  sources: ["https://github.com/itouchdennis/scda-nx"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-01",
+  originalSystems: ["Xbox"],
+  summary: "Tom Clancy's Splinter Cell: Double Agent is a 2006 action-adventure stealth game co-developed by Ubisoft Milan and Ubisoft Shanghai, and published by Ubisoft. The Splinter Cell series, endorsed by American author Tom Clancy, follows Sam Fisher, an agent employed by a black-ops division of the National Security Agency (NSA), dubbed Third Echelon. The game was released for GameCube, PlayStation 2, Xbox and Xbox 360 in October 2006. The Wii and Windows versions were released in November 2006. A PlayStation 3 version was released in March 2007.",
+  summaryEs: "Tom Clancy´s Splinter Cell: Double Agent es el cuarto episodio de la saga de videojuegos de aventura/acción/infiltración Splinter Cell, a la venta para las consolas GameCube, Wii, PlayStation 2, PlayStation 3, Xbox 360, xbox, PSP y ordenadores personales. Además el título también fue publicado para teléfonos móviles.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-double-agent.svg",
+    alt: "Tom Clancy's Splinter Cell: Double Agent (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
