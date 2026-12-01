@@ -1,5 +1,7 @@
 # Competitor and source audit - 2026-12-01
 
+> Lista exhaustiva de ~105 fuentes en `docs/COMPETITOR-MASTER-LIST.md`.
+
 Segunda pasada de landscape competitivo para OpenPortsGames. Cubre catálogos de ports,
 launchers, guías, wikis y agregadores de noticias. Los recuentos son los que cada sitio
 publica en su portada o listado en la fecha indicada; no se han ejecutado todos los ports.
