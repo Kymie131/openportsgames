@@ -3520,4 +3520,7 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "nfs-hot-pursuit-2-pc": ["PlayStation 2"],
   "pokemon-xd-pc": ["GameCube"],
   "rogue-leader-pc": ["GameCube"],
+  "true-crime-new-york-city-recomp": ["Xbox"],
+  "nfs-carbon-android-evolved": ["Microsoft Windows"],
+  "oot-hooklink": ["Nintendo Switch 2"],
 };

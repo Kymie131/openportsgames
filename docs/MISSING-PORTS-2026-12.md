@@ -1,6 +1,6 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **162** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **159** candidatos reales.
 
 ## Por plataforma
 
@@ -10,17 +10,17 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | PS2 | 20 |
 | Switch | 14 |
 | PS1 | 14 |
-| Xbox | 12 |
 | Arcade | 12 |
+| Xbox | 11 |
 | DS | 8 |
-| Mobile | 7 |
 | SNES | 7 |
 | GameCube | 7 |
+| Mobile | 6 |
 | PSP | 6 |
 | Wii | 5 |
 | N64 | 5 |
-| Switch 2 | 4 |
 | 3DS | 4 |
+| Switch 2 | 3 |
 | PS4 | 3 |
 | NES | 3 |
 | Genesis | 2 |
@@ -49,12 +49,9 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Animal Crossing: New Horizons (ACNHRecomp) | Switch | static-recomp | v0.12.1 | [Nycolazs/ProjectDodo](https://github.com/Nycolazs/ProjectDodo) | 4.15 |
 | Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled) | DS | static-recomp | 1.5 | [GoldieLeGenie/DQIV-Recompiled](https://github.com/GoldieLeGenie/DQIV-Recompiled) | 4.15 |
 | Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation)) | PS2 | static-recomp | v0.3.0 | [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) | 4.15 |
-| Need for Speed: Carbon (NFS Carbon PC — Android Evolved) | Mobile | static-recomp | v0.1.13 | [codepdbh/nfscarbonpc-androidevolved](https://github.com/codepdbh/nfscarbonpc-androidevolved) | 4.15 |
 | Super Mario 3D Land Recompiled | 3DS | static-recomp | v1.1.10 | [Okxmir/super-mario-3d-land-recompiled](https://github.com/Okxmir/super-mario-3d-land-recompiled) | 4.15 |
-| The Legend of Zelda: Ocarina of Time (Switch 2) (HookLink) | Switch 2 | static-recomp | v5.0 | [dsi-hub/HookLink](https://github.com/dsi-hub/HookLink) | 4.15 |
 | The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn) | Switch 2 | static-recomp | v1.1.9 | [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) | 4.15 |
 | The Urbz: Sims in the City (Xbox) (The Urbz: Sims in the City - Static Recompilation) | Xbox | static-recomp | v0.6.0 | [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) | 4.15 |
-| True Crime: New York City (True Crime: New York City - Xbox Recomp) | Xbox | static-recomp | v0.9.2-beta.6 | [roz1077/true-crime-new-york-city-recomp](https://github.com/roz1077/true-crime-new-york-city-recomp) | 4.15 |
 | Gravity Rush Remastered / Gravity Rush 2 (GRport) | PS4 | source-port | v0.5.3 | [qnfn/GRport](https://github.com/qnfn/GRport) | 4.15 |
 | Tsukihime -A piece of blue glass moon- (tsukire-pc-port) | Switch | source-port | 1.2.6 | [Broomstick-Girl-Magical-Amber/tsukire-pc-port](https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port) | 4.15 |
 | Breath of the Wild (BOTW Recompiled) | Wii U | static-recomp | v0.1.2 | [ryderclanky/BotW-Native](https://github.com/ryderclanky/BotW-Native) | 4.1 |

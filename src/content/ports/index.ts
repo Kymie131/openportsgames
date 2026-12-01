@@ -3521,6 +3521,9 @@ import { mlbTheShow26Pc } from "./mlb-the-show-26-pc";
 import { nfsHotPursuit2Pc } from "./nfs-hot-pursuit-2-pc";
 import { pokemonXdPc } from "./pokemon-xd-pc";
 import { rogueLeaderPc } from "./rogue-leader-pc";
+import { trueCrimeNewYorkCityRecomp } from "./true-crime-new-york-city-recomp";
+import { nfsCarbonAndroidEvolved } from "./nfs-carbon-android-evolved";
+import { ootHooklink } from "./oot-hooklink";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7041,4 +7044,7 @@ export const portCases: Port[] = [
   nfsHotPursuit2Pc,
   pokemonXdPc,
   rogueLeaderPc,
+  trueCrimeNewYorkCityRecomp,
+  nfsCarbonAndroidEvolved,
+  ootHooklink,
 ];
