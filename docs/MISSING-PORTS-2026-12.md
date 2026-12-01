@@ -1,23 +1,23 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **293** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **288** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 69 |
+| Xbox 360 | 67 |
 | PS2 | 32 |
-| Switch | 31 |
+| Switch | 30 |
 | PS1 | 20 |
 | Xbox | 17 |
 | GameCube | 17 |
 | PS4 | 12 |
 | DS | 11 |
 | PS3 | 10 |
-| N64 | 9 |
-| Arcade | 9 |
+| N64 | 8 |
 | SNES | 8 |
+| Arcade | 8 |
 | 3DS | 7 |
 | PSP | 7 |
 | Wii | 7 |
@@ -107,7 +107,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Nestopia | NES | decompilation | 2.0.0 | [0ldsk00l/nestopia](https://github.com/0ldsk00l/nestopia) | 4 |
 | Resident Evil (resident-evil-pc-decomp) | PS1 | decompilation | residentevil-v1.4.3 | [ecruells/resident-evil-pc-decomp](https://github.com/ecruells/resident-evil-pc-decomp) | 4 |
 | 3 on 3 NHL Arcade (3on3 Arcade Recomp) | Xbox 360 | static-recomp | v0.4.1 | [startupandhold/3on3ArcadeRecomp](https://github.com/startupandhold/3on3ArcadeRecomp) | 3.95 |
-| ARMS (ARMS Rearmed) | Switch | static-recomp | v0.1.5 | [VirtuaQuest/Arms-Rearmed](https://github.com/VirtuaQuest/Arms-Rearmed) | 3.95 |
 | Bloodborne | PS4 | static-recomp | v1.2.5 | [lapothecary/bloodborne-pc-vulkan](https://github.com/lapothecary/bloodborne-pc-vulkan) | 3.95 |
 | Bloodborne (Bloodborne Android Rebuild Tool) | PS4 | static-recomp | v1.3.0 | [ducvd89/Bloodborne-android-rebuild-tool](https://github.com/ducvd89/Bloodborne-android-rebuild-tool) | 3.95 |
 | Burnout Revenge | Xbox 360 | static-recomp | v0.1.29 | [secretpray/burnout-revenge](https://github.com/secretpray/burnout-revenge) | 3.95 |
@@ -121,22 +120,18 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Dragon Ball Z: Budokai HD Collection (DBZ-Budokai-1-HD-Collection) | PS3 | static-recomp | v1.0.0 | [novapowers0/DBZ-Budokai-1-HD-Collection](https://github.com/novapowers0/DBZ-Budokai-1-HD-Collection) | 3.95 |
 | Earthbound Companion | SNES | static-recomp | v1.0.33 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
 | F-Zero (FZeroSNESRecomp) | SNES | static-recomp | v2.1.2 | [RetroPortingToolKit/F-ZeroForever](https://github.com/RetroPortingToolKit/F-ZeroForever) | 3.95 |
-| Far Cry Instincts: Predator (Far Cry Instincts Predator: static recompilation for Windows) | Xbox 360 | static-recomp | v0.9.1 | [bassobr/Far-Cry-Instincts-Predator-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp) | 3.95 |
 | Grand Theft Auto: Liberty City Stories (LCS-Recomp) | PSP | static-recomp | v0.1.14 | [theurbanninja1993-sketch/lcs-recomp](https://github.com/theurbanninja1993-sketch/lcs-recomp) | 3.95 |
 | Hydro Thunder Hurricane (HydroThunderPORT) | Xbox 360 | static-recomp | v1.3.0-finalbuild | [monscriser/HydroThunderPORT](https://github.com/monscriser/HydroThunderPORT) | 3.95 |
 | Hyrule Warriors: Definitive Edition (HWDER) | Switch | static-recomp | v0.3.6 | [blocker-3/HWDER](https://github.com/blocker-3/HWDER) | 3.95 |
 | inFAMOUS 2 (infamous2-recomp) | PS3 | static-recomp | v0.2.23 | [erikomis/infamous2-recomp](https://github.com/erikomis/infamous2-recomp) | 3.95 |
 | Jet Set Radio Future (JSRF Unleashed NX) | Xbox | static-recomp | v0.5.6-switch | [Eladerino/JetSetRadioFuture-Unleashed-NX](https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX) | 3.95 |
-| Killer Instinct Gold (kigold-recomp) | N64 | static-recomp | v0.4.1 | [geno55/kigold-recomp](https://github.com/geno55/kigold-recomp) | 3.95 |
 | Luigi's Mansion 3 (Hotel Luigi) | Switch | static-recomp | v0.2.15 | [Zexyen/Hotel-Luigi](https://github.com/Zexyen/Hotel-Luigi) | 3.95 |
-| Majin and the Forsaken Kingdom (Majistic Recomp) | Xbox 360 | static-recomp | v0.1.5 | [kelvynzucco/majistic-recomp](https://github.com/kelvynzucco/majistic-recomp) | 3.95 |
 | Mario Strikers: Battle League (strikers-recomp) | Switch | static-recomp | v0.2.3 | [MTG9T4/strikers-recomp](https://github.com/MTG9T4/strikers-recomp) | 3.95 |
 | Max Payne 3 (Max Payne 3 RePrescribed) | Xbox 360 | static-recomp | 1.0.5 | [ChaosTheory1075/mp3-ps5](https://github.com/ChaosTheory1075/mp3-ps5) | 3.95 |
 | MechAssault 2: Lone Wolf (MechAssault 2 PC Recomp) | Xbox | static-recomp | v1.2.1 | [Mazillion/MechAssault2-PC-Recomp](https://github.com/Mazillion/MechAssault2-PC-Recomp) | 3.95 |
 | Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp) | Switch | static-recomp | v0.4.23 | [jaigner-hub/metroid-prime-4-recomp](https://github.com/jaigner-hub/metroid-prime-4-recomp) | 3.95 |
 | Metroid Prime 4: Beyond (salsburysteaks) | Switch | static-recomp | v2026.11.36 | [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) | 3.95 |
 | Mortal Kombat: Shaolin Monks (Shaolin Monks NX) | PS2 | static-recomp | v0.5.0 | [Thorhax/ShaolinMonks-NX](https://github.com/Thorhax/ShaolinMonks-NX) | 3.95 |
-| Mushihimesama Futari (futari_recomp) | Arcade | static-recomp | v1.5.14 | [springah/futari_recomp](https://github.com/springah/futari_recomp) | 3.95 |
 | Need for Speed: Carbon (Speedbreaker: Carbon) | Xbox 360 | static-recomp | v0.1.3 | [SpeedBreakerProject/speedbreaker-carbon](https://github.com/SpeedBreakerProject/speedbreaker-carbon) | 3.95 |
 | PCSX2 (PCSX2 Reliquary) | PS2 | static-recomp | v1.10.0-reliquary | [DiscoStarslayer/pcsx2-reliquary](https://github.com/DiscoStarslayer/pcsx2-reliquary) | 3.95 |
 | Pokémon FireRed and LeafGreen (PokeRecomp) | GBA | static-recomp | v2.1.3 | [sonsegajp/PokeRecomp](https://github.com/sonsegajp/PokeRecomp) | 3.95 |

@@ -3353,4 +3353,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "donpachi-recomp": ["Arcade"],
   "guardian-heroes-recomp": ["Xbox 360"],
   "gran-turismo-5-prologue-recomp": ["PlayStation 3"],
+  "arms-rearmed": ["Nintendo Switch"],
+  "far-cry-instincts-predator-recomp": ["Xbox 360"],
+  "killer-instinct-gold-recomp": ["Nintendo 64"],
+  "majin-forsaken-kingdom-recomp": ["Xbox 360"],
+  "mushihimesama-futari-recomp": ["Arcade"],
 };

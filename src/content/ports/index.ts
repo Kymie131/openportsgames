@@ -3354,6 +3354,11 @@ import { disruptorRecomp } from "./disruptor-recomp";
 import { donpachiRecomp } from "./donpachi-recomp";
 import { guardianHeroesRecomp } from "./guardian-heroes-recomp";
 import { granTurismo5PrologueRecomp } from "./gran-turismo-5-prologue-recomp";
+import { armsRearmed } from "./arms-rearmed";
+import { farCryInstinctsPredatorRecomp } from "./far-cry-instincts-predator-recomp";
+import { killerInstinctGoldRecomp } from "./killer-instinct-gold-recomp";
+import { majinForsakenKingdomRecomp } from "./majin-forsaken-kingdom-recomp";
+import { mushihimesamaFutariRecomp } from "./mushihimesama-futari-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6707,4 +6712,9 @@ export const portCases: Port[] = [
   donpachiRecomp,
   guardianHeroesRecomp,
   granTurismo5PrologueRecomp,
+  armsRearmed,
+  farCryInstinctsPredatorRecomp,
+  killerInstinctGoldRecomp,
+  majinForsakenKingdomRecomp,
+  mushihimesamaFutariRecomp,
 ];
