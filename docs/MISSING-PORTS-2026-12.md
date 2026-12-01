@@ -1,21 +1,21 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **303** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **298** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 72 |
-| PS2 | 33 |
+| Xbox 360 | 71 |
+| PS2 | 32 |
 | Switch | 31 |
 | PS1 | 21 |
 | Xbox | 17 |
 | GameCube | 17 |
-| PS4 | 13 |
+| PS4 | 12 |
 | PS3 | 11 |
 | DS | 11 |
-| Arcade | 11 |
+| Arcade | 10 |
 | N64 | 9 |
 | SNES | 8 |
 | 3DS | 7 |
@@ -26,9 +26,9 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | GBA | 4 |
 | Wii U | 3 |
 | NES | 3 |
-| PS5 | 2 |
 | Genesis | 2 |
 | Game Boy | 2 |
+| PS5 | 1 |
 | Saturn | 1 |
 | Other | 1 |
 
@@ -60,7 +60,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Battlefield: Bad Company (Battlefield Recompilation Project) | Xbox 360 | static-recomp | v0.4.2 | [papand7/Battlefield-1943-BC-Recompilation](https://github.com/papand7/Battlefield-1943-BC-Recompilation) | 4.15 |
 | Dead Space 2 (ds2-nx) | Xbox 360 | static-recomp | v1.3.0 | [VasilkovND/ds2-nx](https://github.com/VasilkovND/ds2-nx) | 4.15 |
 | Def Jam: Fight for NY (FFNY Online) | PS2 | static-recomp | v0.13.0-remaster.112 | [sweeax-exe/ffny-online](https://github.com/sweeax-exe/ffny-online) | 4.15 |
-| Dragon Ball Z: Budokai Tenkaichi 3 (DBZ BT4 Recomp) | PS2 | static-recomp | v2.5.6 | [recomp-code/dbz-bt4-recomp](https://github.com/recomp-code/dbz-bt4-recomp) | 4.15 |
 | Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled) | DS | static-recomp | 1.5 | [GoldieLeGenie/DQIV-Recompiled](https://github.com/GoldieLeGenie/DQIV-Recompiled) | 4.15 |
 | Forza Motorsport 4 (fm4-static-recomp) | Xbox 360 | static-recomp | v0.3.3 | [i2kiselev/fm4-static-recomp](https://github.com/i2kiselev/fm4-static-recomp) | 4.15 |
 | God of War (GOW Native PC) | PS2 | static-recomp | v0.6.1 | [Vnnc1/gow-native-pc](https://github.com/Vnnc1/gow-native-pc) | 4.15 |
@@ -85,15 +84,11 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn) | Switch 2 | static-recomp | v1.1.9 | [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) | 4.15 |
 | The Urbz: Sims in the City (Xbox) (The Urbz: Sims in the City - Static Recompilation) | Xbox | static-recomp | v0.6.0 | [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) | 4.15 |
 | UFC Undisputed 3 (UFC3MONS) | Xbox 360 | static-recomp | 1.0.15-UFC3MONS | [monscriser/UFC3MONS](https://github.com/monscriser/UFC3MONS) | 4.15 |
-| Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp) | Arcade | static-recomp | v0.5.30 | [djanice1980/VF4-Final-Tuned-Rev-B-Recomp](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) | 4.15 |
 | WET (WET Recompiled) | Xbox 360 | static-recomp | v0.3.0 | [zonehammer/wet-recomp](https://github.com/zonehammer/wet-recomp) | 4.15 |
 | WWE 2K14 (wwe2k14-recomp) | Xbox 360 | static-recomp | v0.4.8 | [Jarrodfeng/wwe2k14-recomp](https://github.com/Jarrodfeng/wwe2k14-recomp) | 4.15 |
 | WWE SmackDown vs. Raw 2007 (WWE-SVR2007-RECOMP) | Xbox 360 | static-recomp | v3.0 | [nefariousjosiah/WWE-SVR2007-RECOMP](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP) | 4.15 |
-| 007 Quantum of Solace | Xbox 360 | source-port | v0.2.5 | [thegh0sts/007-QOS-X360-PORT](https://github.com/thegh0sts/007-QOS-X360-PORT) | 4.15 |
-| Diablo III: Reaper of Souls – Ultimate Evil Edition (SanctuaryPort) | PS4 | source-port | v0.7.7 | [CaduGimenes/SanctuaryPort](https://github.com/CaduGimenes/SanctuaryPort) | 4.15 |
 | God of War (GoW PC port) | PS2 | source-port | launcher-v0.4.0 | [danielalves96/gow-pc-port](https://github.com/danielalves96/gow-pc-port) | 4.15 |
 | God of War III Remastered (GOW3rehooked) | PS4 | source-port | v0.3.1-alpha | [cuesta4/GOW3rehooked](https://github.com/cuesta4/GOW3rehooked) | 4.15 |
-| God of War: Sons of Sparta (Sons Of Sparta PS5 Native) | PS5 | source-port | sos-v0.4.2 | [OverkillLabs3/SoS-PS5](https://github.com/OverkillLabs3/SoS-PS5) | 4.15 |
 | Gravity Rush Remastered / Gravity Rush 2 (GRport) | PS4 | source-port | v0.5.3 | [qnfn/GRport](https://github.com/qnfn/GRport) | 4.15 |
 | Halo 3 (Halo 3 PC Port) | Xbox 360 | source-port | v0.8.15 | [summers-aaron/halo-3](https://github.com/summers-aaron/halo-3) | 4.15 |
 | inFAMOUS 2 (inFAMOUS 2: native PC port) | PS3 | source-port | v0.6.3 | [SamiEnazi/infamous2-port](https://github.com/SamiEnazi/infamous2-port) | 4.15 |

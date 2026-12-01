@@ -3343,4 +3343,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "fighters-megamix-recomp": ["Sega Saturn"],
   "fire-emblem-fates-haiku": ["Nintendo 3DS"],
   "gti-club-corso-italiano-recomp": ["Arcade"],
+  "007-quantum-of-solace-pc": ["Xbox 360"],
+  "virtua-fighter-4-final-tuned-recomp": ["Arcade"],
+  "god-of-war-sons-of-sparta-pc": ["PlayStation 5"],
+  "dbz-budokai-tenkaichi-4-recomp": ["PlayStation 2"],
+  "diablo-3-sanctuary-port": ["PlayStation 4"],
 };

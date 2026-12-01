@@ -3344,6 +3344,11 @@ import { folkloreRecomp } from "./folklore-recomp";
 import { fightersMegamixRecomp } from "./fighters-megamix-recomp";
 import { fireEmblemFatesHaiku } from "./fire-emblem-fates-haiku";
 import { gtiClubCorsoItalianoRecomp } from "./gti-club-corso-italiano-recomp";
+import { port007QuantumOfSolacePc } from "./007-quantum-of-solace-pc";
+import { virtuaFighter4FinalTunedRecomp } from "./virtua-fighter-4-final-tuned-recomp";
+import { godOfWarSonsOfSpartaPc } from "./god-of-war-sons-of-sparta-pc";
+import { dbzBudokaiTenkaichi4Recomp } from "./dbz-budokai-tenkaichi-4-recomp";
+import { diablo3SanctuaryPort } from "./diablo-3-sanctuary-port";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6687,4 +6692,9 @@ export const portCases: Port[] = [
   fightersMegamixRecomp,
   fireEmblemFatesHaiku,
   gtiClubCorsoItalianoRecomp,
+  port007QuantumOfSolacePc,
+  virtuaFighter4FinalTunedRecomp,
+  godOfWarSonsOfSpartaPc,
+  dbzBudokaiTenkaichi4Recomp,
+  diablo3SanctuaryPort,
 ];
