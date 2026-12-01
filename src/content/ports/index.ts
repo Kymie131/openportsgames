@@ -3524,6 +3524,10 @@ import { rogueLeaderPc } from "./rogue-leader-pc";
 import { trueCrimeNewYorkCityRecomp } from "./true-crime-new-york-city-recomp";
 import { nfsCarbonAndroidEvolved } from "./nfs-carbon-android-evolved";
 import { ootHooklink } from "./oot-hooklink";
+import { tsukihimePc } from "./tsukihime-pc";
+import { rayman3HdRecomp } from "./rayman-3-hd-recomp";
+import { ridgeRacerPspRecomp } from "./ridge-racer-psp-recomp";
+import { mechassault2Pc } from "./mechassault-2-pc";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7047,4 +7051,8 @@ export const portCases: Port[] = [
   trueCrimeNewYorkCityRecomp,
   nfsCarbonAndroidEvolved,
   ootHooklink,
+  tsukihimePc,
+  rayman3HdRecomp,
+  ridgeRacerPspRecomp,
+  mechassault2Pc,
 ];

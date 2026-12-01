@@ -3523,4 +3523,8 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "true-crime-new-york-city-recomp": ["Xbox"],
   "nfs-carbon-android-evolved": ["Microsoft Windows"],
   "oot-hooklink": ["Nintendo Switch 2"],
+  "tsukihime-pc": ["Nintendo Switch"],
+  "rayman-3-hd-recomp": ["Xbox 360"],
+  "ridge-racer-psp-recomp": ["PlayStation Portable"],
+  "mechassault-2-pc": ["Xbox"],
 };

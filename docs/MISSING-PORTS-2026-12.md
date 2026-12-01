@@ -1,23 +1,23 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **159** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **155** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 22 |
+| Xbox 360 | 21 |
 | PS2 | 20 |
-| Switch | 14 |
 | PS1 | 14 |
+| Switch | 13 |
 | Arcade | 12 |
-| Xbox | 11 |
+| Xbox | 10 |
 | DS | 8 |
 | SNES | 7 |
 | GameCube | 7 |
 | Mobile | 6 |
-| PSP | 6 |
 | Wii | 5 |
+| PSP | 5 |
 | N64 | 5 |
 | 3DS | 4 |
 | Switch 2 | 3 |
@@ -53,7 +53,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn) | Switch 2 | static-recomp | v1.1.9 | [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) | 4.15 |
 | The Urbz: Sims in the City (Xbox) (The Urbz: Sims in the City - Static Recompilation) | Xbox | static-recomp | v0.6.0 | [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) | 4.15 |
 | Gravity Rush Remastered / Gravity Rush 2 (GRport) | PS4 | source-port | v0.5.3 | [qnfn/GRport](https://github.com/qnfn/GRport) | 4.15 |
-| Tsukihime -A piece of blue glass moon- (tsukire-pc-port) | Switch | source-port | 1.2.6 | [Broomstick-Girl-Magical-Amber/tsukire-pc-port](https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port) | 4.15 |
 | Breath of the Wild (BOTW Recompiled) | Wii U | static-recomp | v0.1.2 | [ryderclanky/BotW-Native](https://github.com/ryderclanky/BotW-Native) | 4.1 |
 | Mesen (MesenCE) | NES | static-recomp | 2.2.1 | [nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE) | 4 |
 | jgenesis | Genesis | decompilation | v0.15.1 | [jsgroth/jgenesis](https://github.com/jsgroth/jgenesis) | 4 |
@@ -69,15 +68,12 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Luigi's Mansion 3 (Hotel Luigi) | Switch | static-recomp | v0.2.16 | [Zexyen/Hotel-Luigi](https://github.com/Zexyen/Hotel-Luigi) | 3.95 |
 | Mario Strikers: Battle League (strikers-recomp) | Switch | static-recomp | v0.2.3 | [MTG9T4/strikers-recomp](https://github.com/MTG9T4/strikers-recomp) | 3.95 |
 | Max Payne 3 (Max Payne 3 RePrescribed) | Xbox 360 | static-recomp | 1.0.5 | [ChaosTheory1075/mp3-ps5](https://github.com/ChaosTheory1075/mp3-ps5) | 3.95 |
-| MechAssault 2: Lone Wolf (MechAssault 2 PC Recomp) | Xbox | static-recomp | v1.2.2 | [Mazillion/MechAssault2-PC-Recomp](https://github.com/Mazillion/MechAssault2-PC-Recomp) | 3.95 |
 | Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp) | Switch | static-recomp | v0.4.23 | [jaigner-hub/metroid-prime-4-recomp](https://github.com/jaigner-hub/metroid-prime-4-recomp) | 3.95 |
 | Metroid Prime 4: Beyond (salsburysteaks) | Switch | static-recomp | v2026.11.36 | [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) | 3.95 |
 | ModNation Racers (ModNation Racers PC) | PS3 | static-recomp | v2026.11.25.0817 | [quackmeansquack/mnr-pc-public](https://github.com/quackmeansquack/mnr-pc-public) | 3.95 |
 | Need for Speed: High Stakes (nfs4-recomp) | PS1 | static-recomp | v0.1.4 | [mayhemdotcpp/nfs4-recomp](https://github.com/mayhemdotcpp/nfs4-recomp) | 3.95 |
 | PCSX2 (PCSX2 Reliquary) | PS2 | static-recomp | v1.10.0-reliquary | [DiscoStarslayer/pcsx2-reliquary](https://github.com/DiscoStarslayer/pcsx2-reliquary) | 3.95 |
 | Pokémon Scarlet (Tera Recomp) | Switch | static-recomp | v0.5.1 | [tukidev-lgtm/Tera-recomp](https://github.com/tukidev-lgtm/Tera-recomp) | 3.95 |
-| Rayman 3 HD (Rayman 3 HD Recompiled) | Xbox 360 | static-recomp | v1.4.0 | [MysteriousAeon/rayman3-hd-recompiled](https://github.com/MysteriousAeon/rayman3-hd-recompiled) | 3.95 |
-| Ridge Racer (Ridge Racer (PSP) – Static Recomp) | PSP | static-recomp | beta1.4 | [SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp](https://github.com/SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp) | 3.95 |
 | Saint Seiya: The Hades (SaintSeiyaRecomp) | PS2 | static-recomp | v0.2.12 | [matpdev/SaintSeiyaRecomp](https://github.com/matpdev/SaintSeiyaRecomp) | 3.95 |
 | Senjin Aleste (Senjin Aleste native port) | Arcade | static-recomp | v0.6.21 | [kazuyette/senjin-recomped](https://github.com/kazuyette/senjin-recomped) | 3.95 |
 | Shadow of Rome (Shadow of Rome Recompiled) | PS2 | static-recomp | v2.9.5 | [Korvonordico/shadow-of-rome-recompiled](https://github.com/Korvonordico/shadow-of-rome-recompiled) | 3.95 |
