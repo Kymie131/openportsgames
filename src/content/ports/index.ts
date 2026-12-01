@@ -3517,6 +3517,10 @@ import { parasiteEveIiParasiteEveIiPc } from "./parasite-eve-ii-parasite-eve-ii-
 import { klonoaEmpireOfDreamsDreamAtelier } from "./klonoa-empire-of-dreams-dream-atelier";
 import { pokemonEmeraldPokeemeraldMultiplatform } from "./pokemon-emerald-pokeemerald-multiplatform";
 import { paperMarioTheThousandYearDoorAllSevenVersions } from "./paper-mario-the-thousand-year-door-all-seven-versions";
+import { mlbTheShow26Pc } from "./mlb-the-show-26-pc";
+import { nfsHotPursuit2Pc } from "./nfs-hot-pursuit-2-pc";
+import { pokemonXdPc } from "./pokemon-xd-pc";
+import { rogueLeaderPc } from "./rogue-leader-pc";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7033,4 +7037,8 @@ export const portCases: Port[] = [
   klonoaEmpireOfDreamsDreamAtelier,
   pokemonEmeraldPokeemeraldMultiplatform,
   paperMarioTheThousandYearDoorAllSevenVersions,
+  mlbTheShow26Pc,
+  nfsHotPursuit2Pc,
+  pokemonXdPc,
+  rogueLeaderPc,
 ];

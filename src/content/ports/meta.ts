@@ -3516,4 +3516,8 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "klonoa-empire-of-dreams-dream-atelier": ["Unknown"],
   "pokemon-emerald-pokeemerald-multiplatform": ["Game Boy Advance"],
   "paper-mario-the-thousand-year-door-all-seven-versions": ["Nintendo GameCube"],
+  "mlb-the-show-26-pc": ["Nintendo Switch"],
+  "nfs-hot-pursuit-2-pc": ["PlayStation 2"],
+  "pokemon-xd-pc": ["GameCube"],
+  "rogue-leader-pc": ["GameCube"],
 };
