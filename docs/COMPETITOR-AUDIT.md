@@ -1,5 +1,8 @@
 # Competitor and web-port audit - 2026-11-10
 
+> Actualización 2026-12-01: nueva pasada con tiers, fuentes nuevas y revisión de issues en
+> `docs/COMPETITOR-AUDIT-2026-12.md`.
+
 Sources checked:
 
 - **RecompLauncher** (`recomplauncher.com`): 1,439 game pages; 1,181 at the first pass and 1,439 now. Most of the recent additions are already imported or covered.
