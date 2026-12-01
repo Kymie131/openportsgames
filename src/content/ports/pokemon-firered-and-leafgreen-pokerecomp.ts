@@ -25,6 +25,18 @@ export const pokemonFireredAndLeafgreenPokerecomp: Port = {
   summaryEs: "Pokémon Rojo Fuego y Verde Hoja son remakes de 2004 de los juegos originales de Pokémon para Game Boy Advance, ambientados en la región de Kanto.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sonsegajp/PokeRecomp/HEAD/docs/screenshots/ingame-emerald-visitor-battle.png",
+      alt: "Pokémon FireRed and LeafGreen port screenshot",
+      credit: "sonsegajp/PokeRecomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sonsegajp/PokeRecomp/HEAD/docs/screenshots/ingame-emerald-visitor-card.png",
+      alt: "Pokémon FireRed and LeafGreen port screenshot",
+      credit: "sonsegajp/PokeRecomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/pokemon-firered-and-leafgreen.svg",
     alt: "Pokémon FireRed and LeafGreen (generated cover)",

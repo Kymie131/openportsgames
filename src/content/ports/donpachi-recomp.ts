@@ -28,6 +28,18 @@ export const donpachiRecomp: Port = {
   notes: "Native recompilation of the arcade game for Windows. Requires your own ROM set.",
   notesEs:
     "Recompilación nativa del juego arcade para Windows. Requiere tu propio conjunto de ROMs.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/CapsLock4284/DonPachi-Recomp/HEAD/docs/screenshots/area3.png",
+      alt: "DonPachi port screenshot",
+      credit: "CapsLock4284/DonPachi-Recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/CapsLock4284/DonPachi-Recomp/HEAD/docs/screenshots/area4.png",
+      alt: "DonPachi port screenshot",
+      credit: "CapsLock4284/DonPachi-Recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/donpachi.svg",
     alt: "DonPachi (generated cover)",

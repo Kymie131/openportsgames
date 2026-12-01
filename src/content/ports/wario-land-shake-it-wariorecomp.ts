@@ -25,6 +25,18 @@ export const warioLandShakeItWariorecomp: Port = {
   summaryEs: "Wario Land: Shake It! es un juego de plataformas de 2008 de Good-Feel y Nintendo para Wii, con arte dibujado a mano y sacudidas con movimiento.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC/HEAD/screenshots/game-1.png",
+      alt: "Wario Land: Shake It! port screenshot",
+      credit: "santiagovalencia109/Wario-Land-Shake-It-Native-PC",
+    },
+    {
+      src: "https://raw.githubusercontent.com/santiagovalencia109/Wario-Land-Shake-It-Native-PC/HEAD/screenshots/game-16x9-1.png",
+      alt: "Wario Land: Shake It! port screenshot",
+      credit: "santiagovalencia109/Wario-Land-Shake-It-Native-PC",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/wario-land-shake-it.svg",
     alt: "Wario Land: Shake It! (generated cover)",

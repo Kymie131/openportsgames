@@ -6,7 +6,7 @@ export const monsterHunter4UltimateMh4ultimatedc: Port = {
   title: "Monster Hunter 4 Ultimate (MH4UltimateDC)",
   game: "Monster Hunter 4 Ultimate",
   developers: ["CompaLarios18"],
-  publisher: "Unknown",
+  publisher: "Capcom",
   originalYear: 2014,
   portType: "decompilation",
   genre: "action-adventure",

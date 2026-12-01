@@ -25,6 +25,18 @@ export const fZeroFzerosnesrecomp: Port = {
   summaryEs: "F-Zero es un videojuego de carreras futurístico desarrollado por Nintendo EAD y publicado por Nintendo para la consola Super Nintendo Entertainment System (SNES). El juego fue lanzado en Japón el 21 de noviembre de 1990, en Estados Unidos el 23 de agosto de 1991 y en Europa el 4 de junio de 1992. F-Zero es el primer título de la serie del mismo nombre y fue uno de los dos principales títulos de lanzamiento de la SNES en Japón, pero también estuvo acompañado de otros juegos durante el lanzamiento de la consola en Estados Unidos y Europa.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/HEAD/docs/screenshots/01-Satellaview-Forest-III-ultrawide.png",
+      alt: "F-Zero port screenshot",
+      credit: "RetroPortingToolKit/F-ZeroForever",
+    },
+    {
+      src: "https://raw.githubusercontent.com/RetroPortingToolKit/F-ZeroForever/HEAD/docs/screenshots/02-Satellaview-Blue-Thunder.png",
+      alt: "F-Zero port screenshot",
+      credit: "RetroPortingToolKit/F-ZeroForever",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/f-zero.svg",
     alt: "F-Zero (generated cover)",

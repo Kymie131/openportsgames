@@ -25,6 +25,18 @@ export const yuGiOhForbiddenMemoriesYuGiOhForbiddenMemoriesRecompiled: Port = {
   summaryEs: "Yu-Gi-Oh! Forbidden Memories, es un videojuego basado en el manga y series de anime Yu-Gi-Oh!.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/HEAD/docs/screenshots/field.jpg",
+      alt: "Yu-Gi-Oh! Forbidden Memories port screenshot",
+      credit: "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+    },
+    {
+      src: "https://raw.githubusercontent.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled/HEAD/docs/screenshots/more-cards.jpg",
+      alt: "Yu-Gi-Oh! Forbidden Memories port screenshot",
+      credit: "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/yu-gi-oh-forbidden-memories.svg",
     alt: "Yu-Gi-Oh! Forbidden Memories (generated cover)",

@@ -29,6 +29,18 @@ export const dbzBudokaiTenkaichi4Recomp: Port = {
     "Static recompilation of the Budokai Tenkaichi 4 mod with PS2Recomp, with native macOS and browser builds. Requires your own disc.",
   notesEs:
     "Recompilación estática del mod Budokai Tenkaichi 4 con PS2Recomp, con builds nativas para macOS y navegador. Requiere tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/recomp-code/dbz-bt4-recomp/HEAD/docs/screenshots/android_ajustes.jpg",
+      alt: "Dragon Ball Z: Budokai Tenkaichi 3 port screenshot",
+      credit: "recomp-code/dbz-bt4-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/recomp-code/dbz-bt4-recomp/HEAD/docs/screenshots/android_biblioteca.jpg",
+      alt: "Dragon Ball Z: Budokai Tenkaichi 3 port screenshot",
+      credit: "recomp-code/dbz-bt4-recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-tenkaichi-3.svg",
     alt: "Dragon Ball Z: Budokai Tenkaichi 3 (generated cover)",

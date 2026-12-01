@@ -25,6 +25,13 @@ export const parasiteEveParasiteEvePc: Port = {
   summaryEs: "Parasite Eve es un videojuego de terror de estrategia y acción, con algunos toques de videojuego de rol. Fue desarrollado por la empresa Squaresoft basándose en el libro homónimo de Hideaki Sena. Su banda sonora está compuesta por Yōko Shimomura.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/khasinski/parasite-eve-pc/HEAD/docs/images/gameplay.png",
+      alt: "Parasite Eve port screenshot",
+      credit: "khasinski/parasite-eve-pc",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/parasite-eve.svg",
     alt: "Parasite Eve (generated cover)",

@@ -6,7 +6,7 @@ export const monsterHunter4Ultimate4uNative: Port = {
   title: "Monster Hunter 4 Ultimate (4u-native)",
   game: "Monster Hunter 4 Ultimate",
   developers: ["khorne-hub"],
-  publisher: "Unknown",
+  publisher: "Capcom",
   originalYear: 2014,
   portType: "recompilation",
   genre: "action-adventure",

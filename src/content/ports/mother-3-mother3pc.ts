@@ -25,6 +25,18 @@ export const mother3Mother3pc: Port = {
   summaryEs: "Mother 3 es un videojuego del género RPG para Game Boy Advance, desarrollado por HAL Laboratory y Brownie Brown, publicado por Nintendo y lanzado sólo en Japón. Es el tercer y último juego en la serie de videojuegos Mother. Fue lanzado en Japón el 20 de abril del 2006. El juego sigue a Lucas, un joven con habilidades psíquicas, y a un grupo de personajes que intentan evitar que un misterioso ejército invasor corrompa y destruya el mundo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/xXGhostPantsXx/Mother3PC/HEAD/docs/screenshots/1.25xcamera.png",
+      alt: "Mother 3 port screenshot",
+      credit: "xXGhostPantsXx/Mother3PC",
+    },
+    {
+      src: "https://raw.githubusercontent.com/xXGhostPantsXx/Mother3PC/HEAD/docs/screenshots/1.25xcamerabattle.png",
+      alt: "Mother 3 port screenshot",
+      credit: "xXGhostPantsXx/Mother3PC",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/mother-3.svg",
     alt: "Mother 3 (generated cover)",

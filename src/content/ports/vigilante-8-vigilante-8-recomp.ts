@@ -25,6 +25,18 @@ export const vigilante8Vigilante8Recomp: Port = {
   summaryEs: "Vigilante 8 es un videojuego de combate vehicular desarrollado por Luxoflux y publicado por Activision para PlayStation, Nintendo 64 y Game Boy Color. Es una serie derivada del videojuego Interstate '76, presentando varios de sus conceptos temáticos. El mismo tuvo su posterior secuela, llamada Vigilante 8: 2nd Offense.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/Vigilante-8-recomp/HEAD/docs/screenshots/skiresort_pickup_visual_progress.png",
+      alt: "Vigilante 8 port screenshot",
+      credit: "GTTeancum/Vigilante-8-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/GTTeancum/Vigilante-8-recomp/HEAD/docs/screenshots/v82_dallas_custom_color.png",
+      alt: "Vigilante 8 port screenshot",
+      credit: "GTTeancum/Vigilante-8-recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/vigilante-8.svg",
     alt: "Vigilante 8 (generated cover)",

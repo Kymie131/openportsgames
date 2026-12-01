@@ -29,6 +29,18 @@ export const fightersMegamixRecomp: Port = {
     "Native port of the Saturn game through static recompilation with satrecomp, for Windows, Linux, macOS and Android. Requires your own copy.",
   notesEs:
     "Port nativo del juego de Saturn mediante recompilación estática con satrecomp, para Windows, Linux, macOS y Android. Requiere tu propia copia.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/fighters-megamix-recomp/HEAD/docs/screenshots/fight.jpg",
+      alt: "Fighters Megamix port screenshot",
+      credit: "tmcleroy/fighters-megamix-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/tmcleroy/fighters-megamix-recomp/HEAD/docs/screenshots/select.jpg",
+      alt: "Fighters Megamix port screenshot",
+      credit: "tmcleroy/fighters-megamix-recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/fighters-megamix.svg",
     alt: "Fighters Megamix (generated cover)",

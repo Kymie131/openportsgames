@@ -25,6 +25,18 @@ export const theLegendOfZeldaALinkBetweenWorldsAlbwNative: Port = {
   summaryEs: "The Legend of Zelda: A Link Between Worlds, conocido en Japón como Zelda No Densetsu: Kamigami no Triforce 2 , es un videojuego de acción-aventura desarrollado por Nintendo EAD para la videoconsola portátil Nintendo 3DS. Es la decimoséptima entrega original de la serie de videojuegos The Legend of Zelda y salió a la venta el 22 de noviembre de 2013 en Norteamérica y Europa, el 23 de noviembre en Australia, y el 26 de diciembre en Japón.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/spacestate1/albw-native/HEAD/docs/screenshots/title.png",
+      alt: "The Legend of Zelda: A Link Between Worlds port screenshot",
+      credit: "spacestate1/albw-native",
+    },
+    {
+      src: "https://raw.githubusercontent.com/spacestate1/albw-native/HEAD/docs/screenshots/wall-merge-painting.png",
+      alt: "The Legend of Zelda: A Link Between Worlds port screenshot",
+      credit: "spacestate1/albw-native",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-between-worlds.svg",
     alt: "The Legend of Zelda: A Link Between Worlds (generated cover)",

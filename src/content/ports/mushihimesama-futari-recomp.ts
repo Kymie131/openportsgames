@@ -29,6 +29,13 @@ export const mushihimesamaFutariRecomp: Port = {
     "Native Windows and macOS recompilation built on ReXGlue, with an optional Vulkan renderer. Requires your own copy.",
   notesEs:
     "Recompilación nativa para Windows y macOS basada en ReXGlue, con renderizador Vulkan opcional. Requiere tu propia copia.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/springah/futari_recomp/HEAD/screenshots/title.png",
+      alt: "Mushihimesama Futari port screenshot",
+      credit: "springah/futari_recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/mushihimesama-futari.svg",
     alt: "Mushihimesama Futari (generated cover)",

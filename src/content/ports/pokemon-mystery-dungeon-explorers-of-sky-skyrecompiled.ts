@@ -25,6 +25,13 @@ export const pokemonMysteryDungeonExplorersOfSkySkyrecompiled: Port = {
   summaryEs: "Pokémon Mystery Dungeon: Explorers of Sky es un juego de rol roguelike de 2009 desarrollado por Chunsoft y publicado por Nintendo para Nintendo DS. Amplía Explorers of Time y Darkness con nuevas mazmorras, episodios especiales y la opción de jugar como Riolu o Eevee.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/DarthMDev/pmd-sky-recomp/HEAD/docs/images/skyrecompiled_alpha_screenshot.jpg",
+      alt: "Pokémon Mystery Dungeon: Explorers of Sky port screenshot",
+      credit: "DarthMDev/pmd-sky-recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-explorers-of-sky.svg",
     alt: "Pokémon Mystery Dungeon: Explorers of Sky (generated cover)",

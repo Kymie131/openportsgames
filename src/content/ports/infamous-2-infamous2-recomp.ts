@@ -25,6 +25,18 @@ export const infamous2Infamous2Recomp: Port = {
   summaryEs: "Infamous 2 es un videojuego de acción y aventura hack & slash de mundo abierto desarrollado por Sucker Punch Productions y publicado por Sony Computer Entertainment para la PlayStation 3. La segunda entrega de la serie inFAMOUS, es la secuela del videojuego inFAMOUS de 2009.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/erikomis/infamous2-recomp/HEAD/docs/screenshots/06-pier-gameplay.jpg",
+      alt: "inFAMOUS 2 port screenshot",
+      credit: "erikomis/infamous2-recomp",
+    },
+    {
+      src: "https://raw.githubusercontent.com/erikomis/infamous2-recomp/HEAD/docs/screenshots/02-main-menu.jpg",
+      alt: "inFAMOUS 2 port screenshot",
+      credit: "erikomis/infamous2-recomp",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/infamous-2.svg",
     alt: "inFAMOUS 2 (generated cover)",

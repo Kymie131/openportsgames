@@ -25,6 +25,13 @@ export const kingdomHeartsChainOfMemoriesKhMelonMix: Port = {
   summaryEs: "Kingdom Hearts: Chain of Memories es un videojuego japonés creado exclusivamente para Game Boy Advance por Square Enix. El juego retoma la historia donde acaba Kingdom Hearts para PlayStation 2 y los primeros 50-60 días de Kingdom Hearts 358/2 Days. Su secuela inmediata es Kingdom Hearts II.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/vitor251093/KHMelonMix/HEAD/screenshot.png",
+      alt: "Kingdom Hearts: Chain of Memories port screenshot",
+      credit: "vitor251093/KHMelonMix",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/kingdom-hearts-chain-of-memories.svg",
     alt: "Kingdom Hearts: Chain of Memories (generated cover)",

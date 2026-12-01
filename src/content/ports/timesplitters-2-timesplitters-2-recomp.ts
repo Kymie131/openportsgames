@@ -25,6 +25,18 @@ export const timesplitters2Timesplitters2Recomp: Port = {
   summaryEs: "TimeSplitters 2 es la segunda entrega de la saga TimeSplitters, dándole a la saga un tremendo cambio respecto a su antecesor, TimeSplitters. Su sucesor fue TimeSplitters Future Perfect. Este videojuego, lanzado en 2002 continúa con la acción directa a la que incitaba TimeSplitters pero mejorada en diversos aspectos:- Los gráficos mejoraban y aparecián escenas de video en consecuencia. - El listado de niveles y personajes aumentaba conservando antiguos y creando nuevos. - Los modos de juego también aumentaban dándole al juego multijugador más posibilidades.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/HEAD/docs/screenshots/clip_aztec.gif",
+      alt: "TimeSplitters 2 port screenshot",
+      credit: "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    },
+    {
+      src: "https://raw.githubusercontent.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck/HEAD/docs/screenshots/cutscene_11_intro.gif",
+      alt: "TimeSplitters 2 port screenshot",
+      credit: "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/timesplitters-2.svg",
     alt: "TimeSplitters 2 (generated cover)",

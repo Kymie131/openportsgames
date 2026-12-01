@@ -6,7 +6,7 @@ export const guitarHeroIiGhClassic: Port = {
   title: "Guitar Hero II (GH Classic)",
   game: "Guitar Hero II",
   developers: ["noahbaxter"],
-  publisher: "Unknown",
+  publisher: "Activision",
   originalYear: 2006,
   portType: "recompilation",
   genre: "music",
@@ -25,6 +25,13 @@ export const guitarHeroIiGhClassic: Port = {
   summaryEs: "Guitar Hero II es un videojuego de música y secuela de Guitar Hero. Fue lanzado para PlayStation 2 en noviembre de 2006 y después para Xbox 360 en abril de 2007 con contenido adicional no publicado originalmente en la versión de PlayStation 2.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/noahbaxter/GHClassic/HEAD/assets/gameplay.gif",
+      alt: "Guitar Hero II port screenshot",
+      credit: "noahbaxter/GHClassic",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/guitar-hero-ii.svg",
     alt: "Guitar Hero II (generated cover)",

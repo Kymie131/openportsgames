@@ -25,6 +25,13 @@ export const jetSetRadioFutureJsrfUnleashedNx: Port = {
   summaryEs: "Jet Set Radio Future es un videojuego de acción de 2002 desarrollado por Smilebit y publicado por Sega para Xbox; es una secuela del juego de Dreamcast Jet Set Radio (2000). Como una nueva versión del juego original, presenta mecánicas de juego refinadas, gráficos actualizados, entornos de mundo abierto más grandes, nuevos personajes, una trama alterada, una nueva banda sonora y un modo de juego multijugador.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/Eladerino/JetSetRadioFuture-Unleashed-NX/HEAD/docs/images/gameplay-fps.jpg",
+      alt: "Jet Set Radio Future port screenshot",
+      credit: "Eladerino/JetSetRadioFuture-Unleashed-NX",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/jet-set-radio-future.svg",
     alt: "Jet Set Radio Future (generated cover)",

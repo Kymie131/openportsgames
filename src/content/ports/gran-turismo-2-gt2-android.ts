@@ -25,6 +25,18 @@ export const granTurismo2Gt2Android: Port = {
   summaryEs: "Gran Turismo 2 es un videojuego de carreras para la PlayStation de Sony. Gran Turismo 2 fue desarrollado por Polyphony Digital y publicado por Sony Computer Entertainment en 1999. Es la secuela de Gran Turismo. Fue bien recibido de forma pública y crítica, con 1.71 millones de copias en Japón, 20.000 en el sudeste asiático, 3.96 millones en América del Norte y 3.68 millones en Europa por un total de 9.37 millones de copias al 30 de abril de 2008, y, finalmente, convertirse en un juego de Sony Greatest Hits. El título recibió un promedio de 93% en el agregado de Metacritic.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/PhantasmProject/gt2-android/HEAD/assets/screenshots/game-menu.png",
+      alt: "Gran Turismo 2 port screenshot",
+      credit: "PhantasmProject/gt2-android",
+    },
+    {
+      src: "https://raw.githubusercontent.com/PhantasmProject/gt2-android/HEAD/assets/screenshots/graphics-settings.png",
+      alt: "Gran Turismo 2 port screenshot",
+      credit: "PhantasmProject/gt2-android",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/gran-turismo-2.svg",
     alt: "Gran Turismo 2 (generated cover)",

@@ -25,6 +25,18 @@ export const defJamFightForNyFfnyOnline: Port = {
   summaryEs: "Def Jam: Fight for NY es un videojuego desarrollado por EA en colaboración con THX, cuyo juego es basado en la lucha callejera. Este juego de lucha también incorpora cantantes y actores famosos como por ejemplo Snoop Dogg, Sean Paul, Ice-T, Xzibit, Danny Trejo, etc. Se tenía planeada una versión para Game Boy Advance pero esta terminó siendo cancelada.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/sweeax-exe/ffny-online/HEAD/docs/media/gameplay-preview-compact.gif",
+      alt: "Def Jam: Fight for NY port screenshot",
+      credit: "sweeax-exe/ffny-online",
+    },
+    {
+      src: "https://raw.githubusercontent.com/sweeax-exe/ffny-online/HEAD/docs/media/fight-gameplay.gif",
+      alt: "Def Jam: Fight for NY port screenshot",
+      credit: "sweeax-exe/ffny-online",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/def-jam-fight-for-ny.svg",
     alt: "Def Jam: Fight for NY (generated cover)",

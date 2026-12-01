@@ -29,6 +29,18 @@ export const godHandRearmed: Port = {
     "Project Kamite is a native Windows port of the PS2 game built by static recompilation. Requires your own copy of the game.",
   notesEs:
     "Project Kamite es un port nativo para Windows del juego de PS2 hecho mediante recompilación estática. Requiere tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/God-Hand-Rearmed/God-Hand-Rearmed/HEAD/resources/options/title_gameplay.png",
+      alt: "God Hand port screenshot",
+      credit: "God-Hand-Rearmed/God-Hand-Rearmed",
+    },
+    {
+      src: "https://raw.githubusercontent.com/God-Hand-Rearmed/God-Hand-Rearmed/HEAD/resources/options/title_gameplay_blur.png",
+      alt: "God Hand port screenshot",
+      credit: "God-Hand-Rearmed/God-Hand-Rearmed",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/god-hand.svg",
     alt: "God Hand (generated cover)",
