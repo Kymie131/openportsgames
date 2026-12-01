@@ -32,13 +32,6 @@ export const starWarsBattlefrontRenegadeSquadronPc: Port = {
       size: "27.0 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Star%20Wars%20Battlefront%20-%20Renegade%20Squadron%20(USA).png",
-      alt: "Star Wars Battlefront: Renegade Squadron gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Star_Wars_Battlefront_-_Renegade_Squadron_Coverart.png",
     alt: "Star Wars Battlefront: Renegade Squadron (box art)",

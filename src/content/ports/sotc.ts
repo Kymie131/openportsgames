@@ -27,13 +27,6 @@ export const sotc: Port = {
     "In-progress decompilation of the preview build of Shadow of the Colossus. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación en progreso del build de avance de Shadow of the Colossus. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Shadow%20of%20the%20Colossus%20(USA).png",
-      alt: "Shadow of the Colossus gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_of_the_Colossus_%282005%29_cover.jpg",
     alt: "Shadow of the Colossus (cover)",

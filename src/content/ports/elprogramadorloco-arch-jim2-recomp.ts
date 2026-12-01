@@ -30,13 +30,6 @@ export const elprogramadorlocoArchJim2Recomp: Port = {
       size: "38 KB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Earthworm%20Jim%202%20(Europe).png",
-      alt: "Earthworm Jim 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38490/header.jpg?t=1762282852",
     alt: "Earthworm Jim 2 (Steam header)",

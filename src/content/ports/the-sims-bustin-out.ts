@@ -20,13 +20,6 @@ export const TheSimsBustinOut: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Sims%2C%20The%20-%20Bustin'%20Out%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl)%20(Rev%201).png",
-      alt: "The Sims: Bustin' Out gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/37/Bustingoutbox.jpg",
     alt: "The Sims: Bustin' Out (box art)",

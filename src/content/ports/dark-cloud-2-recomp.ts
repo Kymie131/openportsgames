@@ -31,13 +31,6 @@ export const darkCloud2Recomp: Port = {
       size: "122.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Dark%20Cloud%202%20(USA)%20(v1.00).png",
-      alt: "Dark Cloud 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Dark%20Cloud%202%20(USA)%20(v2.00).png",
     alt: "Dark Cloud 2 (cover)",

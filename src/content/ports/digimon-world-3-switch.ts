@@ -25,13 +25,6 @@ export const digimonWorld3Switch: Port = {
   summaryEs: "Digimon World 3 es un videojuego de rol de 2002 desarrollado por Bandai para PlayStation. El jugador explora el DigiWorld tipo MMO y colecciona cartas y compañeros Digimon.",
   notes: "Nintendo Switch homebrew port built on the dw3 decompilation. Bring your own game disc.",
   notesEs: "Port homebrew para Nintendo Switch basado en la descompilación de dw3. Aporta tu propio disco del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Digimon%20World%203%20(USA).png",
-      alt: "Digimon World 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/Digimonworld3boxart.jpg",
     alt: "Digimon World 3 (box art)",

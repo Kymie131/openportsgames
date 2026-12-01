@@ -43,13 +43,6 @@ export const lancommanderTonywasaproskater: Port = {
       size: "1.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tony%20Hawk's%20Pro%20Skater%20(USA).png",
-      alt: "Tony Hawk's Pro Skater gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%20(Japan).png",
     alt: "Tony Hawk's Pro Skater (box art)",

@@ -24,13 +24,6 @@ export const themobycollectiveSpyro2: Port = {
   originalSystems: ["PlayStation"],
   summary: "Spyro 2: Ripto's Rage!, known as Spyro 2: Gateway to Glimmer in PAL regions, is a 1999 platform game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation. It is the second installment in the Spyro series and a sequel to Spyro the Dragon (1998).",
   summaryEs: "Spyro 2: En busca de los talismanes, conocido en inglés como Spyro 2: Ripto's Rage! en Norteamérica y como Spyro 2: Gateway To Glimmer en Europa, es un videojuego de plataformas para la consola PlayStation. Fue lanzado en Norteamérica el 2 de noviembre de 1999, en Europa el 5 de noviembre de 1999 y en Japón el 16 de marzo de 2000, bajo el título Spyro X Sparx Tondemo Tours. Spyro 2 es el segundo juego de la serie Spyro the Dragon, que comenzó con Spyro the Dragon en 1998.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spyro%202%20-%20Ripto's%20Rage!%20(USA).png",
-      alt: "Spyro 2: Ripto's Rage! gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spyro%202%20-%20Ripto's%20Rage!%20(USA).png",
     alt: "Spyro 2: Ripto's Rage! (box art)",

@@ -22,13 +22,6 @@ export const devoldschoolConkersBfdDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Conker's%20Bad%20Fur%20Day%20(USA).png",
-      alt: "Conker's Bad Fur Day gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg",
     alt: "Conker's Bad Fur Day (box art)",

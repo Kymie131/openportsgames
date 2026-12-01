@@ -28,13 +28,6 @@ export const castlevaniaSotnRecompSergiomanzur: Port = {
       size: "56.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Castlevania%20-%20Symphony%20of%20the%20Night%20(USA).png",
-      alt: "Castlevania: Symphony of the Night gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cf/Castlevania_SOTN_PAL.jpg",
     alt: "Castlevania: Symphony of the Night (box art)",

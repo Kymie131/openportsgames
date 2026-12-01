@@ -21,13 +21,6 @@ export const sonic1Forever: Port = {
       size: "18.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Sonic%20The%20Hedgehog%20(World)%20(Sonic%20Mega%20Collection).png",
-      alt: "Sonic the Hedgehog gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/sonic-1-forever.svg",
     alt: "Sonic 1 Forever (generated cover)",

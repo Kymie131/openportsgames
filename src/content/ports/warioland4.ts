@@ -26,13 +26,6 @@ export const warioland4: Port = {
     "Clean-room decompilation of Wario Land 4 for the Game Boy Advance. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación limpia de Wario Land 4 para Game Boy Advance. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Wario%20Land%204%20(USA%2C%20Europe).png",
-      alt: "Wario Land 4 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9a/Wario_Land_4_NA_Box_Art.png",
     alt: "Wario Land 4 (cover)",

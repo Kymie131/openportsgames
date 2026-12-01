@@ -28,13 +28,6 @@ export const boricuapabQuest64taleRecompiled: Port = {
       size: "21.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Quest%2064%20(USA).png",
-      alt: "Quest 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Quest%2064%20(USA).png",
     alt: "Quest 64 (box art)",

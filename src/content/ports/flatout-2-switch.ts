@@ -25,13 +25,6 @@ export const flatout2Switch: Port = {
   summaryEs: "FlatOut 2 es el juego de carreras y demolición de 2006 con físicas de ragdoll para el piloto y derbis de destrucción.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/FlatOut%202%20(USA).png",
-      alt: "FlatOut 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/40/Flatout2pc.jpg",
     alt: "FlatOut 2 (box art)",

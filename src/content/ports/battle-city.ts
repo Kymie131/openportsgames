@@ -20,13 +20,6 @@ export const BattleCity: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo Entertainment System"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Battle%20City%20(1985-09-09)(Namco)(JP).png",
-      alt: "Battle City gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/48/Battle_City_NES_cover.jpg",
     alt: "Battle City (cover)",

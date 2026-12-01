@@ -20,13 +20,6 @@ export const Wild9: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Wild%209%20(USA).png",
-      alt: "Wild 9 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Wild_9_Coverart.png",
     alt: "Wild 9 (box art)",

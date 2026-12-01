@@ -26,13 +26,6 @@ export const zeldaTmc3ds: Port = {
     "Native Nintendo 3DS port of The Minish Cap, based on Project Picori. Requires your own ROM.",
   notesEs:
     "Port nativo para Nintendo 3DS de The Minish Cap, basado en Project Picori. Requiere tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA).png",
-      alt: "The Legend of Zelda: The Minish Cap gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/thumb/e98002ab38ca88f2ca5e461cc99c5d2b.jpg",
     alt: "The Legend of Zelda: The Minish Cap (cover)",

@@ -38,13 +38,6 @@ export const doa3Re: Port = {
       size: "9.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Dead%20or%20Alive%203%20(USA).png",
-      alt: "Dead or Alive 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/Dead_or_Alive_3_cover_art.png",
     alt: "Dead or Alive 3 (box art)",

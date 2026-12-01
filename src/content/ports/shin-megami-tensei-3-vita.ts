@@ -26,13 +26,6 @@ export const shinMegamiTensei3Vita: Port = {
   summaryEs: "Shin Megami Tensei III: Nocturne es un videojuego de rol de 2003 de Atlus ambientado en un Tokio postapocalíptico donde el protagonista se convierte en Demi-fiend.",
   notes: "Test builds of the PS Vita port, distributed as the app only. No game data is included.",
   notesEs: "Compilaciones de prueba del port para PS Vita, distribuidas solo como aplicación. No incluye datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20(Japan)%20(Deluxe%20Pack).png",
-      alt: "Shin Megami Tensei III: Nocturne gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7c/Shin_Megami_Tensei_Nocturne_NA_cover.png",
     alt: "Shin Megami Tensei III: Nocturne (box art)",

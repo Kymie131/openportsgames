@@ -47,13 +47,6 @@ export const finalFantasyIxRecomp: Port = {
       size: "21.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Final%20Fantasy%20IX%20(USA).png",
-      alt: "Final Fantasy IX gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Final%20Fantasy%20IX%20(Europe).png",
     alt: "Final Fantasy IX (box art)",

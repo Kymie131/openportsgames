@@ -35,13 +35,6 @@ export const erreibPureRecomp: Port = {
       size: "28.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/WipEout%20Pure%20(USA)%20(En%2CFr%2CEs)%20(v1.04).png",
-      alt: "Wipeout Pure gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8e/Wipeoutpure.jpg",
     alt: "Wipeout Pure (box art)",

@@ -22,13 +22,6 @@ export const phi1owMkwiiPs5: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Wii"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Kart%20Wii%20(USA).png",
-      alt: "Mario Kart Wii gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d6/Mario_Kart_Wii.png",
     alt: "Mario Kart Wii (box art)",

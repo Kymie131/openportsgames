@@ -26,13 +26,6 @@ export const ikarugaPsp: Port = {
   summaryEs: "Ikaruga es un shoot 'em up vertical de 2001 de Treasure en el que el jugador cambia de polaridad para absorber balas del mismo color.",
   notes: "PSP port of the Dreamcast game through static recompilation with dcrecomp. Bring your own disc.",
   notesEs: "Port para PSP del juego de Dreamcast mediante recompilación estática con dcrecomp. Aporta tu propio disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Ikaruga%20(Japan).png",
-      alt: "Ikaruga gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Ikaruga_arcade_flyer.jpg",
     alt: "Ikaruga (box art)",

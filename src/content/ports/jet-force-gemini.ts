@@ -20,13 +20,6 @@ export const JetForceGemini: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Jet%20Force%20Gemini%20(USA).png",
-      alt: "Jet Force Gemini gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Jet_Force_Gemini_box.jpg",
     alt: "Jet Force Gemini (box art)",

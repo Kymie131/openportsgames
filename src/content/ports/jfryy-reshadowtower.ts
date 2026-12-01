@@ -30,13 +30,6 @@ export const jfryyReshadowtower: Port = {
       size: "145.0 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Shadow%20Tower%20(USA).png",
-      alt: "Shadow Tower gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Shadow%20Tower%20(USA).png",
     alt: "Shadow Tower (box art)",

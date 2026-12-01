@@ -20,13 +20,6 @@ export const MvpBaseball2005: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/MVP%20Baseball%202005%20(USA).png",
-      alt: "MVP Baseball 2005 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/97/MVP_Baseball_2005_Coverart.png",
     alt: "MVP Baseball 2005 (cover)",

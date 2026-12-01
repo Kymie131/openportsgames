@@ -25,13 +25,6 @@ export const americasArmyRiseOfASoldierPc: Port = {
   summaryEs: "America's Army: Rise of a Soldier es un shooter táctico de 2005 basado en el juego de reclutamiento del Ejército de EE. UU., con modo carrera y tácticas realistas.",
   notes: "Unofficial native PC port made with Xbox XBE Recomp. No game assets are included.",
   notesEs: "Port nativo no oficial para PC creado con Xbox XBE Recomp. No incluye recursos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/America's%20Army%20-%20Rise%20of%20a%20Soldier%20(USA).png",
-      alt: "America's Army: Rise of a Soldier gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/America%27s_Army_Rise_of_a_Soldier_cover_art.jpg",
     alt: "America's Army: Rise of a Soldier (box art)",

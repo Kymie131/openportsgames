@@ -20,13 +20,6 @@ export const LuigisMansion: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Luigi's%20Mansion%20(USA).png",
-      alt: "Luigi's Mansion gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Lmbox.jpg",
     alt: "Luigi's Mansion (box art)",

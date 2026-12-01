@@ -20,13 +20,6 @@ export const shadowOfTheColossusPs2Decomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Shadow%20of%20the%20Colossus%20(USA).png",
-      alt: "Shadow of the Colossus gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_of_the_Colossus_%282005%29_cover.jpg",
     alt: "Shadow of the Colossus (box art)",

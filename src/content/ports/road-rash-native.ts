@@ -24,13 +24,6 @@ export const roadRashNative: Port = {
   addedAt: "2026-10-27",
   originalSystems: ["Windows", "Sega Mega Drive / Genesis"],
   related: ["road-rash-64-recompiled"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Road%20Rash%20(Japan).png",
-      alt: "Road Rash gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://road-rash.archit.xyz/og-image.png",
     alt: "Road Rash (native port key art)",

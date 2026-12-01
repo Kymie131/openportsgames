@@ -20,13 +20,6 @@ export const BlastCorps: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Blast%20Corps%20(USA).png",
-      alt: "Blast Corps gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/83/Blast_Corps_Coverart.png",
     alt: "Blast Corps (cover)",

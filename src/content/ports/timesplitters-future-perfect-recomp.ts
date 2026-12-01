@@ -21,13 +21,6 @@ export const timesplittersFuturePerfectRecomp: Port = {
   sourceVerified: true,
   originalSystems: ["Xbox"],
   related: ["timesplitters-2-recomp"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/TimeSplitters%20-%20Future%20Perfect%20(USA).png",
-      alt: "TimeSplitters: Future Perfect gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/48/TimeSplitters_-_Future_Perfect_cover.jpg",
     alt: "TimeSplitters: Future Perfect (box art)",

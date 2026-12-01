@@ -15,13 +15,6 @@ export const SummonerAGoddessReborn: Port = {
   license: { spdx: "CC0-1.0" },
   verified: false,
   sourceVerified: true,  originalSystems: ["GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Summoner%20-%20A%20Goddess%20Reborn%20(USA).png",
-      alt: "Summoner: A Goddess Reborn gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Summoner_2_Coverart.png",
     alt: "Summoner: A Goddess Reborn (box art)",

@@ -27,13 +27,6 @@ export const fttaRecomp: Port = {
       size: "32.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Final%20Fantasy%20Tactics%20Advance%20(USA).png",
-      alt: "Final Fantasy Tactics Advance gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/FinalFantasyTacticsAdvanceGBACoverArtUS.jpg",
     alt: "Final Fantasy Tactics Advance (box art)",

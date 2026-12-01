@@ -25,13 +25,6 @@ export const superMarioKartRecomp: Port = {
   summaryEs: "Super Mario Kart es un videojuego de carreras de karts de 1992 desarrollado y publicado por Nintendo para Super Nintendo, la primera entrega de la serie Mario Kart.",
   notes: "Static recompilation of Super Mario Kart (SNES, USA) built with snesrecomp. Ships no game files: you must supply your own ROM.",
   notesEs: "Recompilación estática de Super Mario Kart (SNES, USA) creada con snesrecomp. No incluye archivos del juego: debes aportar tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20Kart%20(USA).png",
-      alt: "Super Mario Kart gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-kart.svg",
     alt: "Super Mario Kart (generated cover)",

@@ -22,13 +22,6 @@ export const MarioSportMix: Port = {
   originalSystems: ["Wii"],
   summary: "Mario Sports Mix is a 2010 sports game developed by Square Enix and published by Nintendo for the Wii, mixing basketball, volleyball, hockey and dodgeball.",
   summaryEs: "Mario Sports Mix es un juego de deportes de 2010 desarrollado por Square Enix y publicado por Nintendo para Wii, con baloncesto, voleibol, hockey y balón prisionero.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Sports%20Mix%20(USA).png",
-      alt: "Mario Sports Mix gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/02/Mario_Sports_Mix_Box_Art.jpg",
     alt: "Mario Sports Mix (box art)",

@@ -25,13 +25,6 @@ export const snowboardKids2Android: Port = {
   summaryEs: "Snowboard Kids 2 es un juego de carreras de snowboard de 1999 desarrollado por Racdym y publicado por Atlus para Nintendo 64. Añade circuitos, personajes y tablas a la serie.",
   notes: "Android port of the N64: Recompiled project. Bring your own ROM.",
   notesEs: "Port para Android del proyecto N64: Recompiled. Aporta tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Snowboard%20Kids%202%20(USA).png",
-      alt: "Snowboard Kids 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/23/Snowboard_Kids_2_cover.jpg",
     alt: "Snowboard Kids 2 (box art)",

@@ -34,13 +34,6 @@ export const starRod: Port = {
       size: "47.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Paper%20Mario%20(USA).png",
-      alt: "Paper Mario gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Paper%20Mario%20(USA).png",
     alt: "Paper Mario (cover)",

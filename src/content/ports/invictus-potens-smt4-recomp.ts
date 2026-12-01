@@ -24,13 +24,6 @@ export const invictusPotensSmt4Recomp: Port = {
   originalSystems: ["Nintendo 3DS"],
   summary: "Shin Megami Tensei IV is a role-playing video game developed and published by Atlus for the Nintendo 3DS. The game is the fourth mainline entry in the Shin Megami Tensei series, the central series of the Megami Tensei franchise, though no direct story connection exists to previous entries. It was released in May and July 2013 for Japan and North America respectively. It was released digitally in PAL territories in October 2014.",
   summaryEs: "Shin Megami Tensei IV es un videojuego de rol japonés postapocalíptico desarrollado por Atlus para la Nintendo 3DS. Es parte de la serie Shin Megami Tensei, la serie central de la franquicia Megami Tensei, aunque no existe una conexión directa entre la historia y las entregas anteriores. Fue lanzado en mayo y julio de 2013 para Japón y Norteamérica respectivamente. Fue lanzado digitalmente en Europa en octubre de 2014.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Shin%20Megami%20Tensei%20IV%20(USA).png",
-      alt: "Shin Megami Tensei IV gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%203DS/Named_Boxarts/Shin%20Megami%20Tensei%20IV%20(USA).png",
     alt: "Shin Megami Tensei IV (box art)",

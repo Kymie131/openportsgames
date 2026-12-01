@@ -27,13 +27,6 @@ export const zeldaClassic: Port = {
   notesEs:
     "Motor y editor 2D gratuito que recrea The Legend of Zelda. No necesita los datos del juego original.",
   noOriginalGameRequired: true,
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20(USA).png",
-      alt: "The Legend of Zelda gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/Legend_of_zelda_cover_%28with_cartridge%29_gold.png",
     alt: "The Legend of Zelda (cover)",

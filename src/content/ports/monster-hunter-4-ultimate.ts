@@ -20,13 +20,6 @@ export const MonsterHunter4Ultimate: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 3DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Monster%20Hunter%204%20Ultimate%20(USA).png",
-      alt: "Monster Hunter 4 Ultimate gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/39/Monster-Hunter_4Boxart.png",
     alt: "Monster Hunter 4 Ultimate (cover)",

@@ -53,13 +53,6 @@ export const dubrovskiyYevhenStakelogicGt2Pc: Port = {
       size: "5.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Gran%20Turismo%202%20(USA)%20(Arcade%20Mode).png",
-      alt: "Gran Turismo 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6b/GranTurismo2.jpg",
     alt: "Gran Turismo 2 (box art)",

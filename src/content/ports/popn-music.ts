@@ -20,13 +20,6 @@ export const PopnMusic: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Pop'n%20Music%20(Japan).png",
-      alt: "Pop'N Music gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pnm_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     alt: "Pop'N Music (cover)",

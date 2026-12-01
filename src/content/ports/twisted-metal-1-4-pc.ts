@@ -29,13 +29,6 @@ export const twistedMetal14Pc: Port = {
       size: "39.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Twisted%20Metal%20(USA).png",
-      alt: "Twisted Metal gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/twisted-metal.svg",
     alt: "Twisted Metal (generated cover)",

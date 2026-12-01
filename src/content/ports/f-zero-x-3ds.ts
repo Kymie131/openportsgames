@@ -52,13 +52,6 @@ export const fZeroX3ds: Port = {
       size: "2.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/F-Zero%20X%20(USA).png",
-      alt: "F-Zero X gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/F-Zero_X_box_art.jpg",
     alt: "F-Zero X (box art)",

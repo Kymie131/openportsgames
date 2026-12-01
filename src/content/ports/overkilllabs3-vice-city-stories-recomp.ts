@@ -33,13 +33,6 @@ export const overkilllabs3ViceCityStoriesRecomp: Port = {
       size: "19.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
-      alt: "Grand Theft Auto: Vice City Stories gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
     alt: "Grand Theft Auto: Vice City Stories (box art)",

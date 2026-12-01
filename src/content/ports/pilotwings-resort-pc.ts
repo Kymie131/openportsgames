@@ -29,13 +29,6 @@ export const pilotwingsResortPc: Port = {
     "Static recompilation of the USA Nintendo 3DS release into C, built on your PC with your own compiler. The v0.1.1 pre-release Windows kit offers 4x 3D resolution, 16x anisotropic filtering and a layout with the top screen large and the map on a small bottom screen. Requires your own Pilotwings Resort dump and a C compiler. Early build with no game code, data or keys included.",
   notesEs:
     "Recompilación estática de la versión estadounidense de Nintendo 3DS a C, compilada en tu PC con tu propio compilador. El kit pre-release v0.1.1 para Windows ofrece resolución 3D 4x, filtrado anisotrópico 16x y un diseño con la pantalla superior grande y el mapa en una pantalla inferior pequeña. Requiere tu propio volcado de Pilotwings Resort y un compilador de C. Build temprana sin código, datos ni claves del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Pilotwings%20Resort%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "Pilotwings Resort gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d8/Pilotwings_Resort_NA_cover.png",
     alt: "Pilotwings Resort (box art)",

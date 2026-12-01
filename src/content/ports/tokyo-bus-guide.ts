@@ -20,13 +20,6 @@ export const TokyoBusGuide: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Dreamcast"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Tokyo%20Bus%20Guide%20(Japan).png",
-      alt: "Tokyo Bus Guide gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sega%20-%20Dreamcast/Named_Boxarts/Tokyo%20Bus%20Guide%20(Japan)%20(Rev%20A).png",
     alt: "Tokyo Bus Guide (box art)",

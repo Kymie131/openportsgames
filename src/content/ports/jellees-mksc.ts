@@ -22,13 +22,6 @@ export const jelleesMksc: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Mario%20Kart%20-%20Super%20Circuit%20(USA).png",
-      alt: "Mario Kart: Super Circuit gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mario%20Kart%20-%20Super%20Circuit%20(USA).png",
     alt: "Mario Kart: Super Circuit (box art)",

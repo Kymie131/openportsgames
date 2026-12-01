@@ -20,13 +20,6 @@ export const battletanxPcBdragoncore: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/BattleTanx%20(USA).png",
-      alt: "BattleTanx gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/67/BattleTanx.jpg",
     alt: "BattleTanx (box art)",

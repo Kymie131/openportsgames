@@ -30,13 +30,6 @@ export const whompayInfamousreborn: Port = {
       size: "88.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/inFamous%20(USA)%20(En%2CFr%2CEs)%20(v01.00).png",
-      alt: "inFamous gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/infamous.svg",
     alt: "inFamous (generated cover)",

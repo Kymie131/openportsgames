@@ -29,13 +29,6 @@ export const concreteJunglePc: Port = {
     "Native PC port of the Xbox game by static recompilation. Build it from your own disc with Install.bat; no game data is included.",
   notesEs:
     "Port nativo para PC del juego de Xbox mediante recompilación estática. Compílalo desde tu propio disco con Install.bat; no incluye datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Predator%20-%20Concrete%20Jungle%20(USA).png",
-      alt: "Predator: Concrete Jungle gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/Predator_concrete_jungle_PS2.jpg",
     alt: "Predator: Concrete Jungle (box art)",

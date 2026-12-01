@@ -20,13 +20,6 @@ export const BanjorecompAndroid: Port = {
       size: "8.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Banjo-Kazooie%20(USA).png",
-      alt: "Banjo-Kazooie gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/Banjo_Kazooie_Cover.png",
     alt: "Banjo-Kazooie (box art)",

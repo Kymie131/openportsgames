@@ -25,13 +25,6 @@ export const godOfWarRecomp: Port = {
     "Static recompilation of God of War (PlayStation 2, NTSC-U SCUS-97399) with PS2Recomp. In development; it needs your own copy of the game.",
   notesEs:
     "Recompilación estática de God of War (PlayStation 2, NTSC-U SCUS-97399) con PS2Recomp. En desarrollo; necesita tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/God%20of%20War%20(USA).png",
-      alt: "God of War gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/God_of_War_%282005%29_cover.jpg",
     alt: "God of War (cover)",

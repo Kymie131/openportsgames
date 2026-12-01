@@ -31,13 +31,6 @@ export const mkddRecompRust: Port = {
   notesEs:
     "Recompilación de Mario Kart: Double Dash!! a Rust con runtime Bevy, mediante un flujo de trabajo tipo hoja de cálculo desde el p-code de Ghidra. Trabajo en curso sin releases; no incluye archivos del juego.",
   related: ["mkdd"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mario%20Kart_%20Double%20Dash!!%20(USA).png",
-      alt: "Mario Kart: Double Dash!! gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/78/Mario_Kart_Double_Dash.jpg",
     alt: "Mario Kart: Double Dash!! (box art)",

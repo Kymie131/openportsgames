@@ -25,13 +25,6 @@ export const kirbyEpicYarnRecomp: Port = {
   summaryEs: "Kirby's Epic Yarn, conocido en Japón como Kirby de hilo , conocido como Kirby en el Reino de los Hilos en España es un juego de Kirby de plataformas para la consola Wii de Nintendo, convirtiéndose así en el primer juego de plataformas para consola casera de Kirby desde Kirby 64: The Crystal Shards. Es la décima entrega en plataforma de Kirby, y el posible reemplazo de consola casera para el juego Kirby Wii. Fue presentado en la E3 del 2010. Fue desarrollado principalmente por la compañía Good-Feel aunque HAL Laboratory también se vio involucrado.",
   notes: "Native recompilation of Kirby's Epic Yarn built with WiiCompiled and Aurora. Linux is the tested target; Windows support is under development. No game files are included.",
   notesEs: "Recompilación nativa de Kirby's Epic Yarn creada con WiiCompiled y Aurora. Linux es el objetivo probado; el soporte de Windows está en desarrollo. No incluye archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Kirby's%20Epic%20Yarn%20(USA).png",
-      alt: "Kirby's Epic Yarn gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Kirby%27s_Epic_Yarn_Title.png",
     alt: "Kirby's Epic Yarn (box art)",

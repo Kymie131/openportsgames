@@ -32,13 +32,6 @@ export const sonic1GenesisRecomp: Port = {
       size: "5.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Sonic%20The%20Hedgehog%20(World)%20(Sonic%20Mega%20Collection).png",
-      alt: "Sonic the Hedgehog gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA).png",
     alt: "Sonic the Hedgehog (box art)",

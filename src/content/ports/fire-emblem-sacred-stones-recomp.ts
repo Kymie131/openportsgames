@@ -33,13 +33,6 @@ export const fireEmblemSacredStonesRecomp: Port = {
       size: "24.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(USA)%20(Virtual%20Console).png",
-      alt: "Fire Emblem: The Sacred Stones gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Fire_Emblem_The_Sacred_Stones.JPG",
     alt: "Fire Emblem: The Sacred Stones (box art)",

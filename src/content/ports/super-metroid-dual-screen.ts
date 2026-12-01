@@ -20,13 +20,6 @@ export const superMetroidDualScreen: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Super Nintendo"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Metroid%20(Europe)%20(En%2CFr%2CDe).png",
-      alt: "Super Metroid gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Smetroidbox.jpg",
     alt: "Super Metroid (box art)",

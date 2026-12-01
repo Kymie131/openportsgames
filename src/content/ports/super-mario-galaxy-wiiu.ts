@@ -41,13 +41,6 @@ export const superMarioGalaxyWiiu: Port = {
       size: "36.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Super%20Mario%20Galaxy%20(USA).png",
-      alt: "Super Mario Galaxy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-galaxy.svg",
     alt: "Super Mario Galaxy (generated cover)",

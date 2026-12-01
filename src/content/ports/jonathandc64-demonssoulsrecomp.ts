@@ -28,13 +28,6 @@ export const jonathandc64Demonssoulsrecomp: Port = {
       size: "9.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Demon's%20Souls%20(USA).png",
-      alt: "Demon's Souls gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg",
     alt: "Demon's Souls (box art)",

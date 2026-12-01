@@ -21,13 +21,6 @@ export const pikmin2Decomp: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   related: ["new-play-control-pikmin-2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Pikmin%202%20(USA).png",
-      alt: "Pikmin 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/38/Pikmin_2_Case.jpg",
     alt: "Pikmin 2 (box art)",

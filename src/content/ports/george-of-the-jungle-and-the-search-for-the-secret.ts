@@ -27,13 +27,6 @@ export const GeorgeOfTheJungleAndTheSearchForTheSecret: Port = {
       size: "4.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/George%20of%20the%20Jungle%20and%20the%20Search%20for%20the%20Secret%20(USA).png",
-      alt: "George of the Jungle and the Search for the Secret gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d2/George_of_the_Jungle_and_the_Search_for_the_Secret_cover_art.png",
     alt: "George of the Jungle and the Search for the Secret (cover)",

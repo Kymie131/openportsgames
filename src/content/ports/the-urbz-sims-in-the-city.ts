@@ -20,13 +20,6 @@ export const TheUrbzSimsInTheCity: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Urbz%2C%20The%20-%20Sims%20in%20the%20City%20(Japan).png",
-      alt: "The Urbz: Sims in the City gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9e/The_Urbz_-_Sims_in_the_City_Coverart.png",
     alt: "The Urbz: Sims in the City (box art)",

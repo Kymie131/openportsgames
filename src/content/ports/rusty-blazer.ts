@@ -26,13 +26,6 @@ export const rustyBlazer: Port = {
     "Decompilation of Soul Blazer rewritten in Rust. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Soul Blazer reescrita en Rust. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Soul%20Blazer%20(USA).png",
-      alt: "Soul Blazer gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/16/Soul_Blazer_box_art.jpg",
     alt: "Soul Blazer (cover)",

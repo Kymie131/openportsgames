@@ -26,13 +26,6 @@ export const primeRecomp: Port = {
   summaryEs: "Metroid Prime es un videojuego de acción-aventura en primera persona con componentes de disparos y plataformas, desarrollado por Retro Studios y distribuido por Nintendo para la consola Nintendo GameCube, fue lanzado el 19 de noviembre de 2002 en América, el 28 de febrero de 2003 en Japón y el 21 de marzo de 2003 en Europa. Es el primero de la serie Metroid en ser tridimensional y usar la vista en primera persona, también fue el primer videojuego de la serie Metroid en no haber sido desarrollado en Japón.",
   notes: "Static recompilation of Metroid Prime with PCVR support for Windows and Apple Vision Pro. Builds from source with your own disc; no game files are included.",
   notesEs: "Recompilación estática de Metroid Prime con soporte PCVR para Windows y Apple Vision Pro. Se compila desde el código con tu propio disco; no incluye archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Metroid%20Prime%20(USA).png",
-      alt: "Metroid Prime gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg",
     alt: "Metroid Prime (box art)",

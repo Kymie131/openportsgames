@@ -25,13 +25,6 @@ export const shipOfGadeguionPs3: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es un videojuego de acción y aventura de 1998 desarrollado y publicado por Nintendo para Nintendo 64. Link recorre Hyrule y viaja en el tiempo para detener a Ganondorf.",
   notes: "Native PS3 port of Ship of Harkinian for HEN and CFW consoles. Bring your own game data.",
   notesEs: "Port nativo para PS3 de Ship of Harkinian para consolas con HEN y CFW. Aporta tus propios datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20(USA).png",
-      alt: "The Legend of Zelda: Ocarina of Time gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
     alt: "The Legend of Zelda: Ocarina of Time (box art)",

@@ -27,13 +27,6 @@ export const KirbysPinballLand: Port = {
       size: "12.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Snaps/Kirby's%20Pinball%20Land%20(USA%2C%20Europe).png",
-      alt: "Kirby's Pinball Land gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ee/Kirbys-Pinball-Land-Gameboy-Boxart.png",
     alt: "Kirby's Pinball Land (cover)",

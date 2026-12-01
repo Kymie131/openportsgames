@@ -20,13 +20,6 @@ export const DigimonRumbleArena: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Digimon%20Rumble%20Arena%20(USA).png",
-      alt: "Digimon Rumble Arena gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/56/Digimon_Rumble_Arena_cover.png",
     alt: "Digimon Rumble Arena (cover)",

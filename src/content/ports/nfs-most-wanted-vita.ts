@@ -25,13 +25,6 @@ export const nfsMostWantedVita: Port = {
   summaryEs: "Need for Speed: Most Wanted es un juego de carreras de 2005 desarrollado por EA Black Box y publicado por Electronic Arts. Mezcla carreras callejeras con persecuciones policiales en Rockport.",
   notes: "Native PS Vita port of the PS2 version. Bring your own copy of the game.",
   notesEs: "Port nativo para PS Vita de la versión de PS2. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Need%20for%20Speed%20-%20Most%20Wanted%20(USA)%20(v1.01).png",
-      alt: "Need for Speed: Most Wanted gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1262560/header.jpg",
     alt: "Need for Speed: Most Wanted (box art)",

@@ -20,13 +20,6 @@ export const conduit2Pc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Conduit%202%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "Conduit 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d8/Conduit-2-Boxart.png",
     alt: "Conduit 2 (box art)",

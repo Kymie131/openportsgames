@@ -27,13 +27,6 @@ export const turokRageWarsRecomp: Port = {
       size: "17.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Turok%20-%20Rage%20Wars%20(USA).png",
-      alt: "Turok: Rage Wars gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Ragewarsbox.jpg",
     alt: "Turok: Rage Wars (box art)",

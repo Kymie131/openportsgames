@@ -24,13 +24,6 @@ export const p7akeem0AlbwDecompAi: Port = {
   originalSystems: ["Nintendo 3DS"],
   summary: "The Legend of Zelda: A Link Between Worlds is a 2013 action-adventure game developed and published by Nintendo for the Nintendo 3DS. The game is the 17th in The Legend of Zelda series and is a spiritual successor to the 1991 title The Legend of Zelda: A Link to the Past. Announced in April 2013, A Link Between Worlds was released in Australia, Europe, and North America in November, and in Japan a month later.",
   summaryEs: "The Legend of Zelda: A Link Between Worlds, conocido en Japón como Zelda No Densetsu: Kamigami no Triforce 2 , es un videojuego de acción-aventura desarrollado por Nintendo EAD para la videoconsola portátil Nintendo 3DS. Es la decimoséptima entrega original de la serie de videojuegos The Legend of Zelda y salió a la venta el 22 de noviembre de 2013 en Norteamérica y Europa, el 23 de noviembre en Australia, y el 26 de diciembre en Japón.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20Between%20Worlds%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "The Legend of Zelda: A Link Between Worlds gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1b/The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg",
     alt: "The Legend of Zelda: A Link Between Worlds (box art)",

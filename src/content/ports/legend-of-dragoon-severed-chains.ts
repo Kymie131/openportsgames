@@ -55,13 +55,6 @@ export const legendOfDragoonSeveredChains: Port = {
       size: "112.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Legend%20of%20Dragoon%2C%20The%20(USA).png",
-      alt: "The Legend of Dragoon gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/32/Legend_of_Dragoon.jpg",
     alt: "The Legend of Dragoon (box art)",

@@ -29,13 +29,6 @@ export const starWarsTheCloneWarsPc: Port = {
       size: "8.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Star%20Wars%20-%20The%20Clone%20Wars%20(USA).png",
-      alt: "Star Wars: The Clone Wars gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Star%20Wars%20-%20The%20Clone%20Wars%20(USA).png",
     alt: "Star Wars: The Clone Wars (box art)",

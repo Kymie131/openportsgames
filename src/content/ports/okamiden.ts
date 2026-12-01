@@ -20,13 +20,6 @@ export const Okamiden: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Okamiden%20(USA).png",
-      alt: "Ōkamiden gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/83/Okamiden-title.jpg",
     alt: "Ōkamiden (box art)",

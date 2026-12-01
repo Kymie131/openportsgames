@@ -44,13 +44,6 @@ export const Glover: Port = {
       size: "17.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Glover%20(USA).png",
-      alt: "Glover gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Donald_Glover_TIFF_2015.jpg/960px-Donald_Glover_TIFF_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     alt: "Glover (box art)",

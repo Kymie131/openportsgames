@@ -21,13 +21,6 @@ export const snowboardKids2Decomp: Port = {
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
   related: ["snowboard-kids-2-recomp"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Snowboard%20Kids%202%20(USA).png",
-      alt: "Snowboard Kids 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/23/Snowboard_Kids_2_cover.jpg",
     alt: "Snowboard Kids 2 (box art)",

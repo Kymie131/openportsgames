@@ -22,13 +22,6 @@ export const medievildecompilationMedievilDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/MediEvil%20(USA).png",
-      alt: "MediEvil gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Medievil_cover.jpg",
     alt: "MediEvil (box art)",

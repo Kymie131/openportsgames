@@ -26,13 +26,6 @@ export const SimpsonsWrestlingRecompiled: Port = {
       size: "14.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Simpsons%20Wrestling%2C%20The%20(USA).png",
-      alt: "The Simpsons Wrestling gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Simpsons_Wrestling_Coverart.png",
     alt: "The Simpsons Wrestling (box art)",

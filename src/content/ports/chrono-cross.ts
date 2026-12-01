@@ -20,13 +20,6 @@ export const ChronoCross: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Chrono%20Cross%20(USA).png",
-      alt: "Chrono Cross gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9a/Chronocrossbox.jpg",
     alt: "Chrono Cross (box art)",

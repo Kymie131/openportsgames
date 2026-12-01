@@ -22,13 +22,6 @@ export const mariopartyrdMarioparty3: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mario%20Party%203%20(USA).png",
-      alt: "Mario Party 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mario%20Party%203%20(USA)%20(LodgeNet).png",
     alt: "Mario Party 3 (box art)",

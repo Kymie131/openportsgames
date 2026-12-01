@@ -28,13 +28,6 @@ export const mabecGamesTekken3ForLinux: Port = {
       size: "77.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tekken%203%20(USA).png",
-      alt: "Tekken 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Tekken_3_flyer.jpg",
     alt: "Tekken 3 (box art)",

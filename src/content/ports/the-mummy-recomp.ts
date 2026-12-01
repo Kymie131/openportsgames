@@ -47,13 +47,6 @@ export const theMummyRecomp: Port = {
       size: "24.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Mummy%2C%20The%20(USA).png",
-      alt: "The Mummy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/db/The_Mummy_video_game_cover.jpeg",
     alt: "The Mummy (box art)",

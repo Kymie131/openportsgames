@@ -24,13 +24,6 @@ export const campfirecrucifixScoobyDooMysteryMayhemPc: Port = {
   originalSystems: ["PlayStation 2"],
   summary: "Scooby-Doo! Mystery Mayhem is a third-person action-adventure video game based on the Scooby-Doo franchise. The game was developed by Artificial Mind and Movement and published by THQ in 2003 for the Game Boy Advance. It was later released for the PlayStation 2, GameCube, and Xbox in 2004.",
   summaryEs: "Scooby-Doo! Mystery Mayhem es un videojuego de acción y aventura publicado por THQ en 2003.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Scooby-Doo!%20Mystery%20Mayhem%20(USA)%20(En%2CFr).png",
-      alt: "Scooby-Doo! Mystery Mayhem gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/13/SD_MM.jpg",
     alt: "Scooby-Doo! Mystery Mayhem (box art)",

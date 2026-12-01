@@ -25,13 +25,6 @@ export const metroidPrimePs5: Port = {
   summaryEs: "Metroid Prime es un juego de acción y aventura en primera persona de 2002 de Retro Studios en el que Samus explora el planeta Tallon IV.",
   notes: "Native PS5 port using the Metaforce-classic runtime. Requires your own supported game ISO.",
   notesEs: "Port nativo para PS5 usando el runtime Metaforce-classic. Requiere tu propia ISO compatible del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Metroid%20Prime%20(USA).png",
-      alt: "Metroid Prime gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg",
     alt: "Metroid Prime (box art)",

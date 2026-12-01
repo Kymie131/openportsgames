@@ -25,13 +25,6 @@ export const socom2Recomp: Port = {
     "Static recompilation of SOCOM II: U.S. Navy SEALs (PlayStation 2) to PC, with self-hosted online play. It requires the game itself.",
   notesEs:
     "Recompilación estática de SOCOM II: U.S. Navy SEALs (PlayStation 2) para PC, con juego en línea autoalojado. Requiere el propio juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/SOCOM%20II%20-%20U.S.%20Navy%20SEALs%20(USA).png",
-      alt: "SOCOM II: U.S. Navy SEALs gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d0/Socom_2_Box_Art.jpg",
     alt: "SOCOM II: U.S. Navy SEALs (box art)",

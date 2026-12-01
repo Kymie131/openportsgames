@@ -25,13 +25,6 @@ export const sunlitspace542Ultrastarfox: Port = {
   summaryEs: "Star Fox es un videojuego que se lanzó en 1993 para Super Nintendo e inició la saga del mismo nombre. El juego fue publicado como Starwing en Europa. Se caracteriza por ser unos de los mejores del género de disparos en naves espaciales, mostraba gráficos en tres dimensiones gracias a un chip especial llamado Super FX incluido en el cartucho de juego, llegando a vender 4 millones de copias en todo el mundo. Fue programado por el equipo inglés Argonaut Software para Nintendo.",
   notes: "Star Fox: decompilation by Sunlitspace542 for Windows. Bring your own copy of the game.",
   notesEs: "Star Fox: decompilación de Sunlitspace542 para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Star%20Fox%20(USA).png",
-      alt: "Star Fox gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Star%20Fox%20(Japan)%20(Rev%201).png",
     alt: "Star Fox (box art)",

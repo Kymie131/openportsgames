@@ -20,13 +20,6 @@ export const ffccEchoesOfTimeRecomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Final%20Fantasy%20Crystal%20Chronicles%20-%20Echoes%20of%20Time%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "Final Fantasy Crystal Chronicles: Echoes of Time gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/15/CC_Echoes_of_Time_cover_art.jpg",
     alt: "Final Fantasy Crystal Chronicles: Echoes of Time (box art)",

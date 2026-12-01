@@ -38,13 +38,6 @@ export const pilotwings64Birdman64: Port = {
       size: "63.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Pilotwings%2064%20(USA).png",
-      alt: "Pilotwings 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/94/Pilotwings_64_box.jpg",
     alt: "Pilotwings 64 (box art)",

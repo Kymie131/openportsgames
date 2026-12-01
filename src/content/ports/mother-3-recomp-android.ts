@@ -38,13 +38,6 @@ export const mother3RecompAndroid: Port = {
       size: "32.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Mother%203%20(USA).png",
-      alt: "MOTHER 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ee/Deluxe_package.jpg",
     alt: "MOTHER 3 (box art)",

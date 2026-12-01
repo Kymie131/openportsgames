@@ -38,13 +38,6 @@ export const SheepDogNWolfRewooled: Port = {
       size: "3.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Sheep%2C%20Dog%20'n'%20Wolf%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl).png",
-      alt: "Sheep, Dog 'n' Wolf gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8c/Sheep_Dog_n_Wolf.jpg",
     alt: "Sheep, Dog 'n' Wolf (box art)",

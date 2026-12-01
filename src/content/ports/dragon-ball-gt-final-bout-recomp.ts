@@ -33,13 +33,6 @@ export const dragonBallGtFinalBoutRecomp: Port = {
       size: "31.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Dragon%20Ball%20GT%20-%20Final%20Bout%20(USA).png",
-      alt: "Dragon Ball GT: Final Bout gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Dragon%20Ball%20GT%20-%20Final%20Bout%20(USA).png",
     alt: "Dragon Ball GT: Final Bout (cover)",

@@ -24,13 +24,6 @@ export const yyozcanTokisakiPort: Port = {
   originalSystems: ["PlayStation 3"],
   summary: "Killzone 2 is a 2009 first-person shooter video game developed by Guerrilla Games and published by Sony Computer Entertainment for the PlayStation 3. It is the second main installment in the Killzone series, following 2004's Killzone.",
   summaryEs: "Killzone 2 es un videojuego shooter de ciencia ficción de la compañía Guerrilla Games para la consola PlayStation 3. Es la segunda entrega dentro de la saga Killzone, la cual empezó en la consola PlayStation 2 con el juego Killzone y fue continuada más tarde con Killzone: Liberation dentro de la portátil PlayStation Portable. Fue anunciado por primera vez en la Feria de Videojuegos E3 en el año 2005 en Los Ángeles, California.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Killzone%202%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu).png",
-      alt: "Killzone 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%203/Named_Boxarts/Killzone%202%20(USA).png",
     alt: "Killzone 2 (box art)",

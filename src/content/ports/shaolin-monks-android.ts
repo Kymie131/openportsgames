@@ -28,13 +28,6 @@ export const shaolinMonksAndroid: Port = {
       size: "30.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Mortal%20Kombat%20-%20Shaolin%20Monks%20(USA).png",
-      alt: "Mortal Kombat: Shaolin Monks gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/29/PS2MKSM.JPG",
     alt: "Mortal Kombat: Shaolin Monks (box art)",

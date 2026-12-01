@@ -25,13 +25,6 @@ export const goldeneye3ds: Port = {
   summaryEs: "GoldenEye 007 es un shooter en primera persona de 1997 desarrollado por Rare y publicado por Nintendo para Nintendo 64. James Bond se infiltra en instalaciones y cumple misiones por objetivos.",
   notes: "New Nintendo 3DS port based on the GoldenEye PC port, with a launcher and gameplay tweaks. Bring your own ROM.",
   notesEs: "Port para New Nintendo 3DS basado en el port de PC de GoldenEye, con lanzador y ajustes de jugabilidad. Aporta tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/GoldenEye%20007%20(USA).png",
-      alt: "GoldenEye 007 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/13/GoldenEye_007_N64_cover.jpg",
     alt: "GoldenEye 007 (box art)",

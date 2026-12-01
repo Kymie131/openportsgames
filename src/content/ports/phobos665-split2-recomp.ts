@@ -28,13 +28,6 @@ export const phobos665Split2Recomp: Port = {
       size: "150.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/TimeSplitters%202%20(USA).png",
-      alt: "TimeSplitters 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6b/Timesplitters2.JPG",
     alt: "TimeSplitters 2 (box art)",

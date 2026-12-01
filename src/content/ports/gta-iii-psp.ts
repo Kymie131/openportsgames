@@ -25,13 +25,6 @@ export const gtaIiiPsp: Port = {
     "El repositorio de este port distribuye assets originales de GTA III (texturas y scripts), no solo el port. Su situaci\u00f3n legal difiere del resto del cat\u00e1logo y puede ser retirado.",
   originalSystems: ["PlayStation 2"],
   related: ["re3-android-evolved","gtasa-psp","re-lcs"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Grand%20Theft%20Auto%20III%20(USA).png",
-      alt: "Grand Theft Auto III gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/be/GTA3boxcover.jpg",
     alt: "Grand Theft Auto III (box art)",

@@ -30,13 +30,6 @@ export const superMarioLand2Recomp: Port = {
       size: "57.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Snaps/Super%20Mario%20Land%202%20-%206%20Golden%20Coins%20(USA%2C%20Europe).png",
-      alt: "Super Mario Land 2: 6 Golden Coins gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-land-2-6-golden-coins.svg",
     alt: "Super Mario Land 2: 6 Golden Coins (generated cover)",

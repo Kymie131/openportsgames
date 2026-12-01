@@ -26,13 +26,6 @@ export const bomberhackersBm64: Port = {
   summaryEs: "Bomberman 64, conocido en Japón como Baku Bomberman, es un videojuego desarrollado por Hudson Soft y publicado por Nintendo para la Nintendo 64. El juego salió en septiembre de 1997 en Japón, en noviembre del mismo año en Europa y en diciembre del mismo año en Norteamérica.",
   notes: "Bomberman 64: decompilation by Bomberhackers for Windows. Bring your own copy of the game.",
   notesEs: "Bomberman 64: decompilación de Bomberhackers para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Bomberman%2064%20(USA).png",
-      alt: "Bomberman 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Bomberman%2064%20(USA).png",
     alt: "Bomberman 64 (box art)",

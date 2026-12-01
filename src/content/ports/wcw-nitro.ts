@@ -20,13 +20,6 @@ export const WcwNitro: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/WCW%20Nitro%20(USA).png",
-      alt: "WCW Nitro gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/72/WCW_Monday_Nitro_1995-1999_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     alt: "WCW Nitro (cover)",

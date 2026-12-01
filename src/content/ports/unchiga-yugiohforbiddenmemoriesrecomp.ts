@@ -28,13 +28,6 @@ export const unchigaYugiohforbiddenmemoriesrecomp: Port = {
       size: "33.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Yu-Gi-Oh!%20Forbidden%20Memories%20(USA).png",
-      alt: "Yu-Gi-Oh! Forbidden Memories gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
     alt: "Yu-Gi-Oh! Forbidden Memories (box art)",

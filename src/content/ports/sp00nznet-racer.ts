@@ -34,13 +34,6 @@ export const sp00nznetRacer: Port = {
       size: "18.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Wars%20Episode%20I%20-%20Racer%20(USA).png",
-      alt: "Star Wars Episode I: Racer gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/808910/header.jpg?t=1741811672",
     alt: "Star Wars Episode I: Racer (Steam header)",

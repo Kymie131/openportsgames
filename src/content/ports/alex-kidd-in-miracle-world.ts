@@ -20,13 +20,6 @@ export const AlexKiddInMiracleWorld: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Sega Master System"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Snaps/Alex%20Kidd%20in%20Miracle%20World%20(World)%20(En)%20(Sega%20Ages).png",
-      alt: "Alex Kidd in Miracle World gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/AlexKiddInMiracleWorldBox.jpg",
     alt: "Alex Kidd in Miracle World (box art)",

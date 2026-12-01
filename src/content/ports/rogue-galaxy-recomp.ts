@@ -30,13 +30,6 @@ export const rogueGalaxyRecomp: Port = {
     "Native Windows static recompilation built on PS2Recomp. It is a work in progress and builds the game from your own disc; no game data is included.",
   notesEs:
     "Recompilación estática nativa para Windows creada con PS2Recomp. Está en desarrollo y compila el juego desde tu propio disco; no incluye datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Rogue%20Galaxy%20(USA).png",
-      alt: "Rogue Galaxy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/RG_EU_Cover_300.jpg",
     alt: "Rogue Galaxy (box art)",

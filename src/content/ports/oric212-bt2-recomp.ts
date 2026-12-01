@@ -24,13 +24,6 @@ export const oric212Bt2Recomp: Port = {
   originalSystems: ["PlayStation 2"],
   summary: "Dragon Ball Z: Budokai Tenkaichi 2 is a fighting game published by Bandai Namco Entertainment in 2006.",
   summaryEs: "Dragon Ball Z: Budokai Tenkaichi 2 es un videojuego de lucha publicado por Bandai Namco Entertainment en 2006.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%202%20(USA)%20(En%2CJa).png",
-      alt: "Dragon Ball Z: Budokai Tenkaichi 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/b/bd/DBZBudokailogo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     alt: "Dragon Ball Z: Budokai Tenkaichi 2 (box art)",

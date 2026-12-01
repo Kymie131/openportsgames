@@ -38,13 +38,6 @@ export const doaxbvRe: Port = {
       size: "1.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Dead%20or%20Alive%20Xtreme%20Beach%20Volleyball%20(USA).png",
-      alt: "Dead or Alive Xtreme Beach Volleyball gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Dead%20or%20Alive%20Xtreme%20Beach%20Volleyball%20(Japan)%20(En,Ja).png",
     alt: "Dead or Alive Xtreme Beach Volleyball (box art)",

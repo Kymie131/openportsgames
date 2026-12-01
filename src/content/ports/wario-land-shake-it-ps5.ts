@@ -25,13 +25,6 @@ export const warioLandShakeItPs5: Port = {
   summaryEs: "Wario Land: Shake It! es un juego de plataformas de 2008 de Good-Feel y Nintendo para Wii, con arte dibujado a mano y sacudidas con movimiento.",
   notes: "Native PS5 port based on WarioRecomp. Bring your own copy of the game.",
   notesEs: "Port nativo para PS5 basado en WarioRecomp. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Wario%20Land_%20Shake%20It!%20(USA).png",
-      alt: "Wario Land: Shake It! gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/wario-land-shake-it.svg",
     alt: "Wario Land: Shake It! (generated cover)",

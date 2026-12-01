@@ -27,13 +27,6 @@ export const kh1: Port = {
     "Decompilation of Kingdom Hearts for the PlayStation 2. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Kingdom Hearts para PlayStation 2. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Kingdom%20Hearts%20(USA).png",
-      alt: "Kingdom Hearts gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/85/Kingdom_Hearts.jpg",
     alt: "Kingdom Hearts (cover)",

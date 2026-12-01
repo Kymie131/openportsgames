@@ -25,13 +25,6 @@ export const bloodyRoarExtremeSwitch: Port = {
   summaryEs: "Bloody Roar Extreme es el juego de lucha de 2003 en el que los personajes se transforman en bestias durante el combate.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Bloody%20Roar%20-%20Extreme%20(Japan).png",
-      alt: "Bloody Roar Extreme gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/69/Bloody_Roar_Primal_Fury_NA_cover.jpg",
     alt: "Bloody Roar Extreme (box art)",

@@ -20,13 +20,6 @@ export const AidynChroniclesTheFirstMage: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Aidyn%20Chronicles%20-%20The%20First%20Mage%20(USA).png",
-      alt: "Aidyn Chronicles: The First Mage gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/62/Aidyn_Chronicles-_The_First_Mage_game_cover.jpg",
     alt: "Aidyn Chronicles: The First Mage (cover)",

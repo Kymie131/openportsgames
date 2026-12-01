@@ -36,13 +36,6 @@ export const hpCosXboxRecomp: Port = {
       size: "16.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(USA).png",
-      alt: "Harry Potter and the Chamber of Secrets gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Harry_Potter_and_the_Chamber_of_Secrets_Coverart.png",
     alt: "Harry Potter and the Chamber of Secrets (box art)",

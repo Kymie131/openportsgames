@@ -25,13 +25,6 @@ export const mikewupingUefiSupermario: Port = {
   summaryEs: "Super Mario Bros. es un videojuego de plataformas desarrollado y publicado por Nintendo para la Nintendo Entertainment System (NES). Dirigido y producido por Shigeru Miyamoto, es la secuela del arcade Mario Bros. de 1983 y el primero de la serie Super Mario. Los jugadores controlan a Mario, o a su hermano Luigi en el modo multijugador, para atravesar el Reino Champiñón y rescatar a la princesa Toadstool del rey Koopa —más tarde llamado Bowser—.",
   notes: "Super Mario Bros.: source port by MikeWuPing for Windows. Bring your own copy of the game.",
   notesEs: "Super Mario Bros.: source port de MikeWuPing para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20Bros.%20(World).png",
-      alt: "Super Mario Bros. gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png",
     alt: "Super Mario Bros. (box art)",

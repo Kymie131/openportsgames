@@ -47,13 +47,6 @@ export const theFifthElementRecomp: Port = {
       size: "21.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Fifth%20Element%2C%20The%20(USA).png",
-      alt: "The Fifth Element gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Fifth_Element%2C_video_game_cover_for_Playstation.jpg",
     alt: "The Fifth Element (box art)",

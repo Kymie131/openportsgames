@@ -26,13 +26,6 @@ export const kirby64Recomp: Port = {
     "Static recompilation of Kirby 64: The Crystal Shards (Nintendo 64) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación estática de Kirby 64: The Crystal Shards (Nintendo 64) para Windows. Necesita tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Kirby%2064%20-%20The%20Crystal%20Shards%20(USA).png",
-      alt: "Kirby 64: The Crystal Shards gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Hoshi%20no%20Kirby%2064%20(Japan)%20(Rev%202).png",
     alt: "Kirby 64: The Crystal Shards (box art)",

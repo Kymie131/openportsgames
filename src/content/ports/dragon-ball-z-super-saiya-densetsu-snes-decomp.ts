@@ -22,13 +22,6 @@ export const dragonBallZSuperSaiyaDensetsuSnesDecomp: Port = {
   originalSystems: ["Super Nintendo"],
   summary: "Dragon Ball Z: Super Saiya Densetsu is a role-playing game published by Bandai in 1992.",
   summaryEs: "Dragon Ball Z: Super Saiya Densetsu es un videojuego de rol publicado por Bandai en 1992.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Dragon%20Ball%20Z%20-%20Super%20Saiya%20Densetsu%20(Japan).png",
-      alt: "Dragon Ball Z: Super Saiya Densetsu gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/dragon-ball-z-super-saiya-densetsu.svg",
     alt: "Dragon Ball Z: Super Saiya Densetsu (generated cover)",

@@ -25,13 +25,6 @@ export const burnout3Ps5: Port = {
   summaryEs: "Burnout 3: Takedown es un juego de carreras de 2004 desarrollado por Criterion Games y publicado por Electronic Arts. Se centra en las carreras agresivas y los choques espectaculares.",
   notes: "Native PS5 port of Takedawn, the Xbox recompilation. Bring your own USA disc.",
   notesEs: "Port nativo para PS5 de Takedawn, la recompilación de Xbox. Aporta tu propio disco USA.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Burnout%203%20-%20Takedown%20(USA).png",
-      alt: "Burnout 3: Takedown gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
     alt: "Burnout 3: Takedown (box art)",

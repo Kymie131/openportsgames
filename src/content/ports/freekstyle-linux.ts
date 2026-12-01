@@ -25,13 +25,6 @@ export const freekstyleLinux: Port = {
   summaryEs: "Freekstyle es un juego de motocross de 2002 construido sobre el motor de SSX, con trucos, turbo y circuitos estilo FMX.",
   notes: "Unofficial native Linux port written in Rust with Vulkan. No game data is included; bring your own disc.",
   notesEs: "Port nativo no oficial para Linux escrito en Rust con Vulkan. No incluye datos del juego; aporta tu propio disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Freekstyle%20(USA).png",
-      alt: "Freekstyle gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0a/Freekstyle_Coverart.png",
     alt: "Freekstyle (box art)",

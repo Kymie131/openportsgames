@@ -27,13 +27,6 @@ export const lsdRevampedPsVita: Port = {
       size: "154.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/LSD%20-%20Dream%20Emulator%20(Japan).png",
-      alt: "LSD: Dream Emulator gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a9/LSD_Coverart.png",
     alt: "LSD: Dream Emulator (box art)",

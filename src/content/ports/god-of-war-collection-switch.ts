@@ -25,13 +25,6 @@ export const godOfWarCollectionSwitch: Port = {
   summaryEs: "God of War y God of War II son juegos de acción y aventura de 2005 y 2007 creados por Santa Monica Studio. Kratos atraviesa la mitología griega en su búsqueda de venganza.",
   notes: "Nintendo Switch homebrew recompilation of the PS Vita versions, built with libnx and Vulkan (NVK) on vitaRT. No game files are included.",
   notesEs: "Recompilación homebrew para Nintendo Switch de las versiones de PS Vita, creada con libnx y Vulkan (NVK) sobre vitaRT. No incluye archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/God%20of%20War%20(USA).png",
-      alt: "God of War gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg",
     alt: "God of War (box art)",

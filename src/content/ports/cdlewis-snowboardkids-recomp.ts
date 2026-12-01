@@ -55,13 +55,6 @@ export const cdlewisSnowboardkidsRecomp: Port = {
       size: "12.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Snowboard%20Kids%20(USA).png",
-      alt: "Snowboard Kids gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/58/Snowboard_Kids_Box.jpg",
     alt: "Snowboard Kids (box art)",

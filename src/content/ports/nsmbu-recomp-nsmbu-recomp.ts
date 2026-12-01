@@ -55,13 +55,6 @@ export const nsmbuRecompNsmbuRecomp: Port = {
       size: "33.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/New%20Super%20Mario%20Bros.%20U%20(USA)%20(En%2CFr%2CEs)%20(Rev%202).png",
-      alt: "New Super Mario Bros. U gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii%20U/Named_Boxarts/New%20Super%20Mario%20Bros.%20U%20(Japan).png",
     alt: "New Super Mario Bros. U (box art)",

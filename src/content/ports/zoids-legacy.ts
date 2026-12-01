@@ -15,13 +15,6 @@ export const ZoidsLegacy: Port = {
   license: { spdx: "MIT" },
   verified: false,
   sourceVerified: true,  originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Zoids%20Legacy%20(USA).png",
-      alt: "Zoids Legacy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Zoids%20-%20Legacy%20(USA).png",
     alt: "Zoids Legacy (box art)",

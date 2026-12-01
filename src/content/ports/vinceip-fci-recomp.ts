@@ -30,13 +30,6 @@ export const vinceipFciRecomp: Port = {
       size: "92.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Far%20Cry%20Instincts%20(USA).png",
-      alt: "Far Cry Instincts gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/far-cry-instincts.svg",
     alt: "Far Cry Instincts (generated cover)",

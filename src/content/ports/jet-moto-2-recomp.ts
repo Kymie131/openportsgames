@@ -29,13 +29,6 @@ export const jetMoto2Recomp: Port = {
       size: "15.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Jet%20Moto%202%20-%20Championship%20Edition%20(USA).png",
-      alt: "Jet Moto 2: Championship Edition gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Jet%20Moto%202%20-%20Championship%20Edition%20(USA).png",
     alt: "Jet Moto 2: Championship Edition (box art)",

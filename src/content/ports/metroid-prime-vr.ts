@@ -25,13 +25,6 @@ export const metroidPrimeVr: Port = {
   summaryEs: "Metroid Prime es un juego de acción y aventura en primera persona de 2002 de Retro Studios en el que Samus explora Tallon IV.",
   notes: "Native VR port for Windows and Meta Quest built from the PrimeDecomp decompilation. No emulator and no game assets; bring your own disc image.",
   notesEs: "Port VR nativo para Windows y Meta Quest creado desde la descompilación PrimeDecomp. Sin emulador ni recursos del juego; aporta tu propia imagen del disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Metroid%20Prime%20(USA).png",
-      alt: "Metroid Prime gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg",
     alt: "Metroid Prime (box art)",

@@ -32,13 +32,6 @@ export const quakeIiClassicCoreEngines: Port = {
       size: "151.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Quake%20II%20(USA).png",
-      alt: "Quake II gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Quake2box.jpg",
     alt: "Quake II (box art)",

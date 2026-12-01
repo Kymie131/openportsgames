@@ -26,13 +26,6 @@ export const klorfmorfMnsg: Port = {
   summaryEs: "Mystical Ninja Starring Goemon es un videojuego creado por Konami para Nintendo 64 en 1997. Es uno de los pocos juegos de esta saga que ha logrado salir de Japón, llegando también a Europa y Estados Unidos. Ha logrado estar entre los 35 mejores juegos de Nintendo 64. En Nintendo 64 tiene dos secuelas: Ganbare Goemon: Derodero Dōchū Obake Tenko Mori y Goemon: Mononoke Sugoroku, inédito en occidente.",
   notes: "Mystical Ninja Starring Goemon: decompilation by klorfmorf for Windows. Bring your own copy of the game.",
   notesEs: "Mystical Ninja Starring Goemon: decompilación de klorfmorf para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mystical%20Ninja%20Starring%20Goemon%20(USA).png",
-      alt: "Mystical Ninja Starring Goemon gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9e/MysticalNinjaStarringGoemon.jpg",
     alt: "Mystical Ninja Starring Goemon (box art)",

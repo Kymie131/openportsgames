@@ -20,13 +20,6 @@ export const BigBrainAcademyWiiDegree: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Big%20Brain%20Academy_%20Wii%20Degree%20(USA).png",
-      alt: "Big Brain Academy: Wii Degree gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Big%20Brain%20Academy%20-%20Wii%20Degree%20(USA)%20(En,Fr,Es).png",
     alt: "Big Brain Academy: Wii Degree (box art)",

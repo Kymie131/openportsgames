@@ -23,13 +23,6 @@ export const harryPotterAzkabanMacos: Port = {
   originalSystems: ["PlayStation 2"],
   summary: "Harry Potter and the Prisoner of Azkaban is a 2004 action-adventure game. The game is based on the 2004 film of the same name from the Harry Potter franchise. The game was developed by KnowWonder, Griptonite Games, and EA UK each for different consoles and was published by Electronic Arts under the EA Games label. The game was released as a trio, with separate versions for Game Boy Advance, Microsoft Windows, and home consoles. The game received mixed reviews by critics.",
   summaryEs: "Harry Potter y el prisionero de Azkaban es un videojuego de acción-aventura, distribuido por Electronic Arts y Warner Bros. Interactive Entertainment, Inc., lanzado en 2004 para las plataformas de PC, Game Boy Advance, Xbox, PlayStation 2 y Nintendo GameCube.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20(USA).png",
-      alt: "Harry Potter and the Prisoner of Azkaban gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/harry-potter-and-the-prisoner-of-azkaban.svg",
     alt: "Harry Potter and the Prisoner of Azkaban (generated cover)",

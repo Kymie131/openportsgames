@@ -25,13 +25,6 @@ export const sm64coopdxPs4: Port = {
   summaryEs: "Super Mario 64 es un juego de plataformas de 1996 desarrollado y publicado por Nintendo para Nintendo 64. sm64coopdx añade cooperativo en línea, mods en Lua y paquetes de personajes.",
   notes: "Unofficial PS4 homebrew port of sm64coopdx built with OpenOrbis, with Lua mods and DynOS packs. No ROM is included.",
   notesEs: "Port homebrew no oficial para PS4 de sm64coopdx creado con OpenOrbis, con mods en Lua y paquetes DynOS. No incluye la ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Mario%2064%20(USA).png",
-      alt: "Super Mario 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Super_Mario_64.png",
     alt: "Super Mario 64 (box art)",

@@ -25,13 +25,6 @@ export const laytonPandorasBoxSwitch: Port = {
   summaryEs: "Pandora's Box es el segundo juego de Layton, un misterio en un viaje en tren con la Caja Elisia y un pueblo de puzles.",
   notes: "Nintendo Switch port of the HD mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil HD. Aporta tus propios archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Professor%20Layton%20and%20Pandora's%20Box%20(Europe).png",
-      alt: "Professor Layton and Pandora's Box gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/professor-layton-and-pandora-s-box.svg",
     alt: "Professor Layton and Pandora's Box (generated cover)",

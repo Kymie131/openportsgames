@@ -27,13 +27,6 @@ export const breathOfTheWildDecomp: Port = {
     "Work-in-progress decompilation of The Legend of Zelda: Breath of the Wild (Switch 1.5.0). A research codebase with no playable build; it requires game files from a copy you own.",
   notesEs:
     "Decompilación en curso de The Legend of Zelda: Breath of the Wild (Switch 1.5.0). Código de investigación sin build jugable; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Breath%20of%20the%20Wild%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "The Legend of Zelda: Breath of the Wild gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
     alt: "The Legend of Zelda: Breath of the Wild (cover)",

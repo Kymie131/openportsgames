@@ -21,13 +21,6 @@ export const silentHill3Decomp: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   related: ["silent-hill-3-recomp"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Silent%20Hill%203%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo).png",
-      alt: "Silent Hill 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/ca/Sh3_boxart.jpg",
     alt: "Silent Hill 3 (box art)",

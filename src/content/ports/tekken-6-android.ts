@@ -21,13 +21,6 @@ export const tekken6Android: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation Portable"],
   related: ["tekken-3-recomp","tekken-3-recomp-hybrid"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Tekken%206%20(USA).png",
-      alt: "Tekken 6 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Tekken_6_Box_Art.jpg",
     alt: "Tekken 6 (box art)",

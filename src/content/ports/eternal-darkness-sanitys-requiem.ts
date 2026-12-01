@@ -20,13 +20,6 @@ export const EternalDarknessSanitysRequiem: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Eternal%20Darkness%20-%20Sanity's%20Requiem%20(USA).png",
-      alt: "Eternal Darkness: Sanity's Requiem gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Eternal_Darkness_box.jpg",
     alt: "Eternal Darkness: Sanity's Requiem (box art)",

@@ -20,13 +20,6 @@ export const jakAndDaxterThePrecursorLegacyApple: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Jak%20and%20Daxter%20-%20The%20Precursor%20Legacy%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-      alt: "Jak and Daxter: The Precursor Legacy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Jak_and_Daxter_-_The_Precursor_Legacy_Coverart.png",
     alt: "Jak and Daxter: The Precursor Legacy (box art)",

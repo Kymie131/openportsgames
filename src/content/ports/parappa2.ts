@@ -26,13 +26,6 @@ export const parappa2: Port = {
     "Decompilation of PaRappa the Rapper 2 for the PlayStation 2. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de PaRappa the Rapper 2 para PlayStation 2. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/PaRappa%20the%20Rapper%202%20(USA)%20(En%2CJa).png",
-      alt: "PaRappa the Rapper 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/db/PaRappa_the_Rapper_2_Coverart.png",
     alt: "PaRappa the Rapper 2 (cover)",

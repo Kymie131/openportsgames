@@ -33,13 +33,6 @@ export const tenchuStealthAssassinsRecompHero: Port = {
       size: "41.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tenchu%20-%20Stealth%20Assassins%20(USA).png",
-      alt: "Tenchu: Stealth Assassins gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Tenchu_Stealth_Assassins.jpg",
     alt: "Tenchu: Stealth Assassins (box art)",

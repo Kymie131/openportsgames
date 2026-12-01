@@ -27,13 +27,6 @@ export const jescheteVsNativeport: Port = {
       size: "6.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Vagrant%20Story%20(USA).png",
-      alt: "Vagrant Story gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Vagrantstorybox.jpg",
     alt: "Vagrant Story (box art)",

@@ -47,13 +47,6 @@ export const dinoCrisis2Recomp: Port = {
       size: "21.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Dino%20Crisis%202%20(USA).png",
-      alt: "Dino Crisis 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/49/Dino_Crisis_2.jpg",
     alt: "Dino Crisis 2 (box art)",

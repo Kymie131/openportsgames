@@ -22,13 +22,6 @@ export const yokimitsuroKhdaysDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Kingdom%20Hearts%20-%20358-2%20Days%20(USA).png",
-      alt: "Kingdom Hearts 358/2 Days gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Kingdom%20Hearts%20-%20358-2%20Days%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Kingdom Hearts 358/2 Days (box art)",

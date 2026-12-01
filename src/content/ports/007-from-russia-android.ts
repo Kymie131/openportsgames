@@ -25,13 +25,6 @@ export const port007FromRussiaAndroid: Port = {
   summaryEs: "007: From Russia with Love es un shooter en tercera persona de 2005 basado en la película, protagonizado por el Bond de Sean Connery con gadgets y secciones de conducción.",
   notes: "Unofficial Android port of the Xbox version built with XboxXBE-Recomp. Bring your own copy of the game.",
   notesEs: "Port no oficial para Android de la versión de Xbox creado con XboxXBE-Recomp. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/007%20-%20From%20Russia%20with%20Love%20(USA).png",
-      alt: "007: From Russia with Love gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/007-from-russia-with-love.svg",
     alt: "007: From Russia with Love (generated cover)",

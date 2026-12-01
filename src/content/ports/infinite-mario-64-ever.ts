@@ -43,13 +43,6 @@ export const infiniteMario64Ever: Port = {
       size: "40.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Mario%2064%20(USA).png",
-      alt: "Super Mario 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://img.itch.zone/aW1nLzE1MjEwNzc3LnBuZw==/original/EubFkM.png",
     alt: "Super Mario 64 (cover)",

@@ -27,13 +27,6 @@ export const hybridHeavenPcDanielgomesvieira2000: Port = {
       size: "18.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Hybrid%20Heaven%20(USA).png",
-      alt: "Hybrid Heaven gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/db/Hybridheaven.jpg",
     alt: "Hybrid Heaven (box art)",

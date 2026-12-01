@@ -41,13 +41,6 @@ export const residentEvilUmbrellaChroniclesPc: Port = {
       size: "34.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Resident%20Evil_%20The%20Umbrella%20Chronicles%20(USA).png",
-      alt: "Resident Evil: The Umbrella Chronicles gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Resident_Evil%2C_The_Umbrella_Chronicles_%282007_video_game%29.jpg",
     alt: "Resident Evil: The Umbrella Chronicles (box art)",

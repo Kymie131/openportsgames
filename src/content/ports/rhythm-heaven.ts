@@ -20,13 +20,6 @@ export const RhythmHeaven: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Rhythm%20Heaven%20(USA).png",
-      alt: "Rhythm Heaven gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Rhythm_Heaven_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     alt: "Rhythm Heaven (cover)",

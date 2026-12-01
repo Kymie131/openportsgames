@@ -25,13 +25,6 @@ export const splatpc: Port = {
   summaryEs: "Splatoon es un videojuego de disparos en tercera persona desarrollado por Nintendo EAD y publicado para la consola Wii U. Fue lanzado a nivel mundial el 29 de mayo de 2015 y se trata de la primera entrega de la saga Splatoon.",
   notes: "Native PC port of Splatoon (Wii U) for Windows and Linux with a Vulkan renderer. Ships no game files: you must supply your own copy.",
   notesEs: "Port nativo a PC de Splatoon (Wii U) para Windows y Linux con renderizador Vulkan. No incluye archivos del juego: debes aportar tu propia copia.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Splatoon%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "Splatoon gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/splatoon.svg",
     alt: "Splatoon (generated cover)",

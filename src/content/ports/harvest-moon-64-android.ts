@@ -28,13 +28,6 @@ export const harvestMoon64Android: Port = {
       size: "6.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Harvest%20Moon%2064%20(USA).png",
-      alt: "Harvest Moon 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6a/Harvest_Moon_64_Coverart.png",
     alt: "Harvest Moon 64 (box art)",

@@ -25,13 +25,6 @@ export const defJamFightForNySwitch: Port = {
   summaryEs: "Def Jam: Fight for NY es el juego de lucha hip-hop de 2004 con escenarios callejeros, bandas y combate con el entorno.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Def%20Jam%20-%20Fight%20for%20NY%20(USA).png",
-      alt: "Def Jam: Fight for NY gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3a/Def_Jam_Fight_for_NY.jpg",
     alt: "Def Jam: Fight for NY (box art)",

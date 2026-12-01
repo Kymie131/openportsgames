@@ -29,13 +29,6 @@ export const pointBlankRecompiled: Port = {
       size: "37.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Point%20Blank%20(USA).png",
-      alt: "Point Blank gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Point%20Blank%20(USA).png",
     alt: "Point Blank (box art)",

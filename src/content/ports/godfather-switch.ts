@@ -25,13 +25,6 @@ export const godfatherSwitch: Port = {
   summaryEs: "The Godfather es el juego de mundo abierto de 2006 en el que un gánster personalizado asciende en la familia Corleone.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Godfather%2C%20The%20(USA).png",
-      alt: "The Godfather gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-godfather.svg",
     alt: "The Godfather (generated cover)",

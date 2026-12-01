@@ -36,13 +36,6 @@ export const CtwNative: Port = {
       size: "4.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Grand%20Theft%20Auto%20-%20Chinatown%20Wars%20(USA).png",
-      alt: "Grand Theft Auto: Chinatown Wars gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/ChinatownWars.jpg",
     alt: "Grand Theft Auto: Chinatown Wars (box art)",

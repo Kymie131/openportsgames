@@ -25,13 +25,6 @@ export const fatalFrameRecomp: Port = {
     "Static recompilation of Fatal Frame (PlayStation 2) with ReXGlue. It requires your own game data.",
   notesEs:
     "Recompilación estática de Fatal Frame (PlayStation 2) con ReXGlue. Requiere tus propios datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Fatal%20Frame%20(USA).png",
-      alt: "Fatal Frame gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b7/Fatal_Frame_Coverart.png",
     alt: "Fatal Frame (box art)",

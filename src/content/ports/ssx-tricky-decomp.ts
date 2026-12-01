@@ -27,13 +27,6 @@ export const ssxTrickyDecomp: Port = {
     "Matching decompilation of SSX Tricky. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación matching de SSX Tricky. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/SSX%20Tricky%20(USA).png",
-      alt: "SSX Tricky gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg",
     alt: "SSX Tricky (cover)",

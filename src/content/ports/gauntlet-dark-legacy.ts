@@ -20,13 +20,6 @@ export const GauntletDarkLegacy: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Gauntlet%20-%20Dark%20Legacy%20(USA).png",
-      alt: "Gauntlet Dark Legacy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Gauntlet_Dark_Legacy_Coverart.png",
     alt: "Gauntlet Dark Legacy (cover)",

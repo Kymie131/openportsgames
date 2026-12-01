@@ -40,13 +40,6 @@ export const princeOfPersiaSandsOfTimeAndroid: Port = {
       size: "31.0 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA).png",
-      alt: "Prince of Persia: The Sands of Time gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13600/header.jpg?t=1720535333",
     alt: "Prince of Persia: The Sands of Time (Steam header)",

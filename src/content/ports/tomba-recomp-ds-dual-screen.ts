@@ -27,13 +27,6 @@ export const tombaRecompDsDualScreen: Port = {
       size: "117.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tomba!%202%20-%20The%20Evil%20Swine%20Return%20(USA).png",
-      alt: "Tomba! 2: The Evil Swine Return gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/ff/Tomba%21_2_-_The_Evil_Swine_Return_Coverart.png",
     alt: "Tomba! 2: The Evil Swine Return (box art)",

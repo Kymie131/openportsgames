@@ -25,13 +25,6 @@ export const guitarHeroVita: Port = {
   summaryEs: "Guitar Hero es el juego de ritmo de 2005 que popularizó los mandos de guitarra de plástico, con versiones de temas de rock tocadas siguiendo las notas en pantalla.",
   notes: "Guitar Hero port for the PS Vita, in alpha. Bring your own game files.",
   notesEs: "Port de Guitar Hero para PS Vita, en alfa. Aporta tus propios archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Guitar%20Hero%20(USA).png",
-      alt: "Guitar Hero gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/guitar-hero.svg",
     alt: "Guitar Hero (generated cover)",

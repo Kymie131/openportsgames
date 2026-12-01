@@ -47,13 +47,6 @@ export const armoredCoreMasterOfArenaRecomp: Port = {
       size: "22.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Armored%20Core%20-%20Master%20of%20Arena%20(USA)%20(Disc%201).png",
-      alt: "Armored Core: Master of Arena gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Armored%20Core%20-%20Master%20of%20Arena%20(Japan).png",
     alt: "Armored Core: Master of Arena (box art)",

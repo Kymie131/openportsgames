@@ -27,13 +27,6 @@ export const diddyKongRacingWii: Port = {
       size: "3.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Diddy%20Kong%20Racing%20(USA)%20(En%2CFr).png",
-      alt: "Diddy Kong Racing gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png",
     alt: "Diddy Kong Racing (box art)",

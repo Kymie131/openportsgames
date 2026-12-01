@@ -20,13 +20,6 @@ export const zeldaIi2pSplitscreenAndroid: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo Entertainment System"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Zelda%20II%20-%20The%20Adventure%20of%20Link%20(USA).png",
-      alt: "Zelda II: The Adventure of Link gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/Zelda_II_The_Adventure_of_Link_box.jpg",
     alt: "Zelda II: The Adventure of Link (box art)",

@@ -21,13 +21,6 @@ export const kOnHoukagoLivePc: Port = {
       size: "86.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/K-ON!%20Houkago%20Live!!%20(Japan).png",
-      alt: "K-On! Houkago Live!! gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/k-on-houkago-live.svg",
     alt: "K-On! Houkago Live!! (generated cover)",

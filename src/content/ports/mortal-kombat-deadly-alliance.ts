@@ -20,13 +20,6 @@ export const MortalKombatDeadlyAlliance: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Xbox"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Mortal%20Kombat%20-%20Deadly%20Alliance%20(USA).png",
-      alt: "Mortal Kombat: Deadly Alliance gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/32/MK_Deadly_Alliance_Cover_Art.png",
     alt: "Mortal Kombat: Deadly Alliance (cover)",

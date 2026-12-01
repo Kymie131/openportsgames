@@ -21,13 +21,6 @@ export const superMarioGalaxyAndroid: Port = {
   sourceVerified: true,
   originalSystems: ["Wii"],
   related: ["petari", "super-mario-galaxy-nebula"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Super%20Mario%20Galaxy%20(USA).png",
-      alt: "Super Mario Galaxy gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
     alt: "Super Mario Galaxy (box art)",

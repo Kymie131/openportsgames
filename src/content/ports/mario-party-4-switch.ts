@@ -25,13 +25,6 @@ export const marioParty4Switch: Port = {
   summaryEs: "Mario Party 4 es un juego de tablero de 2002 con minijuegos para GameCube, en el que cuatro jugadores compiten por estrellas en tableros temáticos.",
   notes: "Native Nintendo Switch homebrew port of Party Board with Vulkan (NVK), 60 fps, sound, movies and 4 players. Bring your own disc.",
   notesEs: "Port homebrew nativo para Nintendo Switch de Party Board con Vulkan (NVK), 60 fps, sonido, vídeos y 4 jugadores. Aporta tu propio disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mario%20Party%204%20(USA).png",
-      alt: "Mario Party 4 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/58/Mario_Party_4.jpg",
     alt: "Mario Party 4 (box art)",

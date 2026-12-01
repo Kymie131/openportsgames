@@ -20,13 +20,6 @@ export const Chulip: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Chulip%20(USA).png",
-      alt: "Chulip gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6e/Coverchulip.jpg",
     alt: "Chulip (cover)",

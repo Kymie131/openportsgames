@@ -24,13 +24,6 @@ export const persona3FesRecompiled: Port = {
   aiDisclosure: {"source":"https://github.com/poopoocacacacaca/p3fes-recompiled","quote":"AI-Powered Static Recompilation of Persona 3 FES (USA)"},
   summary: "Persona 3, released outside Japan as Shin Megami Tensei: Persona 3, is a 2006 role-playing video game developed by Atlus. It is the fourth main installment in the Persona series. It was originally released for the PlayStation 2 in Japan in 2006 and in North America in 2007. It has received several enhanced re-releases and ports: Persona 3 FES, an extended version featuring a new playable epilogue and other changes, was released for the PlayStation 2 in Japan in 2007 and worldwide in 2008.",
   summaryEs: "Persona 3 FES es un videojuego de rol en 2007.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Persona%203%20FES%20(Europe).png",
-      alt: "Persona 3 FES gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Persona%203%20FES%20(Europe).png",
     alt: "Persona 3 FES (box art)",

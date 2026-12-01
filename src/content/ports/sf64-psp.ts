@@ -26,13 +26,6 @@ export const sf64Psp: Port = {
     "Port of Star Fox 64 to the PlayStation Portable, based on the decompilation. Requires your own ROM.",
   notesEs:
     "Port de Star Fox 64 a la PlayStation Portable, basado en la decompilación. Requiere tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Fox%2064%20(USA).png",
-      alt: "Star Fox 64 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/icon_thumb/2b962f0b627cf45414b498eb963dde7d.png",
     alt: "Star Fox 64 (cover)",

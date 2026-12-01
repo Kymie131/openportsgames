@@ -26,13 +26,6 @@ export const ratchetGladiatorPc: Port = {
   summaryEs: "Ratchet: Gladiator (Deadlocked en Norteamérica) es un juego de acción y plataformas de 2005 en el que Ratchet es obligado a participar en un espectáculo de combate gladiatorial.",
   notes: "Native, non-emulated PC port of the PAL version by static recompilation with its own GPU renderer; a PS Vita version is planned. No game files are included.",
   notesEs: "Port nativo para PC, sin emulación, de la versión PAL por recompilación estática con su propio renderizador GPU; hay una versión para PS Vita planeada. No incluye archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Ratchet%20-%20Gladiator%20(Europe%2C%20Australia)%20(En%2CFr%2CDe%2CEs%2CIt).png",
-      alt: "Ratchet: Gladiator gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/ratchet-gladiator.svg",
     alt: "Ratchet: Gladiator (generated cover)",

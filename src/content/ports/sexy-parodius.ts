@@ -42,13 +42,6 @@ export const SexyParodius: Port = {
       size: "24.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Sexy%20Parodius%20(Japan).png",
-      alt: "Sexy Parodius gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/09/Sexy_Parodius.jpg",
     alt: "Sexy Parodius (box art)",

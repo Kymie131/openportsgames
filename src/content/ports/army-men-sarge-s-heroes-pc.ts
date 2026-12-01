@@ -20,13 +20,6 @@ export const armyMenSargeSHeroesPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Army%20Men%20-%20Sarge's%20Heroes%20(USA).png",
-      alt: "Army Men: Sarge's Heroes gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Army_Men_Sarge%E2%80%99s_Heroes_Cover.jpg",
     alt: "Army Men: Sarge's Heroes (box art)",

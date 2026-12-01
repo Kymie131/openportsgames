@@ -47,13 +47,6 @@ export const colonyWarsRecomp: Port = {
       size: "21.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Colony%20Wars%20(USA)%20(Disc%201).png",
-      alt: "Colony Wars gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Colony%20Wars%20(USA).png",
     alt: "Colony Wars (box art)",

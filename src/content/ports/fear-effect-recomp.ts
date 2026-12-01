@@ -47,13 +47,6 @@ export const fearEffectRecomp: Port = {
       size: "21.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Fear%20Effect%20(USA).png",
-      alt: "Fear Effect gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Fear%20Effect%20(Europe)%20(En,Es,It).png",
     alt: "Fear Effect (box art)",

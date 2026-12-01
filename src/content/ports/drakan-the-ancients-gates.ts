@@ -20,13 +20,6 @@ export const DrakanTheAncientsGates: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Drakan%20-%20The%20Ancients'%20Gates%20(USA).png",
-      alt: "Drakan: The Ancients' Gates gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/16/Drakan_-_The_Ancients%27_Gates_Coverart.png",
     alt: "Drakan: The Ancients' Gates (cover)",

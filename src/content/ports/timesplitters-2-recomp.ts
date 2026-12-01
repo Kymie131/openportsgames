@@ -24,13 +24,6 @@ export const timesplitters2Recomp: Port = {
   summaryEs: "TimeSplitters 2 es la segunda entrega de la saga TimeSplitters, dándole a la saga un tremendo cambio respecto a su antecesor, TimeSplitters. Su sucesor fue TimeSplitters Future Perfect. Este videojuego, lanzado en 2002 continúa con la acción directa a la que incitaba TimeSplitters pero mejorada en diversos aspectos:- Los gráficos mejoraban y aparecián escenas de video en consecuencia. - El listado de niveles y personajes aumentaba conservando antiguos y creando nuevos. - Los modos de juego también aumentaban dándole al juego multijugador más posibilidades.",
   notes: "Community entry from PortsDR. No repository is public; the game is not included.",
   notesEs: "Entrada comunitaria de PortsDR. No hay repositorio público; el juego no se incluye.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/TimeSplitters%202%20(USA).png",
-      alt: "TimeSplitters 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6b/Timesplitters2.JPG",
     alt: "TimeSplitters 2 (box art)",

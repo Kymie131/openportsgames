@@ -33,13 +33,6 @@ export const pikmin3Recomp: Port = {
     minimum:
       "Windows 10/11 64-bit, a Vulkan 1.1 GPU, Visual Studio 2022, the Vulkan SDK, Python 3.9+ and about 15 GB free",
   },
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Pikmin%203%20(USA)%20(En%2CFr%2CEs)%20(Rev%201).png",
-      alt: "Pikmin 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/53/Pikmin_3_box_artwork.png",
     alt: "Pikmin 3 (box art)",

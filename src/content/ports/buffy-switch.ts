@@ -25,13 +25,6 @@ export const buffySwitch: Port = {
   summaryEs: "Buffy the Vampire Slayer es el juego de acción de 2002 para Xbox con artes marciales, estacas y localizaciones de Sunnydale.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Buffy%20the%20Vampire%20Slayer%20(USA).png",
-      alt: "Buffy the Vampire Slayer gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/buffy-the-vampire-slayer.svg",
     alt: "Buffy the Vampire Slayer (generated cover)",

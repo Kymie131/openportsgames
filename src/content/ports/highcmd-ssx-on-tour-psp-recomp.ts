@@ -30,13 +30,6 @@ export const highcmdSsxOnTourPspRecomp: Port = {
       size: "13.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/SSX%20On%20Tour%20(USA).png",
-      alt: "SSX On Tour gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d6/SSX_on_Tour.jpg",
     alt: "SSX On Tour (box art)",

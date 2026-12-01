@@ -29,13 +29,6 @@ export const marioParty2Recomp: Port = {
     "Static recompilation of the US Nintendo 64 release for Windows and Linux, built with N64Recomp and RT64. It adds widescreen boards, frame interpolation and a browser build, and needs your own ROM.",
   notesEs:
     "Recompilación estática de la versión estadounidense de Nintendo 64 para Windows y Linux, hecha con N64Recomp y RT64. Añade tableros en pantalla ancha, interpolación de frames y una versión de navegador, y necesita tu propia ROM.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mario%20Party%202%20(USA).png",
-      alt: "Mario Party 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/mario-party-2.svg",
     alt: "Mario Party 2 (generated cover)",

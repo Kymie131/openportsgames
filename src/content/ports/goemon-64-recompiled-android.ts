@@ -28,13 +28,6 @@ export const goemon64RecompiledAndroid: Port = {
       size: "24.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mystical%20Ninja%20Starring%20Goemon%20(USA).png",
-      alt: "Mystical Ninja Starring Goemon gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9e/MysticalNinjaStarringGoemon.jpg",
     alt: "Mystical Ninja Starring Goemon (box art)",

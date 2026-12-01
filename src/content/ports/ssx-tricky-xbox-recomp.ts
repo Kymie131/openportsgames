@@ -21,13 +21,6 @@ export const ssxTrickyXboxRecomp: Port = {
   sourceVerified: true,
   originalSystems: ["Xbox"],
   related: ["ssx-tricky-decomp","ssx-tricky-opentricky"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/SSX%20Tricky%20(USA).png",
-      alt: "SSX Tricky gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg",
     alt: "SSX Tricky (box art)",

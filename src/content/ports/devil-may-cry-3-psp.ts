@@ -26,13 +26,6 @@ export const devilMayCry3Psp: Port = {
   summaryEs: "Devil May Cry 3: Special Edition es una versión de 2006 del juego de acción estilizado de Capcom, que añade a Vergil como personaje jugable y modos extra.",
   notes: "Highly experimental PSP port of the game. Bring your own copy of the game.",
   notesEs: "Port experimental para PSP del juego. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Devil%20May%20Cry%203%20-%20Special%20Edition%20(Japan)%20(En%2CJa).png",
-      alt: "Devil May Cry 3: Special Edition gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/devil-may-cry-3-special-edition.svg",
     alt: "Devil May Cry 3: Special Edition (generated cover)",

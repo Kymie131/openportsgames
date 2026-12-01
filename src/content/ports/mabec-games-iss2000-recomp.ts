@@ -34,13 +34,6 @@ export const mabecGamesIss2000Recomp: Port = {
       size: "12.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/International%20Superstar%20Soccer%202000%20(USA)%20(En%2CEs).png",
-      alt: "International Superstar Soccer 2000 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5c/International_Superstar_Soccer_2000_Coverart.png",
     alt: "International Superstar Soccer 2000 (box art)",

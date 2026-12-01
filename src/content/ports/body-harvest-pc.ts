@@ -27,13 +27,6 @@ export const bodyHarvestPc: Port = {
       size: "17.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Body%20Harvest%20(USA).png",
-      alt: "Body Harvest gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg",
     alt: "Body Harvest (box art)",

@@ -22,13 +22,6 @@ export const soulcaliburPc: Port = {
   originalSystems: ["Dreamcast"],
   summary: "Soulcalibur is a fighting game franchise developed by Bandai Namco Studios and published by Bandai Namco Entertainment.",
   summaryEs: "Soulcalibur es una serie de videojuego de lucha basados en armas cuerpo a cuerpo con una historia fantástica, de Namco Bandai Games. La serie gira en torno a una espada que, después de años de derramamiento de sangre y odio, obtiene su propia alma, la Soul Edge, y la espada para contrarrestarla, Soul Calibur. La principal particularidad de esta serie es que cada personaje tiene su propia y única arma, y un estilo de lucha variado.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Soulcalibur%20(USA).png",
-      alt: "Soulcalibur gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/soulcalibur.svg",
     alt: "SoulCalibur (generated cover)",

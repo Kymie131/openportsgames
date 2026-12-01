@@ -32,13 +32,6 @@ export const syphonFilter2Recompiled: Port = {
       size: "27.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Syphon%20Filter%202%20(USA).png",
-      alt: "Syphon Filter 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Syphon%20Filter%202%20(Europe)%20(Rev%201).png",
     alt: "Syphon Filter 2 (box art)",

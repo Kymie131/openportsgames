@@ -32,13 +32,6 @@ export const sonicSecretRingsReignition: Port = {
       size: "1264.0 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Sonic%20and%20the%20Secret%20Rings%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
-      alt: "Sonic and the Secret Rings gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Sonic%20and%20the%20Secret%20Rings%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
     alt: "Sonic and the Secret Rings (box art)",

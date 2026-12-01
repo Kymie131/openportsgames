@@ -20,13 +20,6 @@ export const Splatoon: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii U"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Splatoon%20(USA)%20(En%2CFr%2CEs).png",
-      alt: "Splatoon gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/a/a8/Splatoon_monochrome_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     alt: "Splatoon (cover)",

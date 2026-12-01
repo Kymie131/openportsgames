@@ -35,13 +35,6 @@ export const roadTripAndroid: Port = {
       size: "9.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Road%20Trip%20(USA).png",
-      alt: "Road Trip gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1998390/header.jpg?t=1653589274",
     alt: "Road Trip (Steam header)",

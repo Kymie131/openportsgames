@@ -24,13 +24,6 @@ export const aboood40091RedPro2: Port = {
   originalSystems: ["Wii U"],
   summary: "New Super Mario Bros. U is a 2012 platform game developed and published by Nintendo as a launch title for the Wii U. A sequel to New Super Mario Bros. Wii and the fourth and final entry in the New Super Mario Bros. series, following New Super Mario Bros. 2, it is the first Super Mario game to feature high-definition graphics. The plot follows Mario on his way to rescue Princess Peach and her castle from Bowser. The game retains the cooperative multiplayer mode from its prior entry.",
   summaryEs: "New Super Mario Bros. U es un videojuego de plataformas de 2012 desarrollado y publicado por Nintendo como título de lanzamiento para Wii U. Es la secuela de New Super Mario Bros. Wii y la cuarta y última entrega de la serie New Super Mario Bros., tras New Super Mario Bros. 2. En el juego, el jugador asume el papel de Mario en su camino para rescatar a la Princesa Peach y su castillo de Bowser. También es la primera entrega de la serie Super Mario en presentar gráficos de alta definición; el juego conserva el modo multijugador cooperativo de la entrega anterior.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/New%20Super%20Mario%20Bros.%20U%20(USA)%20(En%2CFr%2CEs)%20(Rev%202).png",
-      alt: "New Super Mario Bros. U gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii%20U/Named_Boxarts/New%20Super%20Mario%20Bros.%20U%20(Japan).png",
     alt: "New Super Mario Bros. U (box art)",

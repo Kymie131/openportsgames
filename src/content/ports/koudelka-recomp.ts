@@ -47,13 +47,6 @@ export const koudelkaRecomp: Port = {
       size: "24.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Koudelka%20(USA).png",
-      alt: "Koudelka gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Koudelka%20(Europe).png",
     alt: "Koudelka (box art)",

@@ -20,13 +20,6 @@ export const kenGriffeyJrSSlugfestPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Ken%20Griffey%20Jr.'s%20Slugfest%20(USA).png",
-      alt: "Ken Griffey Jr.'s Slugfest gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/71/Ken_Griffey_Jr.%27s_Slugfest_cover.png",
     alt: "Ken Griffey Jr.'s Slugfest (box art)",

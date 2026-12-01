@@ -20,13 +20,6 @@ export const ResidentEvilCodeVeronicaX: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20(USA).png",
-      alt: "Resident Evil – Code: Veronica X gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/44/RECV_boxart.jpg",
     alt: "Resident Evil – Code: Veronica X (box art)",

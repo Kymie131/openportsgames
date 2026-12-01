@@ -26,13 +26,6 @@ export const newSuperMarioBrosWiiSwitch: Port = {
   summaryEs: "New Super Mario Bros. Wii es un juego de plataformas de desplazamiento lateral de 2009 desarrollado y publicado por Nintendo. Hasta cuatro jugadores corren, saltan y usan potenciadores en ocho mundos.",
   notes: "Nintendo Switch homebrew port of New Super Mario Bros. Wii, still in development. Bring your own game files.",
   notesEs: "Port homebrew para Nintendo Switch de New Super Mario Bros. Wii, aún en desarrollo. Aporta tus propios archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/New%20Super%20Mario%20Bros.%20Wii%20(USA).png",
-      alt: "New Super Mario Bros. Wii gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
     alt: "New Super Mario Bros. Wii (box art)",

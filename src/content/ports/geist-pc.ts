@@ -25,13 +25,6 @@ export const geistPc: Port = {
   summaryEs: "Geist es un juego de acción y aventura en primera persona de 2005 en el que un hombre separado de su cuerpo posee objetos y enemigos para escapar de un laboratorio.",
   notes: "Native Windows port via static recompilation, built from your own disc, with up to 8x resolution, texture packs and keyboard/mouse support.",
   notesEs: "Port nativo para Windows por recompilación estática, creado desde tu propio disco, con hasta 8x de resolución, paquetes de texturas y ratón/teclado.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Geist%20(USA).png",
-      alt: "Geist gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/geist.svg",
     alt: "Geist (generated cover)",

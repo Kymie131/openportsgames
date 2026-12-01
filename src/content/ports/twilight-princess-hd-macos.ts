@@ -20,13 +20,6 @@ export const twilightPrincessHdMacos: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii U"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Twilight%20Princess%20HD%20(USA)%20(En%2CFr%2CEs)%20(Rev%202).png",
-      alt: "The Legend of Zelda: Twilight Princess HD gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
     alt: "The Legend of Zelda: Twilight Princess HD (box art)",

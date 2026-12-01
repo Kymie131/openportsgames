@@ -27,13 +27,6 @@ export const huntersRecompDualScreen: Port = {
       size: "102.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Metroid%20Prime%20-%20Hunters%20(USA).png",
-      alt: "Metroid Prime: Hunters gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b2/Mph_cover_updated.jpg",
     alt: "Metroid Prime: Hunters (box art)",

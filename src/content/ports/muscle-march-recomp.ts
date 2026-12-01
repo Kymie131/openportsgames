@@ -20,13 +20,6 @@ export const muscleMarchRecomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Muscle%20March%20(USA)%20(WiiWare).png",
-      alt: "Muscle March gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c7/Muscle_March_Coverart.png",
     alt: "Muscle March (box art)",

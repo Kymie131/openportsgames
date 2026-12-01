@@ -30,13 +30,6 @@ export const nfroggyOpenmadoola: Port = {
       size: "1.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/The%20Wing%20of%20Madoola%20(USA).png",
-      alt: "The Wing of Madoola gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/The%20Wing%20of%20Madoola%20(USA).png",
     alt: "The Wing of Madoola (box art)",

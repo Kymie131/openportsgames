@@ -26,13 +26,6 @@ export const demonsSoulsPs3RecompTimboat: Port = {
   summaryEs: "Demon's Souls es el RPG de acción de 2009 de FromSoftware que inició la saga Souls, ambientado en el reino de Boletaria.",
   notes: "Native Windows port of the PS3 version (BLUS-30443) via ps3recomp, with European disc support, QoL fixes and a new launcher. Bring your own disc image.",
   notesEs: "Port nativo para Windows de la versión de PS3 (BLUS-30443) vía ps3recomp, con soporte del disco europeo, mejoras de calidad de vida y nuevo lanzador. Aporta tu propia imagen del disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Demon's%20Souls%20(USA).png",
-      alt: "Demon's Souls gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg",
     alt: "Demon's Souls (box art)",

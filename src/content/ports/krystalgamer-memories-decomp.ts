@@ -26,13 +26,6 @@ export const krystalgamerMemoriesDecomp: Port = {
   summaryEs: "Yu-Gi-Oh! Forbidden Memories, es un videojuego basado en el manga y series de anime Yu-Gi-Oh!.",
   notes: "Yu-Gi-Oh! Forbidden Memories: decompilation by krystalgamer for Windows. Bring your own copy of the game.",
   notesEs: "Yu-Gi-Oh! Forbidden Memories: decompilación de krystalgamer para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Yu-Gi-Oh!%20Forbidden%20Memories%20(USA).png",
-      alt: "Yu-Gi-Oh! Forbidden Memories gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
     alt: "Yu-Gi-Oh! Forbidden Memories (box art)",

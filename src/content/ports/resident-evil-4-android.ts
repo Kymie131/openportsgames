@@ -25,13 +25,6 @@ export const residentEvil4Android: Port = {
   summaryEs: "Resident Evil 4 es un juego de terror y supervivencia de 2005 de Capcom. Leon Kennedy lucha contra aldeanos infectados en la España rural para rescatar a la hija del presidente. Esta versión sigue el prototipo de GameCube de noviembre de 2004.",
   notes: "Modded build of CubeEvil4 for Android with controller support and OpenGL ES 3, plus experimental Vulkan. Bring your own game data.",
   notesEs: "Compilación modificada de CubeEvil4 para Android con soporte de mando y OpenGL ES 3, además de Vulkan experimental. Aporta tus propios datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Resident%20Evil%204%20(USA)%20(Disc%201).png",
-      alt: "Resident Evil 4 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d9/Resi4-gc-cover.jpg",
     alt: "Resident Evil 4 (box art)",

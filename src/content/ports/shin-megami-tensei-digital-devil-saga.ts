@@ -20,13 +20,6 @@ export const ShinMegamiTenseiDigitalDevilSaga: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%20(USA).png",
-      alt: "Shin Megami Tensei: Digital Devil Saga gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%20(Europe).png",
     alt: "Shin Megami Tensei: Digital Devil Saga (box art)",

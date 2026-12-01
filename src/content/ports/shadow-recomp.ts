@@ -29,13 +29,6 @@ export const shadowRecomp: Port = {
     "Static recompilation of Shadow the Hedgehog (GameCube) for Windows, with real-time shadows. Ships no game files: you must supply your own disc.",
   notesEs:
     "Recompilación estática de Shadow the Hedgehog (GameCube) para Windows, con sombras en tiempo real. No incluye archivos del juego: debes aportar tu propio disco.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Shadow%20the%20Hedgehog%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
-      alt: "Shadow the Hedgehog gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/ShadowTheHedgehogSA2.png",
     alt: "Shadow the Hedgehog (box art)",

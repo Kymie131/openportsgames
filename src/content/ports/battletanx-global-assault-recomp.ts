@@ -38,13 +38,6 @@ export const battletanxGlobalAssaultRecomp: Port = {
       size: "5.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/BattleTanx%20-%20Global%20Assault%20(USA).png",
-      alt: "BattleTanx: Global Assault gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/BattleTanx%20-%20Global%20Assault%20(USA).png",
     alt: "BattleTanx: Global Assault (box art)",

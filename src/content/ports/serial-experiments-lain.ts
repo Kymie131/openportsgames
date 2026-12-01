@@ -39,13 +39,6 @@ export const SerialExperimentsLain: Port = {
       size: "1.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Serial%20Experiments%20Lain%20(Japan)%20(Disc%201).png",
-      alt: "Serial Experiments Lain gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Serial%20Experiments%20Lain%20(Japan).png",
     alt: "Serial Experiments Lain (box art)",

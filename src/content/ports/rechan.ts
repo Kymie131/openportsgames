@@ -27,13 +27,6 @@ export const rechan: Port = {
       size: "10.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Jackie%20Chan%20Stuntmaster%20(USA).png",
-      alt: "Jackie Chan: Stuntmaster gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg",
     alt: "Jackie Chan: Stuntmaster (box art)",

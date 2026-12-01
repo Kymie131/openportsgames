@@ -27,13 +27,6 @@ export const legendOfManaDecomp: Port = {
     "Matching decompilation of Legend of Mana (PlayStation). A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación matching de Legend of Mana (PlayStation). Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Legend%20of%20Mana%20(USA).png",
-      alt: "Legend of Mana gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Legend%20of%20Mana%20(USA).png",
     alt: "Legend of Mana (box art)",

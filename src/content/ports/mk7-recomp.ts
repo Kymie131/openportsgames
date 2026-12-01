@@ -29,13 +29,6 @@ export const mk7Recomp: Port = {
     "Static recompilation of Mario Kart 7 with mod support. Compatibility with CTGP-7 is not confirmed. No game files are included.",
   notesEs:
     "Recompilación estática de Mario Kart 7 con soporte de mods. La compatibilidad con CTGP-7 no está confirmada. No incluye archivos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Mario%20Kart%207%20(USA).png",
-      alt: "Mario Kart 7 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Mario_Kart_7_box_art.jpg",
     alt: "Mario Kart 7 (box art)",

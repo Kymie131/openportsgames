@@ -26,13 +26,6 @@ export const kazuyetteRrPcPort: Port = {
   summaryEs: "Ridge Racer es un videojuego de carreras desarrollado y publicado por Namco de 1993. Se lanzó inicialmente en la placa de sistema arcade Namco System 22 y se transfirió a la consola PlayStation en 1994. Es el primer título de la serie Ridge Racer lanzada para arcades y consolas domésticas. El objetivo es terminar en primer lugar en una serie de carreras. La versión de PlayStation es compatible con el controlador NeGcon de Namco.",
   notes: "Ridge Racer: source port by kazuyette for Windows. Bring your own copy of the game.",
   notesEs: "Ridge Racer: source port de kazuyette para Windows. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Ridge%20Racer%20(USA).png",
-      alt: "Ridge Racer gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ridge%20Racer%20(USA).png",
     alt: "Ridge Racer (box art)",

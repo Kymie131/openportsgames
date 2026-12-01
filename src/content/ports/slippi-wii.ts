@@ -25,13 +25,6 @@ export const slippiWii: Port = {
   summaryEs: "Super Smash Bros. Melee es un juego de lucha de 2001 de HAL Laboratory. Slippi añade netcode rollback y emparejamiento en línea al juego original.",
   notes: "Unofficial Slippi Online for the Wii, letting a real Wii play Direct and Unranked matches against Slippi Dolphin. Bring your own game disc.",
   notesEs: "Slippi Online no oficial para Wii, que permite jugar partidas Direct y Unranked desde una Wii real contra Slippi Dolphin. Aporta tu propio disco del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Smash%20Bros.%20Melee%20(USA).png",
-      alt: "Super Smash Bros. Melee gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Super_Smash_Bros_Melee_box_art.png",
     alt: "Super Smash Bros. Melee (box art)",

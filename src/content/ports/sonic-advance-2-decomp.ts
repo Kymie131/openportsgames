@@ -27,13 +27,6 @@ export const sonicAdvance2Decomp: Port = {
     "Decompilation and port of Sonic Advance 1 and 2. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación y port de Sonic Advance 1 y 2. Código de investigación; requiere archivos del juego de una copia que poseas.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Sonic%20Advance%202%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
-      alt: "Sonic Advance 2 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Sonic_Advance_2_Coverart.png",
     alt: "Sonic Advance 2 (cover)",

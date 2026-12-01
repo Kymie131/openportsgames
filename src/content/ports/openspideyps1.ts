@@ -21,13 +21,6 @@ export const Openspideyps1: Port = {
       size: "171.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spider-Man%20(USA).png",
-      alt: "Spider-Man gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/openspideyps1.svg",
     alt: "OpenSpideyPS1 (generated cover)",

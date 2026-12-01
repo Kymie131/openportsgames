@@ -28,13 +28,6 @@ export const mustafasamer93ApocalypsePcNativePort: Port = {
       size: "6.4 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Apocalypse%20(USA).png",
-      alt: "Apocalypse gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Apocalypse%20(Europe).png",
     alt: "Apocalypse (box art)",

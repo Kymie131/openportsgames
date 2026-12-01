@@ -32,13 +32,6 @@ export const persona3Portable3ds: Port = {
       size: "2.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Persona%203%20Portable%20(Japan).png",
-      alt: "Persona 3 Portable gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1809700/header.jpg",
     alt: "Persona 3 Portable (cover art)",

@@ -20,13 +20,6 @@ export const superTennisPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Super Nintendo"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Tennis%20(USA).png",
-      alt: "Super Tennis gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1d/SNES_Super_Tennis_cover_art.jpg",
     alt: "Super Tennis (box art)",

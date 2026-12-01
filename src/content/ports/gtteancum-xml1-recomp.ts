@@ -28,13 +28,6 @@ export const gtteancumXml1Recomp: Port = {
       size: "42.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/X-Men%20Legends%20(USA).png",
-      alt: "X-Men Legends gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/X-Men%20Legends%20(USA).png",
     alt: "X-Men Legends (box art)",

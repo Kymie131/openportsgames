@@ -30,13 +30,6 @@ export const lotrTwoTowersRecomp: Port = {
       size: "153.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Two%20Towers%20(USA).png",
-      alt: "The Lord of the Rings: The Two Towers gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-lord-of-the-rings-the-two-towers.svg",
     alt: "The Lord of the Rings: The Two Towers (generated cover)",

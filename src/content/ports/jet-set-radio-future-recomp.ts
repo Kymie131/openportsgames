@@ -26,13 +26,6 @@ export const jetSetRadioFutureRecomp: Port = {
     "Static recompilation of Jet Set Radio Future (Xbox) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación estática de Jet Set Radio Future (Xbox) para Windows. Necesita tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Jet%20Set%20Radio%20Future%20(USA).png",
-      alt: "Jet Set Radio Future gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7a/JetSetRadioFuturebox.jpg",
     alt: "Jet Set Radio Future (cover)",

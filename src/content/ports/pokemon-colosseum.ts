@@ -21,13 +21,6 @@ export const PokemonColosseum: Port = {
   wip: true,
   sourceVerified: true,
   originalSystems: ["Nintendo GameCube"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Pokemon%20Colosseum%20(USA).png",
-      alt: "Pokemon Colosseum gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pok%C3%A9mon_Colosseum_Coverart.png",
     alt: "Pokemon Colosseum (box art)",

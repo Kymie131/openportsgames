@@ -58,13 +58,6 @@ export const strikers: Port = {
       size: "11.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Strikers%20(USA).png",
-      alt: "Super Mario Strikers gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://raw.githubusercontent.com/new-coke/strikers/refs/heads/main/smstrikers-port/assets/icon/strikers.ico",
     alt: "Super Mario Strikers (cover)",

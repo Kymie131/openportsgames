@@ -27,13 +27,6 @@ export const midtownMadness3: Port = {
       size: "64.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Midtown%20Madness%203%20(USA).png",
-      alt: "Midtown Madness 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/47/Midtown_Madness_3_Coverart.png",
     alt: "Midtown Madness 3 (box art)",

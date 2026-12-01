@@ -26,13 +26,6 @@ export const breathOfFireIiiRecomp: Port = {
     "Recompilation of Breath of Fire III (PlayStation) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación de Breath of Fire III (PlayStation) para Windows. Necesita tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Breath%20of%20Fire%20III%20(USA).png",
-      alt: "Breath of Fire III gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Breath%20of%20Fire%20III%20(USA).png",
     alt: "Breath of Fire III (box art)",

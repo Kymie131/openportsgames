@@ -26,13 +26,6 @@ export const KirbysReturnToDreamLandKirbyWiiRecomp: Port = {
       size: "42.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Kirby's%20Return%20to%20Dream%20Land%20(USA).png",
-      alt: "Kirby's Return to Dream Land gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d4/Kirbys_return_to_dreamland_boxart.jpg",
     alt: "Kirby's Return to Dream Land (box art)",

@@ -25,13 +25,6 @@ export const castlevaniaCurseOfDarknessSwitch: Port = {
   summaryEs: "Castlevania: Curse of Darkness es el juego de acción 3D de 2005 con creación de Devil Forgemaster y un gran castillo.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Castlevania%20-%20Curse%20of%20Darkness%20(USA).png",
-      alt: "Castlevania: Curse of Darkness gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/CurseOfDarkness_NA_Cover.webp",
     alt: "Castlevania: Curse of Darkness (box art)",

@@ -21,13 +21,6 @@ export const annepad: Port = {
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
   related: ["pokemon-stadium-recomp","pokemon-stadium-1","pokemon-stadium-2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Pokemon%20Stadium%20(USA).png",
-      alt: "Pokémon Stadium gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Pokemonstadiumbox.jpg",
     alt: "Pokémon Stadium (box art)",

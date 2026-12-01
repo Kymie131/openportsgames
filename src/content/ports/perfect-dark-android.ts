@@ -28,13 +28,6 @@ export const perfectDarkAndroid: Port = {
       size: "14.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Perfect%20Dark%20(USA).png",
-      alt: "Perfect Dark gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/32/Perfect_dark_box.jpg",
     alt: "Perfect Dark (box art)",

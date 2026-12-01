@@ -24,13 +24,6 @@ export const dragonQuestSwordsPc: Port = {
     "Dragon Quest Swords: The Masked Queen and the Tower of Mirrors is a 2007 action role-playing game developed by Genius Sonority and published by Square Enix for the Wii. It uses the Wii Remote as a sword for on-rails first-person combat.",
   summaryEs:
     "Dragon Quest Swords: The Masked Queen and the Tower of Mirrors es un videojuego de rol de acción de 2007 desarrollado por Genius Sonority y publicado por Square Enix para Wii. Usa el mando de Wii como espada en combates en primera persona sobre raíles.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Dragon%20Quest%20Swords_%20The%20Masked%20Queen%20and%20The%20Tower%20of%20Mirrors%20(USA).png",
-      alt: "Dragon Quest Swords: The Masked Queen and the Tower of Mirrors gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Dragon%20Quest%20Swords%20-%20The%20Masked%20Queen%20and%20the%20Tower%20of%20Mirrors%20(USA).png",
     alt: "Dragon Quest Swords: The Masked Queen and the Tower of Mirrors (box art)",

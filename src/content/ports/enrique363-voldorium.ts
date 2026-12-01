@@ -30,13 +30,6 @@ export const enrique363Voldorium: Port = {
       size: "1.7 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Soulcalibur%20(USA).png",
-      alt: "SoulCalibur gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/soulcalibur.svg",
     alt: "SoulCalibur (generated cover)",

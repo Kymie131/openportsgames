@@ -30,13 +30,6 @@ export const heromachineBurnoutRecompilation: Port = {
       size: "136.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Burnout%20(USA).png",
-      alt: "Burnout gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4453600/debb8c4cae0da4901374226c8f851222f43ce630/header.jpg?t=1787899125",
     alt: "Burnout (Steam header)",

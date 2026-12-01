@@ -26,13 +26,6 @@ export const godOfWar3Switch: Port = {
   summaryEs: "God of War III es un juego de acción y aventura de 2010 desarrollado por Santa Monica Studio y publicado por Sony. Kratos escala el monte Olimpo para matar a los dioses que lo traicionaron.",
   notes: "Native Nintendo Switch port of the PS3 game, statically recompiled with ps3recomp. No game data is included.",
   notesEs: "Port nativo para Nintendo Switch del juego de PS3, recompilado estáticamente con ps3recomp. No incluye datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/God%20of%20War%20III%20(USA)%20(v01.03).png",
-      alt: "God of War III gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8b/God_of_War_III_cover_art.jpg",
     alt: "God of War III (box art)",

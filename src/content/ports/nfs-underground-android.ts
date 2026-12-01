@@ -33,13 +33,6 @@ export const nfsUndergroundAndroid: Port = {
       size: "41.5 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Need%20for%20Speed%20-%20Underground%20(USA).png",
-      alt: "Need for Speed: Underground gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg",
     alt: "Need for Speed: Underground (box art)",

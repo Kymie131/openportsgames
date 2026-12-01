@@ -20,13 +20,6 @@ export const KirbyNightmareInDreamLand: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Kirby%20-%20Nightmare%20in%20Dream%20Land%20(USA).png",
-      alt: "Kirby: Nightmare in Dream Land gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/Kirby%27s_Adventure_Coverart.png",
     alt: "Kirby: Nightmare in Dream Land (cover)",

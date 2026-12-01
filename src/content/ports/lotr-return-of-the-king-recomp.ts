@@ -30,13 +30,6 @@ export const lotrReturnOfTheKingRecomp: Port = {
       size: "153.2 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Return%20of%20the%20King%20(USA).png",
-      alt: "The Lord of the Rings: The Return of the King gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-lord-of-the-rings-the-return-of-the-king.svg",
     alt: "The Lord of the Rings: The Return of the King (generated cover)",

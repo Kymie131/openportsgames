@@ -25,13 +25,6 @@ export const blackSwitch: Port = {
   summaryEs: "Black es el shooter en primera persona de 2006 de Criterion conocido por sus entornos destructibles y su acción cinematográfica.",
   notes: "Native Nintendo Switch port of the Xbox version. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch de la versión de Xbox. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Black%20(USA).png",
-      alt: "Black gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/black.svg",
     alt: "Black (generated cover)",

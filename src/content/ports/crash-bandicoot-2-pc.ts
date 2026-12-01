@@ -27,13 +27,6 @@ export const crashBandicoot2Pc: Port = {
       size: "6.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Crash%20Bandicoot%202%20-%20Cortex%20Strikes%20Back%20(USA).png",
-      alt: "Crash Bandicoot 2: Cortex Strikes Back gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/Crash_Bandicoot_2_Cortex_Strikes_Back_Game_Cover.jpg",
     alt: "Crash Bandicoot 2: Cortex Strikes Back (box art)",

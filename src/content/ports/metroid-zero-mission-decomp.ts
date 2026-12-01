@@ -20,13 +20,6 @@ export const metroidZeroMissionDecomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Metroid%20-%20Zero%20Mission%20(USA).png",
-      alt: "Metroid: Zero Mission gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Metroid_--_Zero_Mission_%28box_art%29.jpg",
     alt: "Metroid: Zero Mission (box art)",

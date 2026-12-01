@@ -37,13 +37,6 @@ export const urbanReignPc: Port = {
       size: "21.8 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Urban%20Reign%20(USA).png",
-      alt: "Urban Reign gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6d/Urb-cover.jpg",
     alt: "Urban Reign (box art)",

@@ -30,13 +30,6 @@ export const heromachineBreakdownRecompilation: Port = {
       size: "136.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Breakdown%20(USA).png",
-      alt: "Breakdown gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/breakdown.svg",
     alt: "Breakdown (generated cover)",

@@ -22,13 +22,6 @@ export const ridgeRacerPs1Decomp: Port = {
   originalSystems: ["PlayStation"],
   related: ["ridge-racer-ps1-recomp"],
   region: "Japan",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Ridge%20Racer%20(USA).png",
-      alt: "Ridge Racer gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ridge%20Racer%20(USA).png",
     alt: "Ridge Racer (box art)",

@@ -27,13 +27,6 @@ export const undeadNeighborEatersAndroidNativePort: Port = {
       size: "1.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Zombies%20Ate%20My%20Neighbors%20(USA).png",
-      alt: "Zombies Ate My Neighbors gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Zombies_Ate_My_Neighbors_box.jpg",
     alt: "Zombies Ate My Neighbors (box art)",

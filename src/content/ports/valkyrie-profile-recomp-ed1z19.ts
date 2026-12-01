@@ -28,13 +28,6 @@ export const valkyrieProfileRecompEd1z19: Port = {
       size: "32.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Valkyrie%20Profile%20(USA).png",
-      alt: "Valkyrie Profile gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Valkyrie%20Profile%20(Japan)%20(Rev%201).png",
     alt: "Valkyrie Profile (box art)",

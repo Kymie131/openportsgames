@@ -31,13 +31,6 @@ export const jnmartin84WipeoutDc: Port = {
       size: "311.3 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Wipeout%20(USA).png",
-      alt: "Wipeout gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/wipeout.svg",
     alt: "Wipeout (generated cover)",

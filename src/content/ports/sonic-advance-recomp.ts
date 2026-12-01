@@ -33,13 +33,6 @@ export const sonicAdvanceRecomp: Port = {
       size: "5.6 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Sonic%20Advance%20(USA)%20(En%2CJa).png",
-      alt: "Sonic Advance gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sonic%20Advance%20(USA)%20(En,Ja).png",
     alt: "Sonic Advance (box art)",

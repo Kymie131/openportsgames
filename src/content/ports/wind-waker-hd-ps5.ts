@@ -25,13 +25,6 @@ export const windWakerHdPs5: Port = {
   summaryEs: "The Legend of Zelda: The Wind Waker HD es la remasterización de 2013 para Wii U del juego de GameCube de 2002. Link navega el Gran Mar para rescatar a su hermana y derrotar a Ganondorf.",
   notes: "Native PS5 port of the Wii U remaster, requiring your own game files. No game data is included.",
   notesEs: "Port nativo para PS5 de la remasterización de Wii U, que requiere tus propios archivos. No incluye datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20HD%20(USA%2C%20Asia)%20(En%2CFr%2CEs).png",
-      alt: "The Legend of Zelda: The Wind Waker HD gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-wind-waker-hd.svg",
     alt: "The Legend of Zelda: The Wind Waker HD (generated cover)",

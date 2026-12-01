@@ -33,13 +33,6 @@ export const silentHill3Recomp: Port = {
       size: "33.1 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Silent%20Hill%203%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo).png",
-      alt: "Silent Hill 3 gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Silent%20Hill%203%20(USA)%20(En,Ja,Fr,De,Es,It,Ko).png",
     alt: "Silent Hill 3 (box art)",

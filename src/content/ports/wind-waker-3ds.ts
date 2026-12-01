@@ -25,13 +25,6 @@ export const windWaker3ds: Port = {
   summaryEs: "The Legend of Zelda: The Wind Waker es un videojuego de acción y aventura de 2002 de Nintendo para GameCube, protagonizado por un Link cel-shading que navega el Gran Mar.",
   notes: "Experimental native New Nintendo 3DS port built on SwitchWaker and Aurora, with a GX-to-PICA renderer. Bring your own game data.",
   notesEs: "Port nativo experimental para New Nintendo 3DS basado en SwitchWaker y Aurora, con renderizador GX a PICA. Aporta tus propios datos del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/The%20Legend%20of%20Zelda_%20The%20Wind%20Waker%20(USA).png",
-      alt: "The Legend of Zelda: The Wind Waker gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-wind-waker.svg",
     alt: "The Legend of Zelda: The Wind Waker (generated cover)",

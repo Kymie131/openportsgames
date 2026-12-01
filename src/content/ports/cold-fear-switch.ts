@@ -25,13 +25,6 @@ export const coldFearSwitch: Port = {
   summaryEs: "Cold Fear es un shooter de terror y supervivencia de 2005 ambientado en un ballenero ruso a la deriva durante una tormenta.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Cold%20Fear%20(USA).png",
-      alt: "Cold Fear gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/91/Cold_Fear.jpg",
     alt: "Cold Fear (box art)",

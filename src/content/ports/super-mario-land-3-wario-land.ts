@@ -32,13 +32,6 @@ export const SuperMarioLand3WarioLand: Port = {
       size: "22.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Snaps/Wario%20Land%20-%20Super%20Mario%20Land%203%20(World).png",
-      alt: "Super Mario Land 3: Wario Land gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b8/Wario_Land_Super_Mario_Land_3_cover.png",
     alt: "Super Mario Land 3: Wario Land (box art)",

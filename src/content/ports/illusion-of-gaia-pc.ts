@@ -47,13 +47,6 @@ export const illusionOfGaiaPc: Port = {
       size: "3.9 MB",
     },
   ],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Illusion%20of%20Gaia%20(USA).png",
-      alt: "Illusion of Gaia gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Iogbox.jpg",
     alt: "Illusion of Gaia (box art)",

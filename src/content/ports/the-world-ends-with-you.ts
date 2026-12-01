@@ -20,13 +20,6 @@ export const TheWorldEndsWithYou: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/World%20Ends%20with%20You%2C%20The%20(USA).png",
-      alt: "The World Ends with You gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_World_Ends_With_You.jpg",
     alt: "The World Ends with You (box art)",

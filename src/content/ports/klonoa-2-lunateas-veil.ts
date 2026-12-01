@@ -20,13 +20,6 @@ export const Klonoa2LunateasVeil: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
-  screenshots: [
-    {
-      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Klonoa%202%20-%20Lunatea's%20Veil%20(USA).png",
-      alt: "Klonoa 2: Lunatea's Veil gameplay",
-      credit: "Libretro thumbnails",
-    },
-  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Klonoa%202%20-%20Lunatea's%20Veil%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Klonoa 2: Lunatea's Veil (box art)",
