@@ -32,6 +32,13 @@ export const jetSetRadioFutureUnleashed: Port = {
       size: "15.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Jet%20Set%20Radio%20Future%20(USA).png",
+      alt: "Jet Set Radio Future gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7a/JetSetRadioFuturebox.jpg",
     alt: "Jet Set Radio Future (box art)",

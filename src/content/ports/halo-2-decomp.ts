@@ -27,6 +27,13 @@ export const halo2Decomp: Port = {
     "Decompilation of Halo 2 for the original Xbox. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Halo 2 para la Xbox original. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Halo%202%20(USA).png",
+      alt: "Halo 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/92/Halo2-cover.png",
     alt: "Halo 2 (cover)",

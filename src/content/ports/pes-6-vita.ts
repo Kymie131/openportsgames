@@ -25,6 +25,13 @@ export const pes6Vita: Port = {
   summaryEs: "Pro Evolution Soccer 6 es un juego de fútbol de 2006 de Konami, lanzado para consolas y PSP con equipos licenciados y la jugabilidad rápida de la serie.",
   notes: "PSP to PS Vita port of PES 6, in beta. Bring your own copy of the game.",
   notesEs: "Port de PES 6 de PSP a PS Vita, en beta. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Pro%20Evolution%20Soccer%206%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Pro Evolution Soccer 6 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0f/PES6.jpg",
     alt: "Pro Evolution Soccer 6 (box art)",

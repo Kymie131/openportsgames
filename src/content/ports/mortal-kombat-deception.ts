@@ -20,6 +20,13 @@ export const MortalKombatDeception: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mortal%20Kombat%20-%20Deception%20(USA).png",
+      alt: "Mortal Kombat: Deception gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/29/MK_Deception_Cover_Artwork.jpeg",
     alt: "Mortal Kombat: Deception (cover)",

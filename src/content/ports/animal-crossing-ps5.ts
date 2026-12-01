@@ -25,6 +25,13 @@ export const animalCrossingPs5: Port = {
   summaryEs: "Animal Crossing es un videojuego de simulación social de 2001 desarrollado y publicado por Nintendo para GameCube. El jugador se muda a un pueblo de animales y vive allí en tiempo real.",
   notes: "Native PS5 port of the GameCube game, requiring your own game files. No game data is included.",
   notesEs: "Port nativo para PS5 del juego de GameCube, que requiere tus propios archivos. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Animal%20Crossing%20(USA).png",
+      alt: "Animal Crossing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/animal-crossing.svg",
     alt: "Animal Crossing (generated cover)",

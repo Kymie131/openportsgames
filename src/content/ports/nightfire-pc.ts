@@ -29,6 +29,13 @@ export const nightfirePc: Port = {
       size: "15.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/007%20-%20Nightfire%20(USA).png",
+      alt: "007: Nightfire gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/007%20-%20Nightfire%20(USA).png",
     alt: "007: Nightfire (box art)",

@@ -28,6 +28,13 @@ export const skuzaOssDownhillRevived: Port = {
       size: "17.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Downhill%20Domination%20(USA).png",
+      alt: "Downhill Domination gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/25/Downhill_Domination_Coverart.png",
     alt: "Downhill Domination (box art)",

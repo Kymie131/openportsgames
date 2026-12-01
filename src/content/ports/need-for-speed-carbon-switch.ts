@@ -27,6 +27,13 @@ export const needForSpeedCarbonSwitch: Port = {
       size: "371 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Need%20for%20Speed%20-%20Carbon%20(USA).png",
+      alt: "Need for Speed: Carbon gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Need_for_Speed_Carbon_Game_Cover.jpg",
     alt: "Need for Speed: Carbon (box art)",

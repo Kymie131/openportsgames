@@ -26,6 +26,13 @@ export const kirbyTripleDeluxeRecomp: Port = {
   summaryEs: "Kirby: Triple Deluxe es un videojuego de plataformas de 2014 desarrollado por HAL Laboratory y publicado por Nintendo para Nintendo 3DS.",
   notes: "Experimental Windows and Linux recompilation of the European 3DS release with Vulkan. Builds from your own decrypted cartridge; no game files are included.",
   notesEs: "Recompilación experimental para Windows y Linux de la versión europea de 3DS con Vulkan. Se compila desde tu propio cartucho descifrado; no incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Kirby%20-%20Triple%20Deluxe%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "Kirby: Triple Deluxe gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Kirbytstest.jpg",
     alt: "Kirby: Triple Deluxe (box art)",

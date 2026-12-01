@@ -25,6 +25,13 @@ export const projectDiva3ds: Port = {
   summaryEs: "Hatsune Miku: Project DIVA es un juego de ritmo de 2009 de Sega en el que el jugador sigue indicaciones de botones al ritmo de canciones Vocaloid.",
   notes: "Nintendo 3DS port based on the Project DS source. Bring your own game data.",
   notesEs: "Port para Nintendo 3DS basado en el código de Project DS. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Hatsune%20Miku%20-%20Project%20Diva%20(Japan).png",
+      alt: "Hatsune Miku: Project DIVA gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/hatsune-miku-project-diva.svg",
     alt: "Hatsune Miku: Project DIVA (generated cover)",

@@ -28,6 +28,13 @@ export const jgrPortable: Port = {
       size: "3.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Jet%20Set%20Radio%20(Europe)%20(En%2CFr%2CDe%2CEs).png",
+      alt: "Jet Set Radio gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7b/Jetsetradiopalboxart.jpg",
     alt: "Jet Set Radio (box art)",

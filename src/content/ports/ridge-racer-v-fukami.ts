@@ -28,6 +28,13 @@ export const ridgeRacerVFukami: Port = {
       size: "22.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Ridge%20Racer%20V%20(USA).png",
+      alt: "Ridge Racer V gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1b/RidgeRacerVCover.jpg",
     alt: "Ridge Racer V (box art)",

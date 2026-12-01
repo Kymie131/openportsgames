@@ -30,6 +30,13 @@ export const chanseyisthebestSa2Nx: Port = {
       size: "46.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Sonic%20Adventure%202%20-%20Battle%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs).png",
+      alt: "Sonic Adventure 2: Battle gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217900/header.jpg?t=1762753202",
     alt: "Sonic Adventure 2: Battle (Steam header)",

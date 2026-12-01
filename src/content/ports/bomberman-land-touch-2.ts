@@ -20,6 +20,13 @@ export const BombermanLandTouch2: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Bomberman%20Land%20Touch%202%20(USA).png",
+      alt: "Bomberman Land Touch 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8b/Bomberman_Land_Touch_2.jpg",
     alt: "Bomberman Land Touch 2 (box art)",

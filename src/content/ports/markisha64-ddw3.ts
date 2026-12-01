@@ -22,6 +22,13 @@ export const markisha64Ddw3: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Digimon%20World%203%20(USA).png",
+      alt: "Digimon World 3 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/Digimonworld3boxart.jpg",
     alt: "Digimon World 3 (box art)",

@@ -55,6 +55,13 @@ export const laureladastraMcdub3Nx: Port = {
       size: "13.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Midnight%20Club%203%20-%20DUB%20Edition%20(USA).png",
+      alt: "Midnight Club 3: DUB Edition gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Midnight%20Club%203%20-%20DUB%20Edition%20(USA).png",
     alt: "Midnight Club 3: DUB Edition (box art)",

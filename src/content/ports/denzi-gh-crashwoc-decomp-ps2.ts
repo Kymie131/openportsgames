@@ -24,6 +24,13 @@ export const denziGhCrashwocDecompPs2: Port = {
   originalSystems: ["PlayStation 2"],
   summary: "Crash Bandicoot: The Wrath of Cortex is a 2001 platform game developed by Traveller's Tales and published by Universal Interactive for the PlayStation 2, Xbox, and GameCube. It was first released for the PlayStation 2 in late 2001, and for the Xbox in April 2002; it was later ported to the GameCube by Eurocom Entertainment Software and was released in late 2002. It is the fourth main installment and the sixth overall in the Crash Bandicoot video game series, being the first of the series to not be released solely for a PlayStation console.",
   summaryEs: "Crash Bandicoot: The Wrath of Cortex es un videojuego de plataformas desarrollado por Traveller's Tales y publicado por Universal Interactive Studios. Se lanzó por primera vez para PlayStation 2 y luego se trasladó a Xbox y GameCube, y Eurocom desarrolló la versión de GameCube. Es la cuarta entrega principal y la sexta en general de la serie de videojuegos Crash Bandicoot, siendo la primera de la serie que no se lanza únicamente para una consola PlayStation.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20(USA)%20(v1.00).png",
+      alt: "Crash Bandicoot: The Wrath of Cortex gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Wrathofcortex_boxart.jpg",
     alt: "Crash Bandicoot: The Wrath of Cortex (box art)",

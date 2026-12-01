@@ -25,6 +25,13 @@ export const sonicAdvanceSwitch: Port = {
   summaryEs: "Sonic Advance es un juego de plataformas de desplazamiento lateral de 2001 de Dimps y Sonic Team para Game Boy Advance, con cuatro personajes jugables y crianza de Chaos.",
   notes: "Native static recompilation port for the Nintendo Switch. Bring your own copy of the game.",
   notesEs: "Port nativo por recompilación estática para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Sonic%20Advance%20(USA)%20(En%2CJa).png",
+      alt: "Sonic Advance gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/sonic-advance.svg",
     alt: "Sonic Advance (generated cover)",

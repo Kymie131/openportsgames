@@ -22,6 +22,13 @@ export const khasinskiParasiteEveDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Parasite%20Eve%20(USA).png",
+      alt: "Parasite Eve gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Parasite%20Eve%20(Japan).png",
     alt: "Parasite Eve (box art)",

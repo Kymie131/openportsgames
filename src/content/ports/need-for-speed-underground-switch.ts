@@ -27,6 +27,13 @@ export const needForSpeedUndergroundSwitch: Port = {
       size: "403 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Need%20for%20Speed%20-%20Underground%20(USA).png",
+      alt: "Need for Speed: Underground gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg",
     alt: "Need for Speed: Underground (box art)",

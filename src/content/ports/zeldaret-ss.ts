@@ -22,6 +22,13 @@ export const zeldaretSs: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/The%20Legend%20of%20Zelda_%20Skyward%20Sword%20(USA).png",
+      alt: "The Legend of Zelda: Skyward Sword gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png",
     alt: "The Legend of Zelda: Skyward Sword (box art)",

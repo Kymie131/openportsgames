@@ -31,6 +31,13 @@ export const Tombi: Port = {
       size: "66.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tombi!%20(Europe)%20(En%2CEs%2CPt%2CSv%2CDa).png",
+      alt: "Tombi! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/75/Tomba%21_NTSC.png",
     alt: "Tombi! (box art)",

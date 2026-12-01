@@ -53,6 +53,13 @@ export const EvosSpaceAdventures: Port = {
       size: "1.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Evo's%20Space%20Adventures%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Evo's Space Adventures gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/evo-s-space-adventures.svg",
     alt: "Evo's Space Adventures (generated cover)",

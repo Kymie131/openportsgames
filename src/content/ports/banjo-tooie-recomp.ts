@@ -25,6 +25,13 @@ export const banjoTooieRecomp: Port = {
   notes: "Native Windows PC port of Banjo-Tooie (Nintendo 64). It needs your own copy of the game.",
   notesEs:
     "Port nativo para Windows de Banjo-Tooie (Nintendo 64). Necesita tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Banjo-Tooie%20(USA).png",
+      alt: "Banjo-Tooie gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Banjo-Tooie%20(USA).png",
     alt: "Banjo-Tooie (box art)",

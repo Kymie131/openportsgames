@@ -28,6 +28,13 @@ export const tetrisMdMegaDrive: Port = {
       size: "139 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Snaps/Tetris%20(World)%20(Rev%201).png",
+      alt: "Tetris gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20(Japan)%20(En).png",
     alt: "Tetris (box art)",

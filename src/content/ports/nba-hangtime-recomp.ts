@@ -22,6 +22,13 @@ export const nbaHangtimeRecomp: Port = {
       size: "89.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/NBA%20Hangtime%20(USA).png",
+      alt: "NBA Hangtime gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/NBA%20Hangtime%20(USA).png",
     alt: "NBA Hangtime (box art)",

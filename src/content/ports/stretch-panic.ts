@@ -20,6 +20,13 @@ export const StretchPanic: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Stretch%20Panic%20(USA).png",
+      alt: "Stretch Panic gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Stretch%20Panic%20(USA).png",
     alt: "Stretch Panic (box art)",

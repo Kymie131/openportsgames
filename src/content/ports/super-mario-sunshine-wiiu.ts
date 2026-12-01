@@ -41,6 +41,13 @@ export const superMarioSunshineWiiu: Port = {
       size: "36.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Sunshine%20(USA).png",
+      alt: "Super Mario Sunshine gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
     alt: "Super Mario Sunshine (generated cover)",

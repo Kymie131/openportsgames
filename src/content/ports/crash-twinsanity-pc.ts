@@ -27,6 +27,13 @@ export const crashTwinsanityPc: Port = {
       size: "14.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Crash%20Twinsanity%20(USA)%20(v1.00).png",
+      alt: "Crash Twinsanity gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Crash_Twinsanity_North_American_PS2_cover.jpg",
     alt: "Crash Twinsanity (box art)",

@@ -21,6 +21,13 @@ export const sonicAdventure2Recomp: Port = {
   sourceVerified: true,
   originalSystems: ["Dreamcast"],
   related: ["sonic-adventure-recomp"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Sonic%20Adventure%202%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs).png",
+      alt: "Sonic Adventure 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Sonic_Adventure_2_cover.png",
     alt: "Sonic Adventure 2 (box art)",

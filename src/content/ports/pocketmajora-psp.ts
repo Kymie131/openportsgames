@@ -26,6 +26,13 @@ export const pocketmajoraPsp: Port = {
   summaryEs: "The Legend of Zelda: Majora's Mask es un juego de acción y aventura de 2000 en el que Link repite los mismos tres días para evitar que la luna destruya Termina.",
   notes: "Early attempt at a Majora's Mask port for the PlayStation Portable. Bring your own game data.",
   notesEs: "Intento temprano de port de Majora's Mask para PlayStation Portable. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Majora's%20Mask%20(USA).png",
+      alt: "The Legend of Zelda: Majora's Mask gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/60/The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg",
     alt: "The Legend of Zelda: Majora's Mask (box art)",

@@ -34,6 +34,13 @@ export const ninjaGaidenBlackRecomp: Port = {
       size: "19.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Ninja%20Gaiden%20Black%20(USA).png",
+      alt: "Ninja Gaiden Black gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Ninja%20Gaiden%20Black%20(USA).png",
     alt: "Ninja Gaiden Black (box art)",

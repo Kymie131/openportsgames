@@ -25,6 +25,13 @@ export const paperpad: Port = {
   summaryEs: "Paper Mario es un videojuego de rol desarrollado por Intelligent Systems y publicado por Nintendo para la videoconsola doméstica Nintendo 64. Es el primer videojuego de la serie del mismo nombre. Lanzado por primera vez en Japón en el año 2000 y luego a nivel internacional en 2001, ha sido relanzado más tarde para la Consola Virtual de Wii en julio de 2007, la de Wii U en abril de 2015 y en Nintendo Switch Online + Expansion Pack el 10 de diciembre de 2021.",
   notes: "Native iPhone, iPad and Apple silicon Mac app for Paper Mario, built on Harbour Masters' PaperBoat. Requires your own unmodified US 1.0 ROM.",
   notesEs: "App nativa para iPhone, iPad y Mac con Apple silicon de Paper Mario, basada en PaperBoat de Harbour Masters. Requiere tu propia ROM USA 1.0 sin modificar.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Paper%20Mario%20(USA).png",
+      alt: "Paper Mario gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/paper-mario.svg",
     alt: "Paper Mario (generated cover)",

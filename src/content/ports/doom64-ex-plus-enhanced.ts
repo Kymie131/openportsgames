@@ -20,6 +20,13 @@ export const Doom64ExPlusEnhanced: Port = {
       size: "16.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Doom%2064%20(USA).png",
+      alt: "Doom 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Doom_64_box.jpg",
     alt: "Doom 64 (box art)",

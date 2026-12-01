@@ -25,6 +25,13 @@ export const burnoutLegendsVita: Port = {
   summaryEs: "Burnout Legends es un juego de carreras de 2005 desarrollado por Criterion Games y publicado por Electronic Arts para PSP. Reúne circuitos y modos de los primeros Burnout.",
   notes: "Native PS Vita port of the PSP game via static recompilation. Bring your own UMD.",
   notesEs: "Port nativo para PS Vita del juego de PSP mediante recompilación estática. Aporta tu propio UMD.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Burnout%20Legends%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl)%20(v1.00).png",
+      alt: "Burnout Legends gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Burnout_Legends.jpg",
     alt: "Burnout Legends (box art)",

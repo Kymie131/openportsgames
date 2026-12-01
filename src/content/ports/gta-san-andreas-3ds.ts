@@ -26,6 +26,13 @@ export const gtaSanAndreas3ds: Port = {
   summaryEs: "Grand Theft Auto: San Andreas es un juego de acción de mundo abierto de 2004 ambientado en el estado de San Andreas. Carl Johnson vuelve a casa y reconstruye su banda en tres ciudades.",
   notes: "Unofficial experimental port of the PS2 version to Old and New Nintendo 3DS, built on PS2RC. Not playable yet. Bring your own disc.",
   notesEs: "Port experimental no oficial de la versión de PS2 para Nintendo 3DS antigua y nueva, basado en PS2RC. Aún no es jugable. Aporta tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Grand%20Theft%20Auto%20-%20San%20Andreas%20(USA)%20(v1.03).png",
+      alt: "Grand Theft Auto: San Andreas gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg",
     alt: "Grand Theft Auto: San Andreas (box art)",

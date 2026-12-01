@@ -25,6 +25,13 @@ export const rayman2Vita: Port = {
   summaryEs: "Rayman 2: The Great Escape es un juego de plataformas 3D de 1999 en el que Rayman libera a los Teensies y recoge Lums para vencer al almirante Razorbeard.",
   notes: "Experimental PS Vita port based on the Dreamcast version. No game data is included.",
   notesEs: "Port experimental para PS Vita basado en la versión de Dreamcast. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Rayman%202%20-%20The%20Great%20Escape%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Rayman 2: The Great Escape gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/61/Rayman_2.jpg",
     alt: "Rayman 2: The Great Escape (box art)",

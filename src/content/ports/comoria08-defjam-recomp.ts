@@ -28,6 +28,13 @@ export const comoria08DefjamRecomp: Port = {
       size: "2.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Def%20Jam%20-%20Fight%20for%20NY%20(USA).png",
+      alt: "Def Jam: Fight for NY gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3a/Def_Jam_Fight_for_NY.jpg",
     alt: "Def Jam: Fight for NY (box art)",

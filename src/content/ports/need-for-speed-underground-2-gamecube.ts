@@ -20,6 +20,13 @@ export const needForSpeedUnderground2Gamecube: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Need%20for%20Speed%20-%20Underground%202%20(USA).png",
+      alt: "Need for Speed: Underground 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/10/Nfsu2-win-cover.jpg",
     alt: "Need for Speed: Underground 2 (box art)",

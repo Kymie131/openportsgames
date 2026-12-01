@@ -28,6 +28,13 @@ export const wipeoutXlRecompNjh: Port = {
       size: "43.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Wipeout%20XL%20(USA).png",
+      alt: "Wipeout XL gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Wipeout%20XL%20(Japan,%20Asia).png",
     alt: "Wipeout XL (box art)",

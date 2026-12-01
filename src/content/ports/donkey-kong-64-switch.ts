@@ -27,6 +27,13 @@ export const donkeyKong64Switch: Port = {
       size: "6.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Donkey%20Kong%2064%20(USA).png",
+      alt: "Donkey Kong 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg",
     alt: "Donkey Kong 64 (box art)",

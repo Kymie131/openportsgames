@@ -21,6 +21,13 @@ export const marvelNemesisRecompPc: Port = {
   sourceVerified: true,
   addedAt: "2026-10-21",
   originalSystems: ["Xbox"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Marvel%20Nemesis%20-%20Rise%20of%20the%20Imperfects%20(USA).png",
+      alt: "Marvel Nemesis: Rise of the Imperfects gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/19/Marvel_Nemesis.jpg",
     alt: "Marvel Nemesis: Rise of the Imperfects (box art)",

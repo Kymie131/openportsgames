@@ -25,6 +25,13 @@ export const marioKartDsAndroid: Port = {
   summaryEs: "Mario Kart DS es un juego de carreras de karts de 2005 de Nintendo para Nintendo DS, con 32 circuitos y el debut del juego en línea en la serie.",
   notes: "Native Android port of Mario Kart DS. Bring your own ROM.",
   notesEs: "Port nativo para Android de Mario Kart DS. Aporta tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Mario%20Kart%20DS%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Mario Kart DS gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg",
     alt: "Mario Kart DS (box art)",

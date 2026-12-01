@@ -21,6 +21,13 @@ export const StarfoxRecomp: Port = {
       size: "6.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Fox%2064%20(USA).png",
+      alt: "Star Fox 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/starfox-recomp.svg",
     alt: "Starfox Recomp (generated cover)",

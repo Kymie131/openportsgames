@@ -29,6 +29,13 @@ export const sonicTheHedgehogGba: Port = {
     "GBA homebrew remake of Sonic the Hedgehog with two zones and the Sonic Development Kit, which lets users add levels, objects and behaviors without touching the engine. The final build includes English and French versions.",
   notesEs:
     "Remake homebrew para GBA de Sonic the Hedgehog con dos zonas y el Sonic Development Kit, que permite añadir niveles, objetos y comportamientos sin tocar el motor. La build final incluye versiones en inglés y francés.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Sonic%20The%20Hedgehog%20(World)%20(Sonic%20Mega%20Collection).png",
+      alt: "Sonic the Hedgehog gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/sonic-the-hedgehog.svg",
     alt: "Sonic the Hedgehog (generated cover)",

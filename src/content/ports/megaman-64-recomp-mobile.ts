@@ -22,6 +22,13 @@ export const megaman64RecompMobile: Port = {
       size: "26.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mega%20Man%2064%20(USA).png",
+      alt: "Mega Man 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mega%20Man%2064%20(USA).png",
     alt: "Mega Man 64 (box art)",

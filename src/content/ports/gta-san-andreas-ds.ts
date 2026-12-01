@@ -25,6 +25,13 @@ export const gtaSanAndreasDs: Port = {
   summaryEs: "Grand Theft Auto: San Andreas es el juego de mundo abierto de 2004 ambientado en tres ciudades del estado de San Andreas, recreado aquí como demake para Nintendo DS.",
   notes: "Native Nintendo DS reimplementation, distributed as code-only SD builds. Bring your own copy of the game.",
   notesEs: "Reimplementación nativa para Nintendo DS, distribuida como compilaciones SD solo de código. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Grand%20Theft%20Auto%20-%20San%20Andreas%20(USA)%20(v1.03).png",
+      alt: "Grand Theft Auto: San Andreas gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg",
     alt: "Grand Theft Auto: San Andreas (box art)",

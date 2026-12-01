@@ -21,6 +21,13 @@ export const paperMarioRecut: Port = {
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
   related: ["paper-mario-decomp","paper-mario-paperboat"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Paper%20Mario%20(USA).png",
+      alt: "Paper Mario gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Paper%20Mario%20(USA).png",
     alt: "Paper Mario (box art)",

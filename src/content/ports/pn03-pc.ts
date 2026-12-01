@@ -25,6 +25,13 @@ export const pn03Pc: Port = {
   summaryEs: "P.N.03 es un shooter en tercera persona de 2003 de Capcom para GameCube, protagonizado por Vanessa Z. Schneider con un estilo de disparo similar a un baile.",
   notes: "Native Windows x64 static recompilation port with Vulkan 1.3 and D3D11, 16:9 widescreen, HD overlay and Xbox controller support. No ISO or BIOS.",
   notesEs: "Port nativo para Windows x64 por recompilación estática con Vulkan 1.3 y D3D11, pantalla 16:9, superposición HD y soporte de mando Xbox. Sin ISO ni BIOS.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/P.N.%2003%20(USA).png",
+      alt: "P.N.03 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/25/PN03NTSCcover.jpg",
     alt: "P.N.03 (box art)",

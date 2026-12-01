@@ -25,6 +25,13 @@ export const finalFantasy7Vita: Port = {
   summaryEs: "Final Fantasy VII es un videojuego de rol de 1997 desarrollado y publicado por Square. Cloud Strife se une a AVALANCHE contra la corporación Shinra y la amenaza de Sephiroth.",
   notes: "Port of the Android Legacy version to PS Vita. No game data is included.",
   notesEs: "Port de la versión Android Legacy a PS Vita. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Final%20Fantasy%20VII%20(USA).png",
+      alt: "Final Fantasy VII gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg",
     alt: "Final Fantasy VII (box art)",

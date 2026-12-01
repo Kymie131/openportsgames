@@ -44,6 +44,13 @@ export const starcraft64Recomp: Port = {
       size: "3.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/StarCraft%2064%20(USA).png",
+      alt: "StarCraft 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/StarCraft%2064%20(USA).png",
     alt: "StarCraft 64 (box art)",

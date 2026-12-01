@@ -26,6 +26,13 @@ export const zeldaAlttp3ds: Port = {
     "Nintendo 3DS dual-screen port of A Link to the Past, based on the zelda3 reimplementation. Requires your own ROM.",
   notesEs:
     "Port a doble pantalla de Nintendo 3DS de A Link to the Past, basado en la reimplementación zelda3. Requiere tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20(USA).png",
+      alt: "The Legend of Zelda: A Link to the Past gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/icon_thumb/6bdb3b5d567a727c51d69ea8bf4accde.png",
     alt: "The Legend of Zelda: A Link to the Past (cover)",

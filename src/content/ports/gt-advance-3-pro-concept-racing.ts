@@ -20,6 +20,13 @@ export const GtAdvance3ProConceptRacing: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/GT%20Advance%203%20-%20Pro%20Concept%20Racing%20(USA).png",
+      alt: "GT Advance 3: Pro Concept Racing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/58/GT3_Cover_Art.JPG",
     alt: "GT Advance 3: Pro Concept Racing (cover)",

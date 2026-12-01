@@ -21,6 +21,13 @@ export const Paperboy: Port = {
   originalSystems: ["Nintendo 64"],
   summary: "Paperboy is a 1985 action video game developed and published by Atari Games for arcades. The player takes the role of a paperboy who delivers a fictional newspaper called The Daily Sun to houses on a street while riding his bicycle. The arcade version featured bike handlebars as the controller.",
   summaryEs: "Paperboy es un videojuego desarrollado y publicado por Atari Games en 1984. Inicialmente diseñado como arcade, cuenta también con adaptaciones para ordenadores personales y videoconsolas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Paperboy%20(USA).png",
+      alt: "Paperboy gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Paperboy%20(USA).png",
     alt: "Paperboy (box art)",

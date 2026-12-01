@@ -15,6 +15,13 @@ export const ShinMegamiTenseiPersona4: Port = {
   license: { spdx: "NOASSERTION" },
   verified: false,
   sourceVerified: true,  originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Persona%204%20(Europe).png",
+      alt: "Persona 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Shin%20Megami%20Tensei%20-%20Persona%204%20(Korea).png",
     alt: "Shin Megami Tensei: Persona 4 (box art)",

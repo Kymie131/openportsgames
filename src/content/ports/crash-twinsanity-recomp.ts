@@ -26,6 +26,13 @@ export const crashTwinsanityRecomp: Port = {
     "Static recompilation of Crash Twinsanity (PlayStation 2) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación estática de Crash Twinsanity (PlayStation 2) para Windows. Necesita tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Crash%20Twinsanity%20(USA)%20(v1.00).png",
+      alt: "Crash Twinsanity gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Crash_Twinsanity_North_American_PS2_cover.jpg",
     alt: "Crash Twinsanity (cover)",

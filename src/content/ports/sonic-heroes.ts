@@ -20,6 +20,13 @@ export const SonicHeroes: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Sonic%20Heroes%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Sonic Heroes gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Sonic%20Heroes%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
     alt: "Sonic Heroes (box art)",

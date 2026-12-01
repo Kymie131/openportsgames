@@ -27,6 +27,13 @@ export const ffccDecomp: Port = {
     "Decompilation of Final Fantasy Crystal Chronicles for the GameCube. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Final Fantasy Crystal Chronicles para GameCube. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Final%20Fantasy%20Crystal%20Chronicles%20(USA).png",
+      alt: "Final Fantasy Crystal Chronicles gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Final%20Fantasy%20Crystal%20Chronicles%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     alt: "Final Fantasy Crystal Chronicles (cover)",

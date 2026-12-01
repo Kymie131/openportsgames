@@ -25,6 +25,13 @@ export const digimonRumbleArena2Pc: Port = {
   summaryEs: "Digimon Rumble Arena 2 es un juego de lucha crossover de 2004 en el que los Digimon digievolucionan durante el combate en escenarios de arena.",
   notes: "Native PC port for Windows and Linux by static recompilation to C, with OpenGL 3.3 and SDL2. No game data is included.",
   notesEs: "Port nativo para PC en Windows y Linux por recompilación estática a C, con OpenGL 3.3 y SDL2. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Digimon%20Rumble%20Arena%202%20(USA).png",
+      alt: "Digimon Rumble Arena 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Digimon_Rumble_Arena_2.jpg",
     alt: "Digimon Rumble Arena 2 (box art)",

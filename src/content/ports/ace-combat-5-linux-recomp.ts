@@ -33,6 +33,13 @@ export const aceCombat5LinuxRecomp: Port = {
       size: "14.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Ace%20Combat%205%20-%20The%20Unsung%20War%20(USA)%20(En%2CJa).png",
+      alt: "Ace Combat 5: The Unsung War gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ace_Combat_5_The_Unsung_War_Game_Cover.png",
     alt: "Ace Combat 5: The Unsung War (box art)",

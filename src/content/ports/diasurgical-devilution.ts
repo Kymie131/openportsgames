@@ -24,6 +24,13 @@ export const diasurgicalDevilution: Port = {
   originalSystems: ["PlayStation"],
   summary: "Diablo is an action role-playing dungeon crawler video game series originally developed by Blizzard North and continued by Blizzard Entertainment after the original North studio shut down in 2005. The franchise is made up of the four main games: Diablo, Diablo II, Diablo III, and Diablo IV.",
   summaryEs: "Diablo es una serie de videojuegos pertenecientes al género de acción, de Hack and Slash, y de Videojuegos de mazmorras desarrollada por Blizzard North y continuada por Blizzard Entertainment después del cierre del estudio del norte en 2005. La serie se compone de cinco videojuegos principales: Diablo I, Diablo II, Diablo III, Diablo Immortal y Diablo IV.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Diablo%20(USA)%20(En%2CFr%2CDe%2CSv).png",
+      alt: "Diablo gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/diablo.svg",
     alt: "Diablo (generated cover)",

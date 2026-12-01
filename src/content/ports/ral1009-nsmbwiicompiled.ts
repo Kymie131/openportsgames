@@ -28,6 +28,13 @@ export const ral1009Nsmbwiicompiled: Port = {
       size: "80.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/New%20Super%20Mario%20Bros.%20Wii%20(USA).png",
+      alt: "New Super Mario Bros. Wii gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
     alt: "New Super Mario Bros. Wii (box art)",

@@ -21,6 +21,13 @@ export const superMarioStrikersDecomp: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   related: ["strikers","strikers-android","super-mario-strikers-recomp"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Strikers%20(USA).png",
+      alt: "Super Mario Strikers gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Supermariostrikersbox.jpg",
     alt: "Super Mario Strikers (box art)",

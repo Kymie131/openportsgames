@@ -25,6 +25,13 @@ export const ben10ProtectorSwitch: Port = {
   summaryEs: "Ben 10: Protector of Earth es un juego de acción y aventura de 2007 basado en la serie animada, lanzado para consolas y portátiles. Ben usa transformaciones alienígenas para detener una amenaza que devora ADN.",
   notes: "Native Nintendo Switch port of the PSP version, with a one-click Windows installer. No game files are included.",
   notesEs: "Port nativo para Nintendo Switch de la versión de PSP, con un instalador de Windows de un clic. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Ben%2010%20-%20Protector%20of%20Earth%20(USA).png",
+      alt: "Ben 10: Protector of Earth gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c7/Ben_10-videogame.jpg",
     alt: "Ben 10: Protector of Earth (box art)",

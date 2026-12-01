@@ -27,6 +27,13 @@ export const twilightPrincessSwitchAlekSEdition: Port = {
       size: "170.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/The%20Legend%20of%20Zelda_%20Twilight%20Princess%20(USA).png",
+      alt: "The Legend of Zelda: Twilight Princess gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
     alt: "The Legend of Zelda: Twilight Princess (box art)",

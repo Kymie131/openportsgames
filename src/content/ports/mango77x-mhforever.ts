@@ -30,6 +30,13 @@ export const mango77xMhforever: Port = {
       size: "118.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Monster%20Hunter%20Freedom%20Unite%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Monster Hunter Freedom Unite gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/01/MonsterHunterFreedomUnite.jpg",
     alt: "Monster Hunter Freedom Unite (box art)",

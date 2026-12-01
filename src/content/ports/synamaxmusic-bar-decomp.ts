@@ -24,6 +24,13 @@ export const synamaxmusicBarDecomp: Port = {
   originalSystems: ["Nintendo 64"],
   summary: "Beetle Adventure Racing! is a racing game released for the Nintendo 64 in 1999. It was developed by Paradigm Entertainment and EA Canada, and published by Electronic Arts. Each vehicle in the game is a Volkswagen New Beetle, which was released the previous year. The gameplay involves racing other players on unlocked tracks, finding and destroying crates, and collecting colored ladybugs while battling other players. The single-player championship offers three circuits and a secret bonus circuit with new vehicles and tracks available upon completion.",
   summaryEs: "Beetle Adventure Racing! es un videojuego de carreras lanzado para Nintendo 64 en 1999. Fue desarrollado por Paradigm Entertainment junto con EA Canada y publicado por Electronic Arts.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Beetle%20Adventure%20Racing!%20(USA)%20(En%2CFr%2CDe).png",
+      alt: "Beetle Adventure Racing! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/beetle-adventure-racing.svg",
     alt: "Beetle Adventure Racing! (generated cover)",

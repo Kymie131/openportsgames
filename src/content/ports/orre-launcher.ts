@@ -25,6 +25,13 @@ export const orreLauncher: Port = {
   summaryEs: "Pokémon Colosseum es un videojuego de la franquicia Pokémon del género de RPG/Aventura para Nintendo GameCube. El juego es una semi-secuela de los juegos Pokémon Stadium de Nintendo 64 y a su vez cuenta con una secuela titulada Pokémon XD: Tempestad Oscura, también para Nintendo GameCube. El juego cuenta con un modo multijugador con la posibilidad de usar los Pokémon de los juegos de Game Boy Advance de la tercera generación, pero sin duda el modo historia es el más importante, recuperando el espíritu de los juegos de Game Boy y aprovechando los gráficos en 3D.",
   notes: "Launcher and native port for Pokémon Colosseum and XD on Windows and Linux. Ships no game files: you must supply your own disc.",
   notesEs: "Launcher y port nativo de Pokémon Colosseum y XD para Windows y Linux. No incluye archivos del juego: debes aportar tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Pokemon%20Colosseum%20(USA).png",
+      alt: "Pokémon Colosseum gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pok%C3%A9mon_Colosseum_Coverart.png",
     alt: "Pokémon Colosseum (box art)",

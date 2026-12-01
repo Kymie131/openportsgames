@@ -30,6 +30,13 @@ export const mortify7612Rallisportchallenge2Decomp: Port = {
       size: "45.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/RalliSport%20Challenge%202%20(USA).png",
+      alt: "RalliSport Challenge 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Rallisport_Challenge_2.jpg",
     alt: "RalliSport Challenge 2 (box art)",

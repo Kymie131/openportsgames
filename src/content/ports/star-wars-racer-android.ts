@@ -25,6 +25,13 @@ export const starWarsRacerAndroid: Port = {
   summaryEs: "Star Wars Episode I: Racer es un videojuego de acción y aventura publicado por Lucasfilm en 2018.",
   notes: "Star Wars Episode I: Racer (Android): native recompilation of Star Wars Episode I: Racer for android. Bring your own copy of the game.",
   notesEs: "Star Wars Episode I: Racer (Android): recompilación nativo de Star Wars Episode I: Racer para android. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Wars%20Episode%20I%20-%20Racer%20(USA).png",
+      alt: "Star Wars Episode I: Racer gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/808910/header.jpg?t=1741811672",
     alt: "Star Wars Episode I: Racer (Steam header)",

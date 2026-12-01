@@ -26,6 +26,13 @@ export const gta3ds: Port = {
   summaryEs: "Grand Theft Auto III es un juego de acción de mundo abierto de 2001 desarrollado por DMA Design y publicado por Rockstar Games. Este proyecto para 3DS también incluye Vice City y Liberty City Stories.",
   notes: "Ports of GTA III, Vice City and Liberty City Stories to New Nintendo 3DS. No game files are included.",
   notesEs: "Ports de GTA III, Vice City y Liberty City Stories para New Nintendo 3DS. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Grand%20Theft%20Auto%20III%20(USA).png",
+      alt: "Grand Theft Auto III gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/be/GTA3boxcover.jpg",
     alt: "Grand Theft Auto III (box art)",

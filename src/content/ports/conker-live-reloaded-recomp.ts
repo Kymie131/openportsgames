@@ -41,6 +41,13 @@ export const conkerLiveReloadedRecomp: Port = {
       size: "127.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Conker%20-%20Live%20%26%20Reloaded%20(USA).png",
+      alt: "Conker: Live & Reloaded gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3f/Conker_-_Live_%26_Reloaded_Coverart.png",
     alt: "Conker: Live & Reloaded (box art)",

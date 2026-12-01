@@ -25,6 +25,13 @@ export const shadowTheHedgehogSwitch: Port = {
   summaryEs: "Shadow the Hedgehog es el spin-off de 2005 con misiones ramificadas, armas y vehículos para la forma de vida definitiva.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Shadow%20the%20Hedgehog%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Shadow the Hedgehog gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/ShadowTheHedgehogSA2.png",
     alt: "Shadow the Hedgehog (box art)",

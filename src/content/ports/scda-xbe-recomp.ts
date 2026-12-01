@@ -33,6 +33,13 @@ export const scdaXbeRecomp: Port = {
       size: "70.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Tom%20Clancy's%20-%20Splinter%20Cell%20-%20Double%20Agent%20(USA).png",
+      alt: "Tom Clancy's Splinter Cell: Double Agent gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/icon/6775a0635c302542da2c32aa19d86be0/32/256x256.png",
     alt: "Tom Clancy's Splinter Cell: Double Agent (cover)",

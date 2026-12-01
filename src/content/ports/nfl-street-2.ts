@@ -20,6 +20,13 @@ export const NflStreet2: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/NFL%20Street%202%20(USA).png",
+      alt: "NFL Street 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/NFL%20Street%202%20(Europe).png",
     alt: "NFL Street 2 (box art)",

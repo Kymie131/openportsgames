@@ -47,6 +47,13 @@ export const aloneInTheDarkTheNewNightmareRecomp: Port = {
       size: "24.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20(USA)%20(Disc%201).png",
+      alt: "Alone in the Dark: The New Nightmare gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20(USA).png",
     alt: "Alone in the Dark: The New Nightmare (box art)",

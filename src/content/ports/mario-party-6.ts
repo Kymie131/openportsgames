@@ -20,6 +20,13 @@ export const MarioParty6: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mario%20Party%206%20(USA).png",
+      alt: "Mario Party 6 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c6/Mario_Party_6_Coverart.png",
     alt: "Mario Party 6 (cover)",

@@ -27,6 +27,13 @@ export const deadOrAliveXtremeBeachVolleyballAndroid: Port = {
       size: "49.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Dead%20or%20Alive%20Xtreme%20Beach%20Volleyball%20(USA).png",
+      alt: "Dead or Alive: Xtreme Beach Volleyball gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Doaxbvbox.jpg",
     alt: "Dead or Alive: Xtreme Beach Volleyball (box art)",

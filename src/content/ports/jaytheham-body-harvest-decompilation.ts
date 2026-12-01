@@ -22,6 +22,13 @@ export const jaythehamBodyHarvestDecompilation: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Body%20Harvest%20(USA).png",
+      alt: "Body Harvest gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg",
     alt: "Body Harvest (box art)",

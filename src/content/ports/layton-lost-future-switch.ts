@@ -25,6 +25,13 @@ export const laytonLostFutureSwitch: Port = {
   summaryEs: "The Lost Future lleva a Layton a un Londres futuro para evitar una catástrofe, cerrando la trilogía original.",
   notes: "Nintendo Switch port of the HD mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil HD. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Professor%20Layton%20and%20the%20Lost%20Future%20(Europe).png",
+      alt: "Professor Layton and the Lost Future gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/professor-layton-and-the-lost-future.svg",
     alt: "Professor Layton and the Lost Future (generated cover)",

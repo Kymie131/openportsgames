@@ -36,6 +36,13 @@ export const omegakatana92BattleArenaToshindenGbRecomp: Port = {
       size: "23.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Battle%20Arena%20Toshinden%20(USA).png",
+      alt: "Battle Arena Toshinden gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BattleArenaToshinden.svg/960px-BattleArenaToshinden.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     alt: "Battle Arena Toshinden (box art)",

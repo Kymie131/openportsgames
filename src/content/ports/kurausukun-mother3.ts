@@ -22,6 +22,13 @@ export const kurausukunMother3: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Mother%203%20(USA).png",
+      alt: "Mother 3 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ee/Deluxe_package.jpg",
     alt: "Mother 3 (box art)",

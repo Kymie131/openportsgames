@@ -32,6 +32,13 @@ export const slyCooperRecomp: Port = {
       size: "58.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA).png",
+      alt: "Sly Cooper and the Thievius Raccoonus gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8e/SlyCooper2002cover.jpg",
     alt: "Sly Cooper and the Thievius Raccoonus (box art)",

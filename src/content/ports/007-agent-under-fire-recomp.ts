@@ -36,6 +36,13 @@ export const agentUnderFireRecomp: Port = {
       size: "2.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/007%20-%20Agent%20Under%20Fire%20(USA).png",
+      alt: "007: Agent Under Fire gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/89/James_Bond_007_-_Agent_Under_Fire_Coverart.png",
     alt: "007: Agent Under Fire (box art)",

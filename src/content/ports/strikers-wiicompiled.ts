@@ -21,6 +21,13 @@ export const strikersWiicompiled: Port = {
   sourceVerified: true,
   originalSystems: ["Wii"],
   related: ["mario-strikers-charged-recomp"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Strikers%20Charged%20(USA).png",
+      alt: "Mario Strikers Charged gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/50/Mario_Strikers_Charged.jpg",
     alt: "Mario Strikers Charged (box art)",

@@ -24,6 +24,13 @@ export const wk2dWhiteKnightChronicles2Recomp: Port = {
   originalSystems: ["PlayStation 3"],
   summary: "White Knight Chronicles II is a video game developed by Level-5 and published by Sony Computer Entertainment in Japan and Europe and by D3 Publisher in North America for the PlayStation 3. The game is a direct sequel to White Knight Chronicles (2008). The game was released in Japan on July 8, 2010, in PAL regions in June 2011, and in North America on September 13.",
   summaryEs: "White Knight Chronicles II es un videojuego de rol publicado por Sony Interactive Entertainment en 2010.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/White%20Knight%20Chronicles%20II%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "White Knight Chronicles II gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/white-knight-chronicles-ii.svg",
     alt: "White Knight Chronicles II (generated cover)",

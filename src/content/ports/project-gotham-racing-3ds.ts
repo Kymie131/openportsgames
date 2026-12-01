@@ -25,6 +25,13 @@ export const projectGothamRacing3ds: Port = {
   summaryEs: "Project Gotham Racing es un juego de carreras de 2001 desarrollado por Bizarre Creations y publicado por Microsoft. El jugador gana Kudos con una conducción elegante por circuitos de ciudades reales.",
   notes: "New Nintendo 3DS port of the Symbian version through the Marmalade engine. Bring your own game files.",
   notesEs: "Port para New Nintendo 3DS de la versión Symbian mediante el motor Marmalade. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Project%20Gotham%20Racing%20(USA).png",
+      alt: "Project Gotham Racing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/project-gotham-racing.svg",
     alt: "Project Gotham Racing (generated cover)",

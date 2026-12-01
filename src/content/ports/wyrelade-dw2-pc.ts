@@ -28,6 +28,13 @@ export const wyreladeDw2Pc: Port = {
       size: "3.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Digimon%20World%202%20(USA).png",
+      alt: "Digimon World 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Digimon%20World%202%20(USA).png",
     alt: "Digimon World 2 (box art)",

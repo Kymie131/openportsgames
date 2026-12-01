@@ -20,6 +20,13 @@ export const tonyHawkSUndergroundPsVita: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Tony%20Hawk's%20Underground%20(USA).png",
+      alt: "Tony Hawk's Underground gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/98/Tony_Hawk%27s_Underground_PlayStation2_box_art_cover.jpg",
     alt: "Tony Hawk's Underground (box art)",

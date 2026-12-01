@@ -27,6 +27,13 @@ export const scoobyDooUnmaskedPc: Port = {
       size: "138.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Scooby-Doo!%20Unmasked%20(USA)%20(En%2CFr).png",
+      alt: "Scooby-Doo! Unmasked gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a0/SD_Unmasked.jpg",
     alt: "Scooby-Doo! Unmasked (box art)",

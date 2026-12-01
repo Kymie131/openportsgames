@@ -26,6 +26,13 @@ export const yakuzaDeadSoulsRecomp: Port = {
     "Static recompilation of Yakuza: Dead Souls (PlayStation 3) for Windows. It needs your own copy of the game.",
   notesEs:
     "Recompilación estática de Yakuza: Dead Souls (PlayStation 3) para Windows. Necesita tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Yakuza%20-%20Dead%20Souls%20(USA).png",
+      alt: "Yakuza: Dead Souls gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e5/Yakuza-dead-souls-ps3-cover-1.jpg",
     alt: "Yakuza: Dead Souls (cover)",

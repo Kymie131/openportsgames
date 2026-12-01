@@ -21,6 +21,13 @@ export const dora643: Port = {
       size: "8.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Doraemon%203%20-%20Nobita%20no%20Machi%20SOS!%20(Japan).png",
+      alt: "Doraemon 3: Nobita no Machi SOS! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/doraemon-3-nobita-no-machi-sos.svg",
     alt: "Doraemon 3: Nobita no Machi SOS! (generated cover)",

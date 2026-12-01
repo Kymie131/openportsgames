@@ -25,6 +25,13 @@ export const jetSetRadioSwitch: Port = {
   summaryEs: "Jet Set Radio es un juego de acción de 2000 desarrollado por Smilebit y publicado por Sega para Dreamcast. El jugador patina por Tokio mientras pinta grafitis y escapa de la policía.",
   notes: "Unofficial Nintendo Switch port of the Android version, with 60 FPS and MOGA controller support. Bring your own game files.",
   notesEs: "Port no oficial para Nintendo Switch de la versión de Android, con 60 FPS y soporte de mando MOGA. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Jet%20Set%20Radio%20(Europe)%20(En%2CFr%2CDe%2CEs).png",
+      alt: "Jet Set Radio gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7b/Jetsetradiopalboxart.jpg",
     alt: "Jet Set Radio (box art)",

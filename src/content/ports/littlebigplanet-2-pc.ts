@@ -26,6 +26,13 @@ export const littlebigplanet2Pc: Port = {
   summaryEs: "LittleBigPlanet 2 es un juego de plataformas de 2011 de Media Molecule en el que Sackboy juega y crea niveles de usuarios.",
   notes: "Static recompilation of the PS3 game to PC. Bring your own game.",
   notesEs: "Recompilación estática del juego de PS3 a PC. Aporta tu propio juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/LittleBigPlanet%202%20(USA)%20(En%2CFr%2CEs%2CPt).png",
+      alt: "LittleBigPlanet 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/littlebigplanet-2.svg",
     alt: "LittleBigPlanet 2 (generated cover)",

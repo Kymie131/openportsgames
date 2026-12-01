@@ -20,6 +20,13 @@ export const sonicUnleashedWiiPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Sonic%20Unleashed%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Sonic Unleashed gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a0/Sonic_unleashed_boxart.jpg",
     alt: "Sonic Unleashed (box art)",

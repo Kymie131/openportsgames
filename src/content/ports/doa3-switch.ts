@@ -26,6 +26,13 @@ export const doa3Switch: Port = {
   summaryEs: "Dead or Alive 3 es el juego de lucha de lanzamiento de Xbox de 2001 con escenarios de varios niveles y combate basado en contraataques.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Dead%20or%20Alive%203%20(USA).png",
+      alt: "Dead or Alive 3 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/Dead_or_Alive_3_cover_art.png",
     alt: "Dead or Alive 3 (box art)",

@@ -21,6 +21,13 @@ export const marioParty4PcZeranemesis: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   related: ["mario-party-4-recomp"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mario%20Party%204%20(USA).png",
+      alt: "Mario Party 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/58/Mario_Party_4.jpg",
     alt: "Mario Party 4 (box art)",

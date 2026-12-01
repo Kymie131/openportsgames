@@ -27,6 +27,13 @@ export const wayOfTheSamurai2Pc: Port = {
       size: "1.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Way%20of%20the%20Samurai%202%20(USA).png",
+      alt: "Way of the Samurai 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f9/Way_of_the_Samurai_2_cover.jpg",
     alt: "Way of the Samurai 2 (box art)",

@@ -29,6 +29,13 @@ export const blackPc: Port = {
       size: "929 KB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Black%20(USA).png",
+      alt: "BLACK gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/black.svg",
     alt: "BLACK (generated cover)",

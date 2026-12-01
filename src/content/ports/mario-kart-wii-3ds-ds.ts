@@ -25,6 +25,13 @@ export const marioKartWii3dsDs: Port = {
   summaryEs: "Mario Kart Wii es un juego de carreras de karts de 2008 desarrollado y publicado por Nintendo para Wii. Incluye motos, carreras de 12 jugadores y juego en línea.",
   notes: "Native Nintendo 3DS port with Old 3DS support, ghosts and graphics settings. Bring your own game files.",
   notesEs: "Port nativo para Nintendo 3DS con soporte para Old 3DS, fantasmas y ajustes gráficos. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Kart%20Wii%20(USA).png",
+      alt: "Mario Kart Wii gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d6/Mario_Kart_Wii.png",
     alt: "Mario Kart Wii (box art)",

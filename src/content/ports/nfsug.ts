@@ -27,6 +27,13 @@ export const nfsug: Port = {
     "Decompilation of Need for Speed: Underground. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Need for Speed: Underground. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Need%20for%20Speed%20-%20Underground%20(USA).png",
+      alt: "Need for Speed: Underground gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/52/Need_for_Speed_Underground_cover.jpg",
     alt: "Need for Speed: Underground (cover)",

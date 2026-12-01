@@ -25,6 +25,13 @@ export const marioKart64Ps3: Port = {
   summaryEs: "Mario Kart 64 es un juego de carreras de karts de 1996 desarrollado y publicado por Nintendo para Nintendo 64. Hasta cuatro jugadores compiten y se enfrentan en dieciséis circuitos.",
   notes: "Native PlayStation 3 homebrew port of the Mario Kart 64 decompilation. Bring your own game data.",
   notesEs: "Port homebrew nativo para PlayStation 3 de la descompilación de Mario Kart 64. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mario%20Kart%2064%20(USA).png",
+      alt: "Mario Kart 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg",
     alt: "Mario Kart 64 (box art)",

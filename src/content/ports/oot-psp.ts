@@ -33,6 +33,13 @@ export const ootPsp: Port = {
       size: "2.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20(USA).png",
+      alt: "The Legend of Zelda: Ocarina of Time gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/icon_thumb/a896144046a1b5bd6e3e034d00b4f73a.png",
     alt: "The Legend of Zelda: Ocarina of Time (cover)",

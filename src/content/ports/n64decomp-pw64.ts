@@ -26,6 +26,13 @@ export const n64decompPw64: Port = {
   summaryEs: "Pilotwings 64 es un videojuego para la Nintendo 64 publicado en 1996, junto con el lanzamiento de la consola. Fue el único de los dos títulos lanzados conjuntamente con la consola junto con Super Mario 64. El juego es una secuela de Pilotwings, aparecido para la SNES, el cual fue también un título publicado con el lanzamiento de esta consola.",
   notes: "Pilotwings 64: decompilation by n64decomp for Windows. Bring your own copy of the game.",
   notesEs: "Pilotwings 64: decompilación de n64decomp para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Pilotwings%2064%20(USA).png",
+      alt: "Pilotwings 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/94/Pilotwings_64_box.jpg",
     alt: "Pilotwings 64 (box art)",

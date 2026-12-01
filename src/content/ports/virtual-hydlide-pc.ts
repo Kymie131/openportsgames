@@ -20,6 +20,13 @@ export const virtualHydlidePc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Sega Saturn"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Snaps/Virtual%20Hydlide%20(USA).png",
+      alt: "Virtual Hydlide gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/49/Virtual_Hydlide_Box_Art.jpg",
     alt: "Virtual Hydlide (box art)",

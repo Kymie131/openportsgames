@@ -25,6 +25,13 @@ export const iceAge2Switch: Port = {
   summaryEs: "Ice Age 2: The Meltdown es el juego de plataformas de 2006 basado en la película, con Manny, Sid y Diego cruzando un valle que se inunda.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Ice%20Age%202%20-%20The%20Meltdown%20(USA).png",
+      alt: "Ice Age 2: The Meltdown gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/ice-age-2-the-meltdown.svg",
     alt: "Ice Age 2: The Meltdown (generated cover)",

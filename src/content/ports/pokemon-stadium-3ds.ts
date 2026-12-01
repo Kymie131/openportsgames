@@ -25,6 +25,13 @@ export const pokemonStadium3ds: Port = {
   summaryEs: "Pokémon Stadium es un juego de combates 3D de 1999 para Nintendo 64 en el que el jugador libra batallas por turnos con equipos importados de los juegos de Game Boy.",
   notes: "Native Pokémon Stadium port for the whole Nintendo 3DS family, with a touch bottom screen. Bring your own game data.",
   notesEs: "Port nativo de Pokémon Stadium para toda la familia Nintendo 3DS, con pantalla táctil inferior. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Pokemon%20Stadium%20(USA).png",
+      alt: "Pokémon Stadium gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Pokemonstadiumbox.jpg",
     alt: "Pokémon Stadium (box art)",

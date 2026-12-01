@@ -23,6 +23,13 @@ export const swrotsPcPc: Port = {
   originalSystems: ["Xbox"],
   summary: "Star Wars: Episode III – Revenge of the Sith is an action video game based on the 2005 film of the same name. It was released on May 5, 2005, for the PlayStation 2, Xbox, Game Boy Advance, Nintendo DS, and Symbian OS. For the Xbox 360's backwards compatible lineup, Revenge of the Sith is one out of the 400+ backwards compatible games for the 360. As part of the PlayStation 2 classics program, the PlayStation 2 version was re-released in Europe on the PlayStation Network on February 11, 2015, and in North America on April 28, 2015 for PlayStation 3.",
   summaryEs: "Star Wars: Episodio III - La Venganza de los Sith es un videojuego de acción de LucasArts basado en la película del mismo nombre, que se estrenó unos días después. El juego se centra en las aventuras que suceden en la película desde la perspectiva de los protagonistas Obi-Wan Kenobi y Anakin Skywalker. El juego se publicó el 4 de mayo de 2005 para las consolas PlayStation 2, Xbox, Game Boy Advance y Nintendo DS. Además, contó con una versión para móviles lanzada el 2 de abril de 2005.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Star%20Wars%20-%20Episode%20III%20-%20Revenge%20of%20the%20Sith%20(USA).png",
+      alt: "Star Wars: Episode III – Revenge of the Sith gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/star-wars-episode-iii-revenge-of-the-sith.svg",
     alt: "Star Wars: Episode III – Revenge of the Sith (generated cover)",

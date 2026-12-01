@@ -20,6 +20,13 @@ export const TheSims2: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Xbox"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Sims%202%2C%20The%20(USA).png",
+      alt: "The Sims 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bd/The_sims_2.jpg",
     alt: "The Sims 2 (box art)",

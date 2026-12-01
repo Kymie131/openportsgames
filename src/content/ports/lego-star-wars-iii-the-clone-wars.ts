@@ -20,6 +20,13 @@ export const LegoStarWarsIiiTheCloneWars: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/LEGO%20Star%20Wars%20III%20-%20The%20Clone%20Wars%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "Lego Star Wars III: The Clone Wars gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/LEGO%20Star%20Wars%20III%20-%20The%20Clone%20Wars%20(Europe)%20(En,Fr,De,Es,It,Da).png",
     alt: "Lego Star Wars III: The Clone Wars (box art)",

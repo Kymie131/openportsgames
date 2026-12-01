@@ -26,6 +26,13 @@ export const valkyrieProfile2Pc: Port = {
   summaryEs: "Valkyrie Profile 2: Silmeria es un videojuego de rol de 2006 de tri-Ace con un sistema de combate táctico y ambientación de mitología nórdica.",
   notes: "Native PC port by static recompilation with PS2Recomp and native renderer/audio, no GS/VU1/SPU2 emulation. No game data or keys are included.",
   notesEs: "Port nativo para PC por recompilación estática con PS2Recomp y renderizado/audio nativos, sin emulación de GS/VU1/SPU2. No incluye datos ni claves del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Valkyrie%20Profile%202%20-%20Silmeria%20(USA).png",
+      alt: "Valkyrie Profile 2: Silmeria gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/valkyrie-profile-2-silmeria.svg",
     alt: "Valkyrie Profile 2: Silmeria (generated cover)",

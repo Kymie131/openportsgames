@@ -23,6 +23,13 @@ export const filthyKitchenNes: Port = {
   originalSystems: ["Nintendo Entertainment System"],
   summary: "Filthy Kitchen is a 2016 homebrew game for the NES, developed by dustmop. It is written from scratch for the console with original pixel art and chiptune audio.",
   summaryEs: "Filthy Kitchen es un juego casero de 2016 para NES, desarrollado por dustmop. Está escrito desde cero para la consola con arte de píxeles y audio chiptune originales.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Filthy%20Kitchen%20(World)%20(v1.1).png",
+      alt: "Filthy Kitchen gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/filthy-kitchen.svg",
     alt: "Filthy Kitchen (generated cover)",

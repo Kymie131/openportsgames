@@ -20,6 +20,13 @@ export const HarryPotterAndThePrisonerOfAzkaban: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20(USA%2C%20Europe)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CDa).png",
+      alt: "Harry Potter and the Prisoner of Azkaban gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20(USA,%20Europe)%20(En,Fr,De,Es,It,Nl,Da).png",
     alt: "Harry Potter and the Prisoner of Azkaban (box art)",

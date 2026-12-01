@@ -25,6 +25,13 @@ export const conkerLiveReloadedSwitch: Port = {
   summaryEs: "Conker: Live & Reloaded es el remake de 2005 para Xbox con la campaña remasterizada y modos multijugador de Xbox Live.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Conker%20-%20Live%20%26%20Reloaded%20(USA).png",
+      alt: "Conker: Live & Reloaded gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
     alt: "Conker: Live & Reloaded (generated cover)",

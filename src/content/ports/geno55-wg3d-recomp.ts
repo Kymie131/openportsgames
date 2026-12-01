@@ -30,6 +30,13 @@ export const geno55Wg3dRecomp: Port = {
       size: "15.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Wayne%20Gretzky's%203D%20Hockey%20(USA).png",
+      alt: "Wayne Gretzky's 3D Hockey gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Wayne%20Gretzky's%203D%20Hockey%20(USA).png",
     alt: "Wayne Gretzky's 3D Hockey (box art)",

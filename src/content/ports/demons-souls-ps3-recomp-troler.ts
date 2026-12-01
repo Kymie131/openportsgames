@@ -26,6 +26,13 @@ export const demonsSoulsPs3RecompTroler: Port = {
   summaryEs: "Demon's Souls es el debut de la saga Souls en 2009, ambientado en Boletaria y conocido por su dificultad exigente y los mensajes en línea.",
   notes: "Demon's Souls (PS3) recompiled to run natively on PC with ps3recomp. No game data is included.",
   notesEs: "Demon's Souls (PS3) recompilado para ejecutarse de forma nativa en PC con ps3recomp. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Demon's%20Souls%20(USA).png",
+      alt: "Demon's Souls gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg",
     alt: "Demon's Souls (box art)",

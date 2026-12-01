@@ -25,6 +25,13 @@ export const ootPs5: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es un videojuego de acción y aventura de 1998 desarrollado y publicado por Nintendo para Nintendo 64. Link viaja en el tiempo para detener a Ganondorf y salvar Hyrule.",
   notes: "Native PS5 port of Ship of Harkinian, with 4K output and HD texture support. Bring your own ROM.",
   notesEs: "Port nativo para PS5 de Ship of Harkinian, con salida 4K y soporte de texturas HD. Aporta tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20(USA).png",
+      alt: "The Legend of Zelda: Ocarina of Time gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
     alt: "The Legend of Zelda: Ocarina of Time (box art)",

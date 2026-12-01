@@ -20,6 +20,13 @@ export const AirTrafficChaos: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Air%20Traffic%20Chaos%20(USA).png",
+      alt: "Air Traffic Chaos gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/59/AirTrafficChaos.jpg",
     alt: "Air Traffic Chaos (box art)",

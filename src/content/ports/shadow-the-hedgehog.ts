@@ -20,6 +20,13 @@ export const ShadowTheHedgehog: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Xbox"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Shadow%20the%20Hedgehog%20(USA).png",
+      alt: "Shadow the Hedgehog gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/ShadowTheHedgehogSA2.png",
     alt: "Shadow the Hedgehog (box art)",

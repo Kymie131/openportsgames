@@ -27,6 +27,13 @@ export const wipeoutRewrite: Port = {
     "Rewritten version of the classic PlayStation wipEout. No license file and no tagged releases are published, so no version is recorded.",
   notesEs:
     "Versión reescrita del clásico wipEout de PlayStation. No se publican archivo de licencia ni releases etiquetadas, así que no se registra versión.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Wipeout%20(USA).png",
+      alt: "wipEout gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/WipEout%20(USA).png",
     alt: "wipEout (box art)",

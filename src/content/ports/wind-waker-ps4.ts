@@ -25,6 +25,13 @@ export const windWakerPs4: Port = {
   summaryEs: "The Legend of Zelda: The Wind Waker es un videojuego de acción y aventura de 2002 desarrollado y publicado por Nintendo para GameCube. Link navega el Gran Mar para rescatar a su hermana y vencer a Ganondorf.",
   notes: "PlayStation 4 homebrew port of The Wind Waker. Bring your own game disc.",
   notesEs: "Port homebrew para PlayStation 4 de The Wind Waker. Aporta tu propio disco del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/The%20Legend%20of%20Zelda_%20The%20Wind%20Waker%20(USA).png",
+      alt: "The Legend of Zelda: The Wind Waker gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-wind-waker.svg",
     alt: "The Legend of Zelda: The Wind Waker (generated cover)",

@@ -28,6 +28,13 @@ export const burnout2Recompilation: Port = {
       size: "1.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Burnout%202%20-%20Point%20of%20Impact%20(USA).png",
+      alt: "Burnout 2: Point of Impact gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Burnout_2_-_Point_of_Impact.jpg",
     alt: "Burnout 2: Point of Impact (box art)",

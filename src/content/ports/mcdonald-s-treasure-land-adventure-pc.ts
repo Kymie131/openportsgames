@@ -20,6 +20,13 @@ export const mcdonaldSTreasureLandAdventurePc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Sega Mega Drive / Genesis"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/McDonald's%20Treasure%20Land%20Adventure%20(USA).png",
+      alt: "McDonald's Treasure Land Adventure gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5b/McDonald%27s_Treasure_Land_Adventure_Sega_Genesis.jpg",
     alt: "McDonald's Treasure Land Adventure (box art)",

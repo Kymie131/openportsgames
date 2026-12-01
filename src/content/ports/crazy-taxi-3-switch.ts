@@ -25,6 +25,13 @@ export const crazyTaxi3Switch: Port = {
   summaryEs: "Crazy Taxi 3: High Roller es el juego arcade de taxis de 2002 con las ciudades West Coast, Small Apple y Glitter Oasis.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Crazy%20Taxi%203%20-%20High%20Roller%20(USA).png",
+      alt: "Crazy Taxi 3: High Roller gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Crazy_Taxi_3_-_High_Roller_Coverart.png",
     alt: "Crazy Taxi 3: High Roller (box art)",

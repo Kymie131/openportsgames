@@ -22,6 +22,13 @@ export const andersfischernielsenSsx3Decomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Xbox"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/SSX%203%20(USA).png",
+      alt: "SSX 3 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
     alt: "SSX 3 (box art)",

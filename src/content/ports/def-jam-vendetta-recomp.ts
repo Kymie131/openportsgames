@@ -28,6 +28,13 @@ export const defJamVendettaRecomp: Port = {
       size: "130.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Def%20Jam%20-%20Vendetta%20(USA).png",
+      alt: "Def Jam Vendetta gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/Def_Jam_Vendetta_-_Front_Cover_-_NTSC_-_Gamecube.jpg",
     alt: "Def Jam Vendetta (box art)",

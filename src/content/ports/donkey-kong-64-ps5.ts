@@ -25,6 +25,13 @@ export const donkeyKong64Ps5: Port = {
   summaryEs: "Donkey Kong 64 es un juego de plataformas 3D de 1999 de Rare para Nintendo 64, con cinco Kongs jugables y grandes mundos de coleccionables.",
   notes: "DK64: Rekongpiled ported to the PS5 as native homebrew. Bring your own copy of the game.",
   notesEs: "DK64: Rekongpiled portado a PS5 como homebrew nativo. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Donkey%20Kong%2064%20(USA).png",
+      alt: "Donkey Kong 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg",
     alt: "Donkey Kong 64 (box art)",

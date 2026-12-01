@@ -30,6 +30,13 @@ export const craigshawFzerorecomp: Port = {
       size: "4.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/F-Zero%20(USA).png",
+      alt: "F-Zero gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/f-zero.svg",
     alt: "F-Zero (generated cover)",

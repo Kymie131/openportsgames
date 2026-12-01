@@ -26,6 +26,13 @@ export const rumbleminzeCastlevaniaSnes: Port = {
   summaryEs: "Castlevania, conocido como Castlevania 64, es un videojuego de 1999 publicado para Nintendo 64. Es el primer videojuego 3D de la serie Castlevania, y el primero que salió en el Nintendo 64. Fue desarrollado por KCEK.",
   notes: "Castlevania: source port by rumbleminze for Windows. Bring your own copy of the game.",
   notesEs: "Castlevania: source port de rumbleminze para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Castlevania%20(USA).png",
+      alt: "Castlevania gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Castlevania%20(Europe)%20(Virtual%20Console).png",
     alt: "Castlevania (box art)",

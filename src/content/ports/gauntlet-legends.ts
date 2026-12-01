@@ -21,6 +21,13 @@ export const GauntletLegends: Port = {
   wip: true,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Gauntlet%20Legends%20(USA).png",
+      alt: "Gauntlet Legends gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Gauntlet_Legends_Coverart.png",
     alt: "Gauntlet Legends (cover)",

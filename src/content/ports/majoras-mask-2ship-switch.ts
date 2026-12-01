@@ -25,6 +25,13 @@ export const majorasMask2shipSwitch: Port = {
   summaryEs: "The Legend of Zelda: Majora's Mask es un videojuego de acción y aventura de 2000 desarrollado y publicado por Nintendo para Nintendo 64. Link tiene tres días para evitar que la luna destruya Termina.",
   notes: "Unofficial Nintendo Switch port of 2 Ship 2 Harkinian with PAL 1.1 support in English, French, German and Spanish. No ROM is included.",
   notesEs: "Port no oficial para Nintendo Switch de 2 Ship 2 Harkinian con soporte PAL 1.1 en inglés, francés, alemán y español. No incluye la ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Majora's%20Mask%20(USA).png",
+      alt: "The Legend of Zelda: Majora's Mask gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/60/The_Legend_of_Zelda_-_Majora%27s_Mask_Box_Art.jpg",
     alt: "The Legend of Zelda: Majora's Mask (box art)",

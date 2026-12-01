@@ -26,6 +26,13 @@ export const jak2Switch: Port = {
   summaryEs: "Jak II es un juego de plataformas de 2003 de Naughty Dog ambientado en la distópica Haven City, que mezcla disparos, conducción y plataformas. Este port se basa en la reimplementación OpenGOAL.",
   notes: "Nintendo Switch homebrew port of OpenGOAL with deko3d rendering. Bring your own game data.",
   notesEs: "Port homebrew para Nintendo Switch de OpenGOAL con renderizado deko3d. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Jak%20II%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo)%20(v1.00).png",
+      alt: "Jak II gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/JakIIbox.jpg",
     alt: "Jak II (box art)",

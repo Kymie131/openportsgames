@@ -47,6 +47,13 @@ export const openLara: Port = {
       size: "3.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tomb%20Raider%20(USA).png",
+      alt: "Tomb Raider gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/69/Tomb_Raider_%281996%29.png",
     alt: "Tomb Raider (box art)",

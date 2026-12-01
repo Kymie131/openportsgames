@@ -20,6 +20,13 @@ export const AdvanceWars2BlackHoleRising: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(USA).png",
+      alt: "Advance Wars 2: Black Hole Rising gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Advance%20Wars%202%20-%20Black%20Hole%20Rising%20(Europe)%20(En,Fr,De,Es,It)%20(Virtual%20Console).png",
     alt: "Advance Wars 2: Black Hole Rising (box art)",

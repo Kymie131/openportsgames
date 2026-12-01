@@ -27,6 +27,13 @@ export const godOfWarChainsOfOlympusPc: Port = {
       size: "48.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/God%20of%20War%20-%20Chains%20of%20Olympus%20(USA).png",
+      alt: "God of War: Chains of Olympus gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3a/God_of_War_Chains_of_Olympus_NA_version_front_cover.jpg",
     alt: "God of War: Chains of Olympus (box art)",

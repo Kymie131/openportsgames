@@ -46,6 +46,13 @@ export const battleStadiumDon: Port = {
       size: "86.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Battle%20Stadium%20D.O.N%20(Japan).png",
+      alt: "Battle Stadium D.O.N gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9e/Battlestadiumdon.jpg",
     alt: "Battle Stadium D.O.N (box art)",

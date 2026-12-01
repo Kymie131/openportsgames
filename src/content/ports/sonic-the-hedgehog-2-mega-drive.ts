@@ -27,6 +27,13 @@ export const sonicTheHedgehog2MegaDrive: Port = {
       size: "7.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Sonic%20The%20Hedgehog%202%20(World).png",
+      alt: "Sonic the Hedgehog 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0c/Sonic_2_US_Cover.jpg",
     alt: "Sonic the Hedgehog 2 (box art)",

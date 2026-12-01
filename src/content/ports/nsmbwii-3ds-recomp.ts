@@ -26,6 +26,13 @@ export const nsmbwii3dsRecomp: Port = {
   summaryEs: "New Super Mario Bros. Wii es un videojuego de plataformas desarrollado y publicado por Nintendo para la Wii. Se trata de la secuela de New Super Mario Bros. y salió a la venta en Australia, Norteamérica y Europa en noviembre de 2009, seguido de Japón un mes después. En 2016 debutó para la Consola Virtual de Wii U, aunque solo en Europa, Australia y Japón. En diciembre de 2017 lanzaron una versión en alta definición para la Nvidia Shield TV solo en China.",
   notes: "Experimental static recompilation of New Super Mario Bros. Wii for Windows and New Nintendo 3DS. No game files are included; you must supply your own disc.",
   notesEs: "Recompilación estática experimental de New Super Mario Bros. Wii para Windows y New Nintendo 3DS. No incluye archivos del juego; debes aportar tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/New%20Super%20Mario%20Bros.%20Wii%20(USA).png",
+      alt: "New Super Mario Bros. Wii gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
     alt: "New Super Mario Bros. Wii (box art)",

@@ -20,6 +20,13 @@ export const JumpingFlash: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Jumping%20Flash!%20(USA).png",
+      alt: "Jumping Flash gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2e/Jumping_Flash_art.png",
     alt: "Jumping Flash (cover)",

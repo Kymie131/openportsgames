@@ -25,6 +25,13 @@ export const mortalKombatTrilogyN64Recomp: Port = {
   summaryEs: "Mortal Kombat Trilogy es un juego de lucha de 1996 desarrollado y publicado por Midway. Combina personajes y escenarios de los tres primeros juegos de Mortal Kombat.",
   notes: "N64 static recompilation using N64Recomp. No game data included.",
   notesEs: "Recompilación estática de N64 con N64Recomp. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mortal%20Kombat%20Trilogy%20(USA).png",
+      alt: "Mortal Kombat Trilogy gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d6/Mortal_Kombat_Trilogy_cover.jpg",
     alt: "Mortal Kombat Trilogy (box art)",

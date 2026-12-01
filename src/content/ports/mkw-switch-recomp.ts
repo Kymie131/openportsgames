@@ -26,6 +26,13 @@ export const mkwSwitchRecomp: Port = {
   summaryEs: "Mario Kart Wii es un videojuego de carreras de karts desarrollado y distribuido por Nintendo para la Nintendo Wii. Es la sexta entrega de la serie Mario Kart y se lanzó en abril de 2008. Al igual que sus entregas anteriores, Mario Kart Wii incorpora personajes jugables de la serie Mario, que participan en carreras en 32 pistas diferentes utilizando elementos especializados para obstaculizar a los oponentes u obtener ventajas. El juego presenta múltiples modos de juego para un jugador y multijugador, incluida la pantalla dividida de dos a cuatro personas.",
   notes: "Experimental static recompilation of Mario Kart Wii (PAL) to native AArch64 for Nintendo Switch, with a libnx/deko3d runtime. No public playable release yet.",
   notesEs: "Recompilación estática experimental de Mario Kart Wii (PAL) a AArch64 nativo para Nintendo Switch, con runtime libnx/deko3d. Aún sin release jugable pública.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Kart%20Wii%20(USA).png",
+      alt: "Mario Kart Wii gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d6/Mario_Kart_Wii.png",
     alt: "Mario Kart Wii (box art)",

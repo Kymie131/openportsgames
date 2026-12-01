@@ -26,6 +26,13 @@ export const crashTagTeamRacingSwitch: Port = {
   summaryEs: "Crash Tag Team Racing es un juego de carreras de 2005 de Radical Entertainment que mezcla karts con plataformas a pie y combate entre vehículos.",
   notes: "Unofficial Nintendo Switch port built on the PC port and ps2-native-recomp. No game data is included.",
   notesEs: "Port no oficial para Nintendo Switch basado en el port de PC y ps2-native-recomp. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Crash%20Tag%20Team%20Racing%20(USA).png",
+      alt: "Crash Tag Team Racing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg",
     alt: "Crash Tag Team Racing (box art)",

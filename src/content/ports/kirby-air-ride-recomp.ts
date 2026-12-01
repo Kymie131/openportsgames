@@ -25,6 +25,13 @@ export const kirbyAirRideRecomp: Port = {
   summaryEs: "Kirby Air Ride, conocido en Japón como Kirby no Air Ride , es un videojuego de carreras desarrollado por HAL Laboratory y publicado por Nintendo para la videoconsola GameCube protagonizado por Kirby, uno de los personajes de HAL. Fue publicado en primer lugar en Japón el 11 de julio de 2003, y fue posteriormente publicado en América del Norte el 13 de octubre de 2003 y en Europa el 20 de febrero de 2004.",
   notes: "Native Windows recompilation of Kirby Air Ride with widescreen and high refresh rates, plus online City Trial. Ships no game files: you must supply your own USA disc.",
   notesEs: "Recompilación nativa para Windows de Kirby Air Ride con pantalla ancha y altas tasas de refresco, además de City Trial en línea. No incluye archivos del juego: debes aportar tu propio disco USA.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Kirby%20Air%20Ride%20(USA).png",
+      alt: "Kirby Air Ride gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/Karbox.jpg",
     alt: "Kirby Air Ride (box art)",

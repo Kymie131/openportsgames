@@ -25,6 +25,13 @@ export const paperMario64Switch: Port = {
   summaryEs: "Paper Mario es un videojuego de rol de 2000 desarrollado por Intelligent Systems y publicado por Nintendo para Nintendo 64. Mario explora un mundo de papel con combates por turnos y compañeros.",
   notes: "Native Nintendo Switch port of PaperBoat, running at 60 FPS and building from your own ROM on the console.",
   notesEs: "Port nativo para Nintendo Switch de PaperBoat, a 60 FPS y compilando desde tu propia ROM en la consola.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Paper%20Mario%20(USA).png",
+      alt: "Paper Mario gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/paper-mario.svg",
     alt: "Paper Mario (generated cover)",

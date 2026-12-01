@@ -29,6 +29,13 @@ export const marioPartyRecomp: Port = {
     source: "https://github.com/n64hub/mario-party-recomp",
     quote: "Almost all of the code, documentation and tests in this repo were written by AI agents",
   },
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mario%20Party%20(USA).png",
+      alt: "Mario Party gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/mario-party.svg",
     alt: "Mario Party (generated cover)",

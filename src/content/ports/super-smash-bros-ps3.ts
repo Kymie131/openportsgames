@@ -25,6 +25,13 @@ export const superSmashBrosPs3: Port = {
   summaryEs: "Super Smash Bros. es un juego de lucha crossover de 1999 desarrollado por HAL Laboratory y publicado por Nintendo para Nintendo 64. Personajes de Nintendo se enfrentan en escenarios temáticos.",
   notes: "Native PlayStation 3 homebrew port of the Super Smash Bros. decompilation. Bring your own game data.",
   notesEs: "Port homebrew nativo para PlayStation 3 de la descompilación de Super Smash Bros. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Smash%20Bros.%20(USA).png",
+      alt: "Super Smash Bros. gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-smash-bros.svg",
     alt: "Super Smash Bros. (generated cover)",

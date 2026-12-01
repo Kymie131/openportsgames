@@ -26,6 +26,13 @@ export const lighthouseVita: Port = {
     "PlayStation Vita port of Lighthouse, the native Banjo-Kazooie decompilation. Requires your own ROM.",
   notesEs:
     "Port para PlayStation Vita de Lighthouse, la decompilación nativa de Banjo-Kazooie. Requiere tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Banjo-Kazooie%20(USA).png",
+      alt: "Banjo-Kazooie gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn2.steamgriddb.com/icon_thumb/7c220a2091c26a7f5e9f1cfb099511e3.png",
     alt: "Banjo-Kazooie (cover)",

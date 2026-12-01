@@ -28,6 +28,13 @@ export const metalSlugXRecompTechnically: Port = {
       size: "29.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Slug%20X%20(USA).png",
+      alt: "Metal Slug X gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/312610/header.jpg",
     alt: "Metal Slug X (cover art)",

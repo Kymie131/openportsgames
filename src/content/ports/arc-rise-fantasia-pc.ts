@@ -20,6 +20,13 @@ export const arcRiseFantasiaPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Arc%20Rise%20Fantasia%20(USA).png",
+      alt: "Arc Rise Fantasia gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/05/Arf_wii.jpg",
     alt: "Arc Rise Fantasia (box art)",

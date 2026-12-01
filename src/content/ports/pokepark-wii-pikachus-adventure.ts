@@ -20,6 +20,13 @@ export const PokeparkWiiPikachusAdventure: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/PokePark%20Wii_%20Pikachu's%20Adventure%20(USA).png",
+      alt: "Pokepark Wii: Pikachu's Adventure gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/PokePark%20Wii%20-%20Pikachu's%20Adventure%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Pokepark Wii: Pikachu's Adventure (box art)",

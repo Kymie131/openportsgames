@@ -27,6 +27,13 @@ export const wwfSmackdown2KnowYourRolePc: Port = {
       size: "9.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/WWF%20SmackDown!%202%20-%20Know%20Your%20Role%20(USA).png",
+      alt: "WWF SmackDown! 2: Know Your Role gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0a/WWFSmackDown2KnowYourRole.jpg",
     alt: "WWF SmackDown! 2: Know Your Role (box art)",

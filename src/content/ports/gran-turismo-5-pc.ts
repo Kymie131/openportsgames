@@ -25,6 +25,13 @@ export const granTurismo5Pc: Port = {
   summaryEs: "Gran Turismo 5 es un simulador de carreras de 2010 de Polyphony Digital con más de 1.000 coches, pruebas de rally y el circuito de Top Gear.",
   notes: "Unofficial PC port built on ps3recomp, with analog triggers, a Vulkan menu and an installer. Needs your own GT5 disc and EBOOT v1.00.",
   notesEs: "Port no oficial para PC creado con ps3recomp, con gatillos analógicos, menú Vulkan e instalador. Necesita tu propio disco de GT5 y EBOOT v1.00.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Gran%20Turismo%205%20(USA)%20(En%2CJa%2CFr%2CEs%2CPt)%20(v02.00).png",
+      alt: "Gran Turismo 5 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg",
     alt: "Gran Turismo 5 (box art)",

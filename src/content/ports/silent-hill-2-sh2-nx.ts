@@ -28,6 +28,13 @@ export const silentHill2Sh2Nx: Port = {
       size: "37.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Silent%20Hill%202%20(USA)%20(En%2CJa)%20(v1.20).png",
+      alt: "Silent Hill 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/95/Silent_Hill_2.jpg",
     alt: "Silent Hill 2 (box art)",

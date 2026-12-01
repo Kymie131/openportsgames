@@ -25,6 +25,13 @@ export const conkerLiveReloadedPc: Port = {
   summaryEs: "Conker: Live & Reloaded es el remake para Xbox de 2005 de Conker's Bad Fur Day, con campaña remasterizada y modos multijugador en línea.",
   notes: "Unofficial native PC port of the original Xbox game. No game assets are included.",
   notesEs: "Port nativo no oficial para PC del juego original de Xbox. No incluye recursos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Conker%20-%20Live%20%26%20Reloaded%20(USA).png",
+      alt: "Conker: Live & Reloaded gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
     alt: "Conker: Live & Reloaded (generated cover)",

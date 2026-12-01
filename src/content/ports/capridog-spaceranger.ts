@@ -24,6 +24,13 @@ export const capridogSpaceranger: Port = {
   originalSystems: ["Nintendo 64"],
   summary: "Toy Story 2: Buzz Lightyear to the Rescue is a 1999 platform game developed by Traveller's Tales and published by Activision and Disney Interactive. Based on Disney and Pixar's computer-animated film Toy Story 2, it was released for Nintendo 64, PlayStation, Microsoft Windows, and Macintosh in late 1999, while a Dreamcast version followed in 2000. The computer versions were released under the title Disney/Pixar's Action Game, Toy Story 2. A different version, a side-scrolling platform game titled Toy Story 2, was also released in 1999 for the Game Boy Color.",
   summaryEs: "Toy Story 2: ¡Buzz Lightyear al rescate! es un videojuego de plataformas desarrollado por Traveller's Tales y publicado por Activision y Disney Interactive. Basado en la película animada por computadora Toy Story 2 de Disney/Pixar, salió a la venta para Nintendo 64, PlayStation, Microsoft Windows y Macintosh a finales de 1999, mientras que la versión de Dreamcast lo hizo en el año 2000. Las adaptaciones para computadora se lanzaron bajo el título Disney/Pixar's Action Game, Toy Story 2.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue!%20(USA).png",
+      alt: "Toy Story 2: Buzz Lightyear to the Rescue gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Buzz_Lightyear_to_the_Rescue_art.png",
     alt: "Toy Story 2: Buzz Lightyear to the Rescue (box art)",

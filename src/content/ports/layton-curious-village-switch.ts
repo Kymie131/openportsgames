@@ -25,6 +25,13 @@ export const laytonCuriousVillageSwitch: Port = {
   summaryEs: "Professor Layton and the Curious Village es la aventura de puzles de 2008 que inicia la serie, con más de 130 acertijos en St Mystere.",
   notes: "Nintendo Switch port of the HD mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil HD. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Professor%20Layton%20and%20the%20Curious%20Village%20(USA).png",
+      alt: "Professor Layton and the Curious Village gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1b/Professor_Layton_and_the_Curious_Village_NA_Boxart.JPG",
     alt: "Professor Layton and the Curious Village (box art)",

@@ -35,6 +35,13 @@ export const voicedrew11Verdite3: Port = {
       size: "33.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/King's%20Field%20II%20(USA).png",
+      alt: "King's Field II gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/King's%20Field%20II%20(USA).png",
     alt: "King's Field II (box art)",

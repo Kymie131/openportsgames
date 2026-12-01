@@ -34,6 +34,13 @@ export const smokedoggy044Cod2BroNativeLoader: Port = {
       size: "10.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Call%20of%20Duty%202%20-%20Big%20Red%20One%20(USA).png",
+      alt: "Call of Duty 2: Big Red One gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Call%20of%20Duty%202%20-%20Big%20Red%20One%20(USA).png",
     alt: "Call of Duty 2: Big Red One (box art)",

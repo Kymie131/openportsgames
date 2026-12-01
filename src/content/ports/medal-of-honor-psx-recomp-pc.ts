@@ -30,6 +30,13 @@ export const medalOfHonorPsxRecompPc: Port = {
       size: "26.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Medal%20of%20Honor%20(USA).png",
+      alt: "Medal of Honor gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47790/header.jpg?t=1777494872",
     alt: "Medal of Honor (Steam header)",

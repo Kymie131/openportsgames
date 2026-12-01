@@ -21,6 +21,13 @@ export const StarWarsEpisode1Racer: Port = {
       size: "83.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Wars%20Episode%20I%20-%20Racer%20(USA).png",
+      alt: "Star Wars: Episode I - Racer gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/star-wars-episode-1-racer.svg",
     alt: "Star Wars Episode 1: Racer (generated cover)",

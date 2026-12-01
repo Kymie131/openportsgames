@@ -25,6 +25,13 @@ export const drakengardRecomp: Port = {
     "Drakengard is a 2003 action role-playing game developed by Cavia and published by Square Enix. It mixes ground and aerial dragon combat with a dark story that branches into multiple endings.",
   summaryEs:
     "Drakengard es un videojuego de rol de acción de 2003 desarrollado por Cavia y publicado por Square Enix. Combina combates terrestres y aéreos sobre dragón con una historia oscura que se ramifica en varios finales.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Drakengard%20(USA).png",
+      alt: "Drakengard gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Drakengard%20(USA).png",
     alt: "Drakengard (box art)",

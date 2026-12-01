@@ -20,6 +20,13 @@ export const skateItPsp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Skate%20It%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl).png",
+      alt: "Skate It gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Skate-it-box-cover.jpg",
     alt: "Skate It (box art)",

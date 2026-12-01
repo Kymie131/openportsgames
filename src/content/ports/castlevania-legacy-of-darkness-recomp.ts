@@ -33,6 +33,13 @@ export const castlevaniaLegacyOfDarknessRecomp: Port = {
       size: "28.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Castlevania%20-%20Legacy%20of%20Darkness%20(USA).png",
+      alt: "Castlevania: Legacy of Darkness gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/37/Castlevania_Legacy_of_Darkness.jpg",
     alt: "Castlevania: Legacy of Darkness (box art)",

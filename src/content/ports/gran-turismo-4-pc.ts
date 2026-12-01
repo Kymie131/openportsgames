@@ -20,6 +20,13 @@ export const granTurismo4Pc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Gran%20Turismo%204%20(USA)%20(v2.00).png",
+      alt: "Gran Turismo 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/06/Gran_Turismo_4.jpg",
     alt: "Gran Turismo 4 (box art)",

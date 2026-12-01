@@ -26,6 +26,13 @@ export const TailsAdventureTailsAdventureRemake: Port = {
       size: "4.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Game_Gear/master/Named_Snaps/Tails%20Adventure%20(World)%20(En%2CJa).png",
+      alt: "Tails Adventure gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/tails-adventure-tails-adventure-remake.svg",
     alt: "Tails Adventure (Tails Adventure Remake) (generated cover)",

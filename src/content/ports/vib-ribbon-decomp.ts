@@ -22,6 +22,13 @@ export const vibRibbonDecomp: Port = {
   originalSystems: ["PlayStation"],
   related: ["vib-ribbon-recomp"],
   region: "PAL",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Vib-Ribbon%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Vib-Ribbon gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ed/Vib-Ribbon.jpg",
     alt: "Vib-Ribbon (box art)",

@@ -27,6 +27,13 @@ export const spyro3Decomp: Port = {
     "Decompilation of Spyro: Year of the Dragon for the PlayStation. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Spyro: Year of the Dragon para PlayStation. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spyro%20-%20Year%20of%20the%20Dragon%20(USA).png",
+      alt: "Spyro: Year of the Dragon gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/54/Spyro-year_of_the_dragon.png",
     alt: "Spyro: Year of the Dragon (cover)",

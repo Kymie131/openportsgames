@@ -20,6 +20,13 @@ export const streetsOfRage2NewEra: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Sega Mega Drive / Genesis"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Streets%20of%20Rage%202%20(USA).png",
+      alt: "Streets of Rage 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/Streets_of_Rage_2.jpg",
     alt: "Streets of Rage 2 (box art)",

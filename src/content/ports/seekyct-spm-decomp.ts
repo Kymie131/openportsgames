@@ -22,6 +22,13 @@ export const seekyctSpmDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Super%20Paper%20Mario%20(USA).png",
+      alt: "Super Paper Mario gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Super_Paper_Mario_cover.jpg",
     alt: "Super Paper Mario (box art)",

@@ -28,6 +28,13 @@ export const residentEvil3Revisited: Port = {
       size: "40.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Resident%20Evil%203%20-%20Nemesis%20(USA).png",
+      alt: "Resident Evil 3: Nemesis gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Resident_Evil_3_Cover.jpg",
     alt: "Resident Evil 3: Nemesis (box art)",

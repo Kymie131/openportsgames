@@ -30,6 +30,13 @@ export const linkssy2Darkwatchdarkeredition: Port = {
       size: "154.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Darkwatch%20(USA).png",
+      alt: "Darkwatch gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2746680/89d96217042c604c66969b173a8b371aff3072bb/header.jpg?t=1761409545",
     alt: "Darkwatch (Steam header)",

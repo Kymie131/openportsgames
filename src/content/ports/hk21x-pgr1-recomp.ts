@@ -30,6 +30,13 @@ export const hk21xPgr1Recomp: Port = {
       size: "2.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Project%20Gotham%20Racing%20(USA).png",
+      alt: "Project Gotham Racing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Project%20Gotham%20Racing%20(USA).png",
     alt: "Project Gotham Racing (box art)",

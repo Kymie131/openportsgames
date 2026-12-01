@@ -26,6 +26,13 @@ export const gtaViceCityStoriesSwitch: Port = {
   summaryEs: "Grand Theft Auto: Vice City Stories es un juego de acción de mundo abierto de 2006 ambientado en Vice City en 1984, lanzado originalmente para PlayStation Portable. Vic Vance construye un imperio criminal antes de los hechos de Vice City.",
   notes: "Nintendo Switch homebrew port project based on gta-vcs-recomp, published as source only. Bring your own game data.",
   notesEs: "Proyecto de port homebrew para Nintendo Switch basado en gta-vcs-recomp, publicado solo como código. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
+      alt: "Grand Theft Auto: Vice City Stories gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/grand-theft-auto-vice-city-stories.svg",
     alt: "Grand Theft Auto: Vice City Stories (generated cover)",

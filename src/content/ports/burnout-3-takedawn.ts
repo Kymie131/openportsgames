@@ -28,6 +28,13 @@ export const burnout3Takedawn: Port = {
       size: "64.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Burnout%203%20-%20Takedown%20(USA).png",
+      alt: "Burnout 3: Takedown gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
     alt: "Burnout 3: Takedown (box art)",

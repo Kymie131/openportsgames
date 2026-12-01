@@ -20,6 +20,13 @@ export const seriousSamNextEncounterPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Serious%20Sam%20-%20Next%20Encounter%20(USA)%20(Rev%201).png",
+      alt: "Serious Sam: Next Encounter gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/64/Serious_Sam_Next_Encounter.jpg",
     alt: "Serious Sam: Next Encounter (box art)",

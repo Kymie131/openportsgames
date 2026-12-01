@@ -29,6 +29,13 @@ export const simcitySnesPc: Port = {
       size: "2.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/SimCity%20(USA).png",
+      alt: "SimCity gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/simcity.svg",
     alt: "SimCity (generated cover)",

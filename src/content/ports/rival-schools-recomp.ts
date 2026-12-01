@@ -47,6 +47,13 @@ export const rivalSchoolsRecomp: Port = {
       size: "22.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Rival%20Schools%20-%20United%20by%20Fate%20(USA)%20(Disc%201)%20(Arcade%20Disc).png",
+      alt: "Rival Schools: United by Fate gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Rival%20Schools%20-%20United%20by%20Fate%20(Europe).png",
     alt: "Rival Schools: United by Fate (box art)",

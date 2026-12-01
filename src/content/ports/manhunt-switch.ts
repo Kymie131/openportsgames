@@ -25,6 +25,13 @@ export const manhuntSwitch: Port = {
   summaryEs: "Manhunt es el juego de sigilo y terror de 2003 en el que un condenado a muerte sobrevive a bandas de snuff films con ejecuciones sigilosas.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Manhunt%20(USA).png",
+      alt: "Manhunt gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/12130/header.jpg",
     alt: "Manhunt (box art)",

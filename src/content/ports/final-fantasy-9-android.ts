@@ -25,6 +25,13 @@ export const finalFantasy9Android: Port = {
   summaryEs: "Final Fantasy IX es un videojuego de rol de 2000 de Square, que sigue a Zidane y sus amigos mientras descubren una guerra entre reinos. Este port se basa en la versión de Steam con Memoria y Moguri Mod.",
   notes: "Native Android port of the Steam release with Memoria and the Moguri Mod. No game files are included.",
   notesEs: "Port nativo para Android de la versión de Steam con Memoria y el Moguri Mod. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Final%20Fantasy%20IX%20(USA).png",
+      alt: "Final Fantasy IX gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/51/Ffixbox.jpg",
     alt: "Final Fantasy IX (box art)",

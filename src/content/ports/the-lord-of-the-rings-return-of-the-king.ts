@@ -15,6 +15,13 @@ export const TheLordOfTheRingsReturnOfTheKing: Port = {
   license: { spdx: "NOASSERTION" },
   verified: false,
   sourceVerified: true,  originalSystems: ["GameCube"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Lord%20of%20the%20Rings%2C%20The%20-%20The%20Return%20of%20the%20King%20(USA).png",
+      alt: "The Lord of the Rings: The Return of the King gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/48/Lord_Rings_Return_King.jpg",
     alt: "The Lord of the Rings: Return of the King (box art)",

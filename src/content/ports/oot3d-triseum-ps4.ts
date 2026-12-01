@@ -25,6 +25,13 @@ export const oot3dTriseumPs4: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time 3D es el remake de 2011 del clásico de Nintendo 64 de 1998, con modelos actualizados y menús táctiles. Link viaja en el tiempo para detener a Ganondorf.",
   notes: "Native PS4 port of the TriAevum recompilation: install the pkg and send your ROM over FTP so the console prepares the game. No game files are included.",
   notesEs: "Port nativo para PS4 de la recompilación TriAevum: instala el pkg y envía tu ROM por FTP para que la consola prepare el juego. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%203D%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "The Legend of Zelda: Ocarina of Time 3D gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/30/The_Legend_of_Zelda_Ocarina_of_Time_3D_box_art.png",
     alt: "The Legend of Zelda: Ocarina of Time 3D (box art)",

@@ -26,6 +26,13 @@ export const dreamingmothsMirrorOfAlessa: Port = {
   summaryEs: "Silent Hill 2 es un videojuego de terror psicológico y supervivencia desarrollado por Team Silent, un grupo de Konami Computer Entertainment Tokyo, y publicado por Konami para PlayStation 2. La segunda entrega de la saga Silent Hill, Silent Hill 2, se centra en James Sunderland, un viudo que viaja a Silent Hill tras recibir una carta de su difunta esposa. En diciembre de ese mismo año, se publicó para Xbox una versión extendida con un escenario extra, \"Born from a Wish\", y otros añadidos.",
   notes: "Silent Hill 2: decompilation by dreamingmoths for Windows. Bring your own copy of the game.",
   notesEs: "Silent Hill 2: decompilación de dreamingmoths para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Silent%20Hill%202%20(USA)%20(En%2CJa)%20(v1.20).png",
+      alt: "Silent Hill 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/95/Silent_Hill_2.jpg",
     alt: "Silent Hill 2 (box art)",

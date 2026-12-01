@@ -25,6 +25,13 @@ export const pandemonium3ds: Port = {
   summaryEs: "Pandemonium! es un juego de plataformas de 1996 de Crystal Dynamics. Dos adolescentes lanzan un hechizo que desata el caos en su mundo y deben recorrer niveles 2.5D surreales para arreglarlo.",
   notes: "Fork of the Marmalade engine port, adapted to the New Nintendo 3DS. Bring your own game files.",
   notesEs: "Fork del port del motor Marmalade, adaptado a New Nintendo 3DS. Aporta tus propios archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Pandemonium!%20(USA).png",
+      alt: "Pandemonium! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/243020/header.jpg",
     alt: "Pandemonium! (box art)",

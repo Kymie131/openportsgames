@@ -22,6 +22,13 @@ export const moonPc: Port = {
   originalSystems: ["Nintendo DS"],
   summary: "Moon is a 2009 first-person shooter video game developed by Renegade Kid for the Nintendo DS. It was originally released in North America on January 13, 2009 by Mastiff and in Europe on June 3, 2009 by Gamebridge. An episodic remake and expansion titled Moon Chronicles was released by Renegade Kid for the Nintendo 3DS in 2014.",
   summaryEs: "Moon Cresta es un videojuego matamarcianos creado en 1980 por la empresa japonesa Nichibutsu.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Moon%20(USA).png",
+      alt: "Moon gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Moon%20(USA).png",
     alt: "Moon (box art)",

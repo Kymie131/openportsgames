@@ -21,6 +21,13 @@ export const metroidPrimeDecomp: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   related: ["metroid-prime-port"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Metroid%20Prime%20(USA).png",
+      alt: "Metroid Prime gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg",
     alt: "Metroid Prime (box art)",

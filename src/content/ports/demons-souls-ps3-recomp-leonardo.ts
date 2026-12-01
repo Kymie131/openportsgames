@@ -25,6 +25,13 @@ export const demonsSoulsPs3RecompLeonardo: Port = {
   summaryEs: "Demon's Souls es el RPG de acción de 2009 que definió la fórmula Souls con combate de resistencia y tendencia del mundo.",
   notes: "Native static recompilation of the PS3 game for Windows x64 with a launcher. No game code or data is included.",
   notesEs: "Recompilación estática nativa del juego de PS3 para Windows x64 con lanzador. No incluye código ni datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Demon's%20Souls%20(USA).png",
+      alt: "Demon's Souls gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg",
     alt: "Demon's Souls (box art)",

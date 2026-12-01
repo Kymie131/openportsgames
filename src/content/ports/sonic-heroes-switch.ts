@@ -25,6 +25,13 @@ export const sonicHeroesSwitch: Port = {
   summaryEs: "Sonic Heroes es el plataformas de 2003 basado en equipos, con cuatro tríos de personajes y formaciones intercambiables.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Sonic%20Heroes%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Sonic Heroes gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Sonic_Heroes_Cover.png",
     alt: "Sonic Heroes (box art)",

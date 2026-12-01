@@ -27,6 +27,13 @@ export const zelda3dsAndroidTriaevum: Port = {
       size: "109.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%203D%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "The Legend of Zelda: Ocarina of Time 3D gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/30/The_Legend_of_Zelda_Ocarina_of_Time_3D_box_art.png",
     alt: "The Legend of Zelda: Ocarina of Time 3D (box art)",

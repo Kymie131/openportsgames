@@ -20,6 +20,13 @@ export const ac3Decomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Ace%20Combat%203%20-%20Electrosphere%20(USA).png",
+      alt: "Ace Combat 3: Electrosphere gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/Ace_Combat_3_cover.jpg",
     alt: "Ace Combat 3: Electrosphere (box art)",

@@ -20,6 +20,13 @@ export const NascarHeat2002: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/NASCAR%20Heat%202002%20(USA).png",
+      alt: "NASCAR Heat 2002 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6c/NASCAR_Heat_2002_Coverart.png",
     alt: "NASCAR Heat 2002 (cover)",

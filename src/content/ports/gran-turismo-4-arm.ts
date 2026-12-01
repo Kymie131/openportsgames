@@ -26,6 +26,13 @@ export const granTurismo4Arm: Port = {
   summaryEs: "Gran Turismo 4 es un simulador de carreras de 2004 de Polyphony Digital con cientos de coches, pruebas de licencia y eventos de resistencia.",
   notes: "ARM recompilation of Gran Turismo 4 for Switch and Android, in very early development. Bring your own game data.",
   notesEs: "Recompilación ARM de Gran Turismo 4 para Switch y Android, en desarrollo muy temprano. Aporta tus propios datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Gran%20Turismo%204%20(USA)%20(v2.00).png",
+      alt: "Gran Turismo 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/06/Gran_Turismo_4.jpg",
     alt: "Gran Turismo 4 (box art)",

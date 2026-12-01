@@ -28,6 +28,13 @@ export const omegakatana92SamuaiShodownWarriorsRageRecomp: Port = {
       size: "9.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Samurai%20Shodown%20-%20Warriors%20Rage%20(USA).png",
+      alt: "Samurai Shodown: Warriors Rage gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Samurai%20Shodown%20-%20Warriors%20Rage%20(USA).png",
     alt: "Samurai Shodown: Warriors Rage (box art)",

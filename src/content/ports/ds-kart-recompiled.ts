@@ -29,6 +29,13 @@ export const dsKartRecompiled: Port = {
     "Static recompilation of the European version of Mario Kart DS. The full game runs on Windows, with Linux and macOS builds in beta. No game files are included.",
   notesEs:
     "Recompilación estática de la versión europea de Mario Kart DS. El juego completo funciona en Windows, con builds de Linux y macOS en beta. No incluye archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Mario%20Kart%20DS%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Mario Kart DS gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg",
     alt: "Mario Kart DS (box art)",

@@ -26,6 +26,13 @@ export const artfulrascal8RageWarsRecompiled: Port = {
   summaryEs: "Turok: Rage Wars es un videojuego de shooter en primera persona desarrollado por Acclaim Studios Austin y publicado por Acclaim Entertainment. Fue lanzado para la consola de videojuegos Nintendo 64 en 1999. Rage Wars es un juego que no es canon en la serie de videojuegos Turok, con un gran énfasis en multijugador. Admite un máximo de cuatro jugadores simultáneamente a través de pantalla dividida. El juego también es compatible con Expansion Pak de Nintendo 64 para gráficos de alta resolución, pero no lo requiere.",
   notes: "Turok: Rage Wars: static recompilation by ArtfulRascal8 for Windows. Bring your own copy of the game.",
   notesEs: "Turok: Rage Wars: recompilación estática de ArtfulRascal8 para Windows. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Turok%20-%20Rage%20Wars%20(USA).png",
+      alt: "Turok: Rage Wars gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Ragewarsbox.jpg",
     alt: "Turok: Rage Wars (box art)",

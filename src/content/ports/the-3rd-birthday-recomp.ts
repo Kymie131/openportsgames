@@ -32,6 +32,13 @@ export const the3rdBirthdayRecomp: Port = {
       size: "48.1 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/3rd%20Birthday%2C%20The%20(USA).png",
+      alt: "The 3rd Birthday gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a1/The_3rd_Birthday_Cover.png",
     alt: "The 3rd Birthday (box art)",

@@ -15,6 +15,13 @@ export const Gex64EnterTheGecko: Port = {
   license: { spdx: "NOASSERTION" },
   verified: false,
   sourceVerified: true,  originalSystems: ["Nintendo 64"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Gex%2064%20-%20Enter%20the%20Gecko%20(USA).png",
+      alt: "Gex 64: Enter the Gecko gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/59/Gex2Cover.jpg",
     alt: "Gex 64: Enter the Gecko (box art)",

@@ -20,6 +20,13 @@ export const LegoBattles: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/LEGO%20Battles%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "Lego Battles gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/02/Lego_Battles.jpg",
     alt: "Lego Battles (box art)",

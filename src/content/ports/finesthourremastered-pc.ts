@@ -28,6 +28,13 @@ export const finesthourremasteredPc: Port = {
       size: "258.4 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Call%20of%20Duty%20-%20Finest%20Hour%20(USA).png",
+      alt: "Call of Duty: Finest Hour gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/31/Codfhbox.jpg",
     alt: "Call of Duty: Finest Hour (box art)",

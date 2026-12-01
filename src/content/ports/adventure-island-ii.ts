@@ -27,6 +27,13 @@ export const AdventureIslandIi: Port = {
       size: "1.5 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Adventure%20Island%20II%20(USA).png",
+      alt: "Adventure Island II gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2c/Adventure_Island_2_box_art.jpg",
     alt: "Adventure Island II (cover)",

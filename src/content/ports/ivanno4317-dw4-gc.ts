@@ -24,6 +24,13 @@ export const ivanno4317Dw4Gc: Port = {
   originalSystems: ["Nintendo GameCube"],
   summary: "Digimon World 4, known as Digimon World X in Japan, is an action role-playing game for PlayStation 2, GameCube, and Xbox developed by BEC and published by Bandai as part of their Digimon franchise. Unlike previous games in the Digimon World series, it features action-based hack and slash gameplay and supports up to four players. Each player plays as either an Agumon, Veemon, Guilmon, or Dorumon. The game is loosely based on the 2005 Digital Monster X-Evolution film, even using footage from the movie itself. Only the PlayStation 2 version was released in the PAL region.",
   summaryEs: "Digimon World 4 es un videojuego de rol publicado por Bandai Namco Entertainment en 2005.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Digimon%20World%204%20(USA).png",
+      alt: "Digimon World 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Digimon%20World%204%20(USA).png",
     alt: "Digimon World 4 (box art)",

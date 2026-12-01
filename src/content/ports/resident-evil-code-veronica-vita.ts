@@ -25,6 +25,13 @@ export const residentEvilCodeVeronicaVita: Port = {
   summaryEs: "Resident Evil: Code Veronica X es un juego de terror y supervivencia de 2000 desarrollado y publicado por Capcom. Claire Redfield busca a su hermano Chris en la isla Rockfort.",
   notes: "PS Vita port of the Android version. No game data is included.",
   notesEs: "Port para PS Vita de la versión de Android. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20(USA).png",
+      alt: "Resident Evil: Code Veronica X gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/resident-evil-code-veronica-x.svg",
     alt: "Resident Evil: Code Veronica X (generated cover)",

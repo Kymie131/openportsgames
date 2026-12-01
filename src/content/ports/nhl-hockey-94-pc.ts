@@ -20,6 +20,13 @@ export const nhlHockey94Pc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Sega Mega Drive / Genesis"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/NHL%20'94%20(USA%2C%20Europe).png",
+      alt: "NHL '94 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/40/NHL_%2794_Cover.jpg",
     alt: "NHL '94 (box art)",

@@ -20,6 +20,13 @@ export const godOfWarAscensionPc: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 3"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/God%20of%20War%20-%20Ascension%20(USA)%20(En%2CFr%2CEs%2CPt).png",
+      alt: "God of War: Ascension gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/God_of_War_Ascension.jpg",
     alt: "God of War: Ascension (box art)",

@@ -27,6 +27,13 @@ export const kingdomHeartsChainOfMemoriesDecomp: Port = {
     "Decompilation of Kingdom Hearts: Chain of Memories (Game Boy Advance). A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de Kingdom Hearts: Chain of Memories (Game Boy Advance). Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20(USA).png",
+      alt: "Kingdom Hearts: Chain of Memories gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20(USA).png",
     alt: "Kingdom Hearts: Chain of Memories (box art)",

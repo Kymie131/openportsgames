@@ -20,6 +20,13 @@ export const WiiFitPlus: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Wii%20Fit%20Plus%20(USA).png",
+      alt: "Wii Fit Plus gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Wii%20Fit%20Plus%20(Asia).png",
     alt: "Wii Fit Plus (box art)",

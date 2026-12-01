@@ -28,6 +28,13 @@ export const ssxTrickyOpentricky: Port = {
       size: "70.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/SSX%20Tricky%20(USA).png",
+      alt: "SSX Tricky gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg",
     alt: "SSX Tricky (box art)",

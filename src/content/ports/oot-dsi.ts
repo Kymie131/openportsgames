@@ -26,6 +26,13 @@ export const ootDsi: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es un videojuego de acción y aventura de 1998 de Nintendo para Nintendo 64. Link explora Hyrule, resuelve mazmorras y viaja en el tiempo.",
   notes: "Experimental native Nintendo DSi port in C/C++ with libnds, using components from the Ocarina of Time decompilation. Still in development.",
   notesEs: "Port nativo experimental para Nintendo DSi en C/C++ con libnds, usando componentes de la descompilación de Ocarina of Time. Aún en desarrollo.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20(USA).png",
+      alt: "The Legend of Zelda: Ocarina of Time gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
     alt: "The Legend of Zelda: Ocarina of Time (box art)",

@@ -26,6 +26,13 @@ export const megaManX4Dsi: Port = {
   summaryEs: "Mega Man X4 es un juego de acción y plataformas de 1997 de Capcom, el primero de la serie X con escenas animadas y Zero jugable.",
   notes: "Experimental native Nintendo DSi port that needs a locally provided dump of the original game.",
   notesEs: "Port nativo experimental para Nintendo DSi que requiere un volcado local del juego original.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Mega%20Man%20X4%20(USA).png",
+      alt: "Mega Man X4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bf/Mega_Man_X4_PSX.jpg",
     alt: "Mega Man X4 (box art)",

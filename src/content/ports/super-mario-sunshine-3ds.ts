@@ -25,6 +25,13 @@ export const superMarioSunshine3ds: Port = {
   summaryEs: "Super Mario Sunshine es un juego de plataformas 3D de 2002 desarrollado y publicado por Nintendo para GameCube. Mario limpia la Isla Delfino con el dispositivo de agua F.L.U.D.D.",
   notes: "Native New Nintendo 3DS port of the decompiled game. Requires your own GMSE01 disc image.",
   notesEs: "Port nativo para New Nintendo 3DS del juego decompilado. Requiere tu propia imagen de disco GMSE01.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Super%20Mario%20Sunshine%20(USA).png",
+      alt: "Super Mario Sunshine gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
     alt: "Super Mario Sunshine (generated cover)",

@@ -25,6 +25,13 @@ export const twistedMetalBlackPc: Port = {
   summaryEs: "Twisted Metal: Black es un juego de combate entre vehículos de 2001 en el que pilotos con historias oscuras compiten en un torneo organizado por Calypso.",
   notes: "Native PC port through static recompilation with PS2Recomp. No game data is included.",
   notesEs: "Port nativo para PC por recompilación estática con PS2Recomp. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Twisted%20Metal%20-%20Black%20(USA).png",
+      alt: "Twisted Metal: Black gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/twisted-metal-black.svg",
     alt: "Twisted Metal: Black (generated cover)",

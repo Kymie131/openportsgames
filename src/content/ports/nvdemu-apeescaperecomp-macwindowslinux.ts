@@ -53,6 +53,13 @@ export const nvdemuApeescaperecompMacwindowslinux: Port = {
       size: "44.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Ape%20Escape%20(USA).png",
+      alt: "Ape Escape gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ape%20Escape%20(USA).png",
     alt: "Ape Escape (box art)",

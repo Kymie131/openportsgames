@@ -25,6 +25,13 @@ export const scoobyDooMysteryMachine: Port = {
   summaryEs: "Scooby-Doo! Night of 100 Frights es un juego de plataformas de 2002 en el que Scooby explora la Mansión Mística y rescata a la pandilla.",
   notes: "Native PC port from the decompilation. Requires a dump of the game; no game files are distributed.",
   notesEs: "Port nativo para PC a partir de la descompilación. Requiere un volcado del juego; no se distribuyen archivos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Scooby-Doo!%20Night%20of%20100%20Frights%20(USA).png",
+      alt: "Scooby-Doo! Night of 100 Frights gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Scooby-Doo%21_Night_of_100_Frights_Coverart.png",
     alt: "Scooby-Doo! Night of 100 Frights (box art)",

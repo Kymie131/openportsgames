@@ -22,6 +22,13 @@ export const druthuluBfmDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Brave%20Fencer%20Musashi%20(USA).png",
+      alt: "Brave Fencer Musashi gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Brave%20Fencer%20Musashi%20(USA).png",
     alt: "Brave Fencer Musashi (box art)",

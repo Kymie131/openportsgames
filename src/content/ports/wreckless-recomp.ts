@@ -25,6 +25,13 @@ export const wrecklessRecomp: Port = {
     "Static recompilation of Wreckless: The Yakuza Missions (Xbox) with ReXGlue. It requires a copy of the game.",
   notesEs:
     "Recompilación estática de Wreckless: The Yakuza Missions (Xbox) con ReXGlue. Requiere una copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Wreckless%20-%20The%20Yakuza%20Missions%20(USA).png",
+      alt: "Wreckless: The Yakuza Missions gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Wreckless%20-%20The%20Yakuza%20Missions%20(Europe).png",
     alt: "Wreckless: The Yakuza Missions (box art)",

@@ -21,6 +21,13 @@ export const persona4Psp: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   related: ["shin-megami-tensei-persona-4"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Persona%204%20(Europe).png",
+      alt: "Persona 4 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/10/Shin_Megami_Tensei_Persona_4.jpg",
     alt: "Persona 4 (box art)",

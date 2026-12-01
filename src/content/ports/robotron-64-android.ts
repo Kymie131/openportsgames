@@ -25,6 +25,13 @@ export const robotron64Android: Port = {
   summaryEs: "Robotron 64 es un shooter de doble palanca de 1998 desarrollado por Player 1 y publicado por Crave Entertainment para Nintendo 64. Actualiza el clásico arcade con arenas 3D.",
   notes: "Native Android port built with N64: Recompiled, also available for Windows and Linux. Bring your own ROM.",
   notesEs: "Port nativo para Android creado con N64: Recompiled, también disponible para Windows y Linux. Aporta tu propia ROM.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Robotron%2064%20(USA).png",
+      alt: "Robotron 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ea/Robotron64.jpg",
     alt: "Robotron 64 (box art)",

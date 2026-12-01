@@ -22,6 +22,13 @@ export const worldDriverChampionshipRecomp: Port = {
       size: "23.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/World%20Driver%20Championship%20(USA).png",
+      alt: "World Driver Championship gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/World%20Driver%20Championship%20(USA).png",
     alt: "World Driver Championship (box art)",

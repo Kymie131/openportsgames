@@ -20,6 +20,13 @@ export const RatchetDeadlocked: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Ratchet%20-%20Deadlocked%20(USA)%20(En%2CFr%2CEs).png",
+      alt: "Ratchet: Deadlocked gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Ratchet%20-%20Deadlocked%20(USA)%20(En,Fr,Es).png",
     alt: "Ratchet: Deadlocked (box art)",

@@ -27,6 +27,13 @@ export const lsdDecomp: Port = {
     "Decompilation of LSD: Dream Emulator for the PlayStation. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación de LSD: Dream Emulator para PlayStation. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/LSD%20-%20Dream%20Emulator%20(Japan).png",
+      alt: "LSD: Dream Emulator gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a9/LSD_Coverart.png",
     alt: "LSD: Dream Emulator (cover)",

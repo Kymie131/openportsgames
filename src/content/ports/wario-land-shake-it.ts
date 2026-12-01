@@ -20,6 +20,13 @@ export const WarioLandShakeIt: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Wario%20Land_%20Shake%20It!%20(USA).png",
+      alt: "Wario Land: Shake It! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3a/Wario_Land_Shake_It%21_Box_Art.png",
     alt: "Wario Land: Shake It! (box art)",

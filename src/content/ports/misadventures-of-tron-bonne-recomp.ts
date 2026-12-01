@@ -47,6 +47,13 @@ export const misadventuresOfTronBonneRecomp: Port = {
       size: "22.7 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Misadventures%20of%20Tron%20Bonne%2C%20The%20(USA).png",
+      alt: "The Misadventures of Tron Bonne gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c3/Misadvbox.jpg",
     alt: "The Misadventures of Tron Bonne (box art)",

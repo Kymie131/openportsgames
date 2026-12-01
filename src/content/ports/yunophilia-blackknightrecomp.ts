@@ -30,6 +30,13 @@ export const yunophiliaBlackknightrecomp: Port = {
       size: "56.3 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Sonic%20and%20the%20Black%20Knight%20(USA)%20(En%2CJa%2CFr%2CDe%2CEs%2CIt).png",
+      alt: "Sonic and the Black Knight gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Sonic%20and%20the%20Black%20Knight%20(USA).png",
     alt: "Sonic and the Black Knight (box art)",

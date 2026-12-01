@@ -25,6 +25,13 @@ export const nfsUnderground2Ps4: Port = {
   summaryEs: "Need for Speed: Underground 2 es un juego de carreras de 2004 desarrollado por EA Black Box y publicado por Electronic Arts. Amplía la cultura del tuning con una ciudad abierta, SUV y personalización extensa.",
   notes: "Unofficial native PS4 homebrew port of the original Xbox version. Bring your own copy of the game.",
   notesEs: "Port homebrew nativo no oficial para PS4 de la versión original de Xbox. Aporta tu propia copia del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Snaps/Need%20for%20Speed%20-%20Underground%202%20(USA).png",
+      alt: "Need for Speed: Underground 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/10/Nfsu2-win-cover.jpg",
     alt: "Need for Speed: Underground 2 (box art)",

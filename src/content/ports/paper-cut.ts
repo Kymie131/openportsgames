@@ -29,6 +29,13 @@ export const paperCut: Port = {
     "Native recompilation of The Thousand-Year Door for Windows, macOS, Linux handhelds and Android. Ships no game files: you must supply your own disc.",
   notesEs:
     "Recompilación nativa de The Thousand-Year Door para Windows, macOS, consolas Linux y Android. No incluye archivos del juego: debes aportar tu propio disco.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Paper%20Mario%20-%20The%20Thousand-Year%20Door%20(USA).png",
+      alt: "Paper Mario: The Thousand-Year Door gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg",
     alt: "Paper Mario: The Thousand-Year Door (box art)",

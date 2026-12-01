@@ -27,6 +27,13 @@ export const rockNRollRacingPc: Port = {
       size: "2.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Rock%20N'%20Roll%20Racing%20(USA).png",
+      alt: "Rock n' Roll Racing gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ef/Rock_N%27_Roll_Racing_Cover.jpg",
     alt: "Rock n' Roll Racing (box art)",

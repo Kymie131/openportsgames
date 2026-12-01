@@ -27,6 +27,13 @@ export const superMarioBrosRemasteredAndroid: Port = {
       size: "116.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20Bros.%20(World).png",
+      alt: "Super Mario Bros. gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png",
     alt: "Super Mario Bros. (box art)",

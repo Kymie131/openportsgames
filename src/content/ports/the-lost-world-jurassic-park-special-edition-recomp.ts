@@ -49,6 +49,13 @@ export const theLostWorldJurassicParkSpecialEditionRecomp: Port = {
       size: "24.6 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Lost%20World%2C%20The%20-%20Jurassic%20Park%20-%20Special%20Edition%20(USA).png",
+      alt: "The Lost World: Jurassic Park Special Edition gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Lost%20World,%20The%20-%20Jurassic%20Park%20-%20Special%20Edition%20(USA).png",
     alt: "The Lost World: Jurassic Park Special Edition (cover)",

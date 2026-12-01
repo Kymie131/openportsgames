@@ -27,6 +27,13 @@ export const godHandDecomp: Port = {
     "Matching decompilation of God Hand for the PlayStation 2. A research codebase; it requires game files from a copy you own.",
   notesEs:
     "Decompilación matching de God Hand para PlayStation 2. Código de investigación; requiere archivos del juego de una copia que poseas.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/God%20Hand%20(USA).png",
+      alt: "God Hand gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/God_Hand_%282006_Playstation_2%29_video_game_cover_art.jpg",
     alt: "God Hand (cover)",

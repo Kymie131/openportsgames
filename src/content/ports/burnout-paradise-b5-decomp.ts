@@ -23,6 +23,13 @@ export const BurnoutParadiseB5Decomp: Port = {
   originalSystems: ["Xbox 360","PlayStation 3"],
   summary: "Burnout Paradise is a 2008 open-world racing game developed by Criterion Games and published by Electronic Arts. It lets players race, stunt and crash across Paradise City, with events triggered at traffic lights.",
   summaryEs: "Burnout Paradise es un videojuego de carreras de mundo abierto de 2008 desarrollado por Criterion Games y publicado por Electronic Arts. Permite correr, hacer acrobacias y chocar por Paradise City, con eventos que se activan en los semáforos.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Burnout%20Paradise%20(USA).png",
+      alt: "Burnout Paradise gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Burnout_Paradise_Boxart_2.jpg",
     alt: "Burnout Paradise (box art)",

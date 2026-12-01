@@ -30,6 +30,13 @@ export const mstanMegamanx3snesrecomp: Port = {
       size: "12.8 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Mega%20Man%20X3%20(USA).png",
+      alt: "Mega Man X3 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Mega%20Man%20X3%20(USA).png",
     alt: "Mega Man X3 (box art)",

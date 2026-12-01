@@ -27,6 +27,13 @@ export const scoobyDooNightOf100FrightsPc: Port = {
       size: "661.2 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Scooby-Doo!%20Night%20of%20100%20Frights%20(USA).png",
+      alt: "Scooby-Doo! Night of 100 Frights gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Scooby-Doo%21_Night_of_100_Frights_Coverart.png",
     alt: "Scooby-Doo! Night of 100 Frights (box art)",

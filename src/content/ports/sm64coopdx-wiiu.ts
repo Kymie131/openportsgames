@@ -26,6 +26,13 @@ export const sm64coopdxWiiu: Port = {
   summaryEs: "Super Mario 64 es un videojuego de plataformas de 1996 desarrollado y publicado por Nintendo para Nintendo 64. Esta es una instantánea para Wii U de sm64coopdx, el fork cooperativo en línea del port de PC.",
   notes: "Wii U native port snapshot of sm64coopdx. Bring your own ROM and assets.",
   notesEs: "Instantánea del port nativo para Wii U de sm64coopdx. Aporta tu propia ROM y recursos.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Mario%2064%20(USA).png",
+      alt: "Super Mario 64 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Super_Mario_64.png",
     alt: "Super Mario 64 (box art)",

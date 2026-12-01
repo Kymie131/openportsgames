@@ -25,6 +25,13 @@ export const projectPyrrhus: Port = {
   summaryEs: "Killzone 2 es un shooter en primera persona de 2009 desarrollado por Guerrilla Games y publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "PS3 static recompilation in progress. No game data included.",
   notesEs: "Recompilación estática de PS3 en desarrollo. No incluye datos del juego.",
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Snaps/Killzone%202%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu).png",
+      alt: "Killzone 2 gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7e/Killzone_2_box_art.jpg",
     alt: "Killzone 2 (box art)",

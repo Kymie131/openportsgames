@@ -20,6 +20,13 @@ export const StarOceanTillTheEndOfTime: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Star%20Ocean%20-%20Till%20the%20End%20of%20Time%20(USA)%20(Disc%201).png",
+      alt: "Star Ocean: Till the End of Time gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Star%20Ocean%20-%20Till%20the%20End%20of%20Time%20(Europe)%20(Disc%201).png",
     alt: "Star Ocean: Till the End of Time (box art)",

@@ -22,6 +22,13 @@ export const yannicksuterMschargedDecomp: Port = {
   wip: true,
   addedAt: "2026-10-23",
   originalSystems: ["Wii"],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Snaps/Mario%20Strikers%20Charged%20(USA).png",
+      alt: "Mario Strikers Charged gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Mario%20Strikers%20Charged%20(USA)%20(En,Fr,Es)%20(Rev%201).png",
     alt: "Mario Strikers Charged (box art)",

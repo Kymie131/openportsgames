@@ -21,6 +21,13 @@ export const TinyToonAdventuresBusterBustsLoosePcPort: Port = {
       size: "1.0 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Tiny%20Toon%20Adventures%20-%20Buster%20Busts%20Loose!%20(USA).png",
+      alt: "Tiny Toon Adventures: Buster Busts Loose! gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/tiny-toon-adventures-buster-busts-loose-pc-port.svg",
     alt: "Tiny Toon Adventures: Buster Busts Loose! (PC port) (generated cover)",

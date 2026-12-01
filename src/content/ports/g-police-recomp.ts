@@ -47,6 +47,13 @@ export const gPoliceRecomp: Port = {
       size: "21.9 MB",
     },
   ],
+  screenshots: [
+    {
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/G-Police%20(USA)%20(Disc%201).png",
+      alt: "G-Police gameplay",
+      credit: "Libretro thumbnails",
+    },
+  ],
   cover: {
     src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/G-Police%20(USA).png",
     alt: "G-Police (box art)",
