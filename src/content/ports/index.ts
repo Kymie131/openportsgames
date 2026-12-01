@@ -3310,6 +3310,13 @@ import { downwellGba } from "./downwell-gba";
 import { oot2Native } from "./oot2-native";
 import { echora } from "./echora";
 import { heylisten } from "./heylisten";
+import { doomdarksRevengeGba } from "./doomdarks-revenge-gba";
+import { eliteAgb } from "./elite-agb";
+import { theLordsOfMidnightGba } from "./the-lords-of-midnight-gba";
+import { sonicTheHedgehogGba } from "./sonic-the-hedgehog-gba";
+import { superCrateBoxGba } from "./super-crate-box-gba";
+import { gbafreedoom } from "./gbafreedoom";
+import { chexQuestGba } from "./chex-quest-gba";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6619,4 +6626,11 @@ export const portCases: Port[] = [
   oot2Native,
   echora,
   heylisten,
+  doomdarksRevengeGba,
+  eliteAgb,
+  theLordsOfMidnightGba,
+  sonicTheHedgehogGba,
+  superCrateBoxGba,
+  gbafreedoom,
+  chexQuestGba,
 ];

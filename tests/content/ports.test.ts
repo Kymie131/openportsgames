@@ -67,6 +67,12 @@ describe("catalog ports", () => {
     const intentional: Record<string, string[]> = {
       // OpenLara ships the desktop and GBA builds from the same repository.
       "https://github.com/XProger/OpenLara": ["open-lara", "open-lara-gba"],
+      // Quirky's site hosts the source and downloads for several GBA remakes.
+      "https://www.geocities.ws/quirky_2k1/index.html": [
+        "doomdarks-revenge-gba",
+        "elite-agb",
+        "the-lords-of-midnight-gba",
+      ],
       "https://github.com/spacestate1/namco22-decompile": [
         "namco-system-22-dirt-dash",
         "namco-system-22-prop-cycle",

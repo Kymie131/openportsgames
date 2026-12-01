@@ -3309,4 +3309,11 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "oot2-native": ["Nintendo Switch 2"],
   "echora": ["Nintendo Switch 2"],
   "heylisten": ["Nintendo Switch 2"],
+  "doomdarks-revenge-gba": ["ZX Spectrum"],
+  "elite-agb": ["Other"],
+  "the-lords-of-midnight-gba": ["ZX Spectrum"],
+  "sonic-the-hedgehog-gba": ["Sega Mega Drive / Genesis"],
+  "super-crate-box-gba": ["Microsoft Windows"],
+  "gbafreedoom": ["Other"],
+  "chex-quest-gba": ["MS-DOS"],
 };
