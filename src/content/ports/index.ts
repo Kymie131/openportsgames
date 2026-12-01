@@ -3335,6 +3335,11 @@ import { safehouseSlyCooper } from "./safehouse-sly-cooper";
 import { armyOfTwoDevilCartelRecomp } from "./army-of-two-devil-cartel-recomp";
 import { modernWarfare3Recomp } from "./modern-warfare-3-recomp";
 import { advancedWarfareRecomp } from "./advanced-warfare-recomp";
+import { f1ChampionshipEditionRecomp } from "./f1-championship-edition-recomp";
+import { genmaOnimushaRecomp } from "./genma-onimusha-recomp";
+import { godHandRearmed } from "./god-hand-rearmed";
+import { wwe2k15Pc } from "./wwe-2k15-pc";
+import { lightningReturnsAndroid } from "./lightning-returns-android";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6669,4 +6674,9 @@ export const portCases: Port[] = [
   armyOfTwoDevilCartelRecomp,
   modernWarfare3Recomp,
   advancedWarfareRecomp,
+  f1ChampionshipEditionRecomp,
+  genmaOnimushaRecomp,
+  godHandRearmed,
+  wwe2k15Pc,
+  lightningReturnsAndroid,
 ];

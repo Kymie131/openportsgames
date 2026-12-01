@@ -1,19 +1,19 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **312** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **307** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 74 |
-| PS2 | 34 |
+| Xbox 360 | 72 |
+| PS2 | 33 |
 | Switch | 31 |
 | PS1 | 21 |
-| Xbox | 18 |
+| Xbox | 17 |
 | GameCube | 17 |
-| PS3 | 13 |
 | PS4 | 13 |
+| PS3 | 12 |
 | Arcade | 12 |
 | DS | 11 |
 | N64 | 9 |
@@ -62,17 +62,13 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Def Jam: Fight for NY (FFNY Online) | PS2 | static-recomp | v0.13.0-remaster.112 | [sweeax-exe/ffny-online](https://github.com/sweeax-exe/ffny-online) | 4.15 |
 | Dragon Ball Z: Budokai Tenkaichi 3 (DBZ BT4 Recomp) | PS2 | static-recomp | v2.5.6 | [recomp-code/dbz-bt4-recomp](https://github.com/recomp-code/dbz-bt4-recomp) | 4.15 |
 | Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled) | DS | static-recomp | 1.5 | [GoldieLeGenie/DQIV-Recompiled](https://github.com/GoldieLeGenie/DQIV-Recompiled) | 4.15 |
-| F1 CE PS3 Recomp | PS3 | static-recomp | 0.6.1 | [mauricristiano95-hub/F1_CE_PS3](https://github.com/mauricristiano95-hub/F1_CE_PS3) | 4.15 |
 | Forza Motorsport 4 (fm4-static-recomp) | Xbox 360 | static-recomp | v0.3.3 | [i2kiselev/fm4-static-recomp](https://github.com/i2kiselev/fm4-static-recomp) | 4.15 |
-| Genma Onimusha (Genma Onimusha - PC port) | Xbox | static-recomp | v0.6.1 | [rafaelkenedy/genma-recomp](https://github.com/rafaelkenedy/genma-recomp) | 4.15 |
-| God Hand (God Hand: Rearmed) | PS2 | static-recomp | v0.6.9.6 | [God-Hand-Rearmed/God-Hand-Rearmed](https://github.com/God-Hand-Rearmed/God-Hand-Rearmed) | 4.15 |
 | God of War (GOW Native PC) | PS2 | static-recomp | v0.6.1 | [Vnnc1/gow-native-pc](https://github.com/Vnnc1/gow-native-pc) | 4.15 |
 | God of War: Ascension (God of War: Ascension PC) | PS3 | static-recomp | v2026.11.25 | [otavix010/gow-ascension-pc](https://github.com/otavix010/gow-ascension-pc) | 4.15 |
 | Gran Turismo 4 (GT4Recomp) | PS2 | static-recomp | v1.2.5 | [moesuito/gt4-staticrecomp](https://github.com/moesuito/gt4-staticrecomp) | 4.15 |
 | Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation)) | PS2 | static-recomp | v0.3.0 | [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) | 4.15 |
 | Guitar Hero II (GH Classic) | PS2 | static-recomp | v0.9.2 | [noahbaxter/GHClassic](https://github.com/noahbaxter/GHClassic) | 4.15 |
 | Jet Set Radio Future (JSRF-Recomp) | Xbox | static-recomp | launcher-v3k | [Miggas/JSRF-Recomp](https://github.com/Miggas/JSRF-Recomp) | 4.15 |
-| Lightning Returns: Final Fantasy XIII (Lightning Returns: Final Fantasy XIII for Android) | Xbox 360 | static-recomp | v1.2.6 | [Lazaer-YZY/ff13-lr-recomp](https://github.com/Lazaer-YZY/ff13-lr-recomp) | 4.15 |
 | Mario Kart 8 Deluxe (MK8-online) | Switch | static-recomp | v0.6.3 | [Vnnc1/MK8-online](https://github.com/Vnnc1/MK8-online) | 4.15 |
 | Metal Gear Rising: Revengeance (Zandatsu) | Xbox 360 | static-recomp | v1.4.1 | [dfdx047/Zandatsu](https://github.com/dfdx047/Zandatsu) | 4.15 |
 | Midtown Madness 3 (mm3-recomp) | Xbox | static-recomp | v2026.11.21.27.1 | [MattSG/midtown-madness-3-recomp](https://github.com/MattSG/midtown-madness-3-recomp) | 4.15 |
@@ -92,7 +88,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Virtua Fighter 4: Final Tuned (VF4 Final Tuned (Ver. B): native recomp) | Arcade | static-recomp | v0.5.30 | [djanice1980/VF4-Final-Tuned-Rev-B-Recomp](https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp) | 4.15 |
 | WET (WET Recompiled) | Xbox 360 | static-recomp | v0.3.0 | [zonehammer/wet-recomp](https://github.com/zonehammer/wet-recomp) | 4.15 |
 | WWE 2K14 (wwe2k14-recomp) | Xbox 360 | static-recomp | v0.4.8 | [Jarrodfeng/wwe2k14-recomp](https://github.com/Jarrodfeng/wwe2k14-recomp) | 4.15 |
-| WWE 2K15 (WWE 2K15 PC) | Xbox 360 | static-recomp | v0.5.0-beta | [iMrBurn/wwe2k15-pc](https://github.com/iMrBurn/wwe2k15-pc) | 4.15 |
 | WWE SmackDown vs. Raw 2007 (WWE-SVR2007-RECOMP) | Xbox 360 | static-recomp | v3.0 | [nefariousjosiah/WWE-SVR2007-RECOMP](https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP) | 4.15 |
 | 007 Quantum of Solace | Xbox 360 | source-port | v0.2.5 | [thegh0sts/007-QOS-X360-PORT](https://github.com/thegh0sts/007-QOS-X360-PORT) | 4.15 |
 | Diablo III: Reaper of Souls – Ultimate Evil Edition (SanctuaryPort) | PS4 | source-port | v0.7.7 | [CaduGimenes/SanctuaryPort](https://github.com/CaduGimenes/SanctuaryPort) | 4.15 |

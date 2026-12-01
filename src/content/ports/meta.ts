@@ -3334,4 +3334,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "army-of-two-devil-cartel-recomp": ["Xbox 360"],
   "modern-warfare-3-recomp": ["Xbox 360"],
   "advanced-warfare-recomp": ["Xbox 360"],
+  "f1-championship-edition-recomp": ["PlayStation 3"],
+  "genma-onimusha-recomp": ["Xbox"],
+  "god-hand-rearmed": ["PlayStation 2"],
+  "wwe-2k15-pc": ["Xbox 360"],
+  "lightning-returns-android": ["Xbox 360"],
 };
