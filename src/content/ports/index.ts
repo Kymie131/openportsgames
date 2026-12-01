@@ -3323,6 +3323,7 @@ import { superMarioGalaxyWiiu } from "./super-mario-galaxy-wiiu";
 import { superMarioSunshineWiiu } from "./super-mario-sunshine-wiiu";
 import { superMarioWorld3ds } from "./super-mario-world-3ds";
 import { ibaraXbox360 } from "./ibara-xbox360";
+import { astroBotPc } from "./astro-bot-pc";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6645,4 +6646,5 @@ export const portCases: Port[] = [
   superMarioSunshineWiiu,
   superMarioWorld3ds,
   ibaraXbox360,
+  astroBotPc,
 ];

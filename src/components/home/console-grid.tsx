@@ -110,21 +110,21 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
 
   return (
     <section className="mt-14 sm:mt-20" aria-labelledby="consoles-heading">
-      <div className="rounded-3xl border border-pink-200/70 bg-[linear-gradient(140deg,#fdf3f8_0%,#fce7f3_45%,#fbd3e6_100%)] p-5 shadow-[0_1px_2px_rgba(190,24,93,0.06)] sm:p-8">
+      <div className="rounded-3xl border border-border bg-[linear-gradient(140deg,#130d1c_0%,#1a1127_45%,#241637_100%)] p-5 shadow-[0_1px_2px_rgba(0,0,0,0.35)] sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div className="max-w-xl">
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-pink-600">02</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent">02</p>
             <h2
               id="consoles-heading"
-              className="mt-1 text-2xl font-semibold tracking-tight text-[#1e293b]"
+              className="mt-1 text-2xl font-semibold tracking-tight text-foreground"
             >
               {t.home.consolesTitle}
             </h2>
-            <p className="mt-1 text-sm leading-6 text-[#64748b]">{t.home.consolesSubtitle}</p>
+            <p className="mt-1 text-sm leading-6 text-muted">{t.home.consolesSubtitle}</p>
           </div>
           <Link
             href="/console"
-            className="group inline-flex items-center gap-1 text-sm font-semibold text-pink-700 hover:underline"
+            className="group inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
           >
             {t.home.consolesAll}
             <ArrowRight
@@ -142,10 +142,10 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
                 title={`${t.home.consolesCount(system.count)}`}
                 className="group flex items-center gap-3.5"
               >
-                <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-[#f1dbe7] bg-white p-2.5 shadow-[0_2px_8px_rgba(190,24,93,0.10)] transition-transform duration-150 group-hover:-translate-y-0.5">
+                <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface-2 p-2.5 shadow-[0_2px_8px_rgba(0,0,0,0.25)] transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                   <SystemGlyph system={system} />
                 </span>
-                <span className="min-w-0 truncate text-[15px] font-bold text-[#0f172a] group-hover:text-pink-700">
+                <span className="min-w-0 truncate text-[15px] font-bold text-foreground group-hover:text-accent">
                   {locale === "es" ? system.name.es : system.name.en}
                 </span>
               </Link>
@@ -153,7 +153,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
           ))}
           <li>
             <Link href="/pc" className="group flex items-center gap-3.5">
-              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-[#f1dbe7] bg-white p-2.5 shadow-[0_2px_8px_rgba(190,24,93,0.10)] transition-transform duration-150 group-hover:-translate-y-0.5">
+              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface-2 p-2.5 shadow-[0_2px_8px_rgba(0,0,0,0.25)] transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                 <span className="grid size-full grid-cols-2 gap-[3px] rounded-[10px] bg-[#0a7cd6] p-[5px]">
                   <span className="rounded-[2px] bg-white/95" />
                   <span className="rounded-[2px] bg-white/95" />
@@ -161,7 +161,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
                   <span className="rounded-[2px] bg-white/95" />
                 </span>
               </span>
-              <span className="min-w-0 truncate text-[15px] font-bold text-[#0f172a] group-hover:text-pink-700">
+              <span className="min-w-0 truncate text-[15px] font-bold text-foreground group-hover:text-accent">
                 {t.home.consolesPc}
               </span>
             </Link>
