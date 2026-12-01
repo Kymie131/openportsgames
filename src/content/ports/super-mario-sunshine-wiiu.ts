@@ -29,6 +29,18 @@ export const superMarioSunshineWiiu: Port = {
     "Native Wii U port built from the Super Mario Sunshine decompilation with a Wii U graphics backend. Runs as a .wuhb app at 30 FPS in 16:9 or 4:3, with GamePad play, Pro Controller, Wii Remote and Nunchuk support and optional HD textures.",
   notesEs:
     "Port nativo para Wii U construido desde la descompilación de Super Mario Sunshine con un backend gráfico de Wii U. Funciona como app .wuhb a 30 FPS en 16:9 o 4:3, con GamePad, Pro Controller, Wii Remote y Nunchuk y texturas HD opcionales.",
+  downloads: [
+    {
+      label: "Wii U (.wuhb pack)",
+      url: "https://github.com/utsnik/mario-wiiu-ports/releases/download/sms-wiiu-alpha2.1-test2/sms-wiiu-alpha2.1-test2.zip",
+      size: "5.1 MB",
+    },
+    {
+      label: "Wii U Pack Helper",
+      url: "https://github.com/utsnik/mario-wiiu-ports/releases/download/sms-wiiu-alpha2.1-test2/WiiU-Pack-Helper.exe",
+      size: "36.1 MB",
+    },
+  ],
   cover: {
     src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
     alt: "Super Mario Sunshine (generated cover)",
