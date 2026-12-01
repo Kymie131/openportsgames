@@ -3538,6 +3538,11 @@ import { modnationRacersPc } from "./modnation-racers-pc";
 import { saintSeiyaTheHadesRecomp } from "./saint-seiya-the-hades-recomp";
 import { senjinAlesteRecomp } from "./senjin-aleste-recomp";
 import { lionKingSnesRecomp } from "./lion-king-snes-recomp";
+import { nhl24Pc } from "./nhl-24-pc";
+import { ssx2012Pc } from "./ssx-2012-pc";
+import { burnoutDominatorRecomp } from "./burnout-dominator-recomp";
+import { soulcalibur3Recomp } from "./soulcalibur-3-recomp";
+import { unrealChampionship2Recomp } from "./unreal-championship-2-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7075,4 +7080,9 @@ export const portCases: Port[] = [
   saintSeiyaTheHadesRecomp,
   senjinAlesteRecomp,
   lionKingSnesRecomp,
+  nhl24Pc,
+  ssx2012Pc,
+  burnoutDominatorRecomp,
+  soulcalibur3Recomp,
+  unrealChampionship2Recomp,
 ];

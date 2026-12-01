@@ -1,17 +1,17 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **145** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **140** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 19 |
-| PS2 | 18 |
+| Xbox 360 | 18 |
+| PS2 | 16 |
 | Switch | 13 |
 | PS1 | 13 |
 | Arcade | 11 |
-| Xbox | 10 |
+| Xbox | 9 |
 | DS | 8 |
 | SNES | 7 |
 | GameCube | 7 |
@@ -21,7 +21,7 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | 3DS | 4 |
 | Wii | 4 |
 | Switch 2 | 3 |
-| PS4 | 3 |
+| PS4 | 2 |
 | NES | 2 |
 | Genesis | 2 |
 | PS5 | 1 |
@@ -73,20 +73,15 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Digimon World 3 (dw3 (Digimon World 2003 handheld port)) | PS1 | source-port | v0.9.3 | [al4xdev/digimon-world-3-definitive-edition](https://github.com/al4xdev/digimon-world-3-definitive-edition) | 3.95 |
 | Dragon Quest IX: Sentinels of the Starry Skies (dqix-enhanced) | DS | source-port | v36.3 | [sackchief/dqix-enhanced](https://github.com/sackchief/dqix-enhanced) | 3.95 |
 | Mario Kart Wii - Service Pack (mkw-sp) | Wii | source-port | v0.1.12 | [mkw-sp/mkw-sp](https://github.com/mkw-sp/mkw-sp) | 3.95 |
-| NHL 24 (nhl24pc) | PS4 | source-port | v0.9.5 | [HajDEO/nhl24pc](https://github.com/HajDEO/nhl24pc) | 3.95 |
 | Pokémon Brilliant Diamond (Strahlender XNU) | Switch | source-port | installer-v0.1.6 | [Veemyu/strahlender-xnu](https://github.com/Veemyu/strahlender-xnu) | 3.95 |
 | Ridge Racer Type 4 (Ridge Racer Type 4 PC Port) | PS1 | source-port | 0.4.1 | [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) | 3.95 |
-| SSX (Project Avalanche (SSX 2012 Port)) | Xbox 360 | source-port | v0.4.2 | [MnkyArts/ProjectAvalanche](https://github.com/MnkyArts/ProjectAvalanche) | 3.95 |
 | Super Mario Sunshine (sms-port (zeranemesis, PAL)) | GameCube | source-port | cubeshelf-v0.3.3 | [zeranemesis/sms-port](https://github.com/zeranemesis/sms-port) | 3.95 |
 | Tekken Tag Tournament (Tekken Tag Tournament PC port) | Arcade | source-port | v0.1.6 | [adanft/TekkenTagDecomp](https://github.com/adanft/TekkenTagDecomp) | 3.95 |
 | The Legend of Zelda: Ocarina of Time (Switch 2) (NX2navi) | Switch 2 | source-port | v0.12.0 | [ZuanCrisp/NX2Navi-Zelda-OOT-Port](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port) | 3.95 |
 | Xenogears (Xenogears PC port (Project Exodus)) | PS1 | source-port | v2026.11.40 | [EtherAura/xenogears-pc](https://github.com/EtherAura/xenogears-pc) | 3.95 |
 | Battlefield: Bad Company (Battlefield: Bad Company PC (ReXGlue recompilation)) | Xbox 360 | static-recomp | v1.4.0 | [erutoruru/Battlefield-Bad-Company-Recomp-Project](https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project) | 3.9 |
-| Burnout Dominator (BurnoutDominatorReversed) | PS2 | static-recomp | v1.6.1 | [literalynn/BurnoutDominatorReversed](https://github.com/literalynn/BurnoutDominatorReversed) | 3.9 |
 | God Hand (God Hand (PS2) - Native Android Static Recompilation Port) | PS2 | static-recomp | v2.3 | [owaissseeee/godhand-android-port](https://github.com/owaissseeee/godhand-android-port) | 3.9 |
 | Pro Evolution Soccer 2017 (PES 2017 Android) | Mobile | static-recomp | 0.2.0 | [dzakyraf/pes2017-recomp](https://github.com/dzakyraf/pes2017-recomp) | 3.9 |
-| Soulcalibur III (SoulCaliburIII_Recomp) | PS2 | static-recomp | v0.2.0 | [TheBozos/SoulCaliburIII_Recomp](https://github.com/TheBozos/SoulCaliburIII_Recomp) | 3.9 |
-| Unreal Championship 2: The Liandri Conflict (uc2-recomp) | Xbox | static-recomp | v0.3.0 | [ClydeyEXE/uc2-recomp](https://github.com/ClydeyEXE/uc2-recomp) | 3.9 |
 | Yu-Gi-Oh! GX Tag Force (Tag Force Recomp (preview)) | PSP | static-recomp | v0.6.0 | [Artknighty/tagforcerecomp-preview](https://github.com/Artknighty/tagforcerecomp-preview) | 3.9 |
 | Zone of the Enders (ZOE-Recompiled) | PS2 | static-recomp | v1.1.0 | [Yaz-Myst/ZOE-Recompiled](https://github.com/Yaz-Myst/ZOE-Recompiled) | 3.9 |
 | Need for Speed: Hot Pursuit 2 (NFSHP2 Native PS2 Port) | PS2 | source-port | Release_1.0.1_hotfix | [Romalu86/NFSHP2_NativePS2Port](https://github.com/Romalu86/NFSHP2_NativePS2Port) | 3.9 |

@@ -3537,4 +3537,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "saint-seiya-the-hades-recomp": ["PlayStation 2"],
   "senjin-aleste-recomp": ["Arcade"],
   "lion-king-snes-recomp": ["Super Nintendo"],
+  "nhl-24-pc": ["PlayStation 4"],
+  "ssx-2012-pc": ["Xbox 360"],
+  "burnout-dominator-recomp": ["PlayStation 2"],
+  "soulcalibur-3-recomp": ["PlayStation 2"],
+  "unreal-championship-2-recomp": ["Xbox"],
 };
