@@ -3330,6 +3330,11 @@ import { monadoReborn } from "./monado-reborn";
 import { fireEmblemEngagePc } from "./fire-emblem-engage-pc";
 import { gallianChronicles } from "./gallian-chronicles";
 import { pokepark2WondersBeyondPc } from "./pokepark-2-wonders-beyond-pc";
+import { racit } from "./racit";
+import { safehouseSlyCooper } from "./safehouse-sly-cooper";
+import { armyOfTwoDevilCartelRecomp } from "./army-of-two-devil-cartel-recomp";
+import { modernWarfare3Recomp } from "./modern-warfare-3-recomp";
+import { advancedWarfareRecomp } from "./advanced-warfare-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6659,4 +6664,9 @@ export const portCases: Port[] = [
   fireEmblemEngagePc,
   gallianChronicles,
   pokepark2WondersBeyondPc,
+  racit,
+  safehouseSlyCooper,
+  armyOfTwoDevilCartelRecomp,
+  modernWarfare3Recomp,
+  advancedWarfareRecomp,
 ];

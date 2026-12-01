@@ -1,18 +1,18 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **317** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **312** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 77 |
-| PS2 | 35 |
+| Xbox 360 | 74 |
+| PS2 | 34 |
 | Switch | 31 |
 | PS1 | 21 |
 | Xbox | 18 |
 | GameCube | 17 |
-| PS3 | 14 |
+| PS3 | 13 |
 | PS4 | 13 |
 | Arcade | 12 |
 | DS | 11 |
@@ -43,11 +43,9 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Midnight Club: Los Angeles Complete Edition (mcla-recomp) | Xbox 360 | static-recomp | v0.3.17 | [RenanQueiroz/mcla-recomp](https://github.com/RenanQueiroz/mcla-recomp) | 4.35 |
 | Pokopia (Pokopia Recomp) | Switch | static-recomp | v0.2.0 | [drakolordx7/switch2-recomp](https://github.com/drakolordx7/switch2-recomp) | 4.35 |
 | Pokémon Fulldex | DS | static-recomp | v1.8.0 | [mamesj/fulldex](https://github.com/mamesj/fulldex) | 4.35 |
-| Ratchet & Clank: A Crack in Time (RACiT) | PS3 | static-recomp | v1.2 | [HighDrexler/RACiT](https://github.com/HighDrexler/RACiT) | 4.35 |
 | The Legend of Zelda: Ocarina of Time (Switch 2) (PS5_Longshot (Longshot for the PlayStation 5)) | Switch 2 | static-recomp | v0.1.3 | [heydemoura/PS5_Longshot](https://github.com/heydemoura/PS5_Longshot) | 4.35 |
 | Yu-Gi-Oh! Forbidden Memories (Yu-Gi-Oh-Forbidden-Memories-Recompiled) | PS1 | static-recomp | v0.3.0 | [krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled) | 4.35 |
 | PCSX2x6 | PS2 | source-port | v0.2.20 | [PS2Homebrew-arcade/pcsx2x6](https://github.com/PS2Homebrew-arcade/pcsx2x6) | 4.35 |
-| Sly Cooper and the Thievius Raccoonus (SafeHouse) | PS2 | source-port | v0.4.165 | [FridiNaTor1/SafeHouse](https://github.com/FridiNaTor1/SafeHouse) | 4.35 |
 | Jet Force Gemini (Jet Force Gemini: Recompiled) | N64 | static-recomp | v1.3.2 | [VibinToast/JetForceGemini-Recompiled](https://github.com/VibinToast/JetForceGemini-Recompiled) | 4.2 |
 | Trials HD (Trials HD Recomp) | Xbox 360 | static-recomp | v0.5.0 | [trev82usa/TrialsHD-Recomp](https://github.com/trev82usa/TrialsHD-Recomp) | 4.2 |
 | Angband | DS | decompilation | 4.2.6 | [angband/angband](https://github.com/angband/angband) | 4.2 |
@@ -57,12 +55,9 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | PS5 (AnyPS5) | PS5 | decompilation | v0.1.5 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 4.2 |
 | 007: Nightfire (007: NightFire Remastered (PC)) | PS2 | static-recomp | v1.6.6 | [papand7/007-NightFire-Remastered](https://github.com/papand7/007-NightFire-Remastered) | 4.15 |
 | Ace Combat 6: Fires of Liberation (GracemeriaRecomp) | Xbox 360 | static-recomp | v1.1.2 | [Dipshet/GracemeriaRecomp](https://github.com/Dipshet/GracemeriaRecomp) | 4.15 |
-| Army of Two: The Devil's Cartel (Army of Two: The Devil's Cartel Recomp) | Xbox 360 | static-recomp | 1.6 | [BrewSparrow/ArmyOfTwoTDC-Recomp](https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp) | 4.15 |
 | Astral Chain (Astral Chain Recomp) | Switch | static-recomp | 1.25.0 | [captainj-sparrow/astral-chain-pc-recomp](https://github.com/captainj-sparrow/astral-chain-pc-recomp) | 4.15 |
 | Asura's Wrath | PS3 | static-recomp | v1.0.6 | [Redgrave961/Vajra](https://github.com/Redgrave961/Vajra) | 4.15 |
 | Battlefield: Bad Company (Battlefield Recompilation Project) | Xbox 360 | static-recomp | v0.4.2 | [papand7/Battlefield-1943-BC-Recompilation](https://github.com/papand7/Battlefield-1943-BC-Recompilation) | 4.15 |
-| Call of Duty: Advanced Warfare | Xbox 360 | static-recomp | v0.1.12 | [yassinsolim/aw-recomp](https://github.com/yassinsolim/aw-recomp) | 4.15 |
-| Call of Duty: Modern Warfare 3 | Xbox 360 | static-recomp | v0.1.17 | [yassinsolim/mw3-recomp](https://github.com/yassinsolim/mw3-recomp) | 4.15 |
 | Dead Space 2 (ds2-nx) | Xbox 360 | static-recomp | v1.3.0 | [VasilkovND/ds2-nx](https://github.com/VasilkovND/ds2-nx) | 4.15 |
 | Def Jam: Fight for NY (FFNY Online) | PS2 | static-recomp | v0.13.0-remaster.112 | [sweeax-exe/ffny-online](https://github.com/sweeax-exe/ffny-online) | 4.15 |
 | Dragon Ball Z: Budokai Tenkaichi 3 (DBZ BT4 Recomp) | PS2 | static-recomp | v2.5.6 | [recomp-code/dbz-bt4-recomp](https://github.com/recomp-code/dbz-bt4-recomp) | 4.15 |

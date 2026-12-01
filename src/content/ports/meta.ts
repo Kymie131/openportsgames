@@ -3329,4 +3329,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "fire-emblem-engage-pc": ["Nintendo Switch"],
   "gallian-chronicles": ["PlayStation Portable"],
   "pokepark-2-wonders-beyond-pc": ["Wii"],
+  "racit": ["PlayStation 3"],
+  "safehouse-sly-cooper": ["PlayStation 2"],
+  "army-of-two-devil-cartel-recomp": ["Xbox 360"],
+  "modern-warfare-3-recomp": ["Xbox 360"],
+  "advanced-warfare-recomp": ["Xbox 360"],
 };
