@@ -3528,6 +3528,11 @@ import { tsukihimePc } from "./tsukihime-pc";
 import { rayman3HdRecomp } from "./rayman-3-hd-recomp";
 import { ridgeRacerPspRecomp } from "./ridge-racer-psp-recomp";
 import { mechassault2Pc } from "./mechassault-2-pc";
+import { c12FinalResistanceRecomp } from "./c12-final-resistance-recomp";
+import { shadowOfRomeRecomp } from "./shadow-of-rome-recomp";
+import { shiningForce3Native } from "./shining-force-3-native";
+import { bourneConspiracyRecomp } from "./bourne-conspiracy-recomp";
+import { witcher2SwitchRecomp } from "./witcher-2-switch-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7055,4 +7060,9 @@ export const portCases: Port[] = [
   rayman3HdRecomp,
   ridgeRacerPspRecomp,
   mechassault2Pc,
+  c12FinalResistanceRecomp,
+  shadowOfRomeRecomp,
+  shiningForce3Native,
+  bourneConspiracyRecomp,
+  witcher2SwitchRecomp,
 ];

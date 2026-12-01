@@ -1,15 +1,15 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **155** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **150** candidatos reales.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| Xbox 360 | 21 |
-| PS2 | 20 |
-| PS1 | 14 |
+| Xbox 360 | 19 |
+| PS2 | 19 |
 | Switch | 13 |
+| PS1 | 13 |
 | Arcade | 12 |
 | Xbox | 10 |
 | DS | 8 |
@@ -27,7 +27,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | PS3 | 2 |
 | PS5 | 1 |
 | Wii U | 1 |
-| Saturn | 1 |
 | Dreamcast | 1 |
 | Other | 1 |
 
@@ -58,7 +57,6 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | jgenesis | Genesis | decompilation | v0.15.1 | [jsgroth/jgenesis](https://github.com/jsgroth/jgenesis) | 4 |
 | Nestopia | NES | decompilation | 2.0.0 | [0ldsk00l/nestopia](https://github.com/0ldsk00l/nestopia) | 4 |
 | Resident Evil (resident-evil-pc-decomp) | PS1 | decompilation | residentevil-v1.4.3 | [ecruells/resident-evil-pc-decomp](https://github.com/ecruells/resident-evil-pc-decomp) | 4 |
-| C-12: Final Resistance | PS1 | static-recomp | v1.5 | [spartaque12/c12-recomp](https://github.com/spartaque12/c12-recomp) | 3.95 |
 | Castlevania: Harmony of Despair (HarmonyRecomp) | Xbox 360 | static-recomp | v0.6.0 | [Wrexxial/HarmonyRecomp](https://github.com/Wrexxial/HarmonyRecomp) | 3.95 |
 | Crash Tag Team Racing (Crash Tag Team Racing PC) | PS2 | static-recomp | v1.4.1 | [Miguel0827/Crash-Tag-Team-Racing-PC](https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC) | 3.95 |
 | Earthbound Companion | SNES | static-recomp | v1.0.35 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
@@ -76,11 +74,7 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Pokémon Scarlet (Tera Recomp) | Switch | static-recomp | v0.5.1 | [tukidev-lgtm/Tera-recomp](https://github.com/tukidev-lgtm/Tera-recomp) | 3.95 |
 | Saint Seiya: The Hades (SaintSeiyaRecomp) | PS2 | static-recomp | v0.2.12 | [matpdev/SaintSeiyaRecomp](https://github.com/matpdev/SaintSeiyaRecomp) | 3.95 |
 | Senjin Aleste (Senjin Aleste native port) | Arcade | static-recomp | v0.6.21 | [kazuyette/senjin-recomped](https://github.com/kazuyette/senjin-recomped) | 3.95 |
-| Shadow of Rome (Shadow of Rome Recompiled) | PS2 | static-recomp | v2.9.5 | [Korvonordico/shadow-of-rome-recompiled](https://github.com/Korvonordico/shadow-of-rome-recompiled) | 3.95 |
-| Shining Force III (Shining Force III Native) | Saturn | static-recomp | v0.9.2 | [mattkuhnQAAI/sfiii-native](https://github.com/mattkuhnQAAI/sfiii-native) | 3.95 |
-| The Bourne Conspiracy (bourne-conspiracy-x360-recomp) | Xbox 360 | static-recomp | v0.3.9 | [thegh0sts/bourne-conspiracy-x360-recomp](https://github.com/thegh0sts/bourne-conspiracy-x360-recomp) | 3.95 |
 | The Lion King (TLKRecomp) | NES | static-recomp | v0.3.5 | [kinduff/TLKRecomp](https://github.com/kinduff/TLKRecomp) | 3.95 |
-| The Witcher 2: Assassins of Kings (tw2de_nx) | Xbox 360 | static-recomp | 0.2.0 | [recomp-nx/tw2de_nx](https://github.com/recomp-nx/tw2de_nx) | 3.95 |
 | Digimon World 3 (dw3 (Digimon World 2003 handheld port)) | PS1 | source-port | v0.9.3 | [al4xdev/digimon-world-3-definitive-edition](https://github.com/al4xdev/digimon-world-3-definitive-edition) | 3.95 |
 | Dragon Quest IX: Sentinels of the Starry Skies (dqix-enhanced) | DS | source-port | v36.3 | [sackchief/dqix-enhanced](https://github.com/sackchief/dqix-enhanced) | 3.95 |
 | Mario Kart Wii - Service Pack (mkw-sp) | Wii | source-port | v0.1.12 | [mkw-sp/mkw-sp](https://github.com/mkw-sp/mkw-sp) | 3.95 |

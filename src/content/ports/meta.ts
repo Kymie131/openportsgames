@@ -3527,4 +3527,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "rayman-3-hd-recomp": ["Xbox 360"],
   "ridge-racer-psp-recomp": ["PlayStation Portable"],
   "mechassault-2-pc": ["Xbox"],
+  "c12-final-resistance-recomp": ["PlayStation"],
+  "shadow-of-rome-recomp": ["PlayStation 2"],
+  "shining-force-3-native": ["Sega Saturn"],
+  "bourne-conspiracy-recomp": ["Xbox 360"],
+  "witcher-2-switch-recomp": ["Xbox 360"],
 };
