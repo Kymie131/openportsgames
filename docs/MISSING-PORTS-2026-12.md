@@ -1,6 +1,6 @@
 # Missing ports backlog - 2026-12-01
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **307** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **303** candidatos reales.
 
 ## Por plataforma
 
@@ -13,12 +13,12 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Xbox | 17 |
 | GameCube | 17 |
 | PS4 | 13 |
-| PS3 | 12 |
-| Arcade | 12 |
+| PS3 | 11 |
 | DS | 11 |
+| Arcade | 11 |
 | N64 | 9 |
-| 3DS | 8 |
 | SNES | 8 |
+| 3DS | 7 |
 | PSP | 7 |
 | Wii | 7 |
 | Mobile | 6 |
@@ -28,8 +28,8 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | NES | 3 |
 | PS5 | 2 |
 | Genesis | 2 |
-| Saturn | 2 |
 | Game Boy | 2 |
+| Saturn | 1 |
 | Other | 1 |
 
 ## Candidatos
@@ -130,12 +130,8 @@ Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con rele
 | Earthbound Companion | SNES | static-recomp | v1.0.33 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
 | F-Zero (FZeroSNESRecomp) | SNES | static-recomp | v2.1.2 | [RetroPortingToolKit/F-ZeroForever](https://github.com/RetroPortingToolKit/F-ZeroForever) | 3.95 |
 | Far Cry Instincts: Predator (Far Cry Instincts Predator: static recompilation for Windows) | Xbox 360 | static-recomp | v0.9.1 | [bassobr/Far-Cry-Instincts-Predator-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Predator-Recomp) | 3.95 |
-| Fighters Megamix (Fighters Megamix Recomp) | Saturn | static-recomp | v0.2.1 | [tmcleroy/fighters-megamix-recomp](https://github.com/tmcleroy/fighters-megamix-recomp) | 3.95 |
-| Fire Emblem Fates (Haiku) | 3DS | static-recomp | v1.4.3 | [tyle-beep/Haiku](https://github.com/tyle-beep/Haiku) | 3.95 |
-| Folklore (Folklore Recomp) | PS3 | static-recomp | v0.64 | [Mava-b/folklore-decomp](https://github.com/Mava-b/folklore-decomp) | 3.95 |
 | Gran Turismo 5 Prologue (Project Tourline Prologue) | PS3 | static-recomp | v0.2.5 | [mathewdouglas/Tourline-Prologue](https://github.com/mathewdouglas/Tourline-Prologue) | 3.95 |
 | Grand Theft Auto: Liberty City Stories (LCS-Recomp) | PSP | static-recomp | v0.1.14 | [theurbanninja1993-sketch/lcs-recomp](https://github.com/theurbanninja1993-sketch/lcs-recomp) | 3.95 |
-| GTI Club: Corso Italiano (Konami Viper Recomp) | Arcade | static-recomp | v0.22.0 | [spita90/konami-viper-recomp](https://github.com/spita90/konami-viper-recomp) | 3.95 |
 | Guardian Heroes (Guardian Heroes recompilation) | Xbox 360 | static-recomp | v0.118.8c36d23 | [rashevskyv/guardian-heroes-recomp-public](https://github.com/rashevskyv/guardian-heroes-recomp-public) | 3.95 |
 | Hydro Thunder Hurricane (HydroThunderPORT) | Xbox 360 | static-recomp | v1.3.0-finalbuild | [monscriser/HydroThunderPORT](https://github.com/monscriser/HydroThunderPORT) | 3.95 |
 | Hyrule Warriors: Definitive Edition (HWDER) | Switch | static-recomp | v0.3.6 | [blocker-3/HWDER](https://github.com/blocker-3/HWDER) | 3.95 |

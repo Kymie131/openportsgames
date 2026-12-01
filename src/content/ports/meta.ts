@@ -3339,4 +3339,8 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "god-hand-rearmed": ["PlayStation 2"],
   "wwe-2k15-pc": ["Xbox 360"],
   "lightning-returns-android": ["Xbox 360"],
+  "folklore-recomp": ["PlayStation 3"],
+  "fighters-megamix-recomp": ["Sega Saturn"],
+  "fire-emblem-fates-haiku": ["Nintendo 3DS"],
+  "gti-club-corso-italiano-recomp": ["Arcade"],
 };

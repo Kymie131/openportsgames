@@ -3340,6 +3340,10 @@ import { genmaOnimushaRecomp } from "./genma-onimusha-recomp";
 import { godHandRearmed } from "./god-hand-rearmed";
 import { wwe2k15Pc } from "./wwe-2k15-pc";
 import { lightningReturnsAndroid } from "./lightning-returns-android";
+import { folkloreRecomp } from "./folklore-recomp";
+import { fightersMegamixRecomp } from "./fighters-megamix-recomp";
+import { fireEmblemFatesHaiku } from "./fire-emblem-fates-haiku";
+import { gtiClubCorsoItalianoRecomp } from "./gti-club-corso-italiano-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -6679,4 +6683,8 @@ export const portCases: Port[] = [
   godHandRearmed,
   wwe2k15Pc,
   lightningReturnsAndroid,
+  folkloreRecomp,
+  fightersMegamixRecomp,
+  fireEmblemFatesHaiku,
+  gtiClubCorsoItalianoRecomp,
 ];
