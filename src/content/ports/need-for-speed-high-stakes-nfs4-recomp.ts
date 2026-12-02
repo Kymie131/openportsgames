@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedHighStakesNfs4Recomp: Port = {
+  schema: "port",
+  id: "need-for-speed-high-stakes-nfs4-recomp",
+  title: "Need for Speed: High Stakes (nfs4-recomp)",
+  game: "Need for Speed: High Stakes",
+  developers: ["mayhemdotcpp"],
+  publisher: "Electronic Arts",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-10-23" },
+  sources: ["https://github.com/mayhemdotcpp/nfs4-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation"],
+  summary: "Need for Speed: High Stakes, released as Need for Speed: Road Challenge in Europe, is a 1999 racing video game developed by EA Canada and EA Seattle and published by Electronic Arts for the PlayStation and Microsoft Windows. It is the fourth game in the Need for Speed series and a follow-up to Need for Speed III: Hot Pursuit. The game features more realistic elements than its predecessors and introduced a damage system that allows cars to take damage when colliding with objects, affecting their appearance and performance. It also introduced a series of economy-based tournaments, awar",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-high-stakes.svg",
+    alt: "Need for Speed: High Stakes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

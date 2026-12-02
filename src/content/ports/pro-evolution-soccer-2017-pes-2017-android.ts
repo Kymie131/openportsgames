@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const proEvolutionSoccer2017Pes2017Android: Port = {
+  schema: "port",
+  id: "pro-evolution-soccer-2017-pes-2017-android",
+  title: "Pro Evolution Soccer 2017 (PES 2017 Android)",
+  game: "Pro Evolution Soccer 2017",
+  developers: ["dzakyraf"],
+  publisher: "Konami",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-27" },
+  sources: ["https://github.com/dzakyraf/pes2017-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Mobile"],
+  summary: "Pro Evolution Soccer 2017 (officially abbreviated as PES 2017, also known in some Asian countries as Winning Eleven 2017) is a sports video game developed by PES Productions and published by Konami for Microsoft Windows, PlayStation 3, PlayStation 4, Xbox 360, Xbox One, Android and iOS. The game is the 16th installment in the Pro Evolution Soccer series. It was released in September 2016 and is compatible with PS4 Pro console. Konami partnered with FC Barcelona, Liverpool F.C., Borussia Dortmund and Club Atlético River Plate which will include recreation of the official kits, player ",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pro-evolution-soccer-2017.svg",
+    alt: "Pro Evolution Soccer 2017 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

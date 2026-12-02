@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const commandConquerRedAlert3Ra3Native: Port = {
+  schema: "port",
+  id: "command-conquer-red-alert-3-ra3-native",
+  title: "Command & Conquer: Red Alert 3 (RA3 Native)",
+  game: "Command & Conquer: Red Alert 3",
+  developers: ["blackorange-sketch"],
+  publisher: "Electronic Arts",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.2", date: "2026-11-26" },
+  sources: ["https://github.com/blackorange-sketch/RA3-Native"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Mobile"],
+  summary: "Command & Conquer: Red Alert 3 is a real-time strategy video game developed by EA Los Angeles and published by Electronic Arts. It was released in October 2008 in the United States and Europe for Microsoft Windows. An Xbox 360 version was released on November 11. In addition, Command & Conquer: Red Alert 3 – Ultimate Edition, the PlayStation 3 version (which contains additional material), was released on March 23, 2009, along with the Mac OS X version by TransGaming. Additionally, the game can be purchased from the Xbox digital store and played on Xbox One and Xbox Series consoles th",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/command-conquer-red-alert-3.svg",
+    alt: "Command & Conquer: Red Alert 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

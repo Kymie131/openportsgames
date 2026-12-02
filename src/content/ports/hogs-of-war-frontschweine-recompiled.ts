@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hogsOfWarFrontschweineRecompiled: Port = {
+  schema: "port",
+  id: "hogs-of-war-frontschweine-recompiled",
+  title: "Hogs of War (Frontschweine Recompiled)",
+  game: "Hogs of War",
+  developers: ["Nero2611"],
+  publisher: "Infogrames",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-13" },
+  sources: ["https://github.com/Nero2611/FrontschweineRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation"],
+  summary: "Hogs of War is a 2000 turn-based tactics video game developed by Infogrames Sheffield House and published by Infogrames for the PlayStation and Microsoft Windows. The game is set in the First World War-era where anthropomorphic pigs engage in combat. Hogs of War features 3D graphics and both a single-player career mode and offline multiplayer, with voice artistry by British comedic actors Rik Mayall and Marc Silk. Development on Hogs of War began in 1997 by Gremlin Interactive, which was later purchased by Infogrames in 1999. Initial builds of the game were rough and cancellation was",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hogs-of-war.svg",
+    alt: "Hogs of War (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadSpace3Ds3Nx: Port = {
+  schema: "port",
+  id: "dead-space-3-ds3-nx",
+  title: "Dead Space 3 (ds3-nx)",
+  game: "Dead Space 3",
+  developers: ["VasilkovND"],
+  publisher: "Electronic Arts",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-10-27" },
+  sources: ["https://github.com/VasilkovND/ds3-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox 360"],
+  summary: "Dead Space 3 is a 2013 survival horror action video game developed by Visceral Games and published by Electronic Arts for PlayStation 3, Windows, and Xbox 360. It is the third and final main entry in the Dead Space series. The game's story follows player-character Isaac Clarke and his allies as they explore a frozen planet, Tau Volantis, to discover the origins of the growing threat from their enemies, the Necromorphs. Players control Isaac and explore the environment, solve puzzles, and find resources, while fighting Necromorphs and hostile humans called Unitologists. The game suppo",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-space-3.svg",
+    alt: "Dead Space 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

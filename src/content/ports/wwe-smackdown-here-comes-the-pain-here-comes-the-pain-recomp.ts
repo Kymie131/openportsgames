@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweSmackdownHereComesThePainHereComesThePainRecomp: Port = {
+  schema: "port",
+  id: "wwe-smackdown-here-comes-the-pain-here-comes-the-pain-recomp",
+  title: "WWE SmackDown! Here Comes the Pain (Here Comes The Pain Recomp)",
+  game: "WWE SmackDown! Here Comes the Pain",
+  developers: ["BigDaddyJRich"],
+  publisher: "THQ",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.7", date: "2026-11-21" },
+  sources: ["https://github.com/BigDaddyJRich/hctp-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation 2"],
+  summary: "WWE SmackDown! Here Comes the Pain (known as Exciting Pro Wrestling 5 in Japan) is a professional wrestling video game developed by Yuke's and published by THQ for PlayStation 2 in North America on October 27, 2003, Europe on November 7, 2003, and Japan on January 29, 2004. It is the sequel to WWE SmackDown! Shut Your Mouth and the fifth and final game in the WWE SmackDown! series based on World Wrestling Entertainment (WWE). Here Comes the Pain received positive reviews. The game would be succeeded by WWE SmackDown! vs. Raw in 2004.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-smackdown-here-comes-the-pain.svg",
+    alt: "WWE SmackDown! Here Comes the Pain (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

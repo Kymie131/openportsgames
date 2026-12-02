@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort: Port = {
+  schema: "port",
+  id: "god-of-war-sons-of-sparta-god-of-war-sons-of-sparta-pc-port",
+  title: "God of War: Sons of Sparta (God of War: Sons of Sparta PC Port)",
+  game: "God of War: Sons of Sparta",
+  developers: ["saulob"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-29" },
+  sources: ["https://github.com/saulob/god-of-war-sons-of-sparta-pc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation 4"],
+  summary: "God of War Sons of Sparta is a 2026 Metroidvania video game developed by Mega Cat Studios and Santa Monica Studio and published by Sony Interactive Entertainment. It was released worldwide on February 12, 2026, for the PlayStation 5 with a PlayStation 4 version later releasing on November 16, 2026. The 10th installment in the God of War franchise and the first chronologically, it is a prequel to the entire series, set before God of War: Ascension (2013) and the flashback sequences in God of War: Ghost of Sparta (2010). It is the first full game in the series to be loosely based on Gr",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-sons-of-sparta.svg",
+    alt: "God of War: Sons of Sparta (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

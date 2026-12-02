@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const inTheHuntInTheHuntEnhanced: Port = {
+  schema: "port",
+  id: "in-the-hunt-in-the-hunt-enhanced",
+  title: "In The Hunt (In The Hunt Enhanced)",
+  game: "In The Hunt",
+  developers: ["meathax"],
+  publisher: "Irem",
+  originalYear: 1993,
+  portType: "decompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.22", date: "2026-11-27" },
+  sources: ["https://github.com/meathax/inthehunt"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Arcade"],
+  summary: "In the Hunt is a 1993 scrolling shooter video game developed and published by Irem for arcades. Versions for the PlayStation, Sega Saturn, and Microsoft Windows were also released. The player assumes control of the Granvia, a submarine tasked with overthrowing the Dark Anarchy Society before they activate their doomsday device. Gameplay involves shooting enemies, collecting power-up items, and avoiding collision with projectiles. It runs on the Irem M-92 hardware. The game was conceived by Kazuma Kujo, and designed by the same group of people that later went on to found Nazca Corpora",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/in-the-hunt.svg",
+    alt: "In The Hunt (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

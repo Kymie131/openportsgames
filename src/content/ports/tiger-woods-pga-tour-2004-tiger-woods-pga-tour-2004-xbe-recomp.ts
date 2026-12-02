@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tigerWoodsPgaTour2004TigerWoodsPgaTour2004XbeRecomp: Port = {
+  schema: "port",
+  id: "tiger-woods-pga-tour-2004-tiger-woods-pga-tour-2004-xbe-recomp",
+  title: "Tiger Woods PGA Tour 2004 (Tiger Woods PGA Tour 2004 XBE Recomp)",
+  game: "Tiger Woods PGA Tour 2004",
+  developers: ["projectedan"],
+  publisher: "EA Sports",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.2-beta", date: "2026-11-05" },
+  sources: ["https://github.com/projectedan/TigerWoods2004-XBE-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["GameCube"],
+  summary: "Tiger Woods PGA Tour 2004 is a sports video game developed by EA Redwood Shores for the GameCube, PlayStation 2 and Xbox versions, Headgate Studios for the Microsoft Windows version, and Backbone Emeryville for the Game Boy Advance and N-Gage versions, and published by EA Sports for GameCube, PlayStation 2, Windows, Xbox, Game Boy Advance and N-Gage. ",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tiger-woods-pga-tour-2004.svg",
+    alt: "Tiger Woods PGA Tour 2004 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

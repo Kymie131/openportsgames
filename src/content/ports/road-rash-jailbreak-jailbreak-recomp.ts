@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const roadRashJailbreakJailbreakRecomp: Port = {
+  schema: "port",
+  id: "road-rash-jailbreak-jailbreak-recomp",
+  title: "Road Rash: Jailbreak (Jailbreak Recomp)",
+  game: "Road Rash: Jailbreak",
+  developers: ["Hotwire114"],
+  publisher: "Electronic Arts",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.7", date: "2026-11-30" },
+  sources: ["https://github.com/Hotwire114/jailbreak-recomp"],
+  license: { spdx: "LGPL-2.1" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation"],
+  summary: "Road Rash: Jailbreak is a racing video game developed by EA Redwood Shores for the PlayStation and Magic Pockets for the Game Boy Advance, and published by Electronic Arts for PlayStation in 2000 and for Game Boy Advance in 2003. It is the sixth and final game in the Road Rash series. The Game Boy Advance version of Road Rash: Jailbreak was initially the final release in the franchise (not counting the defunct 2009 mobile-based game titled Road Rash), until 2026 when EA released Road Rash: 30th Anniversary Edition. ",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/road-rash-jailbreak.svg",
+    alt: "Road Rash: Jailbreak (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

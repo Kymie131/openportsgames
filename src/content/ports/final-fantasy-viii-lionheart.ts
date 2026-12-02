@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyViiiLionheart: Port = {
+  schema: "port",
+  id: "final-fantasy-viii-lionheart",
+  title: "Final Fantasy VIII (Lionheart)",
+  game: "Final Fantasy VIII",
+  developers: ["rash-pro"],
+  publisher: "Square",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-27" },
+  sources: ["https://github.com/rash-pro/lionheart"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy VIII is a 1999 role-playing video game developed and published by Square for the PlayStation console. It is the eighth main installment in the Final Fantasy series. Set on an unnamed fantasy world with science fiction elements, the game follows a group of young mercenaries, led by Squall Leonhart, as they are drawn into a conflict sparked by a sorceress named Edea Kramer who seized control of a powerful military state. During the quest to defeat the sorceress and the forces manipulating her, Squall struggles with his role as leader and develops a romance with one of his",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-viii.svg",
+    alt: "Final Fantasy VIII (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

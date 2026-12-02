@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const midnightClubIiMc2recomp: Port = {
+  schema: "port",
+  id: "midnight-club-ii-mc2recomp",
+  title: "Midnight Club II (MC2Recomp)",
+  game: "Midnight Club II",
+  developers: ["jcoker85"],
+  publisher: "Rockstar Games",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-11-13" },
+  sources: ["https://github.com/jcoker85/MC2Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation 2"],
+  summary: "Midnight Club II is a 2003 racing video game developed by Rockstar San Diego and published by Rockstar Games for PlayStation 2, Xbox and Microsoft Windows. It is the sequel to Midnight Club: Street Racing and the first in the series to feature motorcycles. Players can race through the cities of Los Angeles, Paris, and Tokyo. The game received positive reviews.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/midnight-club-ii.svg",
+    alt: "Midnight Club II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

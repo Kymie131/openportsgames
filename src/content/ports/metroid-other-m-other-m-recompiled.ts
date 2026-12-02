@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidOtherMOtherMRecompiled: Port = {
+  schema: "port",
+  id: "metroid-other-m-other-m-recompiled",
+  title: "Metroid: Other M (Other M Recompiled)",
+  game: "Metroid: Other M",
+  developers: ["gminustwo"],
+  publisher: "Nintendo",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-01" },
+  sources: ["https://github.com/gminustwo/otherm-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Wii"],
+  summary: "Metroid: Other M is a 2010 action-adventure game developed by Tecmo Koei's Team Ninja and Nintendo and published by Nintendo for the Wii. It is the eighth main Metroid game, taking place between Super Metroid (1994) and Metroid Fusion (2002). The player controls the intergalactic bounty hunter Samus Aran, who investigates a derelict space station with a Galactic Federation platoon, including her former commanding officer, Adam Malkovich. The Metroid director and series creator Yoshio Sakamoto approached Team Ninja to develop Other M, while the animation studio D-Rockets handled the c",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-other-m.svg",
+    alt: "Metroid: Other M (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

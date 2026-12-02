@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const captainAmericaSuperSoldierCaptainAmericaSuperSoldierPc: Port = {
+  schema: "port",
+  id: "captain-america-super-soldier-captain-america-super-soldier-pc",
+  title: "Captain America: Super Soldier (Captain-America-Super-Soldier-PC)",
+  game: "Captain America: Super Soldier",
+  developers: ["bc160201983"],
+  publisher: "Sega",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-10-31" },
+  sources: ["https://github.com/bc160201983/Captain-America-Super-Soldier-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox 360"],
+  summary: "Captain America: Super Soldier is a 2011 third-person single-player action-adventure video game published by Sega for Nintendo DS, PlayStation 3, Wii, Xbox 360, and Nintendo 3DS. It is based on the film Captain America: The First Avenger. The story of the game takes place during the events of the film, telling Captain America's adventures against the Red Skull and Hydra. Hydra's castle appears in the game, as Captain America has to fight many henchmen, such as the infamous Iron Cross, the forces of Hydra, and Red Skull. Arnim Zola also appears in the game as players will have to stop",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/captain-america-super-soldier.svg",
+    alt: "Captain America: Super Soldier (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

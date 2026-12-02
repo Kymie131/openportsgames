@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crystalDefendersCristalis: Port = {
+  schema: "port",
+  id: "crystal-defenders-cristalis",
+  title: "Crystal Defenders (Cristalis)",
+  game: "Crystal Defenders",
+  developers: ["Claudio5702"],
+  publisher: "Square Enix",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.11.2", date: "2026-11-02" },
+  sources: ["https://github.com/Claudio5702/Cristalis"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox 360"],
+  summary: "Crystal Defenders is a set of two tower defense video games developed and published by Square Enix. The games use the setting of Ivalice and design elements from Final Fantasy Tactics A2: Grimoire of the Rift, forming part of the wider Final Fantasy franchise. The games feature a selection of characters sporting Final Fantasy-based character classes, and play out tower defense scenarios against recurring series of monsters. The first game in the series is Crystal Guardians, which was released in three parts for Japanese mobile phones in 2008. It was adapted for iOS later that year as",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crystal-defenders.svg",
+    alt: "Crystal Defenders (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

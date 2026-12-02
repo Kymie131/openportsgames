@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tomClancySGhostRecon2SummitstrikeRecomp: Port = {
+  schema: "port",
+  id: "tom-clancy-s-ghost-recon-2-summitstrike-recomp",
+  title: "Tom Clancy's Ghost Recon 2 (summitstrike-recomp)",
+  game: "Tom Clancy's Ghost Recon 2",
+  developers: ["ElKev118"],
+  publisher: "Ubisoft",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-11-02" },
+  sources: ["https://github.com/ElKev118/summitstrike-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox"],
+  summary: "Tom Clancy's Ghost Recon 2 is a tactical shooter video game developed by Red Storm Entertainment and published by Ubisoft for Xbox, PlayStation 2 and GameCube in 2004. It is a direct sequel to the 2001 video game Tom Clancy's Ghost Recon. The game takes place on the Korean Peninsula, with slight variations between platforms. The GameCube and PS2 campaign occurs in 2007, while the Xbox campaign is set in 2011. Ghost Recon 2 sports an updated graphics engine, the Havok 2 physics engine, new multiplayer options, and voice command ability via microphone.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tom-clancy-s-ghost-recon-2.svg",
+    alt: "Tom Clancy's Ghost Recon 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

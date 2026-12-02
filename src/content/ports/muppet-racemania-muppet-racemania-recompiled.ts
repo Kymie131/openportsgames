@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const muppetRacemaniaMuppetRacemaniaRecompiled: Port = {
+  schema: "port",
+  id: "muppet-racemania-muppet-racemania-recompiled",
+  title: "Muppet RaceMania (Muppet RaceMania Recompiled)",
+  game: "Muppet RaceMania",
+  developers: ["TekRantGaming"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-30" },
+  sources: ["https://github.com/TekRantGaming/muppet-racemania-recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation"],
+  summary: "Muppet RaceMania is a 2000 racing video game developed by Traveller's Tales and published by Sony Computer Entertainment for the PlayStation. It was developed under Psygnosis' licence of The Muppets.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/muppet-racemania.svg",
+    alt: "Muppet RaceMania (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

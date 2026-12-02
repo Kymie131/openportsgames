@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweLegendsOfWrestlemaniaLowrecomp: Port = {
+  schema: "port",
+  id: "wwe-legends-of-wrestlemania-lowrecomp",
+  title: "WWE Legends of WrestleMania (LoWRecomp)",
+  game: "WWE Legends of WrestleMania",
+  developers: ["NikmanTheEvil"],
+  publisher: "THQ",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-15" },
+  sources: ["https://github.com/NikmanTheEvil/WWE-LoW-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox 360"],
+  summary: "WWE Legends of WrestleMania is a professional wrestling video game featuring legends of the professional wrestling promotion, World Wrestling Entertainment (WWE), who have appeared at WrestleManias 1 to XV in the 1980s and 1990s; during that time, WWE was known as the World Wrestling Federation (WWF). The game was released for the PlayStation 3 and Xbox 360 in March 2009 to coincide with WrestleMania 25. The game was developed by Yuke's and published by THQ, the same developer and publisher for the WWE SmackDown vs. Raw video game series. The retro WWE logo featured in the game was a",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-legends-of-wrestlemania.svg",
+    alt: "WWE Legends of WrestleMania (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mechassault2LoneWolfMechassault2Pc: Port = {
+  schema: "port",
+  id: "mechassault-2-lone-wolf-mechassault-2-pc",
+  title: "MechAssault 2: Lone Wolf (MechAssault 2 PC)",
+  game: "MechAssault 2: Lone Wolf",
+  developers: ["LegendaryXP"],
+  publisher: "Microsoft Game Studios exclusively",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-25" },
+  sources: ["https://github.com/LegendaryXP/Mechassault2-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox"],
+  summary: "MechAssault 2: Lone Wolf is a 2004 video game developed by Day 1 Studios and FASA Studio and published by Microsoft Game Studios exclusively for the Xbox console, and set in the BattleTech universe. Development of MechAssault 2 was announced shortly following the release of MechAssault, with the developers focusing on the expansion of online and networking features to capitalise upon the success of the original game as a pilot title for the Xbox Live online service, and creating a more open-ended gameplay style in which players are able to exit their mech and occupy multiple vehicles",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mechassault-2-lone-wolf.svg",
+    alt: "MechAssault 2: Lone Wolf (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

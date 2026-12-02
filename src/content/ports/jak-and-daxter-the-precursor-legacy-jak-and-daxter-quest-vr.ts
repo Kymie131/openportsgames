@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jakAndDaxterThePrecursorLegacyJakAndDaxterQuestVr: Port = {
+  schema: "port",
+  id: "jak-and-daxter-the-precursor-legacy-jak-and-daxter-quest-vr",
+  title: "Jak and Daxter: The Precursor Legacy (Jak and Daxter Quest VR)",
+  game: "Jak and Daxter: The Precursor Legacy",
+  developers: ["moistman42069"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-11-23" },
+  sources: ["https://github.com/moistman42069/JakAndDaxter-Quest-VR"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation 2"],
+  summary: "Jak and Daxter: The Precursor Legacy is a 2001 platform video game developed by Naughty Dog and published by Sony Computer Entertainment for the PlayStation 2 (PS2). The player controls Jak, who sets out to reverse the transformation of his friend Daxter into an \"ottsel\", a fictional hybrid of an otter and a weasel. This quest eventually turns into an effort to stop a rogue sage from corrupting the world. The game takes place in a cohesive and non-linear world, allowing the player to freely explore interconnected areas. The game was conceived during development of Crash Team Racing (",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jak-and-daxter-the-precursor-legacy.svg",
+    alt: "Jak and Daxter: The Precursor Legacy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

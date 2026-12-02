@@ -3543,6 +3543,39 @@ import { ssx2012Pc } from "./ssx-2012-pc";
 import { burnoutDominatorRecomp } from "./burnout-dominator-recomp";
 import { soulcalibur3Recomp } from "./soulcalibur-3-recomp";
 import { unrealChampionship2Recomp } from "./unreal-championship-2-recomp";
+import { animalCrossingNewHorizonsAcnhrecompNycolazs } from "./animal-crossing-new-horizons-acnhrecomp-nycolazs";
+import { marioStrikersBattleLeagueStrikersRecomp } from "./mario-strikers-battle-league-strikers-recomp";
+import { needForSpeedHighStakesNfs4Recomp } from "./need-for-speed-high-stakes-nfs4-recomp";
+import { proEvolutionSoccer2017Pes2017Android } from "./pro-evolution-soccer-2017-pes-2017-android";
+import { crystalDefendersCristalis } from "./crystal-defenders-cristalis";
+import { fireEmblemAwakeningExaltds } from "./fire-emblem-awakening-exaltds";
+import { midnightClubIiMc2recomp } from "./midnight-club-ii-mc2recomp";
+import { roadRashJailbreakJailbreakRecomp } from "./road-rash-jailbreak-jailbreak-recomp";
+import { superCastlevaniaIvSuperCastlevaniaIvRecomp } from "./super-castlevania-iv-super-castlevania-iv-recomp";
+import { finalFantasyViiiLionheart } from "./final-fantasy-viii-lionheart";
+import { metroidOtherMOtherMRecompiled } from "./metroid-other-m-other-m-recompiled";
+import { tigerWoodsPgaTour2004TigerWoodsPgaTour2004XbeRecomp } from "./tiger-woods-pga-tour-2004-tiger-woods-pga-tour-2004-xbe-recomp";
+import { wweSmackdownHereComesThePainHereComesThePainRecomp } from "./wwe-smackdown-here-comes-the-pain-here-comes-the-pain-recomp";
+import { tomClancySGhostRecon2SummitstrikeRecomp } from "./tom-clancy-s-ghost-recon-2-summitstrike-recomp";
+import { callOfDutyBlackOpsIiiBo3Recomp } from "./call-of-duty-black-ops-iii-bo3-recomp";
+import { captainAmericaSuperSoldierCaptainAmericaSuperSoldierPc } from "./captain-america-super-soldier-captain-america-super-soldier-pc";
+import { deadSpace3Ds3Nx } from "./dead-space-3-ds3-nx";
+import { hogsOfWarFrontschweineRecompiled } from "./hogs-of-war-frontschweine-recompiled";
+import { mechassault2LoneWolfMechassault2Pc } from "./mechassault-2-lone-wolf-mechassault-2-pc";
+import { ratchetClankIntoTheNexusProjectRaccoon } from "./ratchet-clank-into-the-nexus-project-raccoon";
+import { wweLegendsOfWrestlemaniaLowrecomp } from "./wwe-legends-of-wrestlemania-lowrecomp";
+import { banjoTooieYasumitsuru } from "./banjo-tooie-yasumitsuru";
+import { muppetRacemaniaMuppetRacemaniaRecompiled } from "./muppet-racemania-muppet-racemania-recompiled";
+import { tekkenTagTournamentTekkenTagTournamentPcPort } from "./tekken-tag-tournament-tekken-tag-tournament-pc-port";
+import { commandConquerRedAlert3Ra3Native } from "./command-conquer-red-alert-3-ra3-native";
+import { godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort } from "./god-of-war-sons-of-sparta-god-of-war-sons-of-sparta-pc-port";
+import { marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc } from "./marvel-vs-capcom-2-new-age-of-heroes-mvc2-naomi-dc";
+import { jakAndDaxterThePrecursorLegacyJakAndDaxterQuestVr } from "./jak-and-daxter-the-precursor-legacy-jak-and-daxter-quest-vr";
+import { inTheHuntInTheHuntEnhanced } from "./in-the-hunt-in-the-hunt-enhanced";
+import { mechwarriorMw1Port } from "./mechwarrior-mw1-port";
+import { residentEvil4Nightjar } from "./resident-evil-4-nightjar";
+import { diablo3EternalCollectionSwitchRecomp } from "./diablo-3-eternal-collection-switch-recomp";
+import { nfsSpecialEditionNative } from "./nfs-special-edition-native";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7085,4 +7118,37 @@ export const portCases: Port[] = [
   burnoutDominatorRecomp,
   soulcalibur3Recomp,
   unrealChampionship2Recomp,
+  animalCrossingNewHorizonsAcnhrecompNycolazs,
+  marioStrikersBattleLeagueStrikersRecomp,
+  needForSpeedHighStakesNfs4Recomp,
+  proEvolutionSoccer2017Pes2017Android,
+  crystalDefendersCristalis,
+  fireEmblemAwakeningExaltds,
+  midnightClubIiMc2recomp,
+  roadRashJailbreakJailbreakRecomp,
+  superCastlevaniaIvSuperCastlevaniaIvRecomp,
+  finalFantasyViiiLionheart,
+  metroidOtherMOtherMRecompiled,
+  tigerWoodsPgaTour2004TigerWoodsPgaTour2004XbeRecomp,
+  wweSmackdownHereComesThePainHereComesThePainRecomp,
+  tomClancySGhostRecon2SummitstrikeRecomp,
+  callOfDutyBlackOpsIiiBo3Recomp,
+  captainAmericaSuperSoldierCaptainAmericaSuperSoldierPc,
+  deadSpace3Ds3Nx,
+  hogsOfWarFrontschweineRecompiled,
+  mechassault2LoneWolfMechassault2Pc,
+  ratchetClankIntoTheNexusProjectRaccoon,
+  wweLegendsOfWrestlemaniaLowrecomp,
+  banjoTooieYasumitsuru,
+  muppetRacemaniaMuppetRacemaniaRecompiled,
+  tekkenTagTournamentTekkenTagTournamentPcPort,
+  commandConquerRedAlert3Ra3Native,
+  godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort,
+  marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc,
+  jakAndDaxterThePrecursorLegacyJakAndDaxterQuestVr,
+  inTheHuntInTheHuntEnhanced,
+  mechwarriorMw1Port,
+  residentEvil4Nightjar,
+  diablo3EternalCollectionSwitchRecomp,
+  nfsSpecialEditionNative,
 ];

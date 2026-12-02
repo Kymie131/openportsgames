@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc: Port = {
+  schema: "port",
+  id: "marvel-vs-capcom-2-new-age-of-heroes-mvc2-naomi-dc",
+  title: "Marvel vs. Capcom 2: New Age of Heroes (mvc2-naomi-dc)",
+  game: "Marvel vs. Capcom 2: New Age of Heroes",
+  developers: ["gibletto"],
+  publisher: "Capcom",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.5", date: "2026-12-01" },
+  sources: ["https://github.com/gibletto/mvc2-naomi-dc"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Arcade"],
+  summary: "Marvel vs. Capcom 2: New Age of Heroes is a 2000 crossover fighting game developed and published by Capcom for arcades. It is the fourth installment in the Marvel vs. Capcom series, which features characters from both Capcom's video game franchises and comic book series published by Marvel Comics. The game received ports to the Dreamcast in 2000, the PlayStation 2 and Xbox in 2002, the Xbox 360 and PlayStation 3 in 2009, and iOS in 2012. In Marvel vs. Capcom 2, players select a team of characters from the Marvel and Capcom universes to engage in combat and attempt to knock out their ",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/marvel-vs-capcom-2-new-age-of-heroes.svg",
+    alt: "Marvel vs. Capcom 2: New Age of Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

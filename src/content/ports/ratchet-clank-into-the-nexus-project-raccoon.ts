@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetClankIntoTheNexusProjectRaccoon: Port = {
+  schema: "port",
+  id: "ratchet-clank-into-the-nexus-project-raccoon",
+  title: "Ratchet & Clank: Into the Nexus (Project Raccoon)",
+  game: "Ratchet & Clank: Into the Nexus",
+  developers: ["vagenam"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-11-16" },
+  sources: ["https://github.com/vagenam/nexus-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["PlayStation 3"],
+  summary: "Ratchet & Clank: Into the Nexus (known as Ratchet & Clank: Nexus in PAL regions) is a 2013 third-person shooter platform video game developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation 3. It is the eighth main installment in the Ratchet & Clank series and the fourth and final installment of its Future saga. The series is noted for the inclusion of exotic and unique locations and over-the-top gadgets, elements of the traditional Ratchet & Clank experience that return in this game. Into the Nexus received generally positive reviews from critics,",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ratchet-clank-into-the-nexus.svg",
+    alt: "Ratchet & Clank: Into the Nexus (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

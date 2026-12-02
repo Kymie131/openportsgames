@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tekkenTagTournamentTekkenTagTournamentPcPort: Port = {
+  schema: "port",
+  id: "tekken-tag-tournament-tekken-tag-tournament-pc-port",
+  title: "Tekken Tag Tournament (Tekken Tag Tournament PC port)",
+  game: "Tekken Tag Tournament",
+  developers: ["adanft"],
+  publisher: "Namco",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-01" },
+  sources: ["https://github.com/adanft/TekkenTagDecomp"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Arcade"],
+  summary: "Tekken Tag Tournament is a 1999 fighting game developed and published by Namco for arcades. It is a spin-off the Tekken series. Not canon to the main storyline, Tekken Tag Tournament features nearly all the characters in the previous Tekken games and introduces a two-on-two 'tag team' battle mechanic. It was released as an arcade game, before becoming a North American and European launch title for the PlayStation 2 in 2000. The arcade version ran on the same Namco System 12 board with a 32-bit engine as Tekken 3, while the ported home console version received upgraded graphics. A fol",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tekken-tag-tournament.svg",
+    alt: "Tekken Tag Tournament (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superCastlevaniaIvSuperCastlevaniaIvRecomp: Port = {
+  schema: "port",
+  id: "super-castlevania-iv-super-castlevania-iv-recomp",
+  title: "Super Castlevania IV (Super Castlevania IV Recomp)",
+  game: "Super Castlevania IV",
+  developers: ["mpolizel"],
+  publisher: "Konami",
+  originalYear: 1991,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-11-27" },
+  sources: ["https://github.com/mpolizel/SCIVRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Castlevania IV is a 1991 platform game developed and published by Konami for the Super Nintendo Entertainment System. It has been re-released multiple times, including for the Super NES Classic Edition. Super Castlevania IV features expanded play control, 16-bit graphics featuring Super NES's Mode 7, and a soundtrack featuring new pieces and arrangements based on previous Castlevania music. Following the same story as Castlevania on the NES, the game takes place in 1691 Transylvania, where the vampire hunter Simon Belmont must defeat the vampire Dracula. The game received criti",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-castlevania-iv.svg",
+    alt: "Super Castlevania IV (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

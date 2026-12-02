@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const banjoTooieYasumitsuru: Port = {
+  schema: "port",
+  id: "banjo-tooie-yasumitsuru",
+  title: "Banjo-Tooie (yasumitsuru)",
+  game: "Banjo-Tooie",
+  developers: ["yasumitsuru"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-18" },
+  sources: ["https://github.com/yasumitsuru/Banjo-Tooie-XBLA-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Xbox 360"],
+  summary: "Banjo-Tooie is a 2000 platform game developed by Rare and published by Nintendo for the Nintendo 64 console. It is the second game in the Banjo-Kazooie series and the sequel to Banjo-Kazooie. The game follows the returning protagonists Banjo and Kazooie as they attempt to stop the plans of the witch Gruntilda and two of her sisters, who intend to vaporise the inhabitants of the game's island setting. The game features worlds significantly larger than those of its predecessor, requiring the player to complete challenges such as solving puzzles, jumping over obstacles, collecting items",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/banjo-tooie.svg",
+    alt: "Banjo-Tooie (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const animalCrossingNewHorizonsAcnhrecompNycolazs: Port = {
+  schema: "port",
+  id: "animal-crossing-new-horizons-acnhrecomp-nycolazs",
+  title: "Animal Crossing: New Horizons (ACNHRecomp) (Nycolazs)",
+  game: "Animal Crossing: New Horizons",
+  developers: ["Nycolazs"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.12.1", date: "2026-12-01" },
+  sources: ["https://github.com/Nycolazs/ProjectDodo"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Animal Crossing: New Horizons is a 2020 social simulation game developed and published by Nintendo for the Nintendo Switch. It is the fifth main installment in the Animal Crossing series, following Animal Crossing: New Leaf. In New Horizons, the player controls a character who moves to a deserted island after purchasing a getaway package from Tom Nook, accomplishes assigned tasks, and develops the island as they choose. They can gather and craft items, customize the island, and develop it into a community of anthropomorphic animals. Development of New Horizons began in 2012, followin",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/animal-crossing-new-horizons.svg",
+    alt: "Animal Crossing: New Horizons (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

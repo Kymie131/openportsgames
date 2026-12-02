@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioStrikersBattleLeagueStrikersRecomp: Port = {
+  schema: "port",
+  id: "mario-strikers-battle-league-strikers-recomp",
+  title: "Mario Strikers: Battle League (strikers-recomp)",
+  game: "Mario Strikers: Battle League",
+  developers: ["MTG9T4"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.3", date: "2026-11-26" },
+  sources: ["https://github.com/MTG9T4/strikers-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-02",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Mario Strikers: Battle League is a 2022 sports video game developed by Next Level Games and published by Nintendo for the Nintendo Switch console. It was released worldwide on June 10, 2022. It is the third game in the Mario Strikers series, which is part of the larger Mario franchise. The game received mixed reviews, with critics praising its gameplay mechanics, multiplayer, and presentation, though it received criticism for its small character roster at launch and limited single player content.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-strikers-battle-league.svg",
+    alt: "Mario Strikers: Battle League (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
