@@ -3664,6 +3664,11 @@ import { theUrbzSimsInTheCityXboxTheUrbzSimsInTheCityStaticRecompilation } from 
 import { harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp } from "./harry-potter-and-the-prisoner-of-azkaban-xbox-hp-poa-xbox-recomp";
 import { paperMarioTheThousandYearDoorSwitchTtydrecomp } from "./paper-mario-the-thousand-year-door-switch-ttydrecomp";
 import { marioKartWiiServicePackMkwSp } from "./mario-kart-wii-service-pack-mkw-sp";
+import { finalFantasy13WhiteRecomp } from "./final-fantasy-13-white-recomp";
+import { bioshockNativeRecomp } from "./bioshock-native-recomp";
+import { castlevaniaDawnOfSorrowRecomp } from "./castlevania-dawn-of-sorrow-recomp";
+import { motorstormPacificRiftRecomp } from "./motorstorm-pacific-rift-recomp";
+import { scarfaceWorldIsYoursRecomp } from "./scarface-world-is-yours-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7327,4 +7332,9 @@ export const portCases: Port[] = [
   harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp,
   paperMarioTheThousandYearDoorSwitchTtydrecomp,
   marioKartWiiServicePackMkwSp,
+  finalFantasy13WhiteRecomp,
+  bioshockNativeRecomp,
+  castlevaniaDawnOfSorrowRecomp,
+  motorstormPacificRiftRecomp,
+  scarfaceWorldIsYoursRecomp,
 ];

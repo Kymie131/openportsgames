@@ -3663,4 +3663,9 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "harry-potter-and-the-prisoner-of-azkaban-xbox-hp-poa-xbox-recomp": ["Game Boy Advance"],
   "paper-mario-the-thousand-year-door-switch-ttydrecomp": ["Nintendo GameCube"],
   "mario-kart-wii-service-pack-mkw-sp": ["Wii"],
+  "final-fantasy-13-white-recomp": ["PlayStation 3"],
+  "bioshock-native-recomp": ["Xbox 360"],
+  "castlevania-dawn-of-sorrow-recomp": ["Nintendo DS"],
+  "motorstorm-pacific-rift-recomp": ["PlayStation 3"],
+  "scarface-world-is-yours-recomp": ["Xbox"],
 };
