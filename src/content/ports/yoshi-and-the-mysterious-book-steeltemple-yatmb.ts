@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yoshiAndTheMysteriousBookSteeltempleYatmb: Port = {
+  schema: "port",
+  id: "yoshi-and-the-mysterious-book-steeltemple-yatmb",
+  title: "Yoshi and the Mysterious Book (SteelTemple YATMB)",
+  game: "Yoshi and the Mysterious Book",
+  developers: ["STS78721"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-08" },
+  sources: ["https://github.com/STS78721/YATMB"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Yoshi and the Mysterious Book is a 2026 platform game developed by Good-Feel and published by Nintendo for the Nintendo Switch 2. The game follows Yoshi as he enters a living encyclopedia, where he seeks and interacts with peculiar creatures in the book's pages in order to solve puzzles, complete objectives, and traverse through levels. Released on May 21, 2026, the game succeeded Yoshi's Crafted World (2019) as the ninth main installment in the Yoshi series and the fifth released for a home console. It received generally positive reviews.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yoshi-and-the-mysterious-book.svg",
+    alt: "Yoshi and the Mysterious Book (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

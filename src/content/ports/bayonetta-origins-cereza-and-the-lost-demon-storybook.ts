@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bayonettaOriginsCerezaAndTheLostDemonStorybook: Port = {
+  schema: "port",
+  id: "bayonetta-origins-cereza-and-the-lost-demon-storybook",
+  title: "Bayonetta Origins: Cereza and the Lost Demon (Storybook)",
+  game: "Bayonetta Origins: Cereza and the Lost Demon",
+  developers: ["Zexyen"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-12-08" },
+  sources: ["https://github.com/Zexyen/storybook"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Bayonetta Origins: Cereza and the Lost Demon is a 2023 action-adventure game developed by PlatinumGames and published by Nintendo for the Nintendo Switch. Serving as a prequel to Sega's Bayonetta series, it follows a young Cereza as she ventures into the forbidden Avalon Forest alongside the demon Cheshire. The game received generally positive reviews from critics, who praised its art direction, atmosphere, gameplay, and narrative, particularly the relationship between Cereza and Cheshire.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bayonetta-origins-cereza-and-the-lost-demon.svg",
+    alt: "Bayonetta Origins: Cereza and the Lost Demon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tatsunokoVsCapcomUltimateAllStarsTvcStars: Port = {
+  schema: "port",
+  id: "tatsunoko-vs-capcom-ultimate-all-stars-tvc-stars",
+  title: "Tatsunoko vs. Capcom: Ultimate All-Stars (TvC Stars)",
+  game: "Tatsunoko vs. Capcom: Ultimate All-Stars",
+  developers: ["kensaiken"],
+  publisher: "Capcom",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.3", date: "2026-12-07" },
+  sources: ["https://github.com/kensaiken/TvC-Stars"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Wii"],
+  summary: "Tatsunoko vs. Capcom is a crossover fighting game developed by Eighting and published by Capcom. The game features characters from both Capcom's video game franchises and various anime series produced by Tatsunoko Production. It was originally released in Japan for arcades and the Wii video game console in December 2008 as Tatsunoko vs. Capcom: Cross Generation of Heroes. Following high demand from international fans, Capcom worked with Tatsunoko to resolve international licensing issues and a second version, Tatsunoko vs. Capcom: Ultimate All-Stars, was released for the Wii in North",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tatsunoko-vs-capcom-ultimate-all-stars.svg",
+    alt: "Tatsunoko vs. Capcom: Ultimate All-Stars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

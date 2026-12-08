@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tonyHawkSAmericanWastelandWastelandRecomp: Port = {
+  schema: "port",
+  id: "tony-hawk-s-american-wasteland-wasteland-recomp",
+  title: "Tony Hawk's American Wasteland (Wasteland Recomp)",
+  game: "Tony Hawk's American Wasteland",
+  developers: ["yishirou-01"],
+  publisher: "Activision",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-05" },
+  sources: ["https://github.com/yishirou-01/wasteland-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Tony Hawk's American Wasteland is a 2005 skateboarding video game developed by Neversoft and published by Activision. It is the seventh entry in the Tony Hawk's series and was released initially for the GameCube, PlayStation 2 and Xbox in 2005 in North America on October 18 and October 28 in Europe, launching on the Xbox 360 as a launch title with ports for other systems released later.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-american-wasteland.svg",
+    alt: "Tony Hawk's American Wasteland (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kirbyStarAlliesDreamstarRecomp: Port = {
+  schema: "port",
+  id: "kirby-star-allies-dreamstar-recomp",
+  title: "Kirby Star Allies (Dreamstar Recomp)",
+  game: "Kirby Star Allies",
+  developers: ["pixelnorth"],
+  publisher: "Nintendo",
+  originalYear: 2018,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-11-30" },
+  sources: ["https://github.com/pixelnorth/DreamstarRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Kirby Star Allies is a 2018 platform game developed by HAL Laboratory and published by Nintendo for the Nintendo Switch. It is the twelfth mainline installment in the Kirby series; the player controls Kirby in his quest to prevent a priest named Hyness from reviving a dark force to destroy the universe. Kirby must complete each level by jumping, inhaling enemies, and using his array of abilities to progress.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kirby-star-allies.svg",
+    alt: "Kirby Star Allies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

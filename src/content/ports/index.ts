@@ -3669,6 +3669,17 @@ import { bioshockNativeRecomp } from "./bioshock-native-recomp";
 import { castlevaniaDawnOfSorrowRecomp } from "./castlevania-dawn-of-sorrow-recomp";
 import { motorstormPacificRiftRecomp } from "./motorstorm-pacific-rift-recomp";
 import { scarfaceWorldIsYoursRecomp } from "./scarface-world-is-yours-recomp";
+import { yoshiAndTheMysteriousBookSteeltempleYatmb } from "./yoshi-and-the-mysterious-book-steeltemple-yatmb";
+import { bayonettaOriginsCerezaAndTheLostDemonStorybook } from "./bayonetta-origins-cereza-and-the-lost-demon-storybook";
+import { callOfDutyWorldAtWar } from "./call-of-duty-world-at-war";
+import { darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp } from "./dark-souls-ii-scholar-of-the-first-sin-ds2-sotfs-recomp";
+import { fireEmblemWarriorsFewRecomp } from "./fire-emblem-warriors-few-recomp";
+import { tatsunokoVsCapcomUltimateAllStarsTvcStars } from "./tatsunoko-vs-capcom-ultimate-all-stars-tvc-stars";
+import { ghostbustersTheVideoGameGhostbustersReconnected } from "./ghostbusters-the-video-game-ghostbusters-reconnected";
+import { kirbyStarAlliesDreamstarRecomp } from "./kirby-star-allies-dreamstar-recomp";
+import { pikmin4Pluckomp } from "./pikmin-4-pluckomp";
+import { tonyHawkSAmericanWastelandWastelandRecomp } from "./tony-hawk-s-american-wasteland-wasteland-recomp";
+import { assassinSCreedIiLamacelata2Ios } from "./assassin-s-creed-ii-lamacelata2-ios";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7337,4 +7348,15 @@ export const portCases: Port[] = [
   castlevaniaDawnOfSorrowRecomp,
   motorstormPacificRiftRecomp,
   scarfaceWorldIsYoursRecomp,
+  yoshiAndTheMysteriousBookSteeltempleYatmb,
+  bayonettaOriginsCerezaAndTheLostDemonStorybook,
+  callOfDutyWorldAtWar,
+  darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp,
+  fireEmblemWarriorsFewRecomp,
+  tatsunokoVsCapcomUltimateAllStarsTvcStars,
+  ghostbustersTheVideoGameGhostbustersReconnected,
+  kirbyStarAlliesDreamstarRecomp,
+  pikmin4Pluckomp,
+  tonyHawkSAmericanWastelandWastelandRecomp,
+  assassinSCreedIiLamacelata2Ios,
 ];

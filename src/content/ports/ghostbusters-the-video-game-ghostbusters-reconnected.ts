@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ghostbustersTheVideoGameGhostbustersReconnected: Port = {
+  schema: "port",
+  id: "ghostbusters-the-video-game-ghostbusters-reconnected",
+  title: "Ghostbusters: The Video Game (Ghostbusters Reconnected)",
+  game: "Ghostbusters: The Video Game",
+  developers: ["mrnecromancer247"],
+  publisher: "Atari Interactive",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.11", date: "2026-12-06" },
+  sources: ["https://github.com/mrnecromancer247/ghostbusters-reconnected"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Ghostbusters: The Video Game is a 2009 action-adventure third-person shooter video game based on the Ghostbusters media franchise. Terminal Reality developed the Windows, PlayStation 3, and Xbox 360 versions, while Red Fly Studio developed the PlayStation 2, PlayStation Portable, and Wii versions. The game was released after several development delays and multiple publisher changes. In North America, all versions of the game were published by Atari Interactive, while in Europe, the PlayStation 2, PlayStation Portable, and PlayStation 3 versions were published by Sony Computer Enterta",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ghostbusters-the-video-game.svg",
+    alt: "Ghostbusters: The Video Game (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

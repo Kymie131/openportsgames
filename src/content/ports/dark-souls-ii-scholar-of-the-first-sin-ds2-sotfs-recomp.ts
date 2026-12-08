@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp: Port = {
+  schema: "port",
+  id: "dark-souls-ii-scholar-of-the-first-sin-ds2-sotfs-recomp",
+  title: "Dark Souls II: Scholar of the First Sin (ds2-sotfs-recomp)",
+  game: "Dark Souls II: Scholar of the First Sin",
+  developers: ["Lazaer-YZY"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.1", date: "2026-12-07" },
+  sources: ["https://github.com/Lazaer-YZY/ds2-sotfs-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Dark Souls II is a 2014 action role-playing game developed by FromSoftware and published by Bandai Namco Games. The second installment of the Dark Souls series, it is set in the kingdom of Drangleic and follows an undead traveler searching for a cure to their affliction. Despite the new setting, the presentation and gameplay, along with certain lore connections, remain similar to Dark Souls, with notable differences including further penalty for repeated deaths via a \"hollowing\" mechanic.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dark-souls-ii-scholar-of-the-first-sin.svg",
+    alt: "Dark Souls II: Scholar of the First Sin (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

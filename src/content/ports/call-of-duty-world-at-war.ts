@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyWorldAtWar: Port = {
+  schema: "port",
+  id: "call-of-duty-world-at-war",
+  title: "Call of Duty: World at War",
+  game: "Call of Duty: World at War",
+  developers: ["yassinsolim"],
+  publisher: "Activision",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-12-08" },
+  sources: ["https://github.com/yassinsolim/waw-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty: World at War is a 2008 first-person shooter game developed by Treyarch and published by Activision. It is the fifth main installment of the Call of Duty series and is the fourth entry in the series to be set during World War II. The game was announced by Activision in June 2008 and was released in November 2008 for the PlayStation 3, Windows, Xbox 360, and Wii. Other games under the World at War title were published for the Nintendo DS and the PlayStation 2, featuring different storylines and missions. The game's story, told primarily from the perspectives of U.S. Marin",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-world-at-war.svg",
+    alt: "Call of Duty: World at War (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

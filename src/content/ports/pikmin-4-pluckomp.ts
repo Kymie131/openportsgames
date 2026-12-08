@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pikmin4Pluckomp: Port = {
+  schema: "port",
+  id: "pikmin-4-pluckomp",
+  title: "Pikmin 4 (Pluckomp)",
+  game: "Pikmin 4",
+  developers: ["TheDemandingNinja"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "recompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-04" },
+  sources: ["https://github.com/TheDemandingNinja/Pluckomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pikmin 4 is a 2023 real-time strategy video game co-developed by Nintendo EPD and Eighting, and published by Nintendo. It is the fourth main installment of the Pikmin series, following Pikmin 3 (2013), and the fifth installment overall. It was released on the Nintendo Switch on July 21, 2023.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pikmin-4.svg",
+    alt: "Pikmin 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

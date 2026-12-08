@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const assassinSCreedIiLamacelata2Ios: Port = {
+  schema: "port",
+  id: "assassin-s-creed-ii-lamacelata2-ios",
+  title: "Assassin's Creed II (LamaCelata2-iOS)",
+  game: "Assassin's Creed II",
+  developers: ["Ke619"],
+  publisher: "Ubisoft",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-17" },
+  sources: ["https://github.com/Ke619/LamaCelata2-iOS"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Mobile"],
+  summary: "Assassin's Creed II is a 2009 action-adventure game developed by Ubisoft Montreal and published by Ubisoft. It is the second major installment in the Assassin's Creed series, and the sequel to 2007's Assassin's Creed. The game was first released on the PlayStation 3 and Xbox 360 in November 2009, and was later made available on Microsoft Windows in March 2010 and Mac OS X in October 2010.",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/assassin-s-creed-ii.svg",
+    alt: "Assassin's Creed II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

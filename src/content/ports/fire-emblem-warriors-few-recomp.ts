@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemWarriorsFewRecomp: Port = {
+  schema: "port",
+  id: "fire-emblem-warriors-few-recomp",
+  title: "Fire Emblem Warriors (FEW Recomp)",
+  game: "Fire Emblem Warriors",
+  developers: ["Azzulin"],
+  publisher: "Koei Tecmo",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-12-06" },
+  sources: ["https://github.com/Azzulin/FEW-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Fire Emblem Warriors is a 2017 hack and slash action role-playing game co-developed by Omega Force and Team Ninja, and published by Koei Tecmo in Japan and Nintendo internationally for the Nintendo Switch and New Nintendo 3DS. The game is a crossover between Koei Tecmo's Dynasty Warriors franchise, and the Fire Emblem series developed by Intelligent Systems. The story follows the quest of Aytolis's twin royal heirs to defend their realm when the king of neighbouring Gristonne starts summoning an evil dragon, with the gameplay combining the arena-based action combat in Dynasty Warrior",
+  summaryEs: undefined,
+  notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-warriors.svg",
+    alt: "Fire Emblem Warriors (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
