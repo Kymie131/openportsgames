@@ -2,7 +2,7 @@
 
 Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **23** candidatos pendientes de revisión manual.
 
-> Lote del 2026-12-08: se añadieron **155** fichas con metadatos verificados (año, editorial, género y sistema original). Se descartaron duplicados exactos y herramientas; los 23 restantes son en su mayoría emuladores, bases de símbolos, servidores o variantes de ports ya catalogados.
+> Lote del 2026-12-08: se añadieron **156** fichas con metadatos verificados (año, editorial, género y sistema original). Se descartaron duplicados exactos y herramientas; los 23 restantes son en su mayoría emuladores, bases de símbolos, servidores o variantes de ports ya catalogados.
 
 ## Por plataforma
 
