@@ -78,6 +78,11 @@ describe("catalog ports", () => {
         "super-mario-galaxy-wiiu",
         "super-mario-sunshine-wiiu",
       ],
+      // One recompilation repository covers Battlefield 1943 and Bad Company.
+      "https://github.com/papand7/Battlefield-1943-BC-Recompilation": [
+        "battlefield-1943-recomp",
+        "battlefield-bad-company-battlefield-recompilation-project",
+      ],
       "https://github.com/spacestate1/namco22-decompile": [
         "namco-system-22-dirt-dash",
         "namco-system-22-prop-cycle",

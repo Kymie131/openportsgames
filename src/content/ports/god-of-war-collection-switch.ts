@@ -14,7 +14,7 @@ export const godOfWarCollectionSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.3", date: "2026-11-18" },
+  release: { version: "1.4", date: "2026-11-23" },
   sources: ["https://github.com/gerisson1996/gow-collection-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

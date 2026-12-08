@@ -3575,4 +3575,6 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "resident-evil-4-nightjar": ["GameCube"],
   "diablo-3-eternal-collection-switch-recomp": ["Nintendo Switch"],
   "nfs-special-edition-native": ["MS-DOS"],
+  "battlefield-1943-recomp": ["Xbox 360"],
+  "ssx-2012-recomp": ["Xbox 360"],
 };

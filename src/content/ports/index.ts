@@ -3576,6 +3576,8 @@ import { mechwarriorMw1Port } from "./mechwarrior-mw1-port";
 import { residentEvil4Nightjar } from "./resident-evil-4-nightjar";
 import { diablo3EternalCollectionSwitchRecomp } from "./diablo-3-eternal-collection-switch-recomp";
 import { nfsSpecialEditionNative } from "./nfs-special-edition-native";
+import { battlefield1943Recomp } from "./battlefield-1943-recomp";
+import { ssx2012Recomp } from "./ssx-2012-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7151,4 +7153,6 @@ export const portCases: Port[] = [
   residentEvil4Nightjar,
   diablo3EternalCollectionSwitchRecomp,
   nfsSpecialEditionNative,
+  battlefield1943Recomp,
+  ssx2012Recomp,
 ];
