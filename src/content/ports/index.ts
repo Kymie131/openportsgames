@@ -3660,6 +3660,10 @@ import { tonyHawkSProSkater2Thpsource2 } from "./tony-hawk-s-pro-skater-2-thpsou
 import { cutTheRopeCutTheRopeDxCtrhOrg } from "./cut-the-rope-cut-the-rope-dx-ctrh-org";
 import { xenosagaEpisodeIDerWilleZurMachtXsgIDecomp } from "./xenosaga-episode-i-der-wille-zur-macht-xsg-i-decomp";
 import { aceCombat3ElectrosphereAc3NativeEngine } from "./ace-combat-3-electrosphere-ac3-native-engine";
+import { theUrbzSimsInTheCityXboxTheUrbzSimsInTheCityStaticRecompilation } from "./the-urbz-sims-in-the-city-xbox-the-urbz-sims-in-the-city-static-recompilation";
+import { harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp } from "./harry-potter-and-the-prisoner-of-azkaban-xbox-hp-poa-xbox-recomp";
+import { paperMarioTheThousandYearDoorSwitchTtydrecomp } from "./paper-mario-the-thousand-year-door-switch-ttydrecomp";
+import { marioKartWiiServicePackMkwSp } from "./mario-kart-wii-service-pack-mkw-sp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7319,4 +7323,8 @@ export const portCases: Port[] = [
   cutTheRopeCutTheRopeDxCtrhOrg,
   xenosagaEpisodeIDerWilleZurMachtXsgIDecomp,
   aceCombat3ElectrosphereAc3NativeEngine,
+  theUrbzSimsInTheCityXboxTheUrbzSimsInTheCityStaticRecompilation,
+  harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp,
+  paperMarioTheThousandYearDoorSwitchTtydrecomp,
+  marioKartWiiServicePackMkwSp,
 ];

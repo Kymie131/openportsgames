@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperMarioTheThousandYearDoorSwitchTtydrecomp: Port = {
+  schema: "port",
+  id: "paper-mario-the-thousand-year-door-switch-ttydrecomp",
+  title: "Paper Mario: The Thousand-Year Door (Switch) (TTYDRecomp)",
+  game: "Paper Mario: The Thousand-Year Door",
+  developers: ["gminustwo"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.2", date: "2026-12-08" },
+  sources: ["https://github.com/gminustwo/ttydrecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo GameCube"],
+  summary: "Paper Mario: The Thousand-Year Door is a 2004 role-playing video game developed by Intelligent Systems and published by Nintendo for the GameCube. The Thousand-Year Door is the second game in the Paper Mario series following Paper Mario, and is part of the larger Mario franchise. In the game, when Mario and Princess Peach get involved in the search for a mystic treasure that holds great fortune, Peach is kidnapped by an alien group called the X-Nauts; Mario sets out to find the treasure and save the princess.",
+  summaryEs: "Paper Mario: The Thousand-Year Door es un juego del género RPG desarrollado por la compañía Intelligent Systems y publicado por Nintendo para Nintendo GameCube. The Thousand-Year Door es el cuarto juego dentro de la serie de Mario RPG y el segundo de la serie Paper Mario.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/paper-mario-the-thousand-year-door.svg",
+    alt: "Paper Mario: The Thousand-Year Door (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

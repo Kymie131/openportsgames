@@ -3659,4 +3659,8 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "cut-the-rope-cut-the-rope-dx-ctrh-org": ["Other"],
   "xenosaga-episode-i-der-wille-zur-macht-xsg-i-decomp": ["PlayStation 2"],
   "ace-combat-3-electrosphere-ac3-native-engine": ["PlayStation"],
+  "the-urbz-sims-in-the-city-xbox-the-urbz-sims-in-the-city-static-recompilation": ["Game Boy Advance"],
+  "harry-potter-and-the-prisoner-of-azkaban-xbox-hp-poa-xbox-recomp": ["Game Boy Advance"],
+  "paper-mario-the-thousand-year-door-switch-ttydrecomp": ["Nintendo GameCube"],
+  "mario-kart-wii-service-pack-mkw-sp": ["Wii"],
 };

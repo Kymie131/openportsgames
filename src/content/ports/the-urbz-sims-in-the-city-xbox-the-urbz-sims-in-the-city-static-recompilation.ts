@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theUrbzSimsInTheCityXboxTheUrbzSimsInTheCityStaticRecompilation: Port = {
+  schema: "port",
+  id: "the-urbz-sims-in-the-city-xbox-the-urbz-sims-in-the-city-static-recompilation",
+  title: "The Urbz: Sims in the City (Xbox Recomp)",
+  game: "The Urbz: Sims in the City",
+  developers: ["abilliontokens"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-10-20" },
+  sources: ["https://github.com/abilliontokens/urbz-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Game Boy Advance"],
+  summary: "The Urbz: Sims in the City is a 2004 life simulation video game developed by Maxis and published by Electronic Arts for the Game Boy Advance, GameCube, PlayStation 2, Xbox, and Nintendo DS. It is the third Sims game for consoles, and the second not to be released for Microsoft Windows, after a planned PC port and sequel were both cancelled due to mediocre sales. The next release for consoles and handhelds was the console port of The Sims 2.",
+  summaryEs: "Los Urbz: Sims en la ciudad es un videojuego de simulación social para las consolas de sobremesa GameCube, PlayStation 2, y Xbox, además de para las consolas portátiles Game Boy Advance y Nintendo DS. Es el tercer videojuego de la serie Los Sims lanzado para consolas, y es el segundo videojuego de la serie que no ha sido lanzado para PC. La siguiente versión para consolas fue la adaptación para consola de Los Sims 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-urbz-sims-in-the-city.svg",
+    alt: "The Urbz: Sims in the City (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

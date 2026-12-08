@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp: Port = {
+  schema: "port",
+  id: "harry-potter-and-the-prisoner-of-azkaban-xbox-hp-poa-xbox-recomp",
+  title: "Harry Potter and the Prisoner of Azkaban (Xbox) (HP-POA-Xbox-Recomp)",
+  game: "Harry Potter and the Prisoner of Azkaban",
+  developers: ["MiddleDucky"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-11-18" },
+  sources: ["https://github.com/MiddleDucky/HP-POA-Xbox-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Harry Potter and the Prisoner of Azkaban is a 2004 action-adventure game. The game is based on the 2004 film of the same name from the Harry Potter franchise. The game was developed by KnowWonder, Griptonite Games, and EA UK each for different consoles and was published by Electronic Arts under the EA Games label. The game was released as a trio, with separate versions for Game Boy Advance, Microsoft Windows, and home consoles. The game received mixed reviews by critics.",
+  summaryEs: "Harry Potter y el prisionero de Azkaban es un videojuego de acción-aventura, distribuido por Electronic Arts y Warner Bros. Interactive Entertainment, Inc., lanzado en 2004 para las plataformas de PC, Game Boy Advance, Xbox, PlayStation 2 y Nintendo GameCube.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-prisoner-of-azkaban.svg",
+    alt: "Harry Potter and the Prisoner of Azkaban (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
