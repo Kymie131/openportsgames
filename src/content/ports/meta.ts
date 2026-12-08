@@ -2711,7 +2711,6 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "primerecomp": ["Nintendo Switch"],
   "hwaoi-recomp": ["Nintendo Switch 2"],
   "rdr-xberecomp": ["Xbox"],
-  "dissidia012-pc": ["PlayStation Portable"],
   "opengp": ["Arcade"],
   "40-winks-recomp": ["PlayStation"],
   "dragon-quest-viii-3ds-recomp": ["Nintendo 3DS"],
@@ -3577,4 +3576,6 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "nfs-special-edition-native": ["MS-DOS"],
   "battlefield-1943-recomp": ["Xbox 360"],
   "ssx-2012-recomp": ["Xbox 360"],
+  "dissidia-012-pc": ["PlayStation Portable"],
+  "turok-evolution-pc": ["Xbox"],
 };

@@ -2712,7 +2712,6 @@ import { pokezArecomp } from "./pokez-arecomp";
 import { primerecomp } from "./primerecomp";
 import { hwaoiRecomp } from "./hwaoi-recomp";
 import { rdrXberecomp } from "./rdr-xberecomp";
-import { dissidia012Pc } from "./dissidia012-pc";
 import { opengp } from "./opengp";
 import { fortyWinksRecomp } from "./40-winks-recomp";
 import { dragonQuestViii3dsRecomp } from "./dragon-quest-viii-3ds-recomp";
@@ -3578,6 +3577,8 @@ import { diablo3EternalCollectionSwitchRecomp } from "./diablo-3-eternal-collect
 import { nfsSpecialEditionNative } from "./nfs-special-edition-native";
 import { battlefield1943Recomp } from "./battlefield-1943-recomp";
 import { ssx2012Recomp } from "./ssx-2012-recomp";
+import { dissidia012Pc } from "./dissidia-012-pc";
+import { turokEvolutionPc } from "./turok-evolution-pc";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7155,4 +7156,5 @@ export const portCases: Port[] = [
   nfsSpecialEditionNative,
   battlefield1943Recomp,
   ssx2012Recomp,
+  turokEvolutionPc,
 ];
