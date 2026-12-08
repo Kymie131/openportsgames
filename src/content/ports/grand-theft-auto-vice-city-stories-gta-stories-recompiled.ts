@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoViceCityStoriesGtaStoriesRecompiled: Port = {
+  schema: "port",
+  id: "grand-theft-auto-vice-city-stories-gta-stories-recompiled",
+  title: "Grand Theft Auto: Vice City Stories (GTA Stories Recompiled)",
+  game: "Grand Theft Auto: Vice City Stories",
+  developers: ["batinium"],
+  publisher: "Rockstar Games",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.3", date: "2026-12-03" },
+  sources: ["https://github.com/batinium/gta-stories-recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Grand Theft Auto: Vice City Stories is a 2006 open-world action game set in 1984 Vice City, originally released for the PlayStation Portable. Vic Vance builds a criminal empire before the events of Vice City.",
+  summaryEs: "Grand Theft Auto: Vice City Stories es un juego de acción de mundo abierto de 2006 ambientado en Vice City en 1984, lanzado originalmente para PlayStation Portable. Vic Vance construye un imperio criminal antes de los hechos de Vice City.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-vice-city-stories.svg",
+    alt: "Grand Theft Auto: Vice City Stories (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenobladeChroniclesDefinitiveEditionXcdeNs2Recomp: Port = {
+  schema: "port",
+  id: "xenoblade-chronicles-definitive-edition-xcde-ns2-recomp",
+  title: "Xenoblade Chronicles: Definitive Edition (xcde-ns2-recomp)",
+  game: "Xenoblade Chronicles: Definitive Edition",
+  developers: ["Duck912"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-11-29" },
+  sources: ["https://github.com/Duck912/xcde-ns2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Xenoblade Chronicles: Definitive Edition is a 2020 role-playing game developed by Monolith Soft and published by Nintendo for the Nintendo Switch. It expands the 2010 Wii game with a new epilogue and updated presentation.",
+  summaryEs: "Xenoblade Chronicles: Definitive Edition es un juego de rol de 2020 desarrollado por Monolith Soft y publicado por Nintendo para Nintendo Switch. Amplía el juego de Wii de 2010 con un nuevo epílogo y una presentación actualizada.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-definitive-edition.svg",
+    alt: "Xenoblade Chronicles: Definitive Edition (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

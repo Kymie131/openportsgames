@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aceCombat3ElectrosphereAc3NativeEngine: Port = {
+  schema: "port",
+  id: "ace-combat-3-electrosphere-ac3-native-engine",
+  title: "Ace Combat 3: Electrosphere (AC3 Native Engine)",
+  game: "Ace Combat 3: Electrosphere",
+  developers: ["sal063"],
+  publisher: "Namco",
+  originalYear: 1999,
+  portType: "decompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-15" },
+  sources: ["https://github.com/sal063/AC3-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Ace Combat 3: Electrosphere is a 1999 combat flight simulation game by Namco for the PlayStation. The third game in the Ace Combat franchise, it was released in Japan on May 27, 1999, and internationally the following year. Players fly fighter aircraft and must complete a variety of mission objectives, such as destroying squadrons of enemy planes or protecting a base from an invading unit.",
+  summaryEs: "Ace Combat 3: Electrosphere es un videojuego de simulador de vuelo de combate desarrollado y publicado por Namco para PlayStation. Fue lanzado en Japón en 1999 y en Europa y Norteamérica en 2000. El tercero de la serie Ace Combat de la compañía, Electrosphere presenta una estética más futurista en comparación con el tema moderno de sus predecesores. Los jugadores controlan uno de varios tipos diferentes de aviones y deben completar varios objetivos de la misión, como destruir una flota de enemigos o proteger una base del fuego enemigo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ace-combat-3-electrosphere.svg",
+    alt: "Ace Combat 3: Electrosphere (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

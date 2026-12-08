@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const conkerLiveReloadedConkerAndroidEvolved: Port = {
+  schema: "port",
+  id: "conker-live-reloaded-conker-android-evolved",
+  title: "Conker: Live & Reloaded (Conker Android Evolved)",
+  game: "Conker: Live & Reloaded",
+  developers: ["codepdbh"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-04" },
+  sources: ["https://github.com/codepdbh/conker-android-evolved"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Conker: Live & Reloaded is the 2005 Xbox remake of Conker's Bad Fur Day, with a remastered campaign and online multiplayer modes.",
+  summaryEs: "Conker: Live & Reloaded es el remake para Xbox de 2005 de Conker's Bad Fur Day, con campaña remasterizada y modos multijugador en línea.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
+    alt: "Conker: Live & Reloaded (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

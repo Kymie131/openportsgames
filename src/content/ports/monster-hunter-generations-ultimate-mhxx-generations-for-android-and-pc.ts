@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunterGenerationsUltimateMhxxGenerationsForAndroidAndPc: Port = {
+  schema: "port",
+  id: "monster-hunter-generations-ultimate-mhxx-generations-for-android-and-pc",
+  title: "Monster Hunter Generations Ultimate (MHXX + Generations for Android and PC)",
+  game: "Monster Hunter Generations Ultimate",
+  developers: ["khorne-hub"],
+  publisher: "Capcom",
+  originalYear: 2018,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2.6", date: "2026-12-07" },
+  sources: ["https://github.com/khorne-hub/xx-native"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Monster Hunter Generations Ultimate is a 2018 action role-playing game developed and published by Capcom. Hunters track and fight large monsters across varied maps.",
+  summaryEs: "Monster Hunter Generations Ultimate es un videojuego de rol de acción de 2018 desarrollado y publicado por Capcom. Los cazadores rastrean y combaten grandes monstruos en diversos escenarios.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-generations-ultimate.svg",
+    alt: "Monster Hunter Generations Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

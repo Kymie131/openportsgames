@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cutTheRopeCutTheRopeDxCtrhOrg: Port = {
+  schema: "port",
+  id: "cut-the-rope-cut-the-rope-dx-ctrh-org",
+  title: "Cut the Rope (Cut the Rope: DX) (ctrh-org)",
+  game: "Cut the Rope",
+  developers: ["ctrh-org"],
+  publisher: "ZeptoLab",
+  originalYear: 2010,
+  portType: "decompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.50.1", date: "2026-10-10" },
+  sources: ["https://github.com/ctrh-org/cuttherope-dx"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Other"],
+  summary: "Cut the Rope is a 2010 physics puzzle game developed and published by ZeptoLab. Players cut ropes to feed candy to the creature Om Nom, collecting stars and solving increasingly complex contraptions.",
+  summaryEs: "Cut the Rope es un videojuego de puzles físicos de 2010 desarrollado y publicado por ZeptoLab. El jugador corta cuerdas para dar caramelos a la criatura Om Nom, recogiendo estrellas y resolviendo artilugios cada vez más complejos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cut-the-rope.svg",
+    alt: "Cut the Rope (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

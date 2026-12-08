@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicAdventure2BattleReshaped: Port = {
+  schema: "port",
+  id: "sonic-adventure-2-battle-reshaped",
+  title: "Sonic Adventure 2: Battle (reshaped)",
+  game: "Sonic Adventure 2: Battle",
+  developers: ["reshaped"],
+  publisher: "Unknown",
+  originalYear: 2002,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc.1", date: "2026-12-04" },
+  sources: ["https://github.com/reshaped/sonic-adventure-2"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo GameCube"],
+  summary: "Sonic Adventure 2: Battle is a platform game in 2002.",
+  summaryEs: "Sonic Adventure 2: Battle es un videojuego producido por Sonic Team y distribuido por Sega para la videoconsola GameCube y como expansión para Sonic Adventure 2 en Steam. El título es una reedición original del videojuego Sonic Adventure 2 de la videoconsola Dreamcast. Fue lanzado al mercado el 10 de diciembre de 2001 en Japón, el 12 de febrero de 2002 en Estados Unidos y el 3 de mayo de 2002 en Europa.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-adventure-2-battle.svg",
+    alt: "Sonic Adventure 2: Battle (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

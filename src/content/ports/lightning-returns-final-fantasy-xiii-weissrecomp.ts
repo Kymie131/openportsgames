@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const lightningReturnsFinalFantasyXiiiWeissrecomp: Port = {
+  schema: "port",
+  id: "lightning-returns-final-fantasy-xiii-weissrecomp",
+  title: "Lightning Returns: Final Fantasy XIII (WeissRecomp)",
+  game: "Lightning Returns: Final Fantasy XIII",
+  developers: ["ps4star"],
+  publisher: "Square Enix",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/ps4star/WeissRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Lightning Returns: Final Fantasy XIII is a 2013 action role-playing game developed and published by Square Enix. Lightning must save the world of Nova Chrysalia before it ends.",
+  summaryEs: "Lightning Returns: Final Fantasy XIII es un juego de rol de acción de 2013 desarrollado y publicado por Square Enix. Lightning debe salvar el mundo de Nova Chrysalia antes de que termine.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/lightning-returns-final-fantasy-xiii.svg",
+    alt: "Lightning Returns: Final Fantasy XIII (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

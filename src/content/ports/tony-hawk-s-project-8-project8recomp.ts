@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tonyHawkSProject8Project8recomp: Port = {
+  schema: "port",
+  id: "tony-hawk-s-project-8-project8recomp",
+  title: "Tony Hawk's Project 8 (Project8Recomp)",
+  game: "Tony Hawk's Project 8",
+  developers: ["theokyr"],
+  publisher: "Activision",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0-beta", date: "2026-12-04" },
+  sources: ["https://github.com/theokyr/Project8Native"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Tony Hawk's Project 8 is a 2006 skateboarding video game and the eighth installment in the Tony Hawk's series. It was developed by Neversoft and published by Activision in November 2006 for the PlayStation 2, Xbox, Xbox 360, PlayStation 3, and PlayStation Portable. The game complements the release of Tony Hawk's Downhill Jam, which was conversely available on Nintendo systems along with the PlayStation 2 respectively. It received mostly positive reviews.",
+  summaryEs: "Tony Hawk's Project 8 es la octava entrega de la saga de videojuegos Tony Hawk's. Fue lanzado para las consolas de Sony y Microsoft de la sexta generación y las de séptima generación el 7 de noviembre de 2006. Es completamente diferente a su homólogo Tony Hawk's Downhill Jam. El nombre \\\"Project 8\\\" se refiere a que es el octavo juego de la franquicia, así como la competición \\\"Project 8\\\" que está incluida en historia del juego.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-project-8.svg",
+    alt: "Tony Hawk's Project 8 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

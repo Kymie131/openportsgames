@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const soulcaliburIiSoulcaliburIiRecomp: Port = {
+  schema: "port",
+  id: "soulcalibur-ii-soulcalibur-ii-recomp",
+  title: "Soulcalibur II (Soulcalibur II Recomp)",
+  game: "SoulCalibur II",
+  developers: ["tmcleroy"],
+  publisher: "Namco",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-04" },
+  sources: ["https://github.com/tmcleroy/soulcalibur2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["GameCube"],
+  summary: "Soulcalibur II is a 2002 fighting game developed and published by Namco. It is the third installment in the Soulcalibur series of weapon-based fighting games as the sequel to Soulcalibur (1998). Originally intended to be released on Sega's NAOMI arcade board, the game was built on the Namco System 246 board before being ported to the PlayStation 2, GameCube, and Xbox home consoles.",
+  summaryEs: "Soulcalibur II es un videojuego de lucha lanzado originalmente en el 2002 para sistemas arcade Namco System 246, luego desarrollado para consolas en el año 2003. Es el segundo juego de la saga Soulcalibur realizada por Namco.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/soulcalibur-ii.svg",
+    alt: "SoulCalibur II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

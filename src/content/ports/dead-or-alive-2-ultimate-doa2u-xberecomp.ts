@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAlive2UltimateDoa2uXberecomp: Port = {
+  schema: "port",
+  id: "dead-or-alive-2-ultimate-doa2u-xberecomp",
+  title: "Dead or Alive 2 Ultimate (DOA2U-XBERecomp)",
+  game: "Dead or Alive 2 Ultimate",
+  developers: ["vini1264"],
+  publisher: "Tecmo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/vini1264/DOA2U-XBERecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Dead or Alive 2 is a 1999 fighting game developed by Team Ninja and published by Tecmo for arcades. Initially only released in Japan, it was later released worldwide and was ported to the Dreamcast and PlayStation 2 home systems in 2000. It is the second main entry in the Dead or Alive fighting series following the original Dead or Alive (1996). Several enhanced editions of the game were released, including the updates Dead or Alive 2 Millennium for arcades and Dead or Alive 2 Hardcore or Dead or Alive 2 Hard*Core for the PS2.",
+  summaryEs: "El término null, nulo o nil es a menudo utilizado en la computación para hacer referencia a la nada. Su significado y uso varía según el lenguaje de programación.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive-2-ultimate.svg",
+    alt: "Dead or Alive 2 Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHill3SilentHill3QuestVr: Port = {
+  schema: "port",
+  id: "silent-hill-3-silent-hill-3-quest-vr",
+  title: "Silent Hill 3 (Silent Hill 3 Quest VR)",
+  game: "Silent Hill 3",
+  developers: ["moistman42069"],
+  publisher: "Konami",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.18", date: "2026-12-06" },
+  sources: ["https://github.com/moistman42069/SilentHill3-Quest-VR"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Silent Hill 3 is a 2003 survival horror video game developed by Konami's Team Silent and published by Konami for the PlayStation 2. The third installment in the Silent Hill series and a direct sequel to the first Silent Hill game follows Heather Mason, a teenager who becomes entangled in the machinations of the town's cult, which seeks to revive a malevolent deity. A port for Microsoft Windows was released later in November, and a remastered high-definition version was released as part of the Silent Hill HD Collection, for the PlayStation 3 and Xbox 360 in 2012.",
+  summaryEs: "Silent Hill 3 es un videojuego de terror psicológico y supervivencia desarrollado por Team Silent, un grupo de Konami Computer Entertainment Tokyo, y publicado por Konami para la PlayStation 2. La tercera entrega de la serie Silent Hill y secuela directa del primer juego de Silent Hill, sigue a Heather, una adolescente que se ve envuelta en las maquinaciones del culto del pueblo, que busca revivir a una deidad malévola.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/silent-hill-3.svg",
+    alt: "Silent Hill 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

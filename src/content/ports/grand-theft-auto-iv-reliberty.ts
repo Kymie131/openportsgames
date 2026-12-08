@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoIvReliberty: Port = {
+  schema: "port",
+  id: "grand-theft-auto-iv-reliberty",
+  title: "Grand Theft Auto IV (reliberty)",
+  game: "Grand Theft Auto IV",
+  developers: ["azhvibes"],
+  publisher: "Rockstar Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.0", date: "2026-12-06" },
+  sources: ["https://github.com/azhvibes/reliberty"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Grand Theft Auto IV is a 2008 action-adventure game developed by Rockstar North and published by Rockstar Games. It is the sixth main entry in the Grand Theft Auto series, following 2004's Grand Theft Auto: San Andreas, and the eleventh entry overall. Set in the fictional Liberty City, based on New York City, the single-player story follows Eastern European war veteran Niko Bellic and his attempts to escape his past while under pressure from high-profile criminals.",
+  summaryEs: "Grand Theft Auto IV es un videojuego de acción-aventura de mundo abierto de disparos en tercera persona desarrollado por Rockstar North y distribuido por Rockstar Games. Es la sexta entrada principal de la serie Grand Theft Auto, después de Grand Theft Auto: Vice City Stories de 2006, y la undécima entrega en general. Ambientada en la ficticia Liberty City, basada en la ciudad de Nueva York, la historia para un jugador sigue al veterano de guerra de Europa del Este Niko Bellic, y sus intentos de escapar de su pasado mientras se encuentra bajo la presión de criminales de alto perfil.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-iv.svg",
+    alt: "Grand Theft Auto IV (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

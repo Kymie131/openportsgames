@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAuto2GrandTheftAuto2RecompiledAndroid: Port = {
+  schema: "port",
+  id: "grand-theft-auto-2-grand-theft-auto-2-recompiled-android",
+  title: "Grand Theft Auto 2 (Grand Theft Auto 2 Recompiled - Android)",
+  game: "Grand Theft Auto 2",
+  developers: ["almost-drowned-rat"],
+  publisher: "Rockstar Games",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-12-06" },
+  sources: ["https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo 64"],
+  summary: "Grand Theft Auto 2 is a 1999 action-adventure game developed by DMA Design and published by Rockstar Games. It is the sequel to 1997's Grand Theft Auto, and the second main entry in the Grand Theft Auto series. Set within a retrofuturistic metropolis known as \\\"Anywhere City\\\", the game focuses on players taking the role of a criminal as they roam an open world, conducting jobs for various crime syndicates and having free rein to do whatever they wish to achieve their goal. The intro involves live-action scenes filmed by Rockstar Games.",
+  summaryEs: "Grand Theft Auto 2 es un videojuego de acción y aventura de mundo abierto desarrollado por DMA Design y distribuido por Rockstar Games. Es la secuela de Grand Theft Auto de 1997 y la tercera entrega de la serie Grand Theft Auto luego de Grand Theft Auto: London, ambientado en una metrópolis retrofuturista conocida como \\\"Anywhere City\\\", el juego se centra en que los jugadores asumen el papel de un criminal mientras de ambular por un mundo abierto, realizan trabajos para varios sindicatos del crimen y tienen rienda suelta para hacer lo que deseen para lograr su objetivo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-2.svg",
+    alt: "Grand Theft Auto 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

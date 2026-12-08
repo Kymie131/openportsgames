@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenosagaEpisodeIDerWilleZurMachtXsgIDecomp: Port = {
+  schema: "port",
+  id: "xenosaga-episode-i-der-wille-zur-macht-xsg-i-decomp",
+  title: "Xenosaga Episode I: Der Wille zur Macht (xsg-i-decomp)",
+  game: "Xenosaga Episode I: Der Wille zur Macht",
+  developers: ["designgears"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.47", date: "2026-12-07" },
+  sources: ["https://github.com/designgears/xsg-i-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Xenosaga Episode I: Der Wille zur Macht is a role-playing video game developed by Monolith Soft and published by Namco for the PlayStation 2; the game was released in 2002 in Japan and 2003 in North America. It is the first entry in the Xenosaga trilogy and forms part of the wider Xeno metaseries.",
+  summaryEs: "Xenosaga es una serie de videojuegos del género JRPG, con temáticas de ciencia ficción, space opera y ciertos elementos provenientes de doctrinas como el gnosticismo. Fueron publicados por Namco, y desarrollados por Monolith Soft, quienes más tarde desarrollarían también la popular saga Xenoblade Chronicles, la cual reutiliza numerosos conceptos e ideas.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/xenosaga-episode-i-der-wille-zur-macht.svg",
+    alt: "Xenosaga Episode I: Der Wille zur Macht (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

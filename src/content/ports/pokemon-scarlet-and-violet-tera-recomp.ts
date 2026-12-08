@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonScarletAndVioletTeraRecomp: Port = {
+  schema: "port",
+  id: "pokemon-scarlet-and-violet-tera-recomp",
+  title: "Pokémon Scarlet and Violet (Tera Recomp)",
+  game: "Pokémon Scarlet and Violet",
+  developers: ["tukidev-lgtm"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.1", date: "2026-11-27" },
+  sources: ["https://github.com/tukidev-lgtm/Tera-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Scarlet and Violet are 2022 role-playing games developed by Game Freak and published by Nintendo for the Nintendo Switch. Set in the Paldea region, they follow a student's Treasure Hunt across an open world.",
+  summaryEs: "Pokémon Escarlata y Púrpura son videojuegos de rol de 2022 desarrollados por Game Freak y publicados por Nintendo para Nintendo Switch. Ambientados en la región de Paldea, siguen la Búsqueda del Tesoro de un estudiante por un mundo abierto.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-scarlet-and-violet.svg",
+    alt: "Pokémon Scarlet and Violet (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

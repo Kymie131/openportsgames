@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const destructionDerby2Dd2Enhanced: Port = {
+  schema: "port",
+  id: "destruction-derby-2-dd2-enhanced",
+  title: "Destruction Derby 2 (DD2 Enhanced)",
+  game: "Destruction Derby 2",
+  developers: ["Stormy1701"],
+  publisher: "Psygnosis",
+  originalYear: 1996,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-03" },
+  sources: ["https://github.com/Stormy1701/dd2enhanced"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Destruction Derby 2 is a 1996 vehicular combat racing video game developed by Reflections Interactive and published by Psygnosis for PlayStation and Microsoft Windows. The sequel to Destruction Derby (1995) and developed by the same team, players race with the goal of earning points by damaging opponent cars. Standard races and matches based in arenas with the goal of remaining the last player driving are also available.",
+  summaryEs: "Destruction Derby 2 es un videojuego de carreras de combate vehicular desarrollado por Reflections Interactive y publicado en 1996 por Psygnosis para Microsoft Windows y PlayStation. La versión para Sega Saturn fue cancelada después de que Perfect Entertainment's y THQ dejasen de dar soporte a la consola por su bajo rendimiento comercial.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/destruction-derby-2.svg",
+    alt: "Destruction Derby 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

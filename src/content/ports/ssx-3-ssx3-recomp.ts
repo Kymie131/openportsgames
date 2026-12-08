@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ssx3Ssx3Recomp: Port = {
+  schema: "port",
+  id: "ssx-3-ssx3-recomp",
+  title: "SSX 3 (ssx3-recomp)",
+  game: "SSX 3",
+  developers: ["koenhendriks"],
+  publisher: "EA Sports Big",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.10", date: "2026-12-06" },
+  sources: ["https://github.com/koenhendriks/SSX3-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "SSX 3 is a 2003 snowboarding video game developed by EA Canada and published by Electronic Arts under the EA Sports BIG label. The third installment in the SSX series, it was released on October 21, 2003, for the PlayStation 2, Xbox, and GameCube, and was later ported to the Game Boy Advance by Visual Impact on November 11, 2003, and to the Gizmondo by Exient Entertainment on August 31, 2005, as a launch title.",
+  summaryEs: "SSX 3 es un videojuego de snowboarding publicado por Electronic Arts y desarrollado por EA Sports BIG, que fue lanzado a finales del 2003. Es la tercera instalación en la serie de juegos SSX, y está aprobado con THX.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ssx-3.svg",
+    alt: "SSX 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

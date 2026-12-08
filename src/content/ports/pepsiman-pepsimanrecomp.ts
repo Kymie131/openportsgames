@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pepsimanPepsimanrecomp: Port = {
+  schema: "port",
+  id: "pepsiman-pepsimanrecomp",
+  title: "Pepsiman (PepsimanRecomp)",
+  game: "Pepsiman",
+  developers: ["omegakatana92"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-09-03" },
+  sources: ["https://github.com/omegakatana92/PepsimanRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Pepsiman may refer to:Pepsiman (character), a mascot character for Pepsi Pepsiman , a 1999 PlayStation video game featuring the character",
+  summaryEs: "Pepsiman（ペプシマン; Hepburn Pepushiman) es una mascota oficial de la rama corporativa de Pepsi en Japón. Apareció por primera vez entre los años 1994 y 1995 como una estrategia comercial de la compañía para captar una nueva audiencia. Protagonizó un total de doce anuncios publicitarios televisivos, además de su propia serie de cómics llamada «Pepsiman: Seigi no tame no tōsō» y un videojuego homónimo. La compañía también lanzó toda clase de artículos promocionales, como llaveros, figuras de acción, calendarios y botellas de edición limitada.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pepsiman.svg",
+    alt: "Pepsiman (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

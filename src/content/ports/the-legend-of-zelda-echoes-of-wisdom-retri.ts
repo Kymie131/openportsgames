@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaEchoesOfWisdomRetri: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-echoes-of-wisdom-retri",
+  title: "The Legend of Zelda: Echoes of Wisdom (ReTri)",
+  game: "The Legend of Zelda: Echoes of Wisdom",
+  developers: ["peiikai"],
+  publisher: "Nintendo",
+  originalYear: 2024,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-07" },
+  sources: ["https://github.com/peiikai/ReTri"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Echoes of Wisdom is a 2024 action-adventure game developed by Nintendo and Grezzo and published by Nintendo for the Nintendo Switch. It is the first mainline The Legend of Zelda game with Princess Zelda as the main playable character.",
+  summaryEs: "The Legend of Zelda: Echoes of Wisdom es un videojuego de acción-aventura desarrollado y distribuido por Nintendo para la plataforma Nintendo Switch. Es la primera entrega de la franquicia The Legend of Zelda protagonizada por la propia princesa Zelda en lugar de Link. Durante el Nintendo Direct del 18 de junio de 2024 se anunció su fecha de lanzamiento para el 26 de septiembre del mismo año.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-echoes-of-wisdom.svg",
+    alt: "The Legend of Zelda: Echoes of Wisdom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

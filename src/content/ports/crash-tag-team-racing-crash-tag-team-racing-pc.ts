@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashTagTeamRacingCrashTagTeamRacingPc: Port = {
+  schema: "port",
+  id: "crash-tag-team-racing-crash-tag-team-racing-pc",
+  title: "Crash Tag Team Racing (Crash Tag Team Racing PC)",
+  game: "Crash Tag Team Racing",
+  developers: ["Miguel0827"],
+  publisher: "Sierra Entertainment",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.1", date: "2026-11-14" },
+  sources: ["https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Crash Tag Team Racing is a 2005 racing game by Radical Entertainment that mixes kart racing with on-foot platforming and car combat.",
+  summaryEs: "Crash Tag Team Racing es un juego de carreras de 2005 de Radical Entertainment que mezcla karts con plataformas a pie y combate entre vehículos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-tag-team-racing.svg",
+    alt: "Crash Tag Team Racing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const armyOfTwoThe40thDayArmyOfTwoThe40thDayRecompilation: Port = {
+  schema: "port",
+  id: "army-of-two-the-40th-day-army-of-two-the-40th-day-recompilation",
+  title: "Army of Two: The 40th Day (Army of Two: The 40th Day Recompilation)",
+  game: "Army of Two: The 40th Day",
+  developers: ["OpenPortroid"],
+  publisher: "Electronic Arts",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3-beta", date: "2026-12-08" },
+  sources: ["https://github.com/OpenPortroid/The40thDayRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Army of Two: The 40th Day is a 2010 third-person shooter video game developed by EA Montreal and published by Electronic Arts for PlayStation 3 and Xbox 360. The game was also released for PlayStation Portable, which was developed by Buzz Monkey. It is the sequel to Army of Two.",
+  summaryEs: "Army of Two: The 40th Day es un videojuego de disparos en tercera persona, acción y aventura desarrollado por EA Montreal y publicado por Electronic Arts para PlayStation 3, Xbox 360 y PlayStation Portable. Es la secuela de Army of Two. Fue lanzado el 12 de enero de 2010 en Norteamérica y el 15 de enero en Europa.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/army-of-two-the-40th-day.svg",
+    alt: "Army of Two: The 40th Day (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

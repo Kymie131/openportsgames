@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMario3dWorldBowserSFury3dnewworld: Port = {
+  schema: "port",
+  id: "super-mario-3d-world-bowser-s-fury-3dnewworld",
+  title: "Super Mario 3D World + Bowser's Fury (3DNewWorld)",
+  game: "Super Mario 3D World + Bowser's Fury",
+  developers: ["gminustwo"],
+  publisher: "Nintendo",
+  originalYear: 2021,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.2", date: "2026-12-06" },
+  sources: ["https://github.com/gminustwo/3dnew-world"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Unknown"],
+  summary: "Super Mario 3D World + Bowser's Fury is a platform game published by Nintendo in 2021.",
+  summaryEs: "Super Mario 3D World + Bowser's Fury es un videojuego de plataformas publicado por Nintendo en 2021.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-3d-world-bowser-s-fury.svg",
+    alt: "Super Mario 3D World + Bowser's Fury (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

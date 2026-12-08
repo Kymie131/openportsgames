@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metalGearSolidMgsm2fix: Port = {
+  schema: "port",
+  id: "metal-gear-solid-mgsm2fix",
+  title: "Metal Gear Solid (MGSM2Fix)",
+  game: "Metal Gear Solid",
+  developers: ["nuggslet"],
+  publisher: "Konami",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "3.7.3", date: "2026-09-09" },
+  sources: ["https://github.com/nuggslet/MGSM2Fix"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Metal Gear Solid is a 1998 action-adventure stealth game developed and published by Konami for the PlayStation. Directed, produced, and written by Hideo Kojima, the game is the third mainline installment in the Metal Gear series and serves as a sequel to the MSX2 game Metal Gear 2: Solid Snake (1990). The game's story follows Solid Snake, a former Special Forces operative who is pulled out of retirement by the U.S. government to infiltrate Shadow Moses, a nuclear weapons facility that has been taken over by rogue unit FOXHOUND, led by Liquid Snake.",
+  summaryEs: "Metal Gear Solid es un videojuego de acción-aventura y sigilo de 1998 desarrollado por Konami Computer Entertainment Japan, publicado por Konami para la consola PlayStation y dirigido por Hideo Kojima. Fue lanzado el 3 de septiembre de 1998 en Japón, el 21 de octubre de 1998 en Norteamérica y el 26 de febrero de 1999 en Europa. El juego fue desarrollado y pensado únicamente para la consola Playstation, según la entrevista que dio Kojima a la Revista Famitsu en la celebración de los 20 años de Playstatión.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metal-gear-solid.svg",
+    alt: "Metal Gear Solid (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

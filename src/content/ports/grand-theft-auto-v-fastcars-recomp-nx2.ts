@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoVFastcarsRecompNx2: Port = {
+  schema: "port",
+  id: "grand-theft-auto-v-fastcars-recomp-nx2",
+  title: "Grand Theft Auto V (fastcars-recomp-nx2)",
+  game: "Grand Theft Auto V",
+  developers: ["itsPLK"],
+  publisher: "Rockstar Games",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-11-28" },
+  sources: ["https://github.com/itsPLK/fastcars-recomp-nx2"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Grand Theft Auto V is a 2013 open-world action game developed by Rockstar North and published by Rockstar Games. It follows three criminals in Los Santos as they plan heists.",
+  summaryEs: "Grand Theft Auto V es un juego de acción de mundo abierto de 2013 desarrollado por Rockstar North y publicado por Rockstar Games. Sigue a tres criminales en Los Santos mientras planean atracos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-v.svg",
+    alt: "Grand Theft Auto V (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

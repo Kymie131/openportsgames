@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const drakengardDrakengardPc: Port = {
+  schema: "port",
+  id: "drakengard-drakengard-pc",
+  title: "Drakengard (Drakengard-PC)",
+  game: "Drakengard",
+  developers: ["Berry-Wilson"],
+  publisher: "Square Enix",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-17" },
+  sources: ["https://github.com/Berry-Wilson/Drakengard-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Drakengard is a 2003 action role-playing game developed by Cavia and published by Square Enix. It mixes ground and aerial dragon combat with a dark story that branches into multiple endings.",
+  summaryEs: "Drakengard es un videojuego de rol de acción de 2003 desarrollado por Cavia y publicado por Square Enix. Combina combates terrestres y aéreos sobre dragón con una historia oscura que se ramifica en varios finales.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/drakengard.svg",
+    alt: "Drakengard (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

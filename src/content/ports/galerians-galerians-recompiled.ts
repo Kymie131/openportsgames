@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const galeriansGaleriansRecompiled: Port = {
+  schema: "port",
+  id: "galerians-galerians-recompiled",
+  title: "Galerians (Galerians Recompiled)",
+  game: "Galerians",
+  developers: ["goodshepherd23"],
+  publisher: "Crave Entertainment",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-10-21" },
+  sources: ["https://github.com/goodshepherd23/Galerians-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Galerians is a 1999 survival horror video game developed by Polygon Magic for the PlayStation. The game follows a boy named Rion who discovers he has psychic powers. He has amnesia, and in the process of learning his identity, he discovers that he is humanity's last hope for survival against the Galerians, genetically enhanced humans. The game has a sequel, Galerians: Ash, on PlayStation 2.",
+  summaryEs: "Galerians es un videojuego de terror desarrollado por Polygon Magic, publicado por ASCII Corporation y distribuido por Crave Entertainment para la PlayStation. El juego sigue a un joven llamado Rion que descubre que tiene poderes psíquicos. Él tiene amnesia, y en el proceso de descubrir su identidad, el descubre que es la última esperanza de la humanidad por la supervivencia contra los Galerians, seres humanos genéticamente mejorados. El juego cuenta con una secuela, Galerians: Ash para PlayStation 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/galerians.svg",
+    alt: "Galerians (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

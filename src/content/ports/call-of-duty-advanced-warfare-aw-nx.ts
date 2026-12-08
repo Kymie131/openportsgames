@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyAdvancedWarfareAwNx: Port = {
+  schema: "port",
+  id: "call-of-duty-advanced-warfare-aw-nx",
+  title: "Call of Duty: Advanced Warfare (aw-nx)",
+  game: "Call of Duty: Advanced Warfare",
+  developers: ["yassinsolim"],
+  publisher: "Activision",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-28" },
+  sources: ["https://github.com/yassinsolim/aw-nx"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty: Advanced Warfare is a 2014 first-person shooter developed by Sledgehammer Games and published by Activision. It is set in a near-future war involving private military corporation Atlas.",
+  summaryEs: "Call of Duty: Advanced Warfare es un shooter en primera persona de 2014 desarrollado por Sledgehammer Games y publicado por Activision. Se ambienta en una guerra futurista con la corporación militar Atlas.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-advanced-warfare.svg",
+    alt: "Call of Duty: Advanced Warfare (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

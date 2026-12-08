@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wwe13Wwe13RecompForAndroid: Port = {
+  schema: "port",
+  id: "wwe-13-wwe-13-recomp-for-android",
+  title: "WWE '13 (WWE '13 Recomp for Android)",
+  game: "WWE '13",
+  developers: ["dzepdzep"],
+  publisher: "THQ",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.7.2", date: "2026-12-03" },
+  sources: ["https://github.com/dzepdzep/wwe13-recomp-android"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "WWE '13 is a professional wrestling video game developed by Yuke's and published by THQ for the PlayStation 3, Xbox 360 and Wii. It was released on October 30, 2012, in North America and November 2, 2012, in United Kingdom. It is the fourteenth overall installment in the WWE series, the sequel to WWE '12, and the last installment to be released on a Nintendo console until WWE 2K18 for the Nintendo Switch in 2017. It was also the last WWE-licensed game to be published by THQ before the company's demise in January 2013, ending their relationship with WWE after 14 years.",
+  summaryEs: "WWE '13 es un videojuego de lucha libre profesional que fue desarrollado por Yuke's y que es distribuido por THQ para la PlayStation 3, Xbox 360 y Wii. Es el segundo juego en la serie WWE y décimo quinto en las series combinadas. Es la secuela de WWE '12 y fue lanzado el 30 de octubre de 2012 en América del Norte, el 1 de noviembre de 2012 en Australia y el 2 de noviembre de 2012 en Europa. Fue el último juego de la franquicia en lanzarse para la consola Wii.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-13.svg",
+    alt: "WWE '13 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

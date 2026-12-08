@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingSFieldVerdite1: Port = {
+  schema: "port",
+  id: "king-s-field-verdite1",
+  title: "King's Field (verdite1)",
+  game: "King's Field",
+  developers: ["verdite-project"],
+  publisher: "FromSoftware",
+  originalYear: 1994,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.2", date: "2026-11-22" },
+  sources: ["https://github.com/verdite-project/verdite1"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "King's Field is a 1994 action role-playing game developed and published by FromSoftware for the PlayStation. It was FromSoftware's debut video game project after developing business software for eight years, as well as the first game in what would become the King's Field series; this first title was only released in Japan, with the follow-up, King's Field II (1995) releasing globally as simply King's Field. In the game, the player navigates a vast underground labyrinth to discover the source of an invasion of monsters.",
+  summaryEs: "King's Field es un videojuego de rol (RPG) en primera persona desarrollado y publicado por FromSoftware para PlayStation en diciembre de 1994. Es el primer título de la serie King's Field, y en él los jugadores deben recorrer un vasto laberinto subterráneo para descubrir el origen de una invasión de monstruos. El ataque y el uso de hechizos están ligados a un medidor de resistencia, que se agota con cada acción y debe rellenarse antes de que el jugador pueda volver a actuar.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
+    alt: "King's Field (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

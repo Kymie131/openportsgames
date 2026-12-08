@@ -1,0 +1,32 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyBlackOpsIiiBo3mac: Port = {
+  schema: "port",
+  id: "call-of-duty-black-ops-iii-bo3mac",
+  title: "Call of Duty: Black Ops III (bo3mac)",
+  game: "Call of Duty: Black Ops III",
+  developers: ["mawlicious"],
+  publisher: "Activision",
+  originalYear: 2015,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-21" },
+  sources: ["https://github.com/mawlicious/bo3mac"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty: Black Ops III is a 2015 first-person shooter game developed by Treyarch and published by Activision. It is the twelfth entry in the Call of Duty series and the sequel to the 2012 video game Call of Duty: Black Ops II. It was released on PlayStation 4, Windows, and Xbox One on November 6, 2015. A feature-limited version developed by Beenox and Mercenary Technology that only supports multiplayer modes was released on PlayStation 3 and Xbox 360 and was also the final Call of Duty title released on those platforms. Black Ops III is set in 2065, 40 years after the events of ",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops-iii.svg",
+    alt: "Call of Duty: Black Ops III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

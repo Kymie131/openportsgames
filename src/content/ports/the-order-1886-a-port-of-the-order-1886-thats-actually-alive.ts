@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theOrder1886APortOfTheOrder1886ThatsActuallyAlive: Port = {
+  schema: "port",
+  id: "the-order-1886-a-port-of-the-order-1886-thats-actually-alive",
+  title: "The Order: 1886 (a-port-of-the-order-1886-thats-actually-alive)",
+  game: "The Order: 1886",
+  developers: ["DivinusX"],
+  publisher: "Ready at Dawn",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.73", date: "2026-12-07" },
+  sources: ["https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 4"],
+  summary: "The Order: 1886 is a 2015 action-adventure video game developed by Ready at Dawn and published by Sony Computer Entertainment for the PlayStation 4. Set in an 1886 alternate history steampunk London, the game follows the Knights of the Round Table as they battle to keep the world safe from half-breeds, such as werewolves and vampires, as well as fringe organizations rebelling against the government.",
+  summaryEs: "The Order: 1886 es un videojuego de disparos en tercera persona para un solo jugador desarrollado por Ready at Dawn y SCE Santa Monica Studio, y publicado por Sony Computer Entertainment, que fue anunciado en el evento E3 2013 y fue lanzado exclusivamente para la PlayStation 4 el 20 de febrero de 2015.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-order-1886.svg",
+    alt: "The Order: 1886 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

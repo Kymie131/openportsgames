@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tonyHawkSProSkater2Thpsource2: Port = {
+  schema: "port",
+  id: "tony-hawk-s-pro-skater-2-thpsource2",
+  title: "Tony Hawk's Pro Skater 2 (THPSource2)",
+  game: "Tony Hawk's Pro Skater 2",
+  developers: ["afcurtis"],
+  publisher: "Activision",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.5", date: "2026-12-06" },
+  sources: ["https://github.com/afcurtis/THPSource2"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Tony Hawk's Pro Skater 2 is a 2000 skateboarding video game developed by Neversoft for PlayStation and Natsume for Game Boy Color. Published by Activision, it is the second installment in the Tony Hawk's series of sports games, and was released for the PlayStation in 2000, with subsequent ports to Windows and Dreamcast alongside a distinct version for Game Boy Color the same year. In 2001, the game was ported to Mac OS, Mac OS X, Nintendo 64, and Xbox, alongside a separate version for Game Boy Advance by Vicarious Visions.",
+  summaryEs: "Tony Hawk's Pro Skater 2 es el segundo videojuego de la saga Tony Hawk's y fue desarrollado por Neversoft y distribuido por Activision para PlayStation, Nintendo 64, Windows, Windows Mobile, Mac OS, iOS, Dreamcast, Game Boy Color, Game Boy Advance y Xbox. Este es el primer juego de la franquicia qué fue lanzado para Xbox, no obstante, se tenía planeado en lanzar una versión para PlayStation 2, pero su lanzamiento fue cancelado para adelantarlo con Tony Hawk's Pro Skater 3 en 2001.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-2.svg",
+    alt: "Tony Hawk's Pro Skater 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spyroTheDragonSpyroRecompTrilogy: Port = {
+  schema: "port",
+  id: "spyro-the-dragon-spyro-recomp-trilogy",
+  title: "Spyro the Dragon (Spyro Recomp Trilogy)",
+  game: "Spyro the Dragon",
+  developers: ["leoncon99"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.10.0", date: "2026-12-06" },
+  sources: ["https://github.com/leoncon99/Spyro-Recomp-Trilogy"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Spyro the Dragon is a 1998 platform game originally developed by Insomniac Games and published by Sony Computer Entertainment for the PlayStation. The first game in the Spyro series stars the title character, a young purple dragon named Spyro, and his dragonfly friend, Sparx, who must journey across the Dragon Kingdom to defeat Gnasty Gnorc, who has overtaken the five dragon Homeworlds by trapping the other dragons in crystal and turning their hoard of gems into an army of minions.",
+  summaryEs: "Spyro the Dragon es un videojuego de plataformas desarrollado por Insomniac Games y publicado por Sony Computer Entertainment para PlayStation el 10 de septiembre de 1998. El primer juego de la serie Spyro, está protagonizado por el personaje principal, un joven dragón púrpura llamado Spyro, quien debe viajar a través del Reino del Dragón para derrotar a Gnasty Gnorc, quien ha superado a los 5 Mundos del Dragón atrapando a los otros dragones en cristal y convirtiendo su tesoro de gemas en un ejército de secuaces a sus órdenes.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/spyro-the-dragon.svg",
+    alt: "Spyro the Dragon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

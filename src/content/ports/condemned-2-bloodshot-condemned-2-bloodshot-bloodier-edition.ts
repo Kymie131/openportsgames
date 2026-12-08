@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const condemned2BloodshotCondemned2BloodshotBloodierEdition: Port = {
+  schema: "port",
+  id: "condemned-2-bloodshot-condemned-2-bloodshot-bloodier-edition",
+  title: "Condemned 2: Bloodshot (Condemned 2 Bloodshot: Bloodier Edition)",
+  game: "Condemned 2: Bloodshot",
+  developers: ["linkssy2"],
+  publisher: "Sega",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-12-03" },
+  sources: ["https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Condemned 2: Bloodshot, is a 2008 first-person action and survival horror video game for PlayStation 3 and Xbox 360. Developed by Monolith Productions and published by Sega, it was released for both systems in North America and Australia in March 2008, and in Europe the following month. It is a sequel to the 2005 game Condemned: Criminal Origins.",
+  summaryEs: "Condemned 2: Bloodshot es un videojuego de terror desarrollado por Monolith Productions y publicado por Sega para Xbox 360 y PlayStation 3. Es la secuela del videojuego Condemned: Criminal Origins publicado en 2005. Fue lanzado el 11 de marzo de 2008 en Norteamérica y el 4 de abril de ese mismo año en Europa.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/condemned-2-bloodshot.svg",
+    alt: "Condemned 2: Bloodshot (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

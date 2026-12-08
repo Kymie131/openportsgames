@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaPhantomHourglassPhantomHourglassRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-phantom-hourglass-phantom-hourglass-recomp",
+  title: "The Legend of Zelda: Phantom Hourglass (Phantom Hourglass Recomp)",
+  game: "The Legend of Zelda: Phantom Hourglass",
+  developers: ["dguillot-gh"],
+  publisher: "Nintendo",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.8", date: "2026-12-06" },
+  sources: ["https://github.com/dguillot-gh/phantom-tracks"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo DS"],
+  summary: "The Legend of Zelda: Phantom Hourglass is a 2007 action-adventure game developed by Nintendo EAD and published by Nintendo for the Nintendo DS. A direct sequel to The Wind Waker, it follows Link as he searches for Tetra across the World of the Ocean King.",
+  summaryEs: "The Legend of Zelda: Phantom Hourglass es un videojuego de acción y aventura de 2007 desarrollado por Nintendo EAD y publicado por Nintendo para Nintendo DS. Secuela directa de The Wind Waker, sigue a Link en su búsqueda de Tetra por el Mundo del Rey del Mar.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-phantom-hourglass.svg",
+    alt: "The Legend of Zelda: Phantom Hourglass (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

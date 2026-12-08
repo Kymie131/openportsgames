@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioMaker2Smm2Dx: Port = {
+  schema: "port",
+  id: "super-mario-maker-2-smm2-dx",
+  title: "Super Mario Maker 2 (smm2-dx)",
+  game: "Super Mario Maker 2",
+  developers: ["sometimes-steve"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.15", date: "2026-12-03" },
+  sources: ["https://github.com/sometimes-steve/smm2-dx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Mario Maker 2 is a 2019 platform game and game creation system developed and published by Nintendo for the Nintendo Switch. It is the sequel to Super Mario Maker (2015) and was released worldwide on June 28, 2019. The gameplay is largely retained from that of its predecessor, in which players create their own custom courses using assets from various games across the Super Mario franchise and share them online. Super Mario Maker 2 introduces new features and course assets, including a single player story mode and new level assets based on Super Mario 3D World.",
+  summaryEs: "Super Mario Maker 2 es un videojuego de plataformas y de creación de niveles desarrollado y publicado por Nintendo para Nintendo Switch. Es la secuela de Super Mario Maker y salió a la venta el 28 de junio de 2019 en todo el mundo. El videojuego conserva en gran medida la jugabilidad de su predecesor, en la que los jugadores crean sus propios niveles personalizados utilizando elementos de varios videojuegos de la franquicia Super Mario y compartirlos en línea.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-maker-2.svg",
+    alt: "Super Mario Maker 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

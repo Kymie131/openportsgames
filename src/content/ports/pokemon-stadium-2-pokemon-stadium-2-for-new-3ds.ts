@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonStadium2PokemonStadium2ForNew3ds: Port = {
+  schema: "port",
+  id: "pokemon-stadium-2-pokemon-stadium-2-for-new-3ds",
+  title: "Pokémon Stadium 2 (Pokémon Stadium 2 for New 3DS)",
+  game: "Pokemon Stadium 2",
+  developers: ["davzzzd"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-06" },
+  sources: ["https://github.com/davzzzd/Stadium2-n3ds"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Unknown"],
+  summary: "Pokémon Stadium 2, known in Japan as Pokémon Stadium Gold & Silver, is a strategy video game developed and published by Nintendo for the Nintendo 64. It is the third game in the Pokémon Stadium series, following prior releases Pocket Monsters Stadium and Pokémon Stadium. It features all 251 Pokémon from the first and second generations of the franchise, and allows for players to battle either with other players or against computer-controlled opponents.",
+  summaryEs: "Pokémon Stadium 2, conocido en Japón como Pokemon Stadium Kin Gin , es un videojuego editado el 19 de octubre de 2001 para Nintendo 64, siendo la secuela directa de Pokémon Stadium. En esta segunda parte, al igual que en la primera, puedes librar combates Pokémon en 3D, con multitud de modos de juego.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-stadium-2.svg",
+    alt: "Pokemon Stadium 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

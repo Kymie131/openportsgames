@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicAdventure: Port = {
+  schema: "port",
+  id: "sonic-adventure",
+  title: "Sonic Adventure",
+  game: "Sonic Adventure",
+  developers: ["reshaped"],
+  publisher: "Sega",
+  originalYear: 1998,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc.1", date: "2026-12-04" },
+  sources: ["https://github.com/reshaped/sonic-adventure"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Dreamcast"],
+  summary: "Sonic Adventure is a 1998 platform game developed by Sonic Team and published by Sega for the Dreamcast. It was the first main Sonic the Hedgehog game to feature 3D gameplay. It follows Sonic the Hedgehog, Miles \\\"Tails\\\" Prower, Knuckles the Echidna, Amy Rose, Big the Cat, and E-102 Gamma in their quests to collect the Chaos Emeralds and stop Doctor Ivo Robotnik from unleashing Chaos, an ancient evil. Controlling one of the six characters—each with their own abilities—players complete levels to progress the story.",
+  summaryEs: "Sonic Adventure es un videojuego de plataformas de 1998 desarrollado por Sonic Team y publicado por Sega para Dreamcast. Fue el primer título principal de Sonic the Hedgehog en contar con jugabilidad en 3D. Sigue a Sonic, Miles «Tails» Prower, Knuckles the Echidna, Amy Rose, Big the Cat y E-102 Gamma en sus misiones para recolectar las Chaos Emeralds y evitar que el Doctor Eggman desate a Chaos, un antiguo ente maligno. Controlando a uno de los seis personajes, cada uno con sus propias habilidades, se completan niveles para progresar en la historia.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-adventure.svg",
+    alt: "Sonic Adventure (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

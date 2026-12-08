@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyBlackOps: Port = {
+  schema: "port",
+  id: "call-of-duty-black-ops",
+  title: "Call of Duty: Black Ops",
+  game: "Call of Duty: Black Ops",
+  developers: ["yassinsolim"],
+  publisher: "Activision",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-12-08" },
+  sources: ["https://github.com/yassinsolim/bo1-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Windows"],
+  summary: "Call of Duty: Black Ops is a 2010 first-person shooter with a Cold War campaign, Zombies mode and multiplayer.",
+  summaryEs: "Call of Duty: Black Ops es un shooter en primera persona de 2010 con campaña de la Guerra Fría, modo Zombis y multijugador.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops.svg",
+    alt: "Call of Duty: Black Ops (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

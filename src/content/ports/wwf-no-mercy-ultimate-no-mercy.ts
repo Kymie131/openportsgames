@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wwfNoMercyUltimateNoMercy: Port = {
+  schema: "port",
+  id: "wwf-no-mercy-ultimate-no-mercy",
+  title: "WWF No Mercy (Ultimate No Mercy)",
+  game: "WWF No Mercy",
+  developers: ["shadynightinteractive"],
+  publisher: "THQ",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.87.0", date: "2026-11-29" },
+  sources: ["https://github.com/shadynightinteractive/ultimate-no-mercy"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo 64"],
+  summary: "WWF No Mercy is a professional wrestling video game released in 2000 by THQ for the Nintendo 64. It is based on the World Wrestling Federation and is named after the WWF's annual event of the same name. Developed by Asmik Ace Entertainment and AKI Corporation, No Mercy is the last in a series of Nintendo 64 wrestling games from the companies that started with WCW vs. nWo: World Tour.",
+  summaryEs: "WWF No Mercy es un videojuego de lucha libre profesional publicado en 2000 en la consola Nintendo 64, desarrollado por Asmik Ace Entertainment y AKI Corporation y publicado por THQ. Está basado en la World Wrestling Federation y lleva el nombre del evento anual del mismo nombre. No Mercy es el sucesor de WWF WWF WrestleMania 2000 de 1999. No Mercy fue bien recibido por los jugadores y críticos por igual.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwf-no-mercy.svg",
+    alt: "WWF No Mercy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

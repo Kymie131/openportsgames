@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetsOfRageStreetsOfRageCollection: Port = {
+  schema: "port",
+  id: "streets-of-rage-streets-of-rage-collection",
+  title: "Streets of Rage (Streets of Rage Collection)",
+  game: "Streets of Rage",
+  developers: ["OriginalSwayze"],
+  publisher: "Sega",
+  originalYear: 1991,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.9.8", date: "2026-11-16" },
+  sources: ["https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Streets of Rage is a 1991 beat 'em up video game developed and published by Sega for the Sega Genesis. Players control one of three former police officers turned vigilantes who battle a crime syndicate. It establishes many conventions of the Streets of Rage series, such as two-player cooperative play and an acclaimed techno soundtrack from composer Yuzo Koshiro. It was ported for the Game Gear, Sega CD and Master System and has been rereleased as part of various compilations and on download services.",
+  summaryEs: "Streets of Rage, conocido en Japón como Bare Knuckle: Ikari no Tekken , es un videojuego de tipo beat 'em up con scroll lateral publicado por Sega en 1991 para la videoconsola Mega Drive/Genesis. Se trata de la primera entrega de la serie de videojuegos Streets of Rage, que fue seguida por Streets of Rage 2 y Streets of Rage 3. El juego también fue convertido para Game Gear, Mega-CD y Master System. En 2007, el juego fue lanzado para la Consola Virtual de Wii en América del Norte y Europa, y en 2009 fue publicado para iOS a través de la App Store.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/streets-of-rage.svg",
+    alt: "Streets of Rage (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

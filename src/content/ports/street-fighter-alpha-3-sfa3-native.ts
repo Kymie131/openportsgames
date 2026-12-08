@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetFighterAlpha3Sfa3Native: Port = {
+  schema: "port",
+  id: "street-fighter-alpha-3-sfa3-native",
+  title: "Street Fighter Alpha 3 (SFA3 Native)",
+  game: "Street Fighter Alpha 3",
+  developers: ["irnutsmurt"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.18", date: "2026-11-30" },
+  sources: ["https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation"],
+  summary: "Street Fighter Alpha 3, released as Street Fighter Zero 3 in Japan, Asia, South America, and Oceania, is a 1998 fighting game developed and published by Capcom for arcades. It is the third and final installment in the Street Fighter Alpha series, and runs on the same CP System II hardware as previous Alpha games. Alpha 3 further expanded the playable fighter roster from Street Fighter Alpha 2 and added new features such as selectable fighting styles called \\\"isms\\\".",
+  summaryEs: "Street Fighter Alpha 3, conocido como Street Fighter Zero 3 en Japón, Asia, América del Sur y Oceanía, es un videojuego de lucha en 2D, uno contra uno, lanzado para Arcade por Capcom en 1998, para el hardware CP System II. Es parte de la serie de juegos Street Fighter, es el tercero de la serie Alpha, siendo la continuación directa de Street Fighter Alpha 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3.svg",
+    alt: "Street Fighter Alpha 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

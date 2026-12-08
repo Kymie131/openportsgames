@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hyruleWarriorsAgeOfCalamityAgeofcalamityrecomp: Port = {
+  schema: "port",
+  id: "hyrule-warriors-age-of-calamity-ageofcalamityrecomp",
+  title: "Hyrule Warriors: Age of Calamity (AgeOfCalamityRecomp)",
+  game: "Hyrule Warriors: Age of Calamity",
+  developers: ["eliasm4r"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.5.9-alpha", date: "2026-12-07" },
+  sources: ["https://github.com/eliasm4r/AgeOfCalamityRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Hyrule Warriors: Age of Calamity is a 2020 hack-and-slash game set 100 years before Breath of the Wild, where the champions fight to prevent the Calamity.",
+  summaryEs: "Hyrule Warriors: Age of Calamity es un juego de acción y hack-and-slash de 2020 ambientado 100 años antes de Breath of the Wild, donde los campeones luchan por evitar la Calamidad.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hyrule-warriors-age-of-calamity.svg",
+    alt: "Hyrule Warriors: Age of Calamity (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

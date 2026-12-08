@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedHotPursuit2NeedForSpeedHotPursuit2NativePcPort: Port = {
+  schema: "port",
+  id: "need-for-speed-hot-pursuit-2-need-for-speed-hot-pursuit-2-native-pc-port",
+  title: "Need for Speed: Hot Pursuit 2 (Need for Speed: Hot Pursuit 2 — Native PC Port)",
+  game: "Need for Speed: Hot Pursuit 2",
+  developers: ["Romalu86"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Romalu86/NFSHP2_NativePS2Port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Need for Speed: Hot Pursuit 2 is a 2002 racing game developed by EA Black Box and published by Electronic Arts. It focuses on police chases and exotic cars.",
+  summaryEs: "Need for Speed: Hot Pursuit 2 es un juego de carreras de 2002 desarrollado por EA Black Box y publicado por Electronic Arts. Se centra en persecuciones policiales y coches exóticos.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-hot-pursuit-2.svg",
+    alt: "Need for Speed: Hot Pursuit 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

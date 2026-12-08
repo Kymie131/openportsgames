@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongBananzaDkbPs5Recomp: Port = {
+  schema: "port",
+  id: "donkey-kong-bananza-dkb-ps5-recomp",
+  title: "Donkey Kong Bananza (dkb-ps5-recomp)",
+  game: "Donkey Kong Bananza",
+  developers: ["Cloudiny"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-08" },
+  sources: ["https://github.com/Cloudiny/dkb-ps5-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "BananzaNative is a Hookshot fork that runs Donkey Kong Bananza and Mario Kart World (Nintendo Switch 2) natively on x86-64 Linux. It tracks upstream Hookshot and ships no game files.",
+  summaryEs: "BananzaNative es un fork de Hookshot que ejecuta Donkey Kong Bananza y Mario Kart World (Nintendo Switch 2) de forma nativa en Linux x86-64. Sigue al Hookshot original y no incluye archivos del juego.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-bananza.svg",
+    alt: "Donkey Kong Bananza (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

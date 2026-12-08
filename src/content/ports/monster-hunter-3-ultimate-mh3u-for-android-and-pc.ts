@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunter3UltimateMh3uForAndroidAndPc: Port = {
+  schema: "port",
+  id: "monster-hunter-3-ultimate-mh3u-for-android-and-pc",
+  title: "Monster Hunter 3 Ultimate (MH3U for Android and PC)",
+  game: "Monster Hunter 3 Ultimate",
+  developers: ["khorne-hub"],
+  publisher: "Capcom",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2.6", date: "2026-12-07" },
+  sources: ["https://github.com/khorne-hub/3u-native"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Wii U"],
+  summary: "Monster Hunter 3 Ultimate is a action-adventure game in 2011.",
+  summaryEs: "Monster Hunter 3 Ultimate es un videojuego desarrollado y publicado por Capcom para Nintendo 3DS y Wii U. La versión para Nintendo 3DS salió a la venta el 10 de diciembre de 2011 en Japón como Monster Hunter Tri G . Se trata de una adaptación del título de Wii Monster Hunter Tri. El juego fue anunciado oficialmente en el Tokyo Game Show de 2011. Sus novedades son principalmente la inserción de nuevos monstruos como el Brachydios o el Guran Miraosu y la inclusión de los monstruos que salieron en el Monster Hunter Portable 3, que no llegó al mercado occidental.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-3-ultimate.svg",
+    alt: "Monster Hunter 3 Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

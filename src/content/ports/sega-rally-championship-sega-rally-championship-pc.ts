@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const segaRallyChampionshipSegaRallyChampionshipPc: Port = {
+  schema: "port",
+  id: "sega-rally-championship-sega-rally-championship-pc",
+  title: "Sega Rally Championship (Sega Rally Championship PC)",
+  game: "Sega Rally Championship",
+  developers: ["MDashK"],
+  publisher: "Sega",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-12-04" },
+  sources: ["https://github.com/MDashK/SegaRallyChampionshipPC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Sega Rally Championship is a 1995 racing game developed and published by Sega. Originally released for arcades using the Sega Model 2 board, ports were published for the Sega Saturn in 1995 and Microsoft Windows in 1997. It is a rally racing game that simulates driving on different surfaces with varying friction, with the car's handling changing accordingly. As the first racing game to incorporate this feature, Sega Rally Championship is considered to be a milestone in the evolution of the racing game genre.",
+  summaryEs: "Sega Rally Championship es un videojuego de carreras desarrollado por el estudio interno AM3 de Sega en 1995 para la placa de recreativas arcade Sega Model 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sega-rally-championship.svg",
+    alt: "Sega Rally Championship (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

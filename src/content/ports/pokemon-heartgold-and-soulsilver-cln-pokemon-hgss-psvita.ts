@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonHeartgoldAndSoulsilverClnPokemonHgssPsvita: Port = {
+  schema: "port",
+  id: "pokemon-heartgold-and-soulsilver-cln-pokemon-hgss-psvita",
+  title: "Pokémon HeartGold and SoulSilver (CLN Pokemon HGSS PSvita)",
+  game: "Pokémon HeartGold and SoulSilver",
+  developers: ["Arfatnaik0"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.2", date: "2026-12-05" },
+  sources: ["https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokémon HeartGold Version and Pokémon SoulSilver Version are 2009 remakes of the 1999 Game Boy Color role-playing video games Pokémon Gold and Silver, also including features from Pokémon Crystal. The games are part of the fourth generation of the Pokémon video game series, developed by Game Freak and published by The Pokémon Company and Nintendo for the Nintendo DS. In commemoration of the 10th anniversary of Gold and Silver, the games were released in Japan on September 12, 2009, and were later released in other regions during March 2010.",
+  summaryEs: "Pokémon Edición Oro HeartGold & Edición Plata SoulSilver, conocidos en Japón como Pocket Monsters HeartGold & SoulSilver , son los títulos de dos videojuegos para la videoconsola portátil Nintendo DS. Ambos fueron lanzados en septiembre de 2009 en Japón, y en marzo de 2010 en Europa y América. Se trata de unos remakes en conmemoración al décimo aniversario del lanzamiento de las versiones Pokémon Oro y Plata de 1999, que fueron lanzadas para la consola Game Boy Color.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-heartgold-and-soulsilver.svg",
+    alt: "Pokémon HeartGold and SoulSilver (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

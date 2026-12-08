@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismoSportRygt: Port = {
+  schema: "port",
+  id: "gran-turismo-sport-rygt",
+  title: "Gran Turismo Sport (RyGT)",
+  game: "Gran Turismo Sport",
+  developers: ["RyGT-Team"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/RyGT-Team/RyGT"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 4"],
+  summary: "Gran Turismo Sport is a 2017 sim racing video game developed by Polyphony Digital and published by Sony Interactive Entertainment for the PlayStation 4. It is the twelfth game in the Gran Turismo series.",
+  summaryEs: "Gran Turismo Sport es un videojuego de carreras desarrollado por Polyphony Digital y publicado por Sony Interactive Entertainment para la consola de videojuegos PlayStation 4.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-sport.svg",
+    alt: "Gran Turismo Sport (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

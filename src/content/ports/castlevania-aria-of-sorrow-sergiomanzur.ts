@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaAriaOfSorrowSergiomanzur: Port = {
+  schema: "port",
+  id: "castlevania-aria-of-sorrow-sergiomanzur",
+  title: "Castlevania: Aria of Sorrow (sergiomanzur)",
+  game: "Castlevania: Aria of Sorrow",
+  developers: ["sergiomanzur"],
+  publisher: "Konami",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.1", date: "2026-12-08" },
+  sources: ["https://github.com/sergiomanzur/ariaOfSorrow-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Castlevania: Aria of Sorrow is a 2003 action role-playing game developed by Konami Computer Entertainment Tokyo and published by Konami for the Game Boy Advance. It is the 20th main entry in the Castlevania series, as well as the third and final game produced for the system. Producer Koji Igarashi, who had led the production teams for previous Castlevania games, oversaw Aria of Sorrow's development in parallel with its predecessor Castlevania: Harmony of Dissonance (2002). Michiru Yamane returned to compose the music alongside Takashi Yoshida and Soshiro Hokkai.",
+  summaryEs: "Castlevania: Aria of Sorrow es un videojuego que forma parte de la serie de Castlevania creada por Konami. Se lanzó para la consola Game Boy Advance en 2003, y es el cuarto juego que utiliza el célebre estilo aventura-rpg de Castlevania: Symphony of the Night, siendo considerado su mejor heredero, secuela y su réplica portátil. El título japonés es Castlevania: Akatsuki no Minuet.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-aria-of-sorrow.svg",
+    alt: "Castlevania: Aria of Sorrow (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

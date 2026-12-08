@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bayonetta2MoonRiver: Port = {
+  schema: "port",
+  id: "bayonetta-2-moon-river",
+  title: "Bayonetta 2 (Moon River)",
+  game: "Bayonetta 2",
+  developers: ["Zexyen"],
+  publisher: "Nintendo",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.10.0", date: "2026-12-08" },
+  sources: ["https://github.com/Zexyen/Moon-River"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Bayonetta 2 is a 2014 action-adventure game developed by PlatinumGames and published by Nintendo for the Wii U. It is the sequel to the 2009 game Bayonetta, and was directed by Yusuke Hashimoto and produced by Atsushi Inaba, Akiko Kuroda, and Hitoshi Yamagami, under supervision by series creator Hideki Kamiya.",
+  summaryEs: "Bayonetta 2 (ベヨネッタ2) es un videojuego de acción publicado por Nintendo y desarrollado por PlatinumGames para la videoconsola Wii U con los propietarios de la franquicia Sega actuando como asesores. A diferencia del juego anterior, que estaba disponible en la PlayStation 3 y Xbox 360, la segunda entrega de la saga estaría disponible sólo en consolas de Nintendo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bayonetta-2.svg",
+    alt: "Bayonetta 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

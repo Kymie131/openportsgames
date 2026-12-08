@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const darkCloudDcRecomp: Port = {
+  schema: "port",
+  id: "dark-cloud-dc-recomp",
+  title: "Dark Cloud (DC_Recomp)",
+  game: "Dark Cloud",
+  developers: ["TheBozos"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.4", date: "2026-12-08" },
+  sources: ["https://github.com/TheBozos/DC_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dark Cloud is an 2000 action role-playing game developed by Level-5 and published by Sony Computer Entertainment for the PlayStation 2. Originally intended as a launch title for the system, the game was eventually released in Japan in December 2000, in North America in May 2001, and in Europe in September 2001. A second installment, Dark Chronicle, was released in Japan in 2002 and worldwide the following year.",
+  summaryEs: "Dark Cloud es un videojuego de rol (RPG) para la consola PlayStation 2 (PS2). Fue desarrollado por Level-5 y distruibuido por Sony Computer Entertainment en el año 2000 para Japón y 2001 para América y Europa. Dark Cloud combina elementos de los videojuegos de rol de acción y de los videojuegos de construcción de ciudades. Una secuela, llamada Dark Chronicle, fue publicada dos años después.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dark-cloud.svg",
+    alt: "Dark Cloud (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

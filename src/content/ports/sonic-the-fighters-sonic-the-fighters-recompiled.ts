@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicTheFightersSonicTheFightersRecompiled: Port = {
+  schema: "port",
+  id: "sonic-the-fighters-sonic-the-fighters-recompiled",
+  title: "Sonic the Fighters (Sonic the Fighters Recompiled)",
+  game: "Sonic The Fighters",
+  developers: ["ZinexDa"],
+  publisher: "Sega",
+  originalYear: 1996,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-05" },
+  sources: ["https://github.com/ZinexDa/sonic-the-fighters-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Unknown"],
+  summary: "Sonic the Fighters, released outside Japan as Sonic Championship, is a 1996 fighting game developed by Sega AM2 and published by Sega for their Model 2 arcade system. The game pits players in one-on-one battles with a roster of characters from the Sonic the Hedgehog series. Sonic the Fighters was made using the fighting engine for Fighting Vipers (1995), and was the first 3D game in the Sonic series.",
+  summaryEs: "Sonic the Fighters es un videojuego de lucha desarrollado por Sega-AM2 para máquinas arcade. Emplea gráficos en 3D y cuenta con personajes y escenarios de la saga Sonic como luchadores.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-the-fighters.svg",
+    alt: "Sonic The Fighters (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

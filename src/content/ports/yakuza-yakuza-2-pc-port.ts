@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yakuzaYakuza2PcPort: Port = {
+  schema: "port",
+  id: "yakuza-yakuza-2-pc-port",
+  title: "Yakuza (Yakuza 2 - PC Port)",
+  game: "Yakuza",
+  developers: ["IvanBarbosaFilho"],
+  publisher: "Unknown",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-21" },
+  sources: ["https://github.com/IvanBarbosaFilho/Yakuza-2---PC-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Unknown"],
+  summary: "Yakuza is a 2005 action-adventure game developed and published by Sega for the PlayStation 2. It was released in December 2005 in Japan and in September 2006 internationally. The story follows Kazuma Kiryu, a yakuza who spent ten years in prison for a crime he did not commit. After being released, he learns that the criminal underworld is searching for 10 billion yen that has been stolen from the Tojo clan. The game takes place in Kamurochō, a realistic recreation of Tokyo's Kabukicho district.",
+  summaryEs: "Yakuza, conocido en Japón como Ryū ga Gotoku , es un videojuego de acción-aventura. Es el primer videojuego de la saga Yakuza. Fue desarrollado y publicado por Sega en 2005 para PlayStation 2.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yakuza.svg",
+    alt: "Yakuza (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

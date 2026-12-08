@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaTearsOfTheKingdomPs5TearsOfTheKingdomRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-tears-of-the-kingdom-ps5-tears-of-the-kingdom-recomp",
+  title: "The Legend of Zelda: Tears of the Kingdom (PS5 Tears of the Kingdom Recomp)",
+  game: "The Legend of Zelda: Tears of the Kingdom",
+  developers: ["Cloudiny"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-06" },
+  sources: ["https://github.com/Cloudiny/totk-ps5-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Tears of the Kingdom is a 2023 action-adventure game developed and published by Nintendo for the Nintendo Switch. Link explores Hyrule's skies and depths to stop Ganondorf.",
+  summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 desarrollado y publicado por Nintendo para Nintendo Switch. Link explora los cielos y las profundidades de Hyrule para detener a Ganondorf.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-tears-of-the-kingdom.svg",
+    alt: "The Legend of Zelda: Tears of the Kingdom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

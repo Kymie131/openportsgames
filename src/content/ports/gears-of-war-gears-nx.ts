@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gearsOfWarGearsNx: Port = {
+  schema: "port",
+  id: "gears-of-war-gears-nx",
+  title: "Gears of War (Gears-NX)",
+  game: "Gears of War",
+  developers: ["StevensND"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-12-02" },
+  sources: ["https://github.com/StevensND/Gears-NX"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Gears of War is a 2006 third-person shooter video game developed by Epic Games and published by Microsoft Game Studios. It is the first installment of the Gears of War series, and was initially released as an exclusive title for the Xbox 360 in November 2006. A Microsoft Windows version, developed in conjunction with People Can Fly, was released in November 2007.",
+  summaryEs: "Gears of War es un videojuego de disparos en tercera persona desarrollado por Epic Games utilizando el motor de videojuego Unreal Engine 3. Gears of War fue publicado por Microsoft Game Studios para la consola Xbox 360 el 1 de noviembre de 2006 en América del Norte, el 5 de noviembre en Europa, el 6 de noviembre en Australia y el 10 de enero de 2009 en Japón.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gears-of-war.svg",
+    alt: "Gears of War (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

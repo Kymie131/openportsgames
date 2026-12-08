@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoChinatownWarsChinatownWarsPspRecomp: Port = {
+  schema: "port",
+  id: "grand-theft-auto-chinatown-wars-chinatown-wars-psp-recomp",
+  title: "Grand Theft Auto: Chinatown Wars (Chinatown Wars PSP recomp)",
+  game: "Grand Theft Auto: Chinatown Wars",
+  developers: ["highcmd"],
+  publisher: "Rockstar Games",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-10-23" },
+  sources: ["https://github.com/highcmd/chinatown-wars-psp-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo DS","PlayStation Portable"],
+  summary: "Grand Theft Auto: Chinatown Wars is a 2009 action-adventure game developed by Rockstar Leeds and published by Rockstar Games. Originally released for the Nintendo DS and PlayStation Portable, it follows Huang Lee in Liberty City as he hunts for a stolen sword and gets caught in the drug trade.",
+  summaryEs: "Grand Theft Auto: Chinatown Wars es un videojuego de acción y aventura de 2009 desarrollado por Rockstar Leeds y publicado por Rockstar Games. Lanzado originalmente para Nintendo DS y PlayStation Portable, sigue a Huang Lee en Liberty City mientras busca una espada robada y queda atrapado en el narcotráfico.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-chinatown-wars.svg",
+    alt: "Grand Theft Auto: Chinatown Wars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

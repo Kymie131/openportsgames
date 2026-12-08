@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metalGearSolidTheTwinSnakesTwoSnakesOneBox: Port = {
+  schema: "port",
+  id: "metal-gear-solid-the-twin-snakes-two-snakes-one-box",
+  title: "Metal Gear Solid: The Twin Snakes (Two Snakes, One Box)",
+  game: "Metal Gear Solid: The Twin Snakes",
+  developers: ["JaBoyAlex"],
+  publisher: "Konami",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-dev.77-setup-display", date: "2026-12-03" },
+  sources: ["https://github.com/JaBoyAlex/two-snakes-one-box"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo GameCube"],
+  summary: "Metal Gear Solid: The Twin Snakes is a 2004 action-adventure stealth game developed by Konami and Silicon Knights and published by Konami for the GameCube. It is a remake of 1998's Metal Gear Solid.",
+  summaryEs: "Metal Gear Solid: The Twin Snakes es un videojuego de acción y sigilo desarrollado por Silicon Knights y producido por Konami. Fue distribuido en el año 2004 para la consola GameCube de Nintendo.",
+  notes: "Imported from awesome-decomp-games. Requires your own game files.",
+  notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metal-gear-solid-the-twin-snakes.svg",
+    alt: "Metal Gear Solid: The Twin Snakes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
