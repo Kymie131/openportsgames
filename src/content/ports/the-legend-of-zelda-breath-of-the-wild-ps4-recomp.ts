@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaBreathOfTheWildPs4Recomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-breath-of-the-wild-ps4-recomp",
+  title: "The Legend of Zelda: Breath of the Wild (PS4 Recomp)",
+  game: "The Legend of Zelda: Breath of the Wild",
+  developers: ["iHaiDeeZ"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["ps4"],
+  status: "beta",
+  release: { version: "00.20", date: "2026-10-24" },
+  sources: ["https://github.com/iHaiDeeZ/BOTW"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch","Wii U"],
+  summary: "The Legend of Zelda: Breath of the Wild is a 2017 action-adventure video game published by Nintendo for Nintendo Switch, Wii U.",
+  summaryEs: "The Legend of Zelda: Breath of the Wild es un videojuego de acción y aventura de 2017 publicado por Nintendo para Nintendo Switch, Wii U.",
+  notes: "Fan-made recompilation of The Legend of Zelda: Breath of the Wild. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Legend of Zelda: Breath of the Wild. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-breath-of-the-wild.svg",
+    alt: "The Legend of Zelda: Breath of the Wild (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

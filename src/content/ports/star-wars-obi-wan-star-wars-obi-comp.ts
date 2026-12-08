@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starWarsObiWanStarWarsObiComp: Port = {
+  schema: "port",
+  id: "star-wars-obi-wan-star-wars-obi-comp",
+  title: "Star Wars: Obi-Wan (Star Wars: Obi Comp)",
+  game: "Star Wars: Obi-Wan",
+  developers: ["onedeck-launcher"],
+  publisher: "LucasArts",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.2.0", date: "2026-11-22" },
+  sources: ["https://github.com/onedeck-launcher/star-wars-obi-comp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Star Wars: Obi-Wan is a 2001 action-adventure video game published by LucasArts for Xbox.",
+  summaryEs: "Star Wars: Obi-Wan es un videojuego de acción y aventura de 2001 publicado por LucasArts para Xbox.",
+  notes: "Fan-made recompilation of Star Wars: Obi-Wan. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Star Wars: Obi-Wan. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/star-wars-obi-wan.svg",
+    alt: "Star Wars: Obi-Wan (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -3818,6 +3818,24 @@ import { tomClancySSplinterCellBlacklistProjectBlacklist360 } from "./tom-clancy
 import { wantedWeaponsOfFateXbox360Recompilation } from "./wanted-weapons-of-fate-xbox-360-recompilation";
 import { xMenOriginsWolverineAndroidPort } from "./x-men-origins-wolverine-android-port";
 import { xMenOriginsWolverineXmowNx } from "./x-men-origins-wolverine-xmow-nx";
+import { medalOfHonorFrontlineMohfrontlineRecomp } from "./medal-of-honor-frontline-mohfrontline-recomp";
+import { superMarioSunshineCubeshelfPal } from "./super-mario-sunshine-cubeshelf-pal";
+import { twilightPrincessDusklightSwitch } from "./twilight-princess-dusklight-switch";
+import { xenogearsProjectExodus } from "./xenogears-project-exodus";
+import { port007NightfireNightfireRemastered } from "./007-nightfire-nightfire-remastered";
+import { dragonBallZBudokaiTenkaichi3TenkaichiR36 } from "./dragon-ball-z-budokai-tenkaichi-3-tenkaichi-r36";
+import { grandTheftAutoViceCityStoriesGtaVcsRecomp } from "./grand-theft-auto-vice-city-stories-gta-vcs-recomp";
+import { cadenceOfHyruleCadenceOfHyruleRecomp } from "./cadence-of-hyrule-cadence-of-hyrule-recomp";
+import { metroidPrime4BeyondSalsburysteaks } from "./metroid-prime-4-beyond-salsburysteaks";
+import { paperMarioTheOrigamiKingOrigamikingrecomp } from "./paper-mario-the-origami-king-origamikingrecomp";
+import { theLegendOfZeldaBreathOfTheWildPs4Recomp } from "./the-legend-of-zelda-breath-of-the-wild-ps4-recomp";
+import { starWarsObiWanStarWarsObiComp } from "./star-wars-obi-wan-star-wars-obi-comp";
+import { battlefieldBadCompanyXbox360Recomp } from "./battlefield-bad-company-xbox-360-recomp";
+import { castlevaniaHarmonyOfDespairHarmonyrecomp } from "./castlevania-harmony-of-despair-harmonyrecomp";
+import { mirrorSEdgeMacMacmirror } from "./mirror-s-edge-mac-macmirror";
+import { tomClancySSplinterCellDoubleAgentScdaV1Recomp } from "./tom-clancy-s-splinter-cell-double-agent-scda-v1-recomp";
+import { elChavoKartChavesKartRecompiled } from "./el-chavo-kart-chaves-kart-recompiled";
+import { motorstormPacificRiftLinux } from "./motorstorm-pacific-rift-linux";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7635,4 +7653,22 @@ export const portCases: Port[] = [
   wantedWeaponsOfFateXbox360Recompilation,
   xMenOriginsWolverineAndroidPort,
   xMenOriginsWolverineXmowNx,
+  medalOfHonorFrontlineMohfrontlineRecomp,
+  superMarioSunshineCubeshelfPal,
+  twilightPrincessDusklightSwitch,
+  xenogearsProjectExodus,
+  port007NightfireNightfireRemastered,
+  dragonBallZBudokaiTenkaichi3TenkaichiR36,
+  grandTheftAutoViceCityStoriesGtaVcsRecomp,
+  cadenceOfHyruleCadenceOfHyruleRecomp,
+  metroidPrime4BeyondSalsburysteaks,
+  paperMarioTheOrigamiKingOrigamikingrecomp,
+  theLegendOfZeldaBreathOfTheWildPs4Recomp,
+  starWarsObiWanStarWarsObiComp,
+  battlefieldBadCompanyXbox360Recomp,
+  castlevaniaHarmonyOfDespairHarmonyrecomp,
+  mirrorSEdgeMacMacmirror,
+  tomClancySSplinterCellDoubleAgentScdaV1Recomp,
+  elChavoKartChavesKartRecompiled,
+  motorstormPacificRiftLinux,
 ];

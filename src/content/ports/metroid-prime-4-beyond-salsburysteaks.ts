@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidPrime4BeyondSalsburysteaks: Port = {
+  schema: "port",
+  id: "metroid-prime-4-beyond-salsburysteaks",
+  title: "Metroid Prime 4: Beyond (salsburysteaks)",
+  game: "Metroid Prime 4: Beyond",
+  developers: ["PlagueDrRiess"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.36", date: "2026-11-30" },
+  sources: ["https://github.com/PlagueDrRiess/salsburysteaks"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Metroid Prime 4: Beyond is a 2025 shooter video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Metroid Prime 4: Beyond es un videojuego de disparos de 2025 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Metroid Prime 4: Beyond. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metroid Prime 4: Beyond. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-prime-4-beyond.svg",
+    alt: "Metroid Prime 4: Beyond (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

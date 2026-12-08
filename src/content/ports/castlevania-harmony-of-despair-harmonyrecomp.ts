@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaHarmonyOfDespairHarmonyrecomp: Port = {
+  schema: "port",
+  id: "castlevania-harmony-of-despair-harmonyrecomp",
+  title: "Castlevania: Harmony of Despair (HarmonyRecomp)",
+  game: "Castlevania: Harmony of Despair",
+  developers: ["Wrexxial"],
+  publisher: "Konami",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-11-08" },
+  sources: ["https://github.com/Wrexxial/HarmonyRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Castlevania: Harmony of Despair is a 2010 action-adventure video game published by Konami for Xbox 360.",
+  summaryEs: "Castlevania: Harmony of Despair es un videojuego de acción y aventura de 2010 publicado por Konami para Xbox 360.",
+  notes: "Fan-made recompilation of Castlevania: Harmony of Despair. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Castlevania: Harmony of Despair. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-harmony-of-despair.svg",
+    alt: "Castlevania: Harmony of Despair (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

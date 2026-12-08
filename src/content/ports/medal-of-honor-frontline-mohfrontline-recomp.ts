@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const medalOfHonorFrontlineMohfrontlineRecomp: Port = {
+  schema: "port",
+  id: "medal-of-honor-frontline-mohfrontline-recomp",
+  title: "Medal of Honor: Frontline (MOHFrontline Recomp)",
+  game: "Medal of Honor: Frontline",
+  developers: ["goodshepherd23"],
+  publisher: "EA Games",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.5", date: "2026-11-23" },
+  sources: ["https://github.com/goodshepherd23/MOHFrontline-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["GameCube"],
+  summary: "Medal of Honor: Frontline is a 2002 shooter video game published by EA Games for GameCube.",
+  summaryEs: "Medal of Honor: Frontline es un videojuego de disparos de 2002 publicado por EA Games para GameCube.",
+  notes: "Fan-made recompilation of Medal of Honor: Frontline. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Medal of Honor: Frontline. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/medal-of-honor-frontline.svg",
+    alt: "Medal of Honor: Frontline (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

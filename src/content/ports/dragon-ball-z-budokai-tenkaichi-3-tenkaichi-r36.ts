@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZBudokaiTenkaichi3TenkaichiR36: Port = {
+  schema: "port",
+  id: "dragon-ball-z-budokai-tenkaichi-3-tenkaichi-r36",
+  title: "Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi R36)",
+  game: "Dragon Ball Z: Budokai Tenkaichi 3",
+  developers: ["impressivestay6355-cmyk"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "1.10", date: "2026-11-21" },
+  sources: ["https://github.com/impressivestay6355-cmyk/tenkaichi-r36"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2","Wii"],
+  summary: "Dragon Ball Z: Budokai Tenkaichi 3 is a 2007 fighting video game published by Bandai Namco Games for PlayStation 2, Wii.",
+  summaryEs: "Dragon Ball Z: Budokai Tenkaichi 3 es un videojuego de lucha de 2007 publicado por Bandai Namco Games para PlayStation 2, Wii.",
+  notes: "Fan-made source port of Dragon Ball Z: Budokai Tenkaichi 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai Tenkaichi 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-tenkaichi-3.svg",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

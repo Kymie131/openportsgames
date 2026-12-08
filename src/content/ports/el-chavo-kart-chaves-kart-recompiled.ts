@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const elChavoKartChavesKartRecompiled: Port = {
+  schema: "port",
+  id: "el-chavo-kart-chaves-kart-recompiled",
+  title: "El Chavo Kart (Chaves Kart Recompiled)",
+  game: "El Chavo Kart",
+  developers: ["saulob"],
+  publisher: "Slang",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-07" },
+  sources: ["https://github.com/saulob/el-chavo-kart-recompiled"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "El Chavo Kart is a 2014 racing video game published by Slang for Xbox 360.",
+  summaryEs: "El Chavo Kart es un videojuego de carreras de 2014 publicado por Slang para Xbox 360.",
+  notes: "Fan-made recompilation of El Chavo Kart. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de El Chavo Kart. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/el-chavo-kart.svg",
+    alt: "El Chavo Kart (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

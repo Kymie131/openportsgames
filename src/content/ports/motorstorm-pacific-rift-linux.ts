@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const motorstormPacificRiftLinux: Port = {
+  schema: "port",
+  id: "motorstorm-pacific-rift-linux",
+  title: "MotorStorm: Pacific Rift (Linux/Vulkan)",
+  game: "MotorStorm: Pacific Rift",
+  developers: ["millennium-h4x0r"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-12-08" },
+  sources: ["https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 3"],
+  summary: "MotorStorm: Pacific Rift is a 2008 racing video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "MotorStorm: Pacific Rift es un videojuego de carreras de 2008 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of MotorStorm: Pacific Rift. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de MotorStorm: Pacific Rift. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/motorstorm-pacific-rift.svg",
+    alt: "MotorStorm: Pacific Rift (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

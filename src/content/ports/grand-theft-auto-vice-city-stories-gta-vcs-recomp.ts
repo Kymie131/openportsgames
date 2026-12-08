@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoViceCityStoriesGtaVcsRecomp: Port = {
+  schema: "port",
+  id: "grand-theft-auto-vice-city-stories-gta-vcs-recomp",
+  title: "Grand Theft Auto: Vice City Stories (gta-vcs-recomp)",
+  game: "Grand Theft Auto: Vice City Stories",
+  developers: ["gothamor"],
+  publisher: "Rockstar Games",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-14" },
+  sources: ["https://github.com/gothamor/gta-vcs-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation Portable","PlayStation 2"],
+  summary: "Grand Theft Auto: Vice City Stories is a 2006 action-adventure video game published by Rockstar Games for PlayStation Portable, PlayStation 2.",
+  summaryEs: "Grand Theft Auto: Vice City Stories es un videojuego de acción y aventura de 2006 publicado por Rockstar Games para PlayStation Portable, PlayStation 2.",
+  notes: "Fan-made recompilation of Grand Theft Auto: Vice City Stories. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Grand Theft Auto: Vice City Stories. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-vice-city-stories.svg",
+    alt: "Grand Theft Auto: Vice City Stories (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

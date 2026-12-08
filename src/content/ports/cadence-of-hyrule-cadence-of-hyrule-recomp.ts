@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cadenceOfHyruleCadenceOfHyruleRecomp: Port = {
+  schema: "port",
+  id: "cadence-of-hyrule-cadence-of-hyrule-recomp",
+  title: "Cadence of Hyrule (Cadence of Hyrule Recomp)",
+  game: "Cadence of Hyrule",
+  developers: ["SilvioDiaz"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-11-11" },
+  sources: ["https://github.com/SilvioDiaz/cadence-pc-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Cadence of Hyrule is a 2019 music video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Cadence of Hyrule es un videojuego de música de 2019 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Cadence of Hyrule. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Cadence of Hyrule. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cadence-of-hyrule.svg",
+    alt: "Cadence of Hyrule (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

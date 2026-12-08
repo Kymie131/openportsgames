@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port007NightfireNightfireRemastered: Port = {
+  schema: "port",
+  id: "007-nightfire-nightfire-remastered",
+  title: "007: Nightfire (NightFire Remastered)",
+  game: "007: Nightfire",
+  developers: ["papand7"],
+  publisher: "EA Games",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.6", date: "2026-11-25" },
+  sources: ["https://github.com/papand7/007-NightFire-Remastered"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["GameCube","PlayStation 2","Xbox"],
+  summary: "007: Nightfire is a 2002 shooter video game published by EA Games for GameCube, PlayStation 2, Xbox.",
+  summaryEs: "007: Nightfire es un videojuego de disparos de 2002 publicado por EA Games para GameCube, PlayStation 2, Xbox.",
+  notes: "Fan-made recompilation of 007: Nightfire. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de 007: Nightfire. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/007-nightfire.svg",
+    alt: "007: Nightfire (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

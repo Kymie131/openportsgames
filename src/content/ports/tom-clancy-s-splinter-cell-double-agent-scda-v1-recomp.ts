@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tomClancySSplinterCellDoubleAgentScdaV1Recomp: Port = {
+  schema: "port",
+  id: "tom-clancy-s-splinter-cell-double-agent-scda-v1-recomp",
+  title: "Tom Clancy's Splinter Cell: Double Agent (SCDA V1 Recomp)",
+  game: "Tom Clancy's Splinter Cell: Double Agent",
+  developers: ["760hdz-creator"],
+  publisher: "Ubisoft",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.22", date: "2026-12-06" },
+  sources: ["https://github.com/760hdz-creator/SCDA360pcport"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360","PlayStation 3","Windows"],
+  summary: "Tom Clancy's Splinter Cell: Double Agent is a 2006 action-adventure video game published by Ubisoft for Xbox 360, PlayStation 3, Windows.",
+  summaryEs: "Tom Clancy's Splinter Cell: Double Agent es un videojuego de acción y aventura de 2006 publicado por Ubisoft para Xbox 360, PlayStation 3, Windows.",
+  notes: "Fan-made recompilation of Tom Clancy's Splinter Cell: Double Agent. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tom Clancy's Splinter Cell: Double Agent. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-double-agent.svg",
+    alt: "Tom Clancy's Splinter Cell: Double Agent (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

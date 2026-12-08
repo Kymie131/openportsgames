@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mirrorSEdgeMacMacmirror: Port = {
+  schema: "port",
+  id: "mirror-s-edge-mac-macmirror",
+  title: "Mirror's Edge (Mac, macMirror)",
+  game: "Mirror's Edge",
+  developers: ["captain-courageous"],
+  publisher: "Electronic Arts",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["macos"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-22" },
+  sources: ["https://github.com/captain-courageous/macMirror"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 3","Windows","Xbox 360"],
+  summary: "Mirror's Edge is a 2008 action-adventure video game published by Electronic Arts for PlayStation 3, Windows, Xbox 360.",
+  summaryEs: "Mirror's Edge es un videojuego de acción y aventura de 2008 publicado por Electronic Arts para PlayStation 3, Windows, Xbox 360.",
+  notes: "Fan-made recompilation of Mirror's Edge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Mirror's Edge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mirror-s-edge.svg",
+    alt: "Mirror's Edge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
