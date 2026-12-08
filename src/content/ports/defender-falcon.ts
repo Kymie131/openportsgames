@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const defenderFalcon: Port = {
+  schema: "port",
+  id: "defender-falcon",
+  title: "Defender (Falcon)",
+  game: "Defender",
+  developers: ["therealsark02"],
+  publisher: "Williams Electronics",
+  originalYear: 1980,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.02", date: "2025-08-17" },
+  sources: ["https://github.com/therealsark02/defender"],
+  license: { spdx: "BSD-2-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Defender is a 1980 shooter video game published by Williams Electronics for Arcade.",
+  summaryEs: "Defender es un videojuego de disparos de 1980 publicado por Williams Electronics para Arcade.",
+  notes: "Fan-made source port of Defender. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Defender. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/defender.svg",
+    alt: "Defender (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

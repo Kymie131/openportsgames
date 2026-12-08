@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const punchOutPunchDrunk: Port = {
+  schema: "port",
+  id: "punch-out-punch-drunk",
+  title: "Punch-Out!! (Punch-Drunk)",
+  game: "Punch-Out!!",
+  developers: ["Mr-Shizzy"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "linux"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-27" },
+  sources: ["https://github.com/Mr-Shizzy/Punch-Drunk"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Wii"],
+  summary: "Punch-Out!! is a 2009 sports video game published by Nintendo for Wii.",
+  summaryEs: "Punch-Out!! es un videojuego de deportes de 2009 publicado por Nintendo para Wii.",
+  notes: "Fan-made recompilation of Punch-Out!!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Punch-Out!!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/punch-out.svg",
+    alt: "Punch-Out!! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

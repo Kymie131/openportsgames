@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const borderlands2AndroidRecomp: Port = {
+  schema: "port",
+  id: "borderlands-2-android-recomp",
+  title: "Borderlands 2 (Android Recomp)",
+  game: "Borderlands 2",
+  developers: ["james2doyle"],
+  publisher: "2K Games",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "1.4.2", date: "2026-12-08" },
+  sources: ["https://github.com/james2doyle/borderlands-2-android-recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Borderlands 2 is a 2012 shooter video game published by 2K Games for Xbox 360.",
+  summaryEs: "Borderlands 2 es un videojuego de disparos de 2012 publicado por 2K Games para Xbox 360.",
+  notes: "Fan-made recompilation of Borderlands 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Borderlands 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/borderlands-2.svg",
+    alt: "Borderlands 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

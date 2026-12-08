@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theHouseOfTheDeadIiiRecompiled: Port = {
+  schema: "port",
+  id: "the-house-of-the-dead-iii-recompiled",
+  title: "The House of the Dead III (Recompiled)",
+  game: "The House of the Dead III",
+  developers: ["Kerubu"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-07" },
+  sources: ["https://github.com/Kerubu/hotd3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "The House of the Dead III is a 2002 shooter video game published by Sega for Arcade.",
+  summaryEs: "The House of the Dead III es un videojuego de disparos de 2002 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of The House of the Dead III. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The House of the Dead III. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead-iii.svg",
+    alt: "The House of the Dead III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,149 +1,74 @@
-# Missing ports backlog - 2026-12-01
+# Missing ports backlog - 2026-12-08
 
-Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **111** candidatos reales.
+Diferencia entre el catálogo y awesome-decomp-games. **648** proyectos con release no aparecen por repo; tras excluir emuladores, launchers, herramientas y juegos open source que no son ports, quedan **41** candidatos reales.
+
+> Lote del 2026-12-08: se añadieron **138** fichas con metadatos verificados (año, editorial, género y sistema original) y se descartaron duplicados y herramientas. Los restantes son en su mayoría emuladores, ports de PS5/jailbreak y proyectos que requieren revisión manual.
 
 ## Por plataforma
 
 | Plataforma | Candidatos |
 | --- | ---: |
-| PS2 | 13 |
-| Xbox 360 | 12 |
-| Switch | 11 |
-| PS1 | 8 |
-| Arcade | 8 |
-| DS | 7 |
-| Xbox | 7 |
-| SNES | 6 |
-| GameCube | 6 |
-| PSP | 5 |
-| N64 | 5 |
-| Mobile | 4 |
-| 3DS | 4 |
-| Switch 2 | 3 |
-| Wii | 3 |
+| PS2 | 6 |
+| Xbox 360 | 6 |
+| Switch 2 | 5 |
+| Switch | 5 |
+| GameCube | 4 |
+| N64 | 3 |
+| DS | 2 |
 | NES | 2 |
-| Genesis | 2 |
+| PS1 | 2 |
+| Xbox | 1 |
+| PS3 | 1 |
+| Mobile | 1 |
 | PS5 | 1 |
-| PS4 | 1 |
-| Wii U | 1 |
-| Dreamcast | 1 |
-| Other | 1 |
+| Genesis | 1 |
+| Arcade | 1 |
 
-## Candidatos
+## Candidatos restantes
 
-| Juego | Plataforma | Tipo | Release | Repo | Score |
-| --- | --- | --- | --- | --- | ---: |
-| Shattered Pixel Dungeon | Mobile | decompilation | v4.0.3 | [00-Evan/shattered-pixel-dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) | 4.4 |
-| Midnight Club: Los Angeles Complete Edition (mcla-recomp) | Xbox 360 | static-recomp | v0.3.17 | [RenanQueiroz/mcla-recomp](https://github.com/RenanQueiroz/mcla-recomp) | 4.35 |
-| Pokopia (Pokopia Recomp) | Switch | static-recomp | v0.2.0 | [drakolordx7/switch2-recomp](https://github.com/drakolordx7/switch2-recomp) | 4.35 |
-| Pokémon Fulldex | DS | static-recomp | v1.8.0 | [mamesj/fulldex](https://github.com/mamesj/fulldex) | 4.35 |
-| The Legend of Zelda: Ocarina of Time (Switch 2) (PS5_Longshot (Longshot for the PlayStation 5)) | Switch 2 | static-recomp | v0.1.3 | [heydemoura/PS5_Longshot](https://github.com/heydemoura/PS5_Longshot) | 4.35 |
-| PCSX2x6 | PS2 | source-port | v0.2.20 | [PS2Homebrew-arcade/pcsx2x6](https://github.com/PS2Homebrew-arcade/pcsx2x6) | 4.35 |
-| Lemuroid | Mobile | decompilation | 1.17.0 | [Swordfish90/Lemuroid](https://github.com/Swordfish90/Lemuroid) | 4.2 |
-| Lichii | Switch | decompilation | build-457 | [zortos293/Lichii](https://github.com/zortos293/Lichii) | 4.2 |
-| PlayStation 2 (PCSX2) | PS2 | decompilation | v2.8.2 | [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) | 4.2 |
-| PS5 (AnyPS5) | PS5 | decompilation | v0.1.5 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | 4.2 |
-| 007: Nightfire (007: NightFire Remastered (PC)) | PS2 | static-recomp | v1.6.6 | [papand7/007-NightFire-Remastered](https://github.com/papand7/007-NightFire-Remastered) | 4.15 |
-| Dragon Quest IV: Chapters of the Chosen (DQIV-Recompiled) | DS | static-recomp | 1.5 | [GoldieLeGenie/DQIV-Recompiled](https://github.com/GoldieLeGenie/DQIV-Recompiled) | 4.15 |
-| Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation)) | PS2 | static-recomp | v0.3.0 | [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) | 4.15 |
-| Super Mario 3D Land Recompiled | 3DS | static-recomp | v1.1.10 | [Okxmir/super-mario-3d-land-recompiled](https://github.com/Okxmir/super-mario-3d-land-recompiled) | 4.15 |
-| The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn) | Switch 2 | static-recomp | v1.1.9 | [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) | 4.15 |
-| The Urbz: Sims in the City (Xbox) (The Urbz: Sims in the City - Static Recompilation) | Xbox | static-recomp | v0.6.0 | [abilliontokens/urbz-recomp](https://github.com/abilliontokens/urbz-recomp) | 4.15 |
-| Gravity Rush Remastered / Gravity Rush 2 (GRport) | PS4 | source-port | v0.5.3 | [qnfn/GRport](https://github.com/qnfn/GRport) | 4.15 |
-| Breath of the Wild (BOTW Recompiled) | Wii U | static-recomp | v0.1.2 | [ryderclanky/BotW-Native](https://github.com/ryderclanky/BotW-Native) | 4.1 |
-| Mesen (MesenCE) | NES | static-recomp | 2.2.1 | [nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE) | 4 |
-| jgenesis | Genesis | decompilation | v0.15.1 | [jsgroth/jgenesis](https://github.com/jsgroth/jgenesis) | 4 |
-| Nestopia | NES | decompilation | 2.0.0 | [0ldsk00l/nestopia](https://github.com/0ldsk00l/nestopia) | 4 |
-| Resident Evil (resident-evil-pc-decomp) | PS1 | decompilation | residentevil-v1.4.3 | [ecruells/resident-evil-pc-decomp](https://github.com/ecruells/resident-evil-pc-decomp) | 4 |
-| Castlevania: Harmony of Despair (HarmonyRecomp) | Xbox 360 | static-recomp | v0.6.0 | [Wrexxial/HarmonyRecomp](https://github.com/Wrexxial/HarmonyRecomp) | 3.95 |
-| Crash Tag Team Racing (Crash Tag Team Racing PC) | PS2 | static-recomp | v1.4.1 | [Miguel0827/Crash-Tag-Team-Racing-PC](https://github.com/Miguel0827/Crash-Tag-Team-Racing-PC) | 3.95 |
-| Earthbound Companion | SNES | static-recomp | v1.0.35 | [rages4calm/earthbound-companion](https://github.com/rages4calm/earthbound-companion) | 3.95 |
-| FINAL FANTASY VII (FF7Recomp) | Mobile | static-recomp | v2.0.10 | [bhuiyah/ff7-recomp-android](https://github.com/bhuiyah/ff7-recomp-android) | 3.95 |
-| Grand Theft Auto: Chinatown Wars (Chinatown Wars PSP recomp) | DS | static-recomp | v0.1.5 | [highcmd/chinatown-wars-psp-recomp](https://github.com/highcmd/chinatown-wars-psp-recomp) | 3.95 |
-| Luigi's Mansion 3 (Hotel Luigi) | Switch | static-recomp | v0.2.16 | [Zexyen/Hotel-Luigi](https://github.com/Zexyen/Hotel-Luigi) | 3.95 |
-| Max Payne 3 (Max Payne 3 RePrescribed) | Xbox 360 | static-recomp | 1.0.5 | [ChaosTheory1075/mp3-ps5](https://github.com/ChaosTheory1075/mp3-ps5) | 3.95 |
-| Metroid Prime 4: Beyond (Metroid Prime 4 PC Recomp) | Switch | static-recomp | v0.4.23 | [jaigner-hub/metroid-prime-4-recomp](https://github.com/jaigner-hub/metroid-prime-4-recomp) | 3.95 |
-| Metroid Prime 4: Beyond (salsburysteaks) | Switch | static-recomp | v2026.11.36 | [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) | 3.95 |
-| PCSX2 (PCSX2 Reliquary) | PS2 | static-recomp | v1.10.0-reliquary | [DiscoStarslayer/pcsx2-reliquary](https://github.com/DiscoStarslayer/pcsx2-reliquary) | 3.95 |
-| Pokémon Scarlet (Tera Recomp) | Switch | static-recomp | v0.5.1 | [tukidev-lgtm/Tera-recomp](https://github.com/tukidev-lgtm/Tera-recomp) | 3.95 |
-| Digimon World 3 (dw3 (Digimon World 2003 handheld port)) | PS1 | source-port | v0.9.3 | [al4xdev/digimon-world-3-definitive-edition](https://github.com/al4xdev/digimon-world-3-definitive-edition) | 3.95 |
-| Dragon Quest IX: Sentinels of the Starry Skies (dqix-enhanced) | DS | source-port | v36.3 | [sackchief/dqix-enhanced](https://github.com/sackchief/dqix-enhanced) | 3.95 |
-| Mario Kart Wii - Service Pack (mkw-sp) | Wii | source-port | v0.1.12 | [mkw-sp/mkw-sp](https://github.com/mkw-sp/mkw-sp) | 3.95 |
-| Pokémon Brilliant Diamond (Strahlender XNU) | Switch | source-port | installer-v0.1.6 | [Veemyu/strahlender-xnu](https://github.com/Veemyu/strahlender-xnu) | 3.95 |
-| Ridge Racer Type 4 (Ridge Racer Type 4 PC Port) | PS1 | source-port | 0.4.1 | [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) | 3.95 |
-| Super Mario Sunshine (sms-port (zeranemesis, PAL)) | GameCube | source-port | cubeshelf-v0.3.3 | [zeranemesis/sms-port](https://github.com/zeranemesis/sms-port) | 3.95 |
-| The Legend of Zelda: Ocarina of Time (Switch 2) (NX2navi) | Switch 2 | source-port | v0.12.0 | [ZuanCrisp/NX2Navi-Zelda-OOT-Port](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port) | 3.95 |
-| Xenogears (Xenogears PC port (Project Exodus)) | PS1 | source-port | v2026.11.40 | [EtherAura/xenogears-pc](https://github.com/EtherAura/xenogears-pc) | 3.95 |
-| Battlefield: Bad Company (Battlefield: Bad Company PC (ReXGlue recompilation)) | Xbox 360 | static-recomp | v1.4.0 | [erutoruru/Battlefield-Bad-Company-Recomp-Project](https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project) | 3.9 |
-| God Hand (God Hand (PS2) - Native Android Static Recompilation Port) | PS2 | static-recomp | v2.3 | [owaissseeee/godhand-android-port](https://github.com/owaissseeee/godhand-android-port) | 3.9 |
-| Yu-Gi-Oh! GX Tag Force (Tag Force Recomp (preview)) | PSP | static-recomp | v0.6.0 | [Artknighty/tagforcerecomp-preview](https://github.com/Artknighty/tagforcerecomp-preview) | 3.9 |
-| Zone of the Enders (ZOE-Recompiled) | PS2 | static-recomp | v1.1.0 | [Yaz-Myst/ZOE-Recompiled](https://github.com/Yaz-Myst/ZOE-Recompiled) | 3.9 |
-| Need for Speed: Hot Pursuit 2 (NFSHP2 Native PS2 Port) | PS2 | source-port | Release_1.0.1_hotfix | [Romalu86/NFSHP2_NativePS2Port](https://github.com/Romalu86/NFSHP2_NativePS2Port) | 3.9 |
-| In the Groove (ITGMania) | Arcade | decompilation | v1.3.0 | [itgmania/itgmania](https://github.com/itgmania/itgmania) | 3.8 |
-| Animal Crossing: City Folk (Animal Crossing: City Folk Recompiled) | Wii | static-recomp | v1.0.4 | [rob646464/city-folk-recompiled](https://github.com/rob646464/city-folk-recompiled) | 3.75 |
-| Dark Cloud (DC_Recomp) | PS2 | static-recomp | v0.7.0 | [TheBozos/DC_Recomp](https://github.com/TheBozos/DC_Recomp) | 3.75 |
-| Inazuma Eleven 3: Sekai heno Chousen!! The Ogre (Inazuma Eleven 3: The Ogre — Recomp) | DS | static-recomp | v0.1.41 | [matheus2x/ie3ogre-nds-recomp](https://github.com/matheus2x/ie3ogre-nds-recomp) | 3.75 |
-| Medal of Honor: Frontline (Medal of Honor: Frontline (Recompiled)) | GameCube | static-recomp | v0.2.5 | [goodshepherd23/MOHFrontline-Recomp](https://github.com/goodshepherd23/MOHFrontline-Recomp) | 3.75 |
-| Saru Get You: Saru Saru Daisakusen (Ape Escape Mind Over Monkey) | PSP | static-recomp | v0.3.1 | [jackgllghr/bigmission-recomp](https://github.com/jackgllghr/bigmission-recomp) | 3.75 |
-| Street Fighter Alpha 3 (Street-Alpha-3-Dreamcast-Recomp) | Dreamcast | static-recomp | v0.2.18 | [irnutsmurt/Street-Alpha-3-Dreamcast-Recomp](https://github.com/irnutsmurt/Street-Alpha-3-Dreamcast-Recomp) | 3.75 |
-| Streets of Rage Collection | Genesis | static-recomp | v2.9.8 | [OriginalSwayze/Streets-of-Rage-Collection-Recomp](https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp) | 3.75 |
-| Super Mario RPG: Legend of the Seven Stars (SuperMarioRPGRecomp) | SNES | static-recomp | v0.0.5 | [mstan/SuperMarioRPGRecomp](https://github.com/mstan/SuperMarioRPGRecomp) | 3.75 |
-| Power Drift (LikeTheWind) | Arcade | source-port | v1.6 | [hojoworks/likethewind](https://github.com/hojoworks/likethewind) | 3.75 |
-| Custom Robo (Custom Robo Recomp) | GameCube | static-recomp | v0.1.2 | [alexander-clawthorne/custom-robo-recomp](https://github.com/alexander-clawthorne/custom-robo-recomp) | 3.7 |
-| Harry Potter and the Prisoner of Azkaban (Xbox) (HP-POA-Xbox-Recomp) | Xbox | static-recomp | v0.2.1 | [MiddleDucky/HP-POA-Xbox-Recomp](https://github.com/MiddleDucky/HP-POA-Xbox-Recomp) | 3.7 |
-| New Super Mario Bros. 2 (New Super Mario Bros. 2 Recompiled) | 3DS | static-recomp | v1.1.4 | [Okxmir/new-super-mario-bros-2-recompiled](https://github.com/Okxmir/new-super-mario-bros-2-recompiled) | 3.7 |
-| Pokémon X and Y (Pokémon X Recomp Android) | 3DS | static-recomp | v0.1.2 | [jhounson77/PokemonX-RecompAndroid](https://github.com/jhounson77/PokemonX-RecompAndroid) | 3.7 |
-| The King of Fighters XII (typex2-recomp) | Arcade | static-recomp | v0.7.6 | [PabloVSouza/typex2-recomp](https://github.com/PabloVSouza/typex2-recomp) | 3.7 |
-| Conker's Bad Fur Day (Conker-PS3-Port) | N64 | source-port | 2.0 | [MattyKen619/Conker-PS3-Port](https://github.com/MattyKen619/Conker-PS3-Port) | 3.7 |
-| Super Mario Galaxy (GalaxyQuest (Meta Quest 3 VR)) | Wii | decompilation | v0.1.12 | [bigmak94/GalaxyQuest](https://github.com/bigmak94/GalaxyQuest) | 3.7 |
-| Auto Modellista (automodellista-recomp) | Xbox | static-recomp | v2026.12.0 | [apexJCL/automodellista-recomp](https://github.com/apexJCL/automodellista-recomp) | 3.55 |
-| Planet Harriers (Planet Harriers - Recomp) | Arcade | static-recomp | 0.3 | [PocketLucho/Planet-Harriers---Recompilation](https://github.com/PocketLucho/Planet-Harriers---Recompilation) | 3.55 |
-| Star Wars: Knights of the Old Republic (kotor-recomp) | Xbox | static-recomp | v0.1.0 | [sp00nznet/kotor-recomp](https://github.com/sp00nznet/kotor-recomp) | 3.55 |
-| The Warriors (The Warriors - XBERecomp) | Xbox | static-recomp | v0.2.0-alpha | [Antriksh1984/TheWarriors-XBERecomp](https://github.com/Antriksh1984/TheWarriors-XBERecomp) | 3.55 |
-| PSCoverDL | PS1 | decompilation | v1.1 | [xlenore/pscoverdl](https://github.com/xlenore/pscoverdl) | 3.55 |
-| Beach Spikers: Virtua Beach Volleyball (Beach Recomp) | GameCube | static-recomp | v1.0.8 | [kobayashi90/beach_recomp](https://github.com/kobayashi90/beach_recomp) | 3.5 |
-| Cyber Troopers Virtual-On Oratorio Tangram (Oratan-recomp) | Xbox 360 | static-recomp | 0.4.1 | [kitaaaaaa/Oratan-recomp](https://github.com/kitaaaaaa/Oratan-recomp) | 3.5 |
-| Shadow Fight 2 (SF2Recomp) | Switch | static-recomp | v0.3.0 | [bipinkrish/sf2recomp](https://github.com/bipinkrish/sf2recomp) | 3.5 |
-| Beast Busters: Second Nightmare | Arcade | source-port | v0.1.3 | [QuietClubGames/ReBusters2nd](https://github.com/QuietClubGames/ReBusters2nd) | 3.5 |
-| Buriki One | Arcade | source-port | v0.1.3 | [QuietClubGames/ReBuriki](https://github.com/QuietClubGames/ReBuriki) | 3.5 |
-| 2 Ship 2 Harkinian (2 Ship 2 Harkinian [Android]) | N64 | decompilation | v5.0.1.ports.5 | [linkzenic/2ship2harkinian-Ports](https://github.com/linkzenic/2ship2harkinian-Ports) | 3.45 |
-| Disney's Aladdin (SNES) (Aladdin (SNES) decompilation) | SNES | decompilation | v1.04 | [jeff-strutb/aladdinsvhc](https://github.com/jeff-strutb/aladdinsvhc) | 3.45 |
-| Pokemon Black / Pokemon White (Eidos) | DS | decompilation | v0.2.7 | [Project-Holon/eidos](https://github.com/Project-Holon/eidos) | 3.45 |
-| Pokémon Mystery Dungeon: Explorers of Sky (pmdsky-debug (symbol database)) | DS | decompilation | v0.12.1+80f28e0cac | [UsernameFodder/pmdsky-debug](https://github.com/UsernameFodder/pmdsky-debug) | 3.45 |
-| SuperSnes9x | SNES | decompilation | 1.63.32 | [shanytc/snes9x](https://github.com/shanytc/snes9x) | 3.45 |
-| Battlefield: Bad Company (Battlefield: Bad Company (Xbox 360 Recomp)) | Xbox 360 | static-recomp | beta-2.0 | [solidussnake95/battlefield-bad-company-xbox360-recomp-](https://github.com/solidussnake95/battlefield-bad-company-xbox360-recomp-) | 3.35 |
-| Breath of Fire IV (Breath of Fire IV recomp) | PS1 | static-recomp | v0.2.0 | [plaught-armor/bof4-recomp](https://github.com/plaught-armor/bof4-recomp) | 3.35 |
-| Castlevania 64 | N64 | static-recomp | v0.5.0 | [RevoSucks/CV64Recomp](https://github.com/RevoSucks/CV64Recomp) | 3.35 |
-| Castlevania: Harmony of Despair (Harmony Recomp) | Xbox 360 | static-recomp | 1.0.0 | [BLSNCVS/Castlevania-Harmony-of-Despair-Recomp](https://github.com/BLSNCVS/Castlevania-Harmony-of-Despair-Recomp) | 3.35 |
-| El Chavo Kart (Chaves Kart (El Chavo Kart) Recompiled) | Xbox 360 | static-recomp | v0.1.0 | [saulob/el-chavo-kart-recompiled](https://github.com/saulob/el-chavo-kart-recompiled) | 3.35 |
-| Far Cry Instincts Evolution (Far Cry Instincts Evolution Recomp) | Xbox | static-recomp | v0.1.0 | [bassobr/Far-Cry-Instincts-Evolution-Recomp](https://github.com/bassobr/Far-Cry-Instincts-Evolution-Recomp) | 3.35 |
-| Fire Emblem Fates: Special Edition (FE Fates SE Recomp) | 3DS | static-recomp | Release | [Suuumiii/FE-Fates-SE-recomp](https://github.com/Suuumiii/FE-Fates-SE-recomp) | 3.35 |
-| Marvel Ultimate Alliance 3: The Black Order (MUA3 Recomp) | Switch | static-recomp | v0.1.1 | [VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp](https://github.com/VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp) | 3.35 |
-| Max Payne 3 (MP3-PS4) | Xbox 360 | static-recomp | v02.00 | [iHaiDeeZ/MP3-PS4](https://github.com/iHaiDeeZ/MP3-PS4) | 3.35 |
-| Metal Gear Acid (Metal Gear Acid Recomp) | PSP | static-recomp | v0.2.0 | [Tzeentchnet/MetalGearAcid-Recomp](https://github.com/Tzeentchnet/MetalGearAcid-Recomp) | 3.35 |
-| Metal Gear Acid 2 (Metal Gear Acid 2 Recomp) | PSP | static-recomp | v0.1.1 | [Tzeentchnet/MetalGearAcid2-Recomp](https://github.com/Tzeentchnet/MetalGearAcid2-Recomp) | 3.35 |
-| Tekken: Dark Resurrection (PSP Recomp) | PSP | static-recomp | v0.1.0 | [gasparegas/tkdr-recomp](https://github.com/gasparegas/tkdr-recomp) | 3.35 |
-| The King of Fighters Neowave (The King of Fighters Neowave XBE Recomp) | Xbox | static-recomp | v1.0.0 | [bromurok/TheKingofFightersNeowaveRecomp](https://github.com/bromurok/TheKingofFightersNeowaveRecomp) | 3.35 |
-| The Legend of Zelda: Breath of the Wild (BOTW (PS4 recomp)) | Switch | static-recomp | v00.20 | [iHaiDeeZ/BOTW](https://github.com/iHaiDeeZ/BOTW) | 3.35 |
-| The Sims 3 (Xbox 360) (Sims3-NX) | Xbox 360 | static-recomp | v0.1.1 | [Zumoly/sims3-nx](https://github.com/Zumoly/sims3-nx) | 3.35 |
-| Uniracers (redcomp-dream) | SNES | static-recomp | v0.1.2 | [fselich/redcomp-dream](https://github.com/fselich/redcomp-dream) | 3.35 |
-| Ys Book I & II (YsRecomp) | Other | static-recomp | v1.0 | [Fabiano-Gelain/YsRecomp](https://github.com/Fabiano-Gelain/YsRecomp) | 3.35 |
-| Defender (Falcon) | Arcade | source-port | v1.02 | [therealsark02/defender](https://github.com/therealsark02/defender) | 3.3 |
-| King's Field: The Ancient City (Holyland) | PS2 | decompilation | v0.3.1 | [Voicedrew11/holyland](https://github.com/Voicedrew11/holyland) | 3.25 |
-| The Legend of Zelda: Twilight Princess (dusklight (HayatoG Switch fork)) | GameCube | decompilation | switch-v1.4.3-20260702 | [HayatoG/dusklight](https://github.com/HayatoG/dusklight) | 3.25 |
-| BackStab HD (BackStabRecomp) | Mobile | static-recomp | 0.1 | [jessicanataliagta/BackStabRecomp](https://github.com/jessicanataliagta/BackStabRecomp) | 3.15 |
-| Cars Race-O-Rama (Cars-Race-O-Rama-Recompiled) | Xbox 360 | static-recomp | v0.1 | [m1ndcrap/Cars-Race-O-Rama-Recompiled](https://github.com/m1ndcrap/Cars-Race-O-Rama-Recompiled) | 3.15 |
-| Drakengard (Drakengard-PC) | PS2 | static-recomp | v1.0.0 | [Berry-Wilson/Drakengard-PC](https://github.com/Berry-Wilson/Drakengard-PC) | 3.15 |
-| Emergency Call Ambulance (Emergency Call Ambulance - Static Recompilation) | Arcade | static-recomp | v0.2.0 | [thefixinhixon/emergency-call-ambulance-recomp](https://github.com/thefixinhixon/emergency-call-ambulance-recomp) | 3.15 |
-| Galerians (Galerians Recompiled) | PS1 | static-recomp | v0.1.1 | [goodshepherd23/Galerians-Recompiled](https://github.com/goodshepherd23/Galerians-Recompiled) | 3.15 |
-| GoldenEye 007 (GoldenEye-Recomp-Server (online play for GoldenEye recomp)) | N64 | static-recomp | GEserver1.0 | [SunJaycy/GoldenEye-Recomp-Server](https://github.com/SunJaycy/GoldenEye-Recomp-Server) | 3.15 |
-| Hexic HD (Hexic HD Recompiled) | Xbox 360 | static-recomp | v0.1.0 | [josiahg2502-glitch/HexicHDRecompiled](https://github.com/josiahg2502-glitch/HexicHDRecompiled) | 3.15 |
-| Pokémon Legends: Z-A (PLZA-Recomp) | Switch | static-recomp | v1.1.0-rc8-appimage | [linuxopt/plza-recomp](https://github.com/linuxopt/plza-recomp) | 3.15 |
-| Sonic Adventure 2: Battle (Sonic-Adventure-2-Battle-Recompiled) | GameCube | static-recomp | v1.1.0 | [sonsegajp/Sonic-Adventure-2-Battle-Recompiled](https://github.com/sonsegajp/Sonic-Adventure-2-Battle-Recompiled) | 3.15 |
-| BS Excitebike: Mario Bun Bun Battle Stadium (Excitebike: Bun Bun Mario Battle decompilation and native PC port) | SNES | source-port | Release | [Tenome/Excitebike--Bun-Bun-Mario-Battle](https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle) | 3.15 |
-| Paper Mario 64 (PaperBoat (Android)) | N64 | source-port | V1.1 | [JayElDragon/Paper-Boat-Android-Port](https://github.com/JayElDragon/Paper-Boat-Android-Port) | 3.15 |
-| Fatal Frame 1 | PS2 | decompilation | FullMatch | [Mikompilation/Himuro](https://github.com/Mikompilation/Himuro) | 2.85 |
-| Resident Evil (biohazard-vita) | PS1 | decompilation | 1.0 | [KiddRwxSsj/biohazard-vita](https://github.com/KiddRwxSsj/biohazard-vita) | 2.65 |
+| Juego | Plataforma | Tipo | Release | Repo |
+| --- | --- | --- | --- | --- |
+| In the Groove (ITGMania) | Arcade | decompilation | v1.3.0 | [itgmania/itgmania](https://github.com/itgmania/itgmania) |
+| Pokémon Fulldex | DS | static-recomp | v1.8.0 | [mamesj/fulldex](https://github.com/mamesj/fulldex) |
+| Pokémon Mystery Dungeon: Explorers of Sky (pmdsky-debug (symbol database)) | DS | decompilation | v0.12.1+5ab2adc61b | [UsernameFodder/pmdsky-debug](https://github.com/UsernameFodder/pmdsky-debug) |
+| Dolphin VR Redux | GameCube | decompilation | v0.6 | [iChris4/dolphinXR](https://github.com/iChris4/dolphinXR) |
+| Medal of Honor: Frontline (Medal of Honor: Frontline (Recompiled)) | GameCube | static-recomp | v0.2.5 | [goodshepherd23/MOHFrontline-Recomp](https://github.com/goodshepherd23/MOHFrontline-Recomp) |
+| Super Mario Sunshine (sms-port (zeranemesis, PAL)) | GameCube | source-port | cubeshelf-v0.3.3 | [zeranemesis/sms-port](https://github.com/zeranemesis/sms-port) |
+| The Legend of Zelda: Twilight Princess (dusklight (HayatoG Switch fork)) | GameCube | decompilation | switch-v1.4.3-20260702 | [HayatoG/dusklight](https://github.com/HayatoG/dusklight) |
+| jgenesis | Genesis | decompilation | v0.15.1 | [jsgroth/jgenesis](https://github.com/jsgroth/jgenesis) |
+| Lemuroid | Mobile | decompilation | 1.17.0 | [Swordfish90/Lemuroid](https://github.com/Swordfish90/Lemuroid) |
+| 2 Ship 2 Harkinian (2 Ship 2 Harkinian [Android]) | N64 | decompilation | v5.0.1.ports.5 | [linkzenic/2ship2harkinian-Ports](https://github.com/linkzenic/2ship2harkinian-Ports) |
+| GoldenEye 007 (GoldenEye-Recomp-Server (online play for GoldenEye recomp)) | N64 | static-recomp | GEserver1.0 | [SunJaycy/GoldenEye-Recomp-Server](https://github.com/SunJaycy/GoldenEye-Recomp-Server) |
+| Paper Mario 64 (PaperBoat (Android)) | N64 | source-port | V1.1 | [JayElDragon/Paper-Boat-Android-Port](https://github.com/JayElDragon/Paper-Boat-Android-Port) |
+| Mesen (MesenCE) | NES | static-recomp | 2.2.1 | [nesdev-org/MesenCE](https://github.com/nesdev-org/MesenCE) |
+| Nestopia | NES | decompilation | 2.0.0 | [0ldsk00l/nestopia](https://github.com/0ldsk00l/nestopia) |
+| PSCoverDL | PS1 | decompilation | v1.1 | [xlenore/pscoverdl](https://github.com/xlenore/pscoverdl) |
+| Xenogears (Xenogears PC port (Project Exodus)) | PS1 | source-port | v2026.12.07.2 | [EtherAura/xenogears-pc](https://github.com/EtherAura/xenogears-pc) |
+| 007: Nightfire (007: NightFire Remastered (PC)) | PS2 | static-recomp | v1.6.6 | [papand7/007-NightFire-Remastered](https://github.com/papand7/007-NightFire-Remastered) |
+| Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi R36 (BT3 and BT4 handheld ports)) | PS2 | source-port | 1.10 | [impressivestay6355-cmyk/tenkaichi-r36](https://github.com/impressivestay6355-cmyk/tenkaichi-r36) |
+| Grand Theft Auto: Vice City Stories (GTA: Vice City Stories — Native PC port (PS2 static recompilation)) | PS2 | static-recomp | v0.3.0 | [gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp) |
+| PCSX2 (PCSX2 Reliquary) | PS2 | static-recomp | v1.10.0-reliquary | [DiscoStarslayer/pcsx2-reliquary](https://github.com/DiscoStarslayer/pcsx2-reliquary) |
+| PCSX2x6 | PS2 | source-port | v0.2.20 | [PS2Homebrew-arcade/pcsx2x6](https://github.com/PS2Homebrew-arcade/pcsx2x6) |
+| PlayStation 2 (PCSX2) | PS2 | decompilation | v2.8.2 | [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) |
+| MotorStorm: Pacific Rift (motorstorm-pacific-rift-pc) | PS3 | static-recomp | v0.3.1 | [millennium-h4x0r/motorstorm-pacific-rift-pc](https://github.com/millennium-h4x0r/motorstorm-pacific-rift-pc) |
+| PS5 (AnyPS5) | PS5 | decompilation | v0.1.5 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) |
+| Cadence of Hyrule (Cadence of Hyrule Recomp) | Switch | static-recomp | v0.1.3 | [SilvioDiaz/cadence-pc-recomp](https://github.com/SilvioDiaz/cadence-pc-recomp) |
+| Lichii | Switch | decompilation | build-596 | [zortos293/Lichii](https://github.com/zortos293/Lichii) |
+| Metroid Prime 4: Beyond (salsburysteaks) | Switch | static-recomp | v2026.11.36 | [PlagueDrRiess/salsburysteaks](https://github.com/PlagueDrRiess/salsburysteaks) |
+| Paper Mario: The Origami King (OrigamiKingRecomp) | Switch | static-recomp | v0.1.0-beta.6 | [WenVil/OrigamiKingRecomp](https://github.com/WenVil/OrigamiKingRecomp) |
+| The Legend of Zelda: Breath of the Wild (BOTW (PS4 recomp)) | Switch | static-recomp | v00.20 | [iHaiDeeZ/BOTW](https://github.com/iHaiDeeZ/BOTW) |
+| The Legend of Zelda: Ocarina of Time (Switch 2) (Grapnel) | Switch 2 | static-recomp | v0.2.6 | [morpheus302/PS5_Grapnel](https://github.com/morpheus302/PS5_Grapnel) |
+| The Legend of Zelda: Ocarina of Time (Switch 2) (Longshot Oberon) | Switch 2 | static-recomp | v3.1.0 | [rimidalv333/longshot-oberon](https://github.com/rimidalv333/longshot-oberon) |
+| The Legend of Zelda: Ocarina of Time (Switch 2) (NX2navi) | Switch 2 | source-port | v0.12.0 | [ZuanCrisp/NX2Navi-Zelda-OOT-Port](https://github.com/ZuanCrisp/NX2Navi-Zelda-OOT-Port) |
+| The Legend of Zelda: Ocarina of Time (Switch 2) (Ocarina Reborn) | Switch 2 | static-recomp | v1.1.10 | [misterrageguy-cyber/OoT2026-PC-Recomp](https://github.com/misterrageguy-cyber/OoT2026-PC-Recomp) |
+| The Legend of Zelda: Ocarina of Time (Switch 2) (PS5_Longshot (Longshot for the PlayStation 5)) | Switch 2 | static-recomp | v0.1.3 | [heydemoura/PS5_Longshot](https://github.com/heydemoura/PS5_Longshot) |
+| Star Wars: Obi-Wan (Star Wars: Obi Comp) | Xbox | static-recomp | v0.2.0 | [onedeck-launcher/star-wars-obi-comp](https://github.com/onedeck-launcher/star-wars-obi-comp) |
+| Battlefield: Bad Company (Battlefield: Bad Company (Xbox 360 Recomp)) | Xbox 360 | static-recomp | beta-2.0 | [solidussnake95/battlefield-bad-company-xbox360-recomp-](https://github.com/solidussnake95/battlefield-bad-company-xbox360-recomp-) |
+| Battlefield: Bad Company (Battlefield: Bad Company PC (ReXGlue recompilation)) | Xbox 360 | static-recomp | v1.4.0 | [erutoruru/Battlefield-Bad-Company-Recomp-Project](https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project) |
+| Castlevania: Harmony of Despair (HarmonyRecomp) | Xbox 360 | static-recomp | v0.6.0 | [Wrexxial/HarmonyRecomp](https://github.com/Wrexxial/HarmonyRecomp) |
+| El Chavo Kart (Chaves Kart (El Chavo Kart) Recompiled) | Xbox 360 | static-recomp | v0.1.0 | [saulob/el-chavo-kart-recompiled](https://github.com/saulob/el-chavo-kart-recompiled) |
+| Mirror's Edge (2008) (macMirror) | Xbox 360 | static-recomp | v0.3.0 | [captain-courageous/macMirror](https://github.com/captain-courageous/macMirror) |
+| Tom Clancy's Splinter Cell: Double Agent (Xbox 360) (SCDA V1 Recomp) | Xbox 360 | static-recomp | v0.1.22 | [760hdz-creator/SCDA360pcport](https://github.com/760hdz-creator/SCDA360pcport) |
 
 ## Cómo seguir
 

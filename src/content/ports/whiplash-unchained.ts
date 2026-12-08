@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const whiplashUnchained: Port = {
+  schema: "port",
+  id: "whiplash-unchained",
+  title: "Whiplash (Unchained)",
+  game: "Whiplash",
+  developers: ["devall96"],
+  publisher: "Eidos Interactive",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "linux"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-12-08" },
+  sources: ["https://github.com/devall96/Unchained"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Whiplash is a 2003 platformer video game published by Eidos Interactive for Xbox.",
+  summaryEs: "Whiplash es un videojuego de plataformas de 2003 publicado por Eidos Interactive para Xbox.",
+  notes: "Fan-made recompilation of Whiplash. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Whiplash. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/whiplash.svg",
+    alt: "Whiplash (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

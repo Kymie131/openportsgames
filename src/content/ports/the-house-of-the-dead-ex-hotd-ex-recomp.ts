@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theHouseOfTheDeadExHotdExRecomp: Port = {
+  schema: "port",
+  id: "the-house-of-the-dead-ex-hotd-ex-recomp",
+  title: "The House of the Dead EX (HOTD EX Recomp)",
+  game: "The House of the Dead EX",
+  developers: ["davidptrssvea"],
+  publisher: "Sega",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.8", date: "2026-11-25" },
+  sources: ["https://github.com/davidptrssvea/HOTD-EX-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "The House of the Dead EX is a 2008 shooter video game published by Sega for Arcade.",
+  summaryEs: "The House of the Dead EX es un videojuego de disparos de 2008 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of The House of the Dead EX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The House of the Dead EX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead-ex.svg",
+    alt: "The House of the Dead EX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

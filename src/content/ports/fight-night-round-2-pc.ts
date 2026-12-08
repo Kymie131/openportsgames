@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fightNightRound2Pc: Port = {
+  schema: "port",
+  id: "fight-night-round-2-pc",
+  title: "Fight Night Round 2 (PC)",
+  game: "Fight Night Round 2",
+  developers: ["hk21x"],
+  publisher: "EA Sports",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-27" },
+  sources: ["https://github.com/hk21x/fightnight2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Fight Night Round 2 is a 2005 sports video game published by EA Sports for Xbox.",
+  summaryEs: "Fight Night Round 2 es un videojuego de deportes de 2005 publicado por EA Sports para Xbox.",
+  notes: "Fan-made recompilation of Fight Night Round 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Fight Night Round 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fight-night-round-2.svg",
+    alt: "Fight Night Round 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

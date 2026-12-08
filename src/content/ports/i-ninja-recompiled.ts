@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const iNinjaRecompiled: Port = {
+  schema: "port",
+  id: "i-ninja-recompiled",
+  title: "I-Ninja (Recompiled)",
+  game: "I-Ninja",
+  developers: ["jeremybris"],
+  publisher: "Namco",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-12-04" },
+  sources: ["https://github.com/jeremybris/I-Ninja-Recompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "I-Ninja is a 2003 platformer video game published by Namco for Xbox.",
+  summaryEs: "I-Ninja es un videojuego de plataformas de 2003 publicado por Namco para Xbox.",
+  notes: "Fan-made recompilation of I-Ninja. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de I-Ninja. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/i-ninja.svg",
+    alt: "I-Ninja (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

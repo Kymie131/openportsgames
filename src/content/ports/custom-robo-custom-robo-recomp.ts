@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const customRoboCustomRoboRecomp: Port = {
+  schema: "port",
+  id: "custom-robo-custom-robo-recomp",
+  title: "Custom Robo (Custom Robo Recomp)",
+  game: "Custom Robo",
+  developers: ["alexander-clawthorne"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-10-29" },
+  sources: ["https://github.com/alexander-clawthorne/custom-robo-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["GameCube"],
+  summary: "Custom Robo is a 2004 action-adventure video game published by Nintendo for GameCube.",
+  summaryEs: "Custom Robo es un videojuego de acción y aventura de 2004 publicado por Nintendo para GameCube.",
+  notes: "Fan-made recompilation of Custom Robo. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Custom Robo. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/custom-robo.svg",
+    alt: "Custom Robo (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

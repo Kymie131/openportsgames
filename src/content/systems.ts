@@ -106,7 +106,7 @@ export const systems: Record<SystemSlug, SystemDefinition> = {
     color: "#009AC7",
     colorOnDark: "#4FD3F0",
   },
-  "switch": {
+  switch: {
     slug: "switch",
     name: { en: "Nintendo Switch", es: "Nintendo Switch" },
     logo: "switch",
@@ -372,6 +372,8 @@ export const systemSlugByLabel: Record<string, SystemSlug> = {
   Atari: "atari",
   "Atari 2600": "atari",
   "PC-98": "other",
+  "TurboGrafx-CD": "other",
+  "TurboGrafx-16": "other",
   "CD-i": "other",
   Web: "other",
   "Apple Arcade": "other",
@@ -418,10 +420,10 @@ export function resolveSystem(label: string | undefined | null): ResolvedSystem 
     name: definition.name,
     secondary: secondaryLabelBySystem[label],
     logo: definition.logoFile
-    ? assetPath(`/logos/console/${definition.logoFile}`)
-    : definition.logo
-      ? assetPath(`/logos/console/${definition.logo}.png`)
-      : null,
+      ? assetPath(`/logos/console/${definition.logoFile}`)
+      : definition.logo
+        ? assetPath(`/logos/console/${definition.logo}.png`)
+        : null,
   };
 }
 

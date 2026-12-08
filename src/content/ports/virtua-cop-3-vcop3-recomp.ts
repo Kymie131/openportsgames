@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const virtuaCop3Vcop3Recomp: Port = {
+  schema: "port",
+  id: "virtua-cop-3-vcop3-recomp",
+  title: "Virtua Cop 3 (vcop3-recomp)",
+  game: "Virtua Cop 3",
+  developers: ["KG2G"],
+  publisher: "Sega",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "linux"],
+  status: "beta",
+  release: { version: "0.1.24", date: "2026-12-08" },
+  sources: ["https://github.com/KG2G/vcop3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "Virtua Cop 3 is a 2003 shooter video game published by Sega for Xbox.",
+  summaryEs: "Virtua Cop 3 es un videojuego de disparos de 2003 publicado por Sega para Xbox.",
+  notes: "Fan-made recompilation of Virtua Cop 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Virtua Cop 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/virtua-cop-3.svg",
+    alt: "Virtua Cop 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

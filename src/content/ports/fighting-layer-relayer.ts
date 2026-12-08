@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fightingLayerRelayer: Port = {
+  schema: "port",
+  id: "fighting-layer-relayer",
+  title: "Fighting Layer (ReLayer)",
+  game: "Fighting Layer",
+  developers: ["QuietClubGames"],
+  publisher: "Namco",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.11", date: "2026-12-05" },
+  sources: ["https://github.com/QuietClubGames/ReLayer"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Fighting Layer is a 1998 fighting video game published by Namco for Arcade.",
+  summaryEs: "Fighting Layer es un videojuego de lucha de 1998 publicado por Namco para Arcade.",
+  notes: "Fan-made source port of Fighting Layer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fighting Layer. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fighting-layer.svg",
+    alt: "Fighting Layer (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

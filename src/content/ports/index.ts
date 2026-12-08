@@ -3680,6 +3680,144 @@ import { kirbyStarAlliesDreamstarRecomp } from "./kirby-star-allies-dreamstar-re
 import { pikmin4Pluckomp } from "./pikmin-4-pluckomp";
 import { tonyHawkSAmericanWastelandWastelandRecomp } from "./tony-hawk-s-american-wasteland-wasteland-recomp";
 import { assassinSCreedIiLamacelata2Ios } from "./assassin-s-creed-ii-lamacelata2-ios";
+import { fireEmblemFatesSpecialEditionFeFatesSeRecomp } from "./fire-emblem-fates-special-edition-fe-fates-se-recomp";
+import { newSuperMarioBros2NewSuperMarioBros2Recompiled } from "./new-super-mario-bros-2-new-super-mario-bros-2-recompiled";
+import { pokemonXAndYPokemonXRecompAndroid } from "./pokemon-x-and-y-pokemon-x-recomp-android";
+import { apbAllPointsBulletin } from "./apb-all-points-bulletin";
+import { capcomVsSnk2Cvs2NaomiDc } from "./capcom-vs-snk-2-cvs2-naomi-dc";
+import { defenderFalcon } from "./defender-falcon";
+import { emergencyCallAmbulanceStaticRecompilation } from "./emergency-call-ambulance-static-recompilation";
+import { fightingLayerRelayer } from "./fighting-layer-relayer";
+import { planetHarriersPlanetHarriersRecomp } from "./planet-harriers-planet-harriers-recomp";
+import { powerDriftLikethewind } from "./power-drift-likethewind";
+import { theHouseOfTheDead2Recomp } from "./the-house-of-the-dead-2-recomp";
+import { theHouseOfTheDead4Hotd4LocalBuilder } from "./the-house-of-the-dead-4-hotd4-local-builder";
+import { theHouseOfTheDead4SpecialHotd4SpecialLocalBuilder } from "./the-house-of-the-dead-4-special-hotd4-special-local-builder";
+import { theHouseOfTheDeadExHotdExRecomp } from "./the-house-of-the-dead-ex-hotd-ex-recomp";
+import { theHouseOfTheDeadIiiRecompiled } from "./the-house-of-the-dead-iii-recompiled";
+import { theKingOfFightersXiiTypex2Recomp } from "./the-king-of-fighters-xii-typex2-recomp";
+import { dragonQuestIvChaptersOfTheChosenDqivRecompiled } from "./dragon-quest-iv-chapters-of-the-chosen-dqiv-recompiled";
+import { dragonQuestIxSentinelsOfTheStarrySkiesDqixEnhanced } from "./dragon-quest-ix-sentinels-of-the-starry-skies-dqix-enhanced";
+import { inazumaEleven3SekaiHenoChousenTheOgreRecomp } from "./inazuma-eleven-3-sekai-heno-chousen-the-ogre-recomp";
+import { pokemonBlackPokemonWhiteEidos } from "./pokemon-black-pokemon-white-eidos";
+import { theFinalFantasyLegendSawgod } from "./the-final-fantasy-legend-sawgod";
+import { beachSpikersVirtuaBeachVolleyballBeachRecomp } from "./beach-spikers-virtua-beach-volleyball-beach-recomp";
+import { billyHatcherAndTheGiantEggQilinRecomp } from "./billy-hatcher-and-the-giant-egg-qilin-recomp";
+import { customRoboCustomRoboRecomp } from "./custom-robo-custom-robo-recomp";
+import { fireEmblemPathOfRadianceFeporRecomp } from "./fire-emblem-path-of-radiance-fepor-recomp";
+import { spyroAHeroSTailSpyroAHeroSTailPcPort } from "./spyro-a-hero-s-tail-spyro-a-hero-s-tail-pc-port";
+import { starFoxAssaultStarfoxAssaultRecomp } from "./star-fox-assault-starfox-assault-recomp";
+import { tacticsOgreTheKnightOfLodisKnightOfLodisRecomp } from "./tactics-ogre-the-knight-of-lodis-knight-of-lodis-recomp";
+import { aceCombatXiSkiesOfIncursionWindowsNativeRecompilation } from "./ace-combat-xi-skies-of-incursion-windows-native-recompilation";
+import { backstabHdBackstabrecomp } from "./backstab-hd-backstabrecomp";
+import { cyberpunk2077CyportAndroid } from "./cyberpunk-2077-cyport-android";
+import { pokemonLetSGoPikachuCerulean } from "./pokemon-let-s-go-pikachu-cerulean";
+import { princeOfPersiaTheForgottenSandsForgottenSandsAndroidRecomp } from "./prince-of-persia-the-forgotten-sands-forgotten-sands-android-recomp";
+import { princeOfPersiaWarriorWithinAndroid } from "./prince-of-persia-warrior-within-android";
+import { nierReincarnationReInComp } from "./nier-reincarnation-re-in-comp";
+import { shadowFight2Sf2recomp } from "./shadow-fight-2-sf2recomp";
+import { castlevania64Cv64recomp } from "./castlevania-64-cv64recomp";
+import { ducktalesDucktalesRecompiled } from "./ducktales-ducktales-recompiled";
+import { superMarioBros3MushroomRecompiled } from "./super-mario-bros-3-mushroom-recompiled";
+import { ysBookIIiYsrecomp } from "./ys-book-i-ii-ysrecomp";
+import { breathOfFireIvBof4Recomp } from "./breath-of-fire-iv-bof4-recomp";
+import { persona2InnocentSinPersona2PspRecomp } from "./persona-2-innocent-sin-persona2-psp-recomp";
+import { residentEvilBiohazardVita } from "./resident-evil-biohazard-vita";
+import { twistedMetal2Opentm2 } from "./twisted-metal-2-opentm2";
+import { dragonBallZInfiniteWorldDbzInfiniteWorldVita } from "./dragon-ball-z-infinite-world-dbz-infinite-world-vita";
+import { fatalFrameHimuro } from "./fatal-frame-himuro";
+import { fatalFrameIiCrimsonButterflyMiopan } from "./fatal-frame-ii-crimson-butterfly-miopan";
+import { godHandNativeAndroidRecompilation } from "./god-hand-native-android-recompilation";
+import { kingSFieldTheAncientCityHolyland } from "./king-s-field-the-ancient-city-holyland";
+import { motorstormArcticEdgePs2StaticRecompilation } from "./motorstorm-arctic-edge-ps2-static-recompilation";
+import { ruleOfRosePcPort } from "./rule-of-rose-pc-port";
+import { shadowTowerAbyssStarRecomp } from "./shadow-tower-abyss-star-recomp";
+import { shiningForceNeoShiningforceneoRecomp } from "./shining-force-neo-shiningforceneo-recomp";
+import { shinobidoWayOfTheNinjaShinobidoWotnRecomp } from "./shinobido-way-of-the-ninja-shinobido-wotn-recomp";
+import { vampireNightVampireNightRecomp } from "./vampire-night-vampire-night-recomp";
+import { zoneOfTheEndersZoeRecompiled } from "./zone-of-the-enders-zoe-recompiled";
+import { armoredCoreVOveredv } from "./armored-core-v-overedv";
+import { darkSoulsUnhollowed } from "./dark-souls-unhollowed";
+import { granTurismo6ProjectGrandTourerAdvanced } from "./gran-turismo-6-project-grand-tourer-advanced";
+import { motorstormApocalypseRecomp } from "./motorstorm-apocalypse-recomp";
+import { yakuzaKenzanYakuzaKenzanRecomp } from "./yakuza-kenzan-yakuza-kenzan-recomp";
+import { gravityRushGrport } from "./gravity-rush-grport";
+import { hatsuneMikuProjectDivaExtendDivaextendrecomp } from "./hatsune-miku-project-diva-extend-divaextendrecomp";
+import { lordOfApocalypseRecompiled } from "./lord-of-apocalypse-recompiled";
+import { metalGearAcidRecomp } from "./metal-gear-acid-recomp";
+import { metalGearAcid2Recomp } from "./metal-gear-acid-2-recomp";
+import { saruGetYouSaruSaruDaisakusenApeEscapeRecomp } from "./saru-get-you-saru-saru-daisakusen-ape-escape-recomp";
+import { tekkenDarkResurrectionPspRecomp } from "./tekken-dark-resurrection-psp-recomp";
+import { yuGiOhGxTagForceTagForceRecomp } from "./yu-gi-oh-gx-tag-force-tag-force-recomp";
+import { nightsIntoDreamsNightsNx } from "./nights-into-dreams-nights-nx";
+import { bsExcitebikeMarioBunBunBattleStadium } from "./bs-excitebike-mario-bun-bun-battle-stadium";
+import { disneySAladdinSnesAladdinsvhc } from "./disney-s-aladdin-snes-aladdinsvhc";
+import { earthboundEarthboundCompanion } from "./earthbound-earthbound-companion";
+import { finalFantasyViAtmarecomp } from "./final-fantasy-vi-atmarecomp";
+import { secretOfEvermoreEvertopia } from "./secret-of-evermore-evertopia";
+import { superMarioRpgLegendOfTheSevenStarsSnesRecomp } from "./super-mario-rpg-legend-of-the-seven-stars-snes-recomp";
+import { uniracersRedcompDream } from "./uniracers-redcomp-dream";
+import { cadenceOfHyruleHylianMelodies } from "./cadence-of-hyrule-hylian-melodies";
+import { catherineFullBodyPcPort } from "./catherine-full-body-pc-port";
+import { doomEternalRecomp } from "./doom-eternal-recomp";
+import { luigiSMansion2HdLm2Recomp } from "./luigi-s-mansion-2-hd-lm2-recomp";
+import { luigiSMansion3HotelLuigi } from "./luigi-s-mansion-3-hotel-luigi";
+import { marioPartySuperstarsSuperstarsrecomp } from "./mario-party-superstars-superstarsrecomp";
+import { marvelUltimateAlliance3TheBlackOrderMua3Recomp } from "./marvel-ultimate-alliance-3-the-black-order-mua3-recomp";
+import { metroidPrime4BeyondMetroidPrime4PcRecomp } from "./metroid-prime-4-beyond-metroid-prime-4-pc-recomp";
+import { paperMarioTheOrigamiKingOrigamirecomp } from "./paper-mario-the-origami-king-origamirecomp";
+import { pokemonBrilliantDiamondAndShiningPearlStrahlenderXnu } from "./pokemon-brilliant-diamond-and-shining-pearl-strahlender-xnu";
+import { pokemonLegendsZAPlzaRecomp } from "./pokemon-legends-z-a-plza-recomp";
+import { superMarioRpgSwitchSmrpgRecompForAndroid } from "./super-mario-rpg-switch-smrpg-recomp-for-android";
+import { superMarioRpgSwitchSmrpgRecomp } from "./super-mario-rpg-switch-smrpg-recomp";
+import { hyruleWarriorsAgeOfImprisonmentAgeOfDecomp } from "./hyrule-warriors-age-of-imprisonment-age-of-decomp";
+import { hyruleWarriorsAgeOfImprisonmentHwaiPs5Recomp } from "./hyrule-warriors-age-of-imprisonment-hwai-ps5-recomp";
+import { orbitalsOrbitalsPs5Port } from "./orbitals-orbitals-ps5-port";
+import { orbitalsSteeltempleOrbitals } from "./orbitals-steeltemple-orbitals";
+import { animalCrossingCityFolkRecompiled } from "./animal-crossing-city-folk-recompiled";
+import { beatTheBeatRhythmParadiseQilinRecomp } from "./beat-the-beat-rhythm-paradise-qilin-recomp";
+import { punchOutPunchDrunk } from "./punch-out-punch-drunk";
+import { residentEvil4WiiEditionRe4wiiAndroid } from "./resident-evil-4-wii-edition-re4wii-android";
+import { residentEvilTheDarksideChroniclesRecomp } from "./resident-evil-the-darkside-chronicles-recomp";
+import { sonicColorsSoniccolorsrecomp } from "./sonic-colors-soniccolorsrecomp";
+import { breathOfTheWildBotwRecompiled } from "./breath-of-the-wild-botw-recompiled";
+import { tekkenTagTournament2WiiUEditionRecompiled } from "./tekken-tag-tournament-2-wii-u-edition-recompiled";
+import { barbieHorseAdventuresWildHorseRescueQilinRecomp } from "./barbie-horse-adventures-wild-horse-rescue-qilin-recomp";
+import { blinxTheTimeSweeperBlinxrecomp } from "./blinx-the-time-sweeper-blinxrecomp";
+import { falloutBrotherhoodOfSteelPcPort } from "./fallout-brotherhood-of-steel-pc-port";
+import { farCryInstinctsEvolutionRecomp } from "./far-cry-instincts-evolution-recomp";
+import { fightNightRound2Pc } from "./fight-night-round-2-pc";
+import { gunvalkyrieRecomp } from "./gunvalkyrie-recomp";
+import { iNinjaRecompiled } from "./i-ninja-recompiled";
+import { justiceLeagueHeroesSpeedForce } from "./justice-league-heroes-speed-force";
+import { psiOpsTheMindgateConspiracyRecomp } from "./psi-ops-the-mindgate-conspiracy-recomp";
+import { starWarsKnightsOfTheOldRepublicKotorRecomp } from "./star-wars-knights-of-the-old-republic-kotor-recomp";
+import { starWarsObiWanPcPort } from "./star-wars-obi-wan-pc-port";
+import { theIncredibleHulkUltimateDestructionHulkRecompiled } from "./the-incredible-hulk-ultimate-destruction-hulk-recompiled";
+import { theKingOfFightersNeowaveXbeRecomp } from "./the-king-of-fighters-neowave-xbe-recomp";
+import { theLordOfTheRingsTheThirdAgeRecomp } from "./the-lord-of-the-rings-the-third-age-recomp";
+import { theWarriorsXbeRecomp } from "./the-warriors-xbe-recomp";
+import { virtuaCop3Vcop3Recomp } from "./virtua-cop-3-vcop3-recomp";
+import { whiplashUnchained } from "./whiplash-unchained";
+import { borderlands2AndroidRecomp } from "./borderlands-2-android-recomp";
+import { callOfDutyGhostsGhostsRecomp } from "./call-of-duty-ghosts-ghosts-recomp";
+import { carsRaceORamaRecompiled } from "./cars-race-o-rama-recompiled";
+import { castlevaniaHarmonyOfDespairHarmonyRecomp } from "./castlevania-harmony-of-despair-harmony-recomp";
+import { cyberTroopersVirtualOnOratorioTangramOratanRecomp } from "./cyber-troopers-virtual-on-oratorio-tangram-oratan-recomp";
+import { eatLeadTheReturnOfMattHazardPcRecompilation } from "./eat-lead-the-return-of-matt-hazard-pc-recompilation";
+import { fifa10Fifa10recomp } from "./fifa-10-fifa10recomp";
+import { hexicHdRecompiled } from "./hexic-hd-recompiled";
+import { maxPayne3Represcribed } from "./max-payne-3-represcribed";
+import { maxPayne3Mp3Ps4 } from "./max-payne-3-mp3-ps4";
+import { midnightClubLosAngelesCompleteEditionMclaRecomp } from "./midnight-club-los-angeles-complete-edition-mcla-recomp";
+import { princeOfPersiaTheForgottenSandsForgottenSandsRecompiled } from "./prince-of-persia-the-forgotten-sands-forgotten-sands-recompiled";
+import { sleepingDogsNintendoSwitchPort } from "./sleeping-dogs-nintendo-switch-port";
+import { sonicAllStarsRacingTransformedSasrtNx } from "./sonic-all-stars-racing-transformed-sasrt-nx";
+import { theSims3Xbox360Sims3Nx } from "./the-sims-3-xbox-360-sims3-nx";
+import { tomClancySSplinterCellBlacklistProjectBlacklist360 } from "./tom-clancy-s-splinter-cell-blacklist-project-blacklist-360";
+import { wantedWeaponsOfFateXbox360Recompilation } from "./wanted-weapons-of-fate-xbox-360-recompilation";
+import { xMenOriginsWolverineAndroidPort } from "./x-men-origins-wolverine-android-port";
+import { xMenOriginsWolverineXmowNx } from "./x-men-origins-wolverine-xmow-nx";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7359,4 +7497,142 @@ export const portCases: Port[] = [
   pikmin4Pluckomp,
   tonyHawkSAmericanWastelandWastelandRecomp,
   assassinSCreedIiLamacelata2Ios,
+  fireEmblemFatesSpecialEditionFeFatesSeRecomp,
+  newSuperMarioBros2NewSuperMarioBros2Recompiled,
+  pokemonXAndYPokemonXRecompAndroid,
+  apbAllPointsBulletin,
+  capcomVsSnk2Cvs2NaomiDc,
+  defenderFalcon,
+  emergencyCallAmbulanceStaticRecompilation,
+  fightingLayerRelayer,
+  planetHarriersPlanetHarriersRecomp,
+  powerDriftLikethewind,
+  theHouseOfTheDead2Recomp,
+  theHouseOfTheDead4Hotd4LocalBuilder,
+  theHouseOfTheDead4SpecialHotd4SpecialLocalBuilder,
+  theHouseOfTheDeadExHotdExRecomp,
+  theHouseOfTheDeadIiiRecompiled,
+  theKingOfFightersXiiTypex2Recomp,
+  dragonQuestIvChaptersOfTheChosenDqivRecompiled,
+  dragonQuestIxSentinelsOfTheStarrySkiesDqixEnhanced,
+  inazumaEleven3SekaiHenoChousenTheOgreRecomp,
+  pokemonBlackPokemonWhiteEidos,
+  theFinalFantasyLegendSawgod,
+  beachSpikersVirtuaBeachVolleyballBeachRecomp,
+  billyHatcherAndTheGiantEggQilinRecomp,
+  customRoboCustomRoboRecomp,
+  fireEmblemPathOfRadianceFeporRecomp,
+  spyroAHeroSTailSpyroAHeroSTailPcPort,
+  starFoxAssaultStarfoxAssaultRecomp,
+  tacticsOgreTheKnightOfLodisKnightOfLodisRecomp,
+  aceCombatXiSkiesOfIncursionWindowsNativeRecompilation,
+  backstabHdBackstabrecomp,
+  cyberpunk2077CyportAndroid,
+  pokemonLetSGoPikachuCerulean,
+  princeOfPersiaTheForgottenSandsForgottenSandsAndroidRecomp,
+  princeOfPersiaWarriorWithinAndroid,
+  nierReincarnationReInComp,
+  shadowFight2Sf2recomp,
+  castlevania64Cv64recomp,
+  ducktalesDucktalesRecompiled,
+  superMarioBros3MushroomRecompiled,
+  ysBookIIiYsrecomp,
+  breathOfFireIvBof4Recomp,
+  persona2InnocentSinPersona2PspRecomp,
+  residentEvilBiohazardVita,
+  twistedMetal2Opentm2,
+  dragonBallZInfiniteWorldDbzInfiniteWorldVita,
+  fatalFrameHimuro,
+  fatalFrameIiCrimsonButterflyMiopan,
+  godHandNativeAndroidRecompilation,
+  kingSFieldTheAncientCityHolyland,
+  motorstormArcticEdgePs2StaticRecompilation,
+  ruleOfRosePcPort,
+  shadowTowerAbyssStarRecomp,
+  shiningForceNeoShiningforceneoRecomp,
+  shinobidoWayOfTheNinjaShinobidoWotnRecomp,
+  vampireNightVampireNightRecomp,
+  zoneOfTheEndersZoeRecompiled,
+  armoredCoreVOveredv,
+  darkSoulsUnhollowed,
+  granTurismo6ProjectGrandTourerAdvanced,
+  motorstormApocalypseRecomp,
+  yakuzaKenzanYakuzaKenzanRecomp,
+  gravityRushGrport,
+  hatsuneMikuProjectDivaExtendDivaextendrecomp,
+  lordOfApocalypseRecompiled,
+  metalGearAcidRecomp,
+  metalGearAcid2Recomp,
+  saruGetYouSaruSaruDaisakusenApeEscapeRecomp,
+  tekkenDarkResurrectionPspRecomp,
+  yuGiOhGxTagForceTagForceRecomp,
+  nightsIntoDreamsNightsNx,
+  bsExcitebikeMarioBunBunBattleStadium,
+  disneySAladdinSnesAladdinsvhc,
+  earthboundEarthboundCompanion,
+  finalFantasyViAtmarecomp,
+  secretOfEvermoreEvertopia,
+  superMarioRpgLegendOfTheSevenStarsSnesRecomp,
+  uniracersRedcompDream,
+  cadenceOfHyruleHylianMelodies,
+  catherineFullBodyPcPort,
+  doomEternalRecomp,
+  luigiSMansion2HdLm2Recomp,
+  luigiSMansion3HotelLuigi,
+  marioPartySuperstarsSuperstarsrecomp,
+  marvelUltimateAlliance3TheBlackOrderMua3Recomp,
+  metroidPrime4BeyondMetroidPrime4PcRecomp,
+  paperMarioTheOrigamiKingOrigamirecomp,
+  pokemonBrilliantDiamondAndShiningPearlStrahlenderXnu,
+  pokemonLegendsZAPlzaRecomp,
+  superMarioRpgSwitchSmrpgRecompForAndroid,
+  superMarioRpgSwitchSmrpgRecomp,
+  hyruleWarriorsAgeOfImprisonmentAgeOfDecomp,
+  hyruleWarriorsAgeOfImprisonmentHwaiPs5Recomp,
+  orbitalsOrbitalsPs5Port,
+  orbitalsSteeltempleOrbitals,
+  animalCrossingCityFolkRecompiled,
+  beatTheBeatRhythmParadiseQilinRecomp,
+  punchOutPunchDrunk,
+  residentEvil4WiiEditionRe4wiiAndroid,
+  residentEvilTheDarksideChroniclesRecomp,
+  sonicColorsSoniccolorsrecomp,
+  breathOfTheWildBotwRecompiled,
+  tekkenTagTournament2WiiUEditionRecompiled,
+  barbieHorseAdventuresWildHorseRescueQilinRecomp,
+  blinxTheTimeSweeperBlinxrecomp,
+  falloutBrotherhoodOfSteelPcPort,
+  farCryInstinctsEvolutionRecomp,
+  fightNightRound2Pc,
+  gunvalkyrieRecomp,
+  iNinjaRecompiled,
+  justiceLeagueHeroesSpeedForce,
+  psiOpsTheMindgateConspiracyRecomp,
+  starWarsKnightsOfTheOldRepublicKotorRecomp,
+  starWarsObiWanPcPort,
+  theIncredibleHulkUltimateDestructionHulkRecompiled,
+  theKingOfFightersNeowaveXbeRecomp,
+  theLordOfTheRingsTheThirdAgeRecomp,
+  theWarriorsXbeRecomp,
+  virtuaCop3Vcop3Recomp,
+  whiplashUnchained,
+  borderlands2AndroidRecomp,
+  callOfDutyGhostsGhostsRecomp,
+  carsRaceORamaRecompiled,
+  castlevaniaHarmonyOfDespairHarmonyRecomp,
+  cyberTroopersVirtualOnOratorioTangramOratanRecomp,
+  eatLeadTheReturnOfMattHazardPcRecompilation,
+  fifa10Fifa10recomp,
+  hexicHdRecompiled,
+  maxPayne3Represcribed,
+  maxPayne3Mp3Ps4,
+  midnightClubLosAngelesCompleteEditionMclaRecomp,
+  princeOfPersiaTheForgottenSandsForgottenSandsRecompiled,
+  sleepingDogsNintendoSwitchPort,
+  sonicAllStarsRacingTransformedSasrtNx,
+  theSims3Xbox360Sims3Nx,
+  tomClancySSplinterCellBlacklistProjectBlacklist360,
+  wantedWeaponsOfFateXbox360Recompilation,
+  xMenOriginsWolverineAndroidPort,
+  xMenOriginsWolverineXmowNx,
 ];

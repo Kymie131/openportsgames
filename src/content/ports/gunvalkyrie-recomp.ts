@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gunvalkyrieRecomp: Port = {
+  schema: "port",
+  id: "gunvalkyrie-recomp",
+  title: "GunValkyrie (Recomp)",
+  game: "GunValkyrie",
+  developers: ["wootbeer"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-03" },
+  sources: ["https://github.com/wootbeer/gvrecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox"],
+  summary: "GunValkyrie is a 2002 shooter video game published by Sega for Xbox.",
+  summaryEs: "GunValkyrie es un videojuego de disparos de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made recompilation of GunValkyrie. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de GunValkyrie. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gunvalkyrie.svg",
+    alt: "GunValkyrie (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

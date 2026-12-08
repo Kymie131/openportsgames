@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const emergencyCallAmbulanceStaticRecompilation: Port = {
+  schema: "port",
+  id: "emergency-call-ambulance-static-recompilation",
+  title: "Emergency Call Ambulance (Static Recompilation)",
+  game: "Emergency Call Ambulance",
+  developers: ["thefixinhixon"],
+  publisher: "Sega",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "linux"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-05" },
+  sources: ["https://github.com/thefixinhixon/emergency-call-ambulance-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Emergency Call Ambulance is a 1999 racing video game published by Sega for Arcade.",
+  summaryEs: "Emergency Call Ambulance es un videojuego de carreras de 1999 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of Emergency Call Ambulance. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Emergency Call Ambulance. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/emergency-call-ambulance.svg",
+    alt: "Emergency Call Ambulance (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const carsRaceORamaRecompiled: Port = {
+  schema: "port",
+  id: "cars-race-o-rama-recompiled",
+  title: "Cars Race-O-Rama (Recompiled)",
+  game: "Cars Race-O-Rama",
+  developers: ["m1ndcrap"],
+  publisher: "THQ",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-03-13" },
+  sources: ["https://github.com/m1ndcrap/Cars-Race-O-Rama-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Cars Race-O-Rama is a 2009 racing video game published by THQ for Xbox 360.",
+  summaryEs: "Cars Race-O-Rama es un videojuego de carreras de 2009 publicado por THQ para Xbox 360.",
+  notes: "Fan-made recompilation of Cars Race-O-Rama. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Cars Race-O-Rama. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cars-race-o-rama.svg",
+    alt: "Cars Race-O-Rama (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

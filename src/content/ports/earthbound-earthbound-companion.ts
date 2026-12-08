@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const earthboundEarthboundCompanion: Port = {
+  schema: "port",
+  id: "earthbound-earthbound-companion",
+  title: "EarthBound (Earthbound Companion)",
+  game: "EarthBound",
+  developers: ["rages4calm"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "android", "macos", "linux"],
+  status: "alpha",
+  release: { version: "1.0.44", date: "2026-12-07" },
+  sources: ["https://github.com/rages4calm/earthbound-companion"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Super Nintendo"],
+  summary: "EarthBound is a 1994 role-playing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "EarthBound es un videojuego de rol de 1994 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made recompilation of EarthBound. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de EarthBound. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/earthbound.svg",
+    alt: "EarthBound (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

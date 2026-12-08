@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowFight2Sf2recomp: Port = {
+  schema: "port",
+  id: "shadow-fight-2-sf2recomp",
+  title: "Shadow Fight 2 (SF2Recomp)",
+  game: "Shadow Fight 2",
+  developers: ["bipinkrish"],
+  publisher: "Nekki",
+  originalYear: 2014,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "macos", "linux"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-13" },
+  sources: ["https://github.com/bipinkrish/sf2recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Shadow Fight 2 is a 2014 fighting video game published by Nekki for Nintendo Switch.",
+  summaryEs: "Shadow Fight 2 es un videojuego de lucha de 2014 publicado por Nekki para Nintendo Switch.",
+  notes: "Fan-made recompilation of Shadow Fight 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Shadow Fight 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/shadow-fight-2.svg",
+    alt: "Shadow Fight 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

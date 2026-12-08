@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bsExcitebikeMarioBunBunBattleStadium: Port = {
+  schema: "port",
+  id: "bs-excitebike-mario-bun-bun-battle-stadium",
+  title: "BS Excitebike: Mario Bun Bun Battle Stadium",
+  game: "BS Excitebike: Mario Bun Bun Battle Stadium",
+  developers: ["Tenome"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Tenome/Excitebike--Bun-Bun-Mario-Battle"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Super Nintendo"],
+  summary:
+    "BS Excitebike: Mario Bun Bun Battle Stadium is a 1997 racing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "BS Excitebike: Mario Bun Bun Battle Stadium es un videojuego de carreras de 1997 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of BS Excitebike: Mario Bun Bun Battle Stadium. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de BS Excitebike: Mario Bun Bun Battle Stadium. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bs-excitebike-mario-bun-bun-battle-stadium.svg",
+    alt: "BS Excitebike: Mario Bun Bun Battle Stadium (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

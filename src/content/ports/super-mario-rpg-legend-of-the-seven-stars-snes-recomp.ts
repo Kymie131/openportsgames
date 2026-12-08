@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioRpgLegendOfTheSevenStarsSnesRecomp: Port = {
+  schema: "port",
+  id: "super-mario-rpg-legend-of-the-seven-stars-snes-recomp",
+  title: "Super Mario RPG: Legend of the Seven Stars (SNES Recomp)",
+  game: "Super Mario RPG: Legend of the Seven Stars",
+  developers: ["mstan"],
+  publisher: "Nintendo",
+  originalYear: 1996,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/mstan/SuperMarioRPGRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Super Nintendo"],
+  summary:
+    "Super Mario RPG: Legend of the Seven Stars is a 1996 role-playing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario RPG: Legend of the Seven Stars es un videojuego de rol de 1996 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made recompilation of Super Mario RPG: Legend of the Seven Stars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Mario RPG: Legend of the Seven Stars. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-rpg-legend-of-the-seven-stars.svg",
+    alt: "Super Mario RPG: Legend of the Seven Stars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

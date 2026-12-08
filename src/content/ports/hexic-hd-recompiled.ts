@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hexicHdRecompiled: Port = {
+  schema: "port",
+  id: "hexic-hd-recompiled",
+  title: "Hexic HD (Recompiled)",
+  game: "Hexic HD",
+  developers: ["josiahg2502-glitch"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-01" },
+  sources: ["https://github.com/josiahg2502-glitch/HexicHDRecompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Hexic HD is a 2005 puzzle video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Hexic HD es un videojuego de puzles de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made recompilation of Hexic HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Hexic HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hexic-hd.svg",
+    alt: "Hexic HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vampireNightVampireNightRecomp: Port = {
+  schema: "port",
+  id: "vampire-night-vampire-night-recomp",
+  title: "Vampire Night (Vampire Night Recomp)",
+  game: "Vampire Night",
+  developers: ["davidptrssvea"],
+  publisher: "Sega",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-12-06" },
+  sources: ["https://github.com/davidptrssvea/Vampire-Night-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "Vampire Night is a 2001 shooter video game published by Sega for PlayStation 2.",
+  summaryEs: "Vampire Night es un videojuego de disparos de 2001 publicado por Sega para PlayStation 2.",
+  notes: "Fan-made recompilation of Vampire Night. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Vampire Night. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/vampire-night.svg",
+    alt: "Vampire Night (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

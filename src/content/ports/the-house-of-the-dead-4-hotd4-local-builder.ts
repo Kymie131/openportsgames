@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theHouseOfTheDead4Hotd4LocalBuilder: Port = {
+  schema: "port",
+  id: "the-house-of-the-dead-4-hotd4-local-builder",
+  title: "The House of the Dead 4 (HOTD4 Local Builder)",
+  game: "The House of the Dead 4",
+  developers: ["davidptrssvea"],
+  publisher: "Sega",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.25", date: "2026-11-28" },
+  sources: ["https://github.com/davidptrssvea/HOTD4-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "The House of the Dead 4 is a 2005 shooter video game published by Sega for Arcade.",
+  summaryEs: "The House of the Dead 4 es un videojuego de disparos de 2005 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of The House of the Dead 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The House of the Dead 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead-4.svg",
+    alt: "The House of the Dead 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

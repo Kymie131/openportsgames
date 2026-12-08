@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicColorsSoniccolorsrecomp: Port = {
+  schema: "port",
+  id: "sonic-colors-soniccolorsrecomp",
+  title: "Sonic Colors (SonicColorsRecomp)",
+  game: "Sonic Colors",
+  developers: ["VoltTMC"],
+  publisher: "Sega",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-11-24" },
+  sources: ["https://github.com/VoltTMC/SonicColorsRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Wii"],
+  summary: "Sonic Colors is a 2010 platformer video game published by Sega for Wii.",
+  summaryEs: "Sonic Colors es un videojuego de plataformas de 2010 publicado por Sega para Wii.",
+  notes: "Fan-made recompilation of Sonic Colors. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Sonic Colors. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-colors.svg",
+    alt: "Sonic Colors (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

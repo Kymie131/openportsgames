@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const apbAllPointsBulletin: Port = {
+  schema: "port",
+  id: "apb-all-points-bulletin",
+  title: "APB — All Points Bulletin",
+  game: "APB",
+  developers: ["Qilin1066"],
+  publisher: "Atari Games",
+  originalYear: 1987,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "linux", "macos", "ios"],
+  status: "beta",
+  release: { version: "0.25.4", date: "2026-12-08" },
+  sources: ["https://github.com/Qilin1066/ApbArcade--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "APB is a 1987 action-adventure video game published by Atari Games for Arcade.",
+  summaryEs: "APB es un videojuego de acción y aventura de 1987 publicado por Atari Games para Arcade.",
+  notes: "Fan-made recompilation of APB. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de APB. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/apb.svg",
+    alt: "APB (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

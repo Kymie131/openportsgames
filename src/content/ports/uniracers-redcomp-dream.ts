@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const uniracersRedcompDream: Port = {
+  schema: "port",
+  id: "uniracers-redcomp-dream",
+  title: "Uniracers (redcomp-dream)",
+  game: "Uniracers",
+  developers: ["fselich"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-10-25" },
+  sources: ["https://github.com/fselich/redcomp-dream"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Super Nintendo"],
+  summary: "Uniracers is a 1994 racing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Uniracers es un videojuego de carreras de 1994 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made recompilation of Uniracers. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Uniracers. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/uniracers.svg",
+    alt: "Uniracers (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

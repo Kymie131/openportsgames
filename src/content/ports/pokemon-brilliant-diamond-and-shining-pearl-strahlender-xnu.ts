@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonBrilliantDiamondAndShiningPearlStrahlenderXnu: Port = {
+  schema: "port",
+  id: "pokemon-brilliant-diamond-and-shining-pearl-strahlender-xnu",
+  title: "Pokémon Brilliant Diamond and Shining Pearl (strahlender-xnu)",
+  game: "Pokémon Brilliant Diamond and Shining Pearl",
+  developers: ["Veemyu"],
+  publisher: "Nintendo",
+  originalYear: 2021,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Veemyu/strahlender-xnu"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo Switch"],
+  summary:
+    "Pokémon Brilliant Diamond and Shining Pearl is a 2021 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Pokémon Brilliant Diamond and Shining Pearl es un videojuego de rol de 2021 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Pokémon Brilliant Diamond and Shining Pearl. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Pokémon Brilliant Diamond and Shining Pearl. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-brilliant-diamond-and-shining-pearl.svg",
+    alt: "Pokémon Brilliant Diamond and Shining Pearl (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

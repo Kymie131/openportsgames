@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const maxPayne3Represcribed: Port = {
+  schema: "port",
+  id: "max-payne-3-represcribed",
+  title: "Max Payne 3 (RePrescribed)",
+  game: "Max Payne 3",
+  developers: ["ChaosTheory1075"],
+  publisher: "Rockstar Games",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["ps5"],
+  status: "beta",
+  release: { version: "1.0.5", date: "2026-11-01" },
+  sources: ["https://github.com/ChaosTheory1075/mp3-ps5"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "Max Payne 3 is a 2012 shooter video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Max Payne 3 es un videojuego de disparos de 2012 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made recompilation of Max Payne 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Max Payne 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/max-payne-3.svg",
+    alt: "Max Payne 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theHouseOfTheDead2Recomp: Port = {
+  schema: "port",
+  id: "the-house-of-the-dead-2-recomp",
+  title: "The House of the Dead 2 (Recomp)",
+  game: "The House of the Dead 2",
+  developers: ["PocketLucho"],
+  publisher: "Sega",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.23", date: "2026-11-23" },
+  sources: ["https://github.com/PocketLucho/House-of-the-Dead-2---recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "The House of the Dead 2 is a 1998 shooter video game published by Sega for Arcade.",
+  summaryEs: "The House of the Dead 2 es un videojuego de disparos de 1998 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of The House of the Dead 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The House of the Dead 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead-2.svg",
+    alt: "The House of the Dead 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

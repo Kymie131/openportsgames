@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const powerDriftLikethewind: Port = {
+  schema: "port",
+  id: "power-drift-likethewind",
+  title: "Power Drift (LikeTheWind)",
+  game: "Power Drift",
+  developers: ["hojoworks"],
+  publisher: "Sega",
+  originalYear: 1988,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6", date: "2026-11-20" },
+  sources: ["https://github.com/hojoworks/likethewind"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Power Drift is a 1988 racing video game published by Sega for Arcade.",
+  summaryEs: "Power Drift es un videojuego de carreras de 1988 publicado por Sega para Arcade.",
+  notes: "Fan-made source port of Power Drift. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Power Drift. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/power-drift.svg",
+    alt: "Power Drift (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

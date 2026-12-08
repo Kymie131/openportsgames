@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo6ProjectGrandTourerAdvanced: Port = {
+  schema: "port",
+  id: "gran-turismo-6-project-grand-tourer-advanced",
+  title: "Gran Turismo 6 (Project Grand Tourer Advanced)",
+  game: "Gran Turismo 6",
+  developers: ["PrimeTimerer"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 3"],
+  summary:
+    "Gran Turismo 6 is a 2013 racing video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Gran Turismo 6 es un videojuego de carreras de 2013 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of Gran Turismo 6. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Gran Turismo 6. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-6.svg",
+    alt: "Gran Turismo 6 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

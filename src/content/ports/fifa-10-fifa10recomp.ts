@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fifa10Fifa10recomp: Port = {
+  schema: "port",
+  id: "fifa-10-fifa10recomp",
+  title: "FIFA 10 (FIFA10Recomp)",
+  game: "FIFA 10",
+  developers: ["Chrs2324"],
+  publisher: "EA Sports",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-11-30" },
+  sources: ["https://github.com/Chrs2324/FIFA10Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "FIFA 10 is a 2009 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "FIFA 10 es un videojuego de deportes de 2009 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made recompilation of FIFA 10. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de FIFA 10. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fifa-10.svg",
+    alt: "FIFA 10 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

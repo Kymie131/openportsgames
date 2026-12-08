@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const planetHarriersPlanetHarriersRecomp: Port = {
+  schema: "port",
+  id: "planet-harriers-planet-harriers-recomp",
+  title: "Planet Harriers (Planet Harriers Recomp)",
+  game: "Planet Harriers",
+  developers: ["PocketLucho"],
+  publisher: "Sega",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3", date: "2026-11-30" },
+  sources: ["https://github.com/PocketLucho/Planet-Harriers---Recompilation"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Planet Harriers is a 2000 shooter video game published by Sega for Arcade.",
+  summaryEs: "Planet Harriers es un videojuego de disparos de 2000 publicado por Sega para Arcade.",
+  notes: "Fan-made recompilation of Planet Harriers. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Planet Harriers. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/planet-harriers.svg",
+    alt: "Planet Harriers (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

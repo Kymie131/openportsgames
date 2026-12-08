@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemFatesSpecialEditionFeFatesSeRecomp: Port = {
+  schema: "port",
+  id: "fire-emblem-fates-special-edition-fe-fates-se-recomp",
+  title: "Fire Emblem Fates: Special Edition (FE Fates SE Recomp)",
+  game: "Fire Emblem Fates",
+  developers: ["Suuumiii"],
+  publisher: "Nintendo",
+  originalYear: 2015,
+  portType: "recompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Suuumiii/FE-Fates-SE-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Nintendo 3DS"],
+  summary:
+    "Fire Emblem Fates is a 2015 strategy video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Fire Emblem Fates es un videojuego de estrategia de 2015 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made recompilation of Fire Emblem Fates. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Fire Emblem Fates. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-fates.svg",
+    alt: "Fire Emblem Fates (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const capcomVsSnk2Cvs2NaomiDc: Port = {
+  schema: "port",
+  id: "capcom-vs-snk-2-cvs2-naomi-dc",
+  title: "Capcom vs. SNK 2 (cvs2-naomi-dc)",
+  game: "Capcom vs. SNK 2",
+  developers: ["gibletto"],
+  publisher: "Capcom",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8", date: "2026-12-08" },
+  sources: ["https://github.com/gibletto/cvs2-naomi-dc"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Arcade"],
+  summary: "Capcom vs. SNK 2 is a 2001 fighting video game published by Capcom for Arcade.",
+  summaryEs: "Capcom vs. SNK 2 es un videojuego de lucha de 2001 publicado por Capcom para Arcade.",
+  notes: "Fan-made decompilation of Capcom vs. SNK 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Capcom vs. SNK 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/capcom-vs-snk-2.svg",
+    alt: "Capcom vs. SNK 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

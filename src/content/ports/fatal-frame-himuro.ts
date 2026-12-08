@@ -1,0 +1,35 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fatalFrameHimuro: Port = {
+  schema: "port",
+  id: "fatal-frame-himuro",
+  title: "Fatal Frame (Himuro)",
+  game: "Fatal Frame",
+  developers: ["Mikompilation"],
+  publisher: "Tecmo",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/Mikompilation/Himuro"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  wip: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary:
+    "Fatal Frame is a 2001 action-adventure video game published by Tecmo for PlayStation 2.",
+  summaryEs: "Fatal Frame es un videojuego de acción y aventura de 2001 publicado por Tecmo para PlayStation 2.",
+  notes: "Fan-made decompilation of Fatal Frame. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Fatal Frame. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fatal-frame.svg",
+    alt: "Fatal Frame (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

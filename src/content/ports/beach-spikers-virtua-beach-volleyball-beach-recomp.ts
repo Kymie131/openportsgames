@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const beachSpikersVirtuaBeachVolleyballBeachRecomp: Port = {
+  schema: "port",
+  id: "beach-spikers-virtua-beach-volleyball-beach-recomp",
+  title: "Beach Spikers: Virtua Beach Volleyball (Beach Recomp)",
+  game: "Beach Spikers",
+  developers: ["kobayashi90"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.8", date: "2026-11-12" },
+  sources: ["https://github.com/kobayashi90/beach_recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["GameCube"],
+  summary: "Beach Spikers is a 2002 sports video game published by Sega for GameCube.",
+  summaryEs: "Beach Spikers es un videojuego de deportes de 2002 publicado por Sega para GameCube.",
+  notes: "Fan-made recompilation of Beach Spikers. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Beach Spikers. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/beach-spikers.svg",
+    alt: "Beach Spikers (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

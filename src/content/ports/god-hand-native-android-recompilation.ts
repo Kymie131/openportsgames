@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godHandNativeAndroidRecompilation: Port = {
+  schema: "port",
+  id: "god-hand-native-android-recompilation",
+  title: "God Hand (Native Android Recompilation)",
+  game: "God Hand",
+  developers: ["owaissseeee"],
+  publisher: "Capcom",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "2.3", date: "2026-11-27" },
+  sources: ["https://github.com/owaissseeee/godhand-android-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["PlayStation 2"],
+  summary: "God Hand is a 2006 action-adventure video game published by Capcom for PlayStation 2.",
+  summaryEs: "God Hand es un videojuego de acción y aventura de 2006 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made recompilation of God Hand. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de God Hand. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-hand.svg",
+    alt: "God Hand (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

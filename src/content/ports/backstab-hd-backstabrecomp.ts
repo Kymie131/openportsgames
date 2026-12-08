@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const backstabHdBackstabrecomp: Port = {
+  schema: "port",
+  id: "backstab-hd-backstabrecomp",
+  title: "BackStab HD (BackStabRecomp)",
+  game: "BackStab HD",
+  developers: ["jessicanataliagta"],
+  publisher: "Gameloft",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows", "android"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-07-31" },
+  sources: ["https://github.com/jessicanataliagta/BackStabRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Mobile"],
+  summary: "BackStab HD is a 2011 action-adventure video game published by Gameloft for Mobile.",
+  summaryEs: "BackStab HD es un videojuego de acción y aventura de 2011 publicado por Gameloft para Mobile.",
+  notes: "Fan-made recompilation of BackStab HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de BackStab HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/backstab-hd.svg",
+    alt: "BackStab HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

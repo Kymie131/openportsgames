@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSims3Xbox360Sims3Nx: Port = {
+  schema: "port",
+  id: "the-sims-3-xbox-360-sims3-nx",
+  title: "The Sims 3 (Xbox 360) (Sims3-NX)",
+  game: "The Sims 3",
+  developers: ["Zumoly"],
+  publisher: "Electronic Arts",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-16" },
+  sources: ["https://github.com/Zumoly/sims3-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-08",
+  originalSystems: ["Xbox 360"],
+  summary: "The Sims 3 is a 2010 simulation video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "The Sims 3 es un videojuego de simulación de 2010 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made recompilation of The Sims 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Sims 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims-3.svg",
+    alt: "The Sims 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
