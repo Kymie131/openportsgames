@@ -3836,6 +3836,18 @@ import { mirrorSEdgeMacMacmirror } from "./mirror-s-edge-mac-macmirror";
 import { tomClancySSplinterCellDoubleAgentScdaV1Recomp } from "./tom-clancy-s-splinter-cell-double-agent-scda-v1-recomp";
 import { elChavoKartChavesKartRecompiled } from "./el-chavo-kart-chaves-kart-recompiled";
 import { motorstormPacificRiftLinux } from "./motorstorm-pacific-rift-linux";
+import { castlevaniaRondoOfBloodRondorecomp } from "./castlevania-rondo-of-blood-rondorecomp";
+import { conkerSBadFurDayConker3dsrecomp } from "./conker-s-bad-fur-day-conker3dsrecomp";
+import { monsterHunterRiseMhriseRecomp } from "./monster-hunter-rise-mhrise-recomp";
+import { nierNierNx } from "./nier-nier-nx";
+import { boomBoomRocketXblaPcRecomp } from "./boom-boom-rocket-xbla-pc-recomp";
+import { halo3Halo3Reloaded } from "./halo-3-halo-3-reloaded";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2Grapnel } from "./the-legend-of-zelda-ocarina-of-time-switch-2-grapnel";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon } from "./the-legend-of-zelda-ocarina-of-time-switch-2-longshot-oberon";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2Nx2navi } from "./the-legend-of-zelda-ocarina-of-time-switch-2-nx2navi";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2OcarinaReborn } from "./the-legend-of-zelda-ocarina-of-time-switch-2-ocarina-reborn";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2Ps5Longshot } from "./the-legend-of-zelda-ocarina-of-time-switch-2-ps5-longshot";
+import { battlefieldBadCompanyRexglueRecomp } from "./battlefield-bad-company-rexglue-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -7671,4 +7683,16 @@ export const portCases: Port[] = [
   tomClancySSplinterCellDoubleAgentScdaV1Recomp,
   elChavoKartChavesKartRecompiled,
   motorstormPacificRiftLinux,
+  castlevaniaRondoOfBloodRondorecomp,
+  conkerSBadFurDayConker3dsrecomp,
+  monsterHunterRiseMhriseRecomp,
+  nierNierNx,
+  boomBoomRocketXblaPcRecomp,
+  halo3Halo3Reloaded,
+  theLegendOfZeldaOcarinaOfTimeSwitch2Grapnel,
+  theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon,
+  theLegendOfZeldaOcarinaOfTimeSwitch2Nx2navi,
+  theLegendOfZeldaOcarinaOfTimeSwitch2OcarinaReborn,
+  theLegendOfZeldaOcarinaOfTimeSwitch2Ps5Longshot,
+  battlefieldBadCompanyRexglueRecomp,
 ];

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nierNierNx: Port = {
+  schema: "port",
+  id: "nier-nier-nx",
+  title: "NieR (nier-nx)",
+  game: "NieR",
+  developers: ["LoLrD"],
+  publisher: "Square Enix",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-12-09" },
+  sources: ["https://github.com/LoLrD/nier-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "NieR is a 2010 role-playing video game published by Square Enix for Xbox 360.",
+  summaryEs: "NieR es un videojuego de rol de 2010 publicado por Square Enix para Xbox 360.",
+  notes: "Fan-made recompilation of NieR. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de NieR. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/nier.svg",
+    alt: "NieR (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

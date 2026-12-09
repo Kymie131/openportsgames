@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const conkerSBadFurDayConker3dsrecomp: Port = {
+  schema: "port",
+  id: "conker-s-bad-fur-day-conker3dsrecomp",
+  title: "Conker's Bad Fur Day (Conker3DSRecomp)",
+  game: "Conker's Bad Fur Day",
+  developers: ["Raihwy3"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["3ds"],
+  status: "beta",
+  release: { version: "0.3.2-r2", date: "2026-12-09" },
+  sources: ["https://github.com/Raihwy3/Conker3DSRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Conker's Bad Fur Day is a 2001 platformer video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Conker's Bad Fur Day es un videojuego de plataformas de 2001 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made recompilation of Conker's Bad Fur Day. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Conker's Bad Fur Day. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/conker-s-bad-fur-day.svg",
+    alt: "Conker's Bad Fur Day (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

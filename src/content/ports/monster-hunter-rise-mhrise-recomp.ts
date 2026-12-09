@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunterRiseMhriseRecomp: Port = {
+  schema: "port",
+  id: "monster-hunter-rise-mhrise-recomp",
+  title: "Monster Hunter Rise (mhrise-recomp)",
+  game: "Monster Hunter Rise",
+  developers: ["klark231"],
+  publisher: "Capcom",
+  originalYear: 2021,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "1.0.138", date: "2026-12-09" },
+  sources: ["https://github.com/klark231/mhrise-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Monster Hunter Rise is a 2021 action-adventure video game published by Capcom for Nintendo Switch.",
+  summaryEs: "Monster Hunter Rise es un videojuego de acción y aventura de 2021 publicado por Capcom para Nintendo Switch.",
+  notes: "Fan-made recompilation of Monster Hunter Rise. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Monster Hunter Rise. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-rise.svg",
+    alt: "Monster Hunter Rise (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

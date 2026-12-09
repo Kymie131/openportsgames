@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const battlefieldBadCompanyRexglueRecomp: Port = {
+  schema: "port",
+  id: "battlefield-bad-company-rexglue-recomp",
+  title: "Battlefield: Bad Company (ReXGlue Recomp)",
+  game: "Battlefield: Bad Company",
+  developers: ["erutoruru"],
+  publisher: "EA Games",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.0", date: "2026-11-22" },
+  sources: ["https://github.com/erutoruru/Battlefield-Bad-Company-Recomp-Project"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Battlefield: Bad Company is a 2008 first-person shooter video game published by EA Games for Xbox 360 and PlayStation 3.",
+  summaryEs: "Battlefield: Bad Company es un videojuego de disparos en primera persona de 2008 publicado por EA Games para Xbox 360 y PlayStation 3.",
+  notes: "Fan-made recompilation of Battlefield: Bad Company. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Battlefield: Bad Company. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/battlefield-bad-company.svg",
+    alt: "Battlefield: Bad Company (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

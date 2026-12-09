@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halo3Halo3Reloaded: Port = {
+  schema: "port",
+  id: "halo-3-halo-3-reloaded",
+  title: "Halo 3 (Halo 3 Reloaded)",
+  game: "Halo 3",
+  developers: ["madebyjordan"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.20.1", date: "2026-12-09" },
+  sources: ["https://github.com/madebyjordan/halo-3-reloaded"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Halo 3 is a 2007 shooter video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Halo 3 es un videojuego de disparos de 2007 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Halo 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Halo 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/halo-3.svg",
+    alt: "Halo 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

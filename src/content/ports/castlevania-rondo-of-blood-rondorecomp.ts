@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaRondoOfBloodRondorecomp: Port = {
+  schema: "port",
+  id: "castlevania-rondo-of-blood-rondorecomp",
+  title: "Castlevania: Rondo of Blood (RondoRecomp)",
+  game: "Castlevania: Rondo of Blood",
+  developers: ["gminustwo"],
+  publisher: "Konami",
+  originalYear: 1993,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5", date: "2026-12-06" },
+  sources: ["https://github.com/gminustwo/RondoRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["TurboGrafx-CD"],
+  summary: "Castlevania: Rondo of Blood is a 1993 platformer video game published by Konami for TurboGrafx-CD.",
+  summaryEs: "Castlevania: Rondo of Blood es un videojuego de plataformas de 1993 publicado por Konami para TurboGrafx-CD.",
+  notes: "Fan-made recompilation of Castlevania: Rondo of Blood. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Castlevania: Rondo of Blood. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-rondo-of-blood.svg",
+    alt: "Castlevania: Rondo of Blood (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
