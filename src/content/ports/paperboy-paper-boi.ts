@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperboyPaperBoi: Port = {
+  schema: "port",
+  id: "paperboy-paper-boi",
+  title: "Paperboy (Paper Boi)",
+  game: "Paperboy",
+  developers: ["FAntsyPants"],
+  publisher: "Atari Games",
+  originalYear: 1985,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-12-01" },
+  sources: ["https://github.com/FAntsyPants/Paper-Boi"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Paperboy is a 1985 action-adventure video game published by Atari Games for Sega Mega Drive / Genesis.",
+  summaryEs: "Paperboy es un videojuego de acción y aventura de 1985 publicado por Atari Games para Sega Mega Drive / Genesis.",
+  notes: "Fan-made source port of Paperboy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Paperboy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/paperboy.svg",
+    alt: "Paperboy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo5ProjectTourline5: Port = {
+  schema: "port",
+  id: "gran-turismo-5-project-tourline-5",
+  title: "Gran Turismo 5 (Project Tourline 5)",
+  game: "Gran Turismo 5",
+  developers: ["mathewdouglas"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-12-09" },
+  sources: ["https://github.com/mathewdouglas/Project-Tourline-5"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Gran Turismo 5 is a 2010 racing video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Gran Turismo 5 es un videojuego de carreras de 2010 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of Gran Turismo 5. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 5. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-5.svg",
+    alt: "Gran Turismo 5 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

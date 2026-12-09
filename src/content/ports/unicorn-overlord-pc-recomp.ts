@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const unicornOverlordPcRecomp: Port = {
+  schema: "port",
+  id: "unicorn-overlord-pc-recomp",
+  title: "Unicorn Overlord PC Recomp",
+  game: "Unicorn Overlord",
+  developers: ["imalti0r"],
+  publisher: "Atlus",
+  originalYear: 2024,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha.2", date: "2026-11-14" },
+  sources: ["https://github.com/imalti0r/uo-pc-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Unicorn Overlord is a 2024 strategy video game published by Atlus for Nintendo Switch.",
+  summaryEs: "Unicorn Overlord es un videojuego de estrategia de 2024 publicado por Atlus para Nintendo Switch.",
+  notes: "Fan-made source port of Unicorn Overlord. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Unicorn Overlord. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/unicorn-overlord.svg",
+    alt: "Unicorn Overlord (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

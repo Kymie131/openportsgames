@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rallisportChallenge2Rsc2recomp: Port = {
+  schema: "port",
+  id: "rallisport-challenge-2-rsc2recomp",
+  title: "RalliSport Challenge 2 (rsc2recomp)",
+  game: "RalliSport Challenge 2",
+  developers: ["xbox-games-recomp"],
+  publisher: "Xbox Game Studios",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.5", date: "2026-11-20" },
+  sources: ["https://github.com/xbox-games-recomp/rsc2recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "RalliSport Challenge 2 is a 2004 action-adventure video game published by Xbox Game Studios for Xbox.",
+  summaryEs: "RalliSport Challenge 2 es un videojuego de acción y aventura de 2004 publicado por Xbox Game Studios para Xbox.",
+  notes: "Fan-made source port of RalliSport Challenge 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de RalliSport Challenge 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rallisport-challenge-2.svg",
+    alt: "RalliSport Challenge 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

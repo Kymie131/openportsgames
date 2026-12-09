@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const einhanderRecompDarkuni: Port = {
+  schema: "port",
+  id: "einhander-recomp-darkuni",
+  title: "Einhander Recomp (darkuni)",
+  game: "Einhänder",
+  developers: ["darkuni"],
+  publisher: "Square",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-10-31" },
+  sources: ["https://github.com/darkuni/einhander-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Einhänder is a 1997 shooter video game published by Square for PlayStation.",
+  summaryEs: "Einhänder es un videojuego de disparos de 1997 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Einhänder. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Einhänder. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/einhander.svg",
+    alt: "Einhänder (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

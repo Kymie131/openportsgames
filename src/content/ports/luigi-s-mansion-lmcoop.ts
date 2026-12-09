@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const luigiSMansionLmcoop: Port = {
+  schema: "port",
+  id: "luigi-s-mansion-lmcoop",
+  title: "Luigi's Mansion (LmCoop)",
+  game: "Luigi's Mansion",
+  developers: ["Recoi1"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.7.4", date: "2026-11-04" },
+  sources: ["https://github.com/Recoi1/LmCoop"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Luigi's Mansion is a 2001 action-adventure video game published by Nintendo for GameCube.",
+  summaryEs: "Luigi's Mansion es un videojuego de acción y aventura de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Luigi's Mansion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Luigi's Mansion. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/luigi-s-mansion.svg",
+    alt: "Luigi's Mansion (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

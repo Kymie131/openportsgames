@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSimsBustinOutRecomp: Port = {
+  schema: "port",
+  id: "the-sims-bustin-out-recomp",
+  title: "The Sims: Bustin' Out Recomp",
+  game: "The Sims: Bustin' Out",
+  developers: ["abilliontokens"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-19" },
+  sources: ["https://github.com/abilliontokens/bustinout-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "The Sims: Bustin' Out is a 2000 simulation video game published by Unknown for Xbox.",
+  summaryEs: "The Sims: Bustin' Out es un videojuego de simulación de 2000 publicado por Unknown para Xbox.",
+  notes: "Fan-made recompilation of The Sims: Bustin' Out. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Sims: Bustin' Out. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims-bustin-out.svg",
+    alt: "The Sims: Bustin' Out (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

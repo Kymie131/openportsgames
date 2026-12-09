@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const virtuaFighterXboxoneWindows: Port = {
+  schema: "port",
+  id: "virtua-fighter-xboxone-windows",
+  title: "Virtua Fighter XboxOne Windows",
+  game: "Virtua Fighter",
+  developers: ["wanszai"],
+  publisher: "Sega",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-07-08" },
+  sources: ["https://github.com/wanszai/Virtua-Fighter---XboxOne-Windows"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Virtua Fighter is a 1993 fighting video game published by Sega for Arcade.",
+  summaryEs: "Virtua Fighter es un videojuego de lucha de 1993 publicado por Sega para Arcade.",
+  notes: "Fan-made source port of Virtua Fighter. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Virtua Fighter. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/virtua-fighter.svg",
+    alt: "Virtua Fighter (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

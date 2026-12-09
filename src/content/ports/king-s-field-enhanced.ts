@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingSFieldEnhanced: Port = {
+  schema: "port",
+  id: "king-s-field-enhanced",
+  title: "King's Field (Enhanced)",
+  game: "King's Field",
+  developers: ["Acranon"],
+  publisher: "FromSoftware",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-pre.3", date: "2026-10-01" },
+  sources: ["https://github.com/Acranon/kf1-enhanced"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "King's Field is a 1994 role-playing video game published by FromSoftware for PlayStation.",
+  summaryEs: "King's Field es un videojuego de rol de 1994 publicado por FromSoftware para PlayStation.",
+  notes: "Fan-made source port of King's Field. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de King's Field. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
+    alt: "King's Field (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

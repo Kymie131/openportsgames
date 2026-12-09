@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superSmashBrosMeleeYampp: Port = {
+  schema: "port",
+  id: "super-smash-bros-melee-yampp",
+  title: "Super Smash Bros. Melee (YAMPP)",
+  game: "Super Smash Bros. Melee",
+  developers: ["sonsegajp"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4", date: "2026-09-22" },
+  sources: ["https://github.com/sonsegajp/YAMPP"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Super Smash Bros. Melee is a 2001 fighting video game published by Nintendo for GameCube.",
+  summaryEs: "Super Smash Bros. Melee es un videojuego de lucha de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made recompilation of Super Smash Bros. Melee. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Smash Bros. Melee. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros-melee.svg",
+    alt: "Super Smash Bros. Melee (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

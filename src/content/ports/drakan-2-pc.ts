@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const drakan2Pc: Port = {
+  schema: "port",
+  id: "drakan-2-pc",
+  title: "Drakan 2 PC",
+  game: "Drakan: The Ancients' Gates",
+  developers: ["ChristopherVR"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.80", date: "2026-12-08" },
+  sources: ["https://github.com/chrisvjrooyen/Drakan2PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Drakan: The Ancients' Gates is a 2002 action-adventure video game published by Sony Interactive Entertainment for PlayStation 2.",
+  summaryEs: "Drakan: The Ancients' Gates es un videojuego de acción y aventura de 2002 publicado por Sony Interactive Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Drakan: The Ancients' Gates. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Drakan: The Ancients' Gates. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/drakan-the-ancients-gates.svg",
+    alt: "Drakan: The Ancients' Gates (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKartDoubleDashMariokartddQilinrecomp: Port = {
+  schema: "port",
+  id: "mario-kart-double-dash-mariokartdd-qilinrecomp",
+  title: "Mario Kart: Double Dash!! (MarioKartDD QilinRecomp)",
+  game: "Mario Kart: Double Dash!!",
+  developers: ["Qilin1066"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.2", date: "2026-12-08" },
+  sources: ["https://github.com/Qilin1066/MarioKartDD--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Mario Kart: Double Dash!! is a 2003 racing video game published by Nintendo for GameCube.",
+  summaryEs: "Mario Kart: Double Dash!! es un videojuego de carreras de 2003 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Mario Kart: Double Dash!!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Kart: Double Dash!!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-kart-double-dash.svg",
+    alt: "Mario Kart: Double Dash!! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

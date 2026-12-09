@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spaceStationSiliconValleySssvRecomp: Port = {
+  schema: "port",
+  id: "space-station-silicon-valley-sssv-recomp",
+  title: "Space Station Silicon Valley (SSSV Recomp)",
+  game: "Space Station Silicon Valley",
+  developers: ["scottjco"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.26-build7.2", date: "2026-11-26" },
+  sources: ["https://github.com/ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Space Station Silicon Valley is a 1998 simulation video game published by Sony Computer Entertainment for Nintendo 64.",
+  summaryEs: "Space Station Silicon Valley es un videojuego de simulación de 1998 publicado por Sony Computer Entertainment para Nintendo 64.",
+  notes: "Fan-made source port of Space Station Silicon Valley. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Space Station Silicon Valley. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/space-station-silicon-valley.svg",
+    alt: "Space Station Silicon Valley (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

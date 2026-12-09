@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const segasonicTheHedgehogNativePort: Port = {
+  schema: "port",
+  id: "segasonic-the-hedgehog-native-port",
+  title: "SegaSonic the Hedgehog: Native Port",
+  game: "SegaSonic the Hedgehog",
+  developers: ["cheviman"],
+  publisher: "Sega",
+  originalYear: 1993,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.0", date: "2026-11-27" },
+  sources: ["https://github.com/cheviman/segasonic-port"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "SegaSonic the Hedgehog is a 1993 platformer video game published by Sega for Arcade.",
+  summaryEs: "SegaSonic the Hedgehog es un videojuego de plataformas de 1993 publicado por Sega para Arcade.",
+  notes: "Fan-made decompilation of SegaSonic the Hedgehog. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de SegaSonic the Hedgehog. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/segasonic-the-hedgehog.svg",
+    alt: "SegaSonic the Hedgehog (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

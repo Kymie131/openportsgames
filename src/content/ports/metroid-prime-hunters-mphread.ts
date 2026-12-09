@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidPrimeHuntersMphread: Port = {
+  schema: "port",
+  id: "metroid-prime-hunters-mphread",
+  title: "Metroid Prime Hunters (MphRead)",
+  game: "Metroid Prime Hunters",
+  developers: ["NoneGiven"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.35.0.0", date: "2026-06-07" },
+  sources: ["https://github.com/NoneGiven/MphRead"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Metroid Prime Hunters is a 2006 shooter video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Metroid Prime Hunters es un videojuego de disparos de 2006 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Metroid Prime Hunters. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Metroid Prime Hunters. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-prime-hunters.svg",
+    alt: "Metroid Prime Hunters (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

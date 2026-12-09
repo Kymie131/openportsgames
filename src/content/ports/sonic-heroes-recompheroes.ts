@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicHeroesRecompheroes: Port = {
+  schema: "port",
+  id: "sonic-heroes-recompheroes",
+  title: "Sonic Heroes (RecompHeroes)",
+  game: "Sonic Heroes",
+  developers: ["projectarchangelrecomped"],
+  publisher: "Sega",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.5", date: "2026-12-08" },
+  sources: ["https://github.com/projectarchangelrecomped/RecompHeroes"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Sonic Heroes is a 2003 platformer video game published by Sega for GameCube.",
+  summaryEs: "Sonic Heroes es un videojuego de plataformas de 2003 publicado por Sega para GameCube.",
+  notes: "Fan-made source port of Sonic Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sonic Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-heroes.svg",
+    alt: "Sonic Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

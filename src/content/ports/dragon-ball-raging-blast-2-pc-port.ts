@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallRagingBlast2PcPort: Port = {
+  schema: "port",
+  id: "dragon-ball-raging-blast-2-pc-port",
+  title: "Dragon Ball Raging Blast 2 PC Port",
+  game: "Dragon Ball: Raging Blast 2",
+  developers: ["Castlesea"],
+  publisher: "Bandai Namco",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.15", date: "2026-12-05" },
+  sources: ["https://github.com/Castlesea/rb2-pc-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Dragon Ball: Raging Blast 2 is a 2010 fighting video game published by Bandai Namco for Xbox 360.",
+  summaryEs: "Dragon Ball: Raging Blast 2 es un videojuego de lucha de 2010 publicado por Bandai Namco para Xbox 360.",
+  notes: "Fan-made source port of Dragon Ball: Raging Blast 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball: Raging Blast 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-raging-blast-2.svg",
+    alt: "Dragon Ball: Raging Blast 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

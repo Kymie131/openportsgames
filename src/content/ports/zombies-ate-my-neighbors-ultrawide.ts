@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const zombiesAteMyNeighborsUltrawide: Port = {
+  schema: "port",
+  id: "zombies-ate-my-neighbors-ultrawide",
+  title: "Zombies Ate My Neighbors Ultrawide",
+  game: "Zombies Ate My Neighbors",
+  developers: ["Bentley734"],
+  publisher: "Konami",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-11-12" },
+  sources: ["https://github.com/Bentley734/zombies-ate-my-neighbors-ultrawide"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Zombies Ate My Neighbors is a 1993 action-adventure video game published by Konami for Super Nintendo.",
+  summaryEs: "Zombies Ate My Neighbors es un videojuego de acción y aventura de 1993 publicado por Konami para Super Nintendo.",
+  notes: "Fan-made source port of Zombies Ate My Neighbors. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Zombies Ate My Neighbors. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/zombies-ate-my-neighbors.svg",
+    alt: "Zombies Ate My Neighbors (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

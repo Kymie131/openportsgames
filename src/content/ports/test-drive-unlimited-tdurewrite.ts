@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const testDriveUnlimitedTdurewrite: Port = {
+  schema: "port",
+  id: "test-drive-unlimited-tdurewrite",
+  title: "Test Drive Unlimited (TDURewrite)",
+  game: "Test Drive Unlimited",
+  developers: ["GaetanVigner"],
+  publisher: "Atari",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.27", date: "2026-11-27" },
+  sources: ["https://github.com/GaetanVigner/TDURewrite"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Test Drive Unlimited is a 2006 racing video game published by Atari for Xbox 360.",
+  summaryEs: "Test Drive Unlimited es un videojuego de carreras de 2006 publicado por Atari para Xbox 360.",
+  notes: "Fan-made source port of Test Drive Unlimited. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Test Drive Unlimited. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/test-drive-unlimited.svg",
+    alt: "Test Drive Unlimited (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadpoolPs4Port: Port = {
+  schema: "port",
+  id: "deadpool-ps4-port",
+  title: "Deadpool PS4 PORT",
+  game: "Deadpool",
+  developers: ["thegh0sts"],
+  publisher: "Activision",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-11-15" },
+  sources: ["https://github.com/thegh0sts/Deadpool-PS4-PORT"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Deadpool is a 2013 action-adventure video game published by Activision for PlayStation 4.",
+  summaryEs: "Deadpool es un videojuego de acción y aventura de 2013 publicado por Activision para PlayStation 4.",
+  notes: "Fan-made source port of Deadpool. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Deadpool. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/deadpool.svg",
+    alt: "Deadpool (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

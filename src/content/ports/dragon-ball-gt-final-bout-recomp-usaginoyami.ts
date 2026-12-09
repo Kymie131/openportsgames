@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallGtFinalBoutRecompUsaginoyami: Port = {
+  schema: "port",
+  id: "dragon-ball-gt-final-bout-recomp-usaginoyami",
+  title: "Dragon Ball GT Final Bout Recomp",
+  game: "Dragon Ball GT: Final Bout",
+  developers: ["usaginoyami"],
+  publisher: "Bandai",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-01" },
+  sources: ["https://github.com/usaginoyami/Dragon-Ball-GT-Final-Bout-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Dragon Ball GT: Final Bout is a 1997 fighting video game published by Bandai for PlayStation.",
+  summaryEs: "Dragon Ball GT: Final Bout es un videojuego de lucha de 1997 publicado por Bandai para PlayStation.",
+  notes: "Fan-made source port of Dragon Ball GT: Final Bout. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball GT: Final Bout. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-gt-final-bout.svg",
+    alt: "Dragon Ball GT: Final Bout (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

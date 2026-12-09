@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hauntingGroundRecomp: Port = {
+  schema: "port",
+  id: "haunting-ground-recomp",
+  title: "Haunting Ground Recomp",
+  game: "Haunting Ground",
+  developers: ["N900x4"],
+  publisher: "Capcom",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2", date: "2026-10-31" },
+  sources: ["https://github.com/N900x4/HauntingGround-Recomp-Project"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Haunting Ground is a 2005 action-adventure video game published by Capcom for PlayStation 2.",
+  summaryEs: "Haunting Ground es un videojuego de acción y aventura de 2005 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made source port of Haunting Ground. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Haunting Ground. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/haunting-ground.svg",
+    alt: "Haunting Ground (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonStadiumPlethron: Port = {
+  schema: "port",
+  id: "pokemon-stadium-plethron",
+  title: "Pokémon Stadium (plethron)",
+  game: "Pokémon Stadium",
+  developers: ["team-hippodrome"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-22" },
+  sources: ["https://github.com/team-hippodrome/plethron"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Pokémon Stadium is a 1999 strategy video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Pokémon Stadium es un videojuego de estrategia de 1999 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Pokémon Stadium. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Stadium. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-stadium.svg",
+    alt: "Pokémon Stadium (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

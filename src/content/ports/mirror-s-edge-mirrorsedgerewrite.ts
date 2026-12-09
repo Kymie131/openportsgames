@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mirrorSEdgeMirrorsedgerewrite: Port = {
+  schema: "port",
+  id: "mirror-s-edge-mirrorsedgerewrite",
+  title: "Mirror's Edge (MirrorsEdgeRewrite)",
+  game: "Mirror's Edge",
+  developers: ["GaetanVigner"],
+  publisher: "Electronic Arts",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.26", date: "2026-11-26" },
+  sources: ["https://github.com/GaetanVigner/MirrorsEdgeRewrite"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Mirror's Edge is a 2010 action-adventure video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Mirror's Edge es un videojuego de acción y aventura de 2010 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Mirror's Edge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mirror's Edge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mirror-s-edge.svg",
+    alt: "Mirror's Edge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

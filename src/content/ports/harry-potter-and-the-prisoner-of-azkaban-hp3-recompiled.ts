@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harryPotterAndThePrisonerOfAzkabanHp3Recompiled: Port = {
+  schema: "port",
+  id: "harry-potter-and-the-prisoner-of-azkaban-hp3-recompiled",
+  title: "Harry Potter and the Prisoner of Azkaban (HP3 Recompiled)",
+  game: "Harry Potter and the Prisoner of Azkaban",
+  developers: ["Barthes-Recompiled"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.2-beta", date: "2026-11-01" },
+  sources: ["https://github.com/Barthes-Recompiled/HP3-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Harry Potter and the Prisoner of Azkaban is a 2004 action-adventure video game published by Electronic Arts for Xbox.",
+  summaryEs: "Harry Potter and the Prisoner of Azkaban es un videojuego de acción y aventura de 2004 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of Harry Potter and the Prisoner of Azkaban. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Harry Potter and the Prisoner of Azkaban. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-prisoner-of-azkaban.svg",
+    alt: "Harry Potter and the Prisoner of Azkaban (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

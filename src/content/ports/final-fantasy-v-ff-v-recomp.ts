@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyVFfVRecomp: Port = {
+  schema: "port",
+  id: "final-fantasy-v-ff-v-recomp",
+  title: "Final Fantasy V (FF V Recomp)",
+  game: "Final Fantasy V",
+  developers: ["aitorcachero"],
+  publisher: "Square",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-V-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy V is a 1992 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy V es un videojuego de rol de 1992 publicado por Square para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy V. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-v.svg",
+    alt: "Final Fantasy V (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

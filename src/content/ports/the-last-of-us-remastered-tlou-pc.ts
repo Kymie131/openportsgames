@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLastOfUsRemasteredTlouPc: Port = {
+  schema: "port",
+  id: "the-last-of-us-remastered-tlou-pc",
+  title: "The Last of Us Remastered (Tlou Pc)",
+  game: "The Last of Us Remastered",
+  developers: ["HayatoG"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.10.17-a8dd0b8", date: "2026-10-17" },
+  sources: ["https://github.com/HayatoG/tlou_pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "The Last of Us Remastered is a 2014 action-adventure video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "The Last of Us Remastered es un videojuego de acción y aventura de 2014 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of The Last of Us Remastered. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Last of Us Remastered. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-last-of-us-remastered.svg",
+    alt: "The Last of Us Remastered (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const braveFencerMusashiSaironbusatto: Port = {
+  schema: "port",
+  id: "brave-fencer-musashi-saironbusatto",
+  title: "Brave Fencer Musashi (saironbusatto)",
+  game: "Brave Fencer Musashi",
+  developers: ["saironbusatto"],
+  publisher: "Square",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-alpha-windows", date: "2026-10-29" },
+  sources: ["https://github.com/saironbusatto/MusashiRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Brave Fencer Musashi is a 1998 action-adventure video game published by Square for PlayStation.",
+  summaryEs: "Brave Fencer Musashi es un videojuego de acción y aventura de 1998 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Brave Fencer Musashi. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Brave Fencer Musashi. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/brave-fencer-musashi.svg",
+    alt: "Brave Fencer Musashi (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

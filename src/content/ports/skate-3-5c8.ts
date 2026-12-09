@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skate35c8: Port = {
+  schema: "port",
+  id: "skate-3-5c8",
+  title: "Skate 3 (5C8)",
+  game: "Skate 3",
+  developers: ["5C8"],
+  publisher: "Electronic Arts",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1-skate3.20261202", date: "2026-12-02" },
+  sources: ["https://github.com/5C8/skate3recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Skate 3 is a 2010 sports video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Skate 3 es un videojuego de deportes de 2010 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Skate 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Skate 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/skate-3.svg",
+    alt: "Skate 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const armoredCoreAc1recomp: Port = {
+  schema: "port",
+  id: "armored-core-ac1recomp",
+  title: "Armored Core (AC1Recomp)",
+  game: "Armored Core",
+  developers: ["NeonLightning"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-01" },
+  sources: ["https://github.com/NeonLightning/AC1Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Armored Core is a 1997 shooter video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Armored Core es un videojuego de disparos de 1997 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Armored Core. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Armored Core. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/armored-core.svg",
+    alt: "Armored Core (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

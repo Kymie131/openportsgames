@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rumbleRosesRex: Port = {
+  schema: "port",
+  id: "rumble-roses-rex",
+  title: "Rumble Roses ReX",
+  game: "Rumble Roses XX",
+  developers: ["360recomper"],
+  publisher: "Konami",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.0.3", date: "2026-11-12" },
+  sources: ["https://github.com/360recomper/RumbleRosesReX"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Rumble Roses XX is a 2006 fighting video game published by Konami for Xbox 360.",
+  summaryEs: "Rumble Roses XX es un videojuego de lucha de 2006 publicado por Konami para Xbox 360.",
+  notes: "Fan-made source port of Rumble Roses XX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rumble Roses XX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rumble-roses-xx.svg",
+    alt: "Rumble Roses XX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

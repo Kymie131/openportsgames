@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const twinsanityEvolved: Port = {
+  schema: "port",
+  id: "twinsanity-evolved",
+  title: "Twinsanity Evolved",
+  game: "Crash Twinsanity",
+  developers: ["menaman123"],
+  publisher: "Traveller's Tales",
+  originalYear: 2004,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-11-05" },
+  sources: ["https://github.com/menaman123/TwinsanityEvolved"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Crash Twinsanity is a 2004 platformer video game published by Traveller's Tales for PlayStation 2.",
+  summaryEs: "Crash Twinsanity es un videojuego de plataformas de 2004 publicado por Traveller's Tales para PlayStation 2.",
+  notes: "Fan-made decompilation of Crash Twinsanity. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Crash Twinsanity. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-twinsanity.svg",
+    alt: "Crash Twinsanity (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

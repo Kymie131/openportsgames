@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunterPortable2ndGProjectCuga: Port = {
+  schema: "port",
+  id: "monster-hunter-portable-2nd-g-project-cuga",
+  title: "Monster Hunter Portable 2nd G (Project Cuga)",
+  game: "Monster Hunter Portable 2nd G",
+  developers: ["SirNubs"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.8", date: "2026-11-11" },
+  sources: ["https://github.com/SirNubs/Project-Cuga"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Monster Hunter Portable 2nd G is a 2000 action-adventure video game published by Unknown for PlayStation Portable.",
+  summaryEs: "Monster Hunter Portable 2nd G es un videojuego de acción y aventura de 2000 publicado por Unknown para PlayStation Portable.",
+  notes: "Fan-made source port of Monster Hunter Portable 2nd G. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Monster Hunter Portable 2nd G. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-portable-2nd-g.svg",
+    alt: "Monster Hunter Portable 2nd G (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

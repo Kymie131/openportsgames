@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGothamRacing4Pgr4recomp: Port = {
+  schema: "port",
+  id: "project-gotham-racing-4-pgr4recomp",
+  title: "Project Gotham Racing 4 (pgr4recomp)",
+  game: "Project Gotham Racing 4",
+  developers: ["xbox-games-recomp"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.5", date: "2026-11-20" },
+  sources: ["https://github.com/xbox-games-recomp/pgr4recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Project Gotham Racing 4 is a 2007 racing video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Project Gotham Racing 4 es un videojuego de carreras de 2007 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Project Gotham Racing 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Project Gotham Racing 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/project-gotham-racing-4.svg",
+    alt: "Project Gotham Racing 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

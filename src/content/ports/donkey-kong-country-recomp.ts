@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongCountryRecomp: Port = {
+  schema: "port",
+  id: "donkey-kong-country-recomp",
+  title: "Donkey Kong Country Recomp",
+  game: "Donkey Kong Country",
+  developers: ["mpolizel"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-04" },
+  sources: ["https://github.com/mpolizel/DK1SNESRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Donkey Kong Country is a 1994 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Donkey Kong Country es un videojuego de plataformas de 1994 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Donkey Kong Country. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country.svg",
+    alt: "Donkey Kong Country (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

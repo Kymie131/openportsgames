@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const divaRecompSp: Port = {
+  schema: "port",
+  id: "diva-recomp-sp",
+  title: "DIVA Recomp SP",
+  game: "Hatsune Miku: Project DIVA",
+  developers: ["gorigamia"],
+  publisher: "Sega",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-prototype", date: "2026-11-19" },
+  sources: ["https://github.com/gorigamia/DIVARECOMPSP"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Hatsune Miku: Project DIVA is a 2009 music video game published by Sega for PlayStation Portable.",
+  summaryEs: "Hatsune Miku: Project DIVA es un videojuego de música de 2009 publicado por Sega para PlayStation Portable.",
+  notes: "Fan-made source port of Hatsune Miku: Project DIVA. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Hatsune Miku: Project DIVA. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hatsune-miku-project-diva.svg",
+    alt: "Hatsune Miku: Project DIVA (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

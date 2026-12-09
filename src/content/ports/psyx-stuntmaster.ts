@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const psyxStuntmaster: Port = {
+  schema: "port",
+  id: "psyx-stuntmaster",
+  title: "Psyx Stuntmaster",
+  game: "Jackie Chan Stuntmaster",
+  developers: ["neonoxd"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.4", date: "2026-08-11" },
+  sources: ["https://github.com/neonoxd/psyx-stuntmaster"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Jackie Chan Stuntmaster is a 2000 action-adventure video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Jackie Chan Stuntmaster es un videojuego de acción y aventura de 2000 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Jackie Chan Stuntmaster. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Jackie Chan Stuntmaster. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jackie-chan-stuntmaster.svg",
+    alt: "Jackie Chan Stuntmaster (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

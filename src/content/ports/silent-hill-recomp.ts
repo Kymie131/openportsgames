@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHillRecomp: Port = {
+  schema: "port",
+  id: "silent-hill-recomp",
+  title: "Silent Hill Recomp",
+  game: "Silent Hill",
+  developers: ["aitorcachero"],
+  publisher: "Konami",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2", date: "2026-10-26" },
+  sources: ["https://github.com/aitorcachero/silent-hill-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Silent Hill is a 1999 action-adventure video game published by Konami for PlayStation.",
+  summaryEs: "Silent Hill es un videojuego de acción y aventura de 1999 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Silent Hill. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Silent Hill. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/silent-hill.svg",
+    alt: "Silent Hill (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

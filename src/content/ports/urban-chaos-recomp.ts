@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const urbanChaosRecomp: Port = {
+  schema: "port",
+  id: "urban-chaos-recomp",
+  title: "Urban Chaos Recomp",
+  game: "Urban Chaos",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "My Little Planet Ltd",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/urban-chaos-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Urban Chaos is a 1999 action-adventure video game published by My Little Planet Ltd for PlayStation.",
+  summaryEs: "Urban Chaos es un videojuego de acción y aventura de 1999 publicado por My Little Planet Ltd para PlayStation.",
+  notes: "Fan-made source port of Urban Chaos. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Urban Chaos. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/urban-chaos.svg",
+    alt: "Urban Chaos (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

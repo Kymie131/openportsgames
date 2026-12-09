@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo4Gt4Revisited: Port = {
+  schema: "port",
+  id: "gran-turismo-4-gt4-revisited",
+  title: "Gran Turismo 4 (GT4 Revisited)",
+  game: "Gran Turismo 4",
+  developers: ["matt-pulsipher"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-08" },
+  sources: ["https://github.com/matt-pulsipher/GT4-revisited"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Gran Turismo 4 is a 2004 racing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Gran Turismo 4 es un videojuego de carreras de 2004 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Gran Turismo 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-4.svg",
+    alt: "Gran Turismo 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

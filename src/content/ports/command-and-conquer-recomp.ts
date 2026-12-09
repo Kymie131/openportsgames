@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const commandAndConquerRecomp: Port = {
+  schema: "port",
+  id: "command-and-conquer-recomp",
+  title: "Command And Conquer Recomp",
+  game: "Command & Conquer",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Westwood Studios",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/command-and-conquer-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Command & Conquer is a 1995 strategy video game published by Westwood Studios for PlayStation.",
+  summaryEs: "Command & Conquer es un videojuego de estrategia de 1995 publicado por Westwood Studios para PlayStation.",
+  notes: "Fan-made source port of Command & Conquer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Command & Conquer. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/command-conquer.svg",
+    alt: "Command & Conquer (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

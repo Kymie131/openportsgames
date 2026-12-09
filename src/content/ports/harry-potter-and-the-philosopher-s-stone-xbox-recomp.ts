@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harryPotterAndThePhilosopherSStoneXboxRecomp: Port = {
+  schema: "port",
+  id: "harry-potter-and-the-philosopher-s-stone-xbox-recomp",
+  title: "Harry Potter and the Philosopher's Stone (Xbox Recomp)",
+  game: "Harry Potter and the Philosopher's Stone",
+  developers: ["MiddleDucky"],
+  publisher: "Electronic Arts",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.1", date: "2026-11-15" },
+  sources: ["https://github.com/MiddleDucky/HP-PS-Xbox-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Harry Potter and the Philosopher's Stone is a 2001 action-adventure video game published by Electronic Arts for Xbox.",
+  summaryEs: "Harry Potter and the Philosopher's Stone es un videojuego de acción y aventura de 2001 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made recompilation of Harry Potter and the Philosopher's Stone. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Harry Potter and the Philosopher's Stone. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-philosopher-s-stone.svg",
+    alt: "Harry Potter and the Philosopher's Stone (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

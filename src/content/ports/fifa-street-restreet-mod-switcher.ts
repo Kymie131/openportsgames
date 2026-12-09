@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fifaStreetRestreetModSwitcher: Port = {
+  schema: "port",
+  id: "fifa-street-restreet-mod-switcher",
+  title: "FIFA Street (ReStreet Mod Switcher)",
+  game: "FIFA Street",
+  developers: ["smelbravo"],
+  publisher: "EA Sports",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.3-beta.1", date: "2026-12-08" },
+  sources: ["https://github.com/smelbravo/restreet-mod-switcher"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "FIFA Street is a 2005 sports video game published by EA Sports for PlayStation 3.",
+  summaryEs: "FIFA Street es un videojuego de deportes de 2005 publicado por EA Sports para PlayStation 3.",
+  notes: "Fan-made source port of FIFA Street. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de FIFA Street. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fifa-street.svg",
+    alt: "FIFA Street (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

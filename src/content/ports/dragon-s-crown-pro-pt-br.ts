@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonSCrownProPtBr: Port = {
+  schema: "port",
+  id: "dragon-s-crown-pro-pt-br",
+  title: "Dragon's Crown Pro (PT-BR)",
+  game: "Dragon's Crown Pro",
+  developers: ["WenderSky"],
+  publisher: "Vanillaware",
+  originalYear: 2018,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-10-30" },
+  sources: ["https://github.com/WenderSky/dragons-crown-pro-ptbr"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Dragon's Crown Pro is a 2018 action-adventure video game published by Vanillaware for PlayStation 4.",
+  summaryEs: "Dragon's Crown Pro es un videojuego de acción y aventura de 2018 publicado por Vanillaware para PlayStation 4.",
+  notes: "Fan-made source port of Dragon's Crown Pro. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon's Crown Pro. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-s-crown-pro.svg",
+    alt: "Dragon's Crown Pro (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

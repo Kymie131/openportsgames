@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZBudokaiTenkaichi4TagTeamDecomp: Port = {
+  schema: "port",
+  id: "dragon-ball-z-budokai-tenkaichi-4-tag-team-decomp",
+  title: "Dragon Ball Z Budokai Tenkaichi 4 Tag Team Decomp",
+  game: "Dragon Ball Z: Budokai Tenkaichi 3",
+  developers: ["NauTaro"],
+  publisher: "Bandai Namco",
+  originalYear: 2007,
+  portType: "decompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.40.0-R4.4", date: "2026-12-09" },
+  sources: ["https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Budokai Tenkaichi 3 is a 2007 fighting video game published by Bandai Namco for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Budokai Tenkaichi 3 es un videojuego de lucha de 2007 publicado por Bandai Namco para PlayStation 2.",
+  notes: "Fan-made decompilation of Dragon Ball Z: Budokai Tenkaichi 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Dragon Ball Z: Budokai Tenkaichi 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-tenkaichi-3.svg",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

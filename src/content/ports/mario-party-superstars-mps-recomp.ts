@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioPartySuperstarsMpsRecomp: Port = {
+  schema: "port",
+  id: "mario-party-superstars-mps-recomp",
+  title: "Mario Party Superstars (MPS Recomp)",
+  game: "Mario Party Superstars",
+  developers: ["sumeriangod"],
+  publisher: "Nintendo",
+  originalYear: 2021,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4", date: "2026-12-04" },
+  sources: ["https://github.com/sumeriangod/mpsrecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Mario Party Superstars is a 2021 puzzle video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Mario Party Superstars es un videojuego de puzles de 2021 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Mario Party Superstars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Party Superstars. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-party-superstars.svg",
+    alt: "Mario Party Superstars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

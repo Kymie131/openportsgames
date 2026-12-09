@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const legoBattlesLegobattlesPc: Port = {
+  schema: "port",
+  id: "lego-battles-legobattles-pc",
+  title: "LEGO Battles (Legobattles Pc)",
+  game: "LEGO Battles",
+  developers: ["AgitationSkeleton"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.30", date: "2026-12-02" },
+  sources: ["https://github.com/AgitationSkeleton/legobattles-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "LEGO Battles is a 2000 action-adventure video game published by Unknown for Nintendo DS.",
+  summaryEs: "LEGO Battles es un videojuego de acción y aventura de 2000 publicado por Unknown para Nintendo DS.",
+  notes: "Fan-made source port of LEGO Battles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de LEGO Battles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/lego-battles.svg",
+    alt: "LEGO Battles (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

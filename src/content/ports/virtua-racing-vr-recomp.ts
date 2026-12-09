@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const virtuaRacingVrRecomp: Port = {
+  schema: "port",
+  id: "virtua-racing-vr-recomp",
+  title: "Virtua Racing (VR Recomp)",
+  game: "Virtua Racing",
+  developers: ["kazuyette"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.4", date: "2026-11-28" },
+  sources: ["https://github.com/kazuyette/vr-recomped"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Virtua Racing is a 2000 racing video game published by Unknown for Arcade.",
+  summaryEs: "Virtua Racing es un videojuego de carreras de 2000 publicado por Unknown para Arcade.",
+  notes: "Fan-made source port of Virtua Racing. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Virtua Racing. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/virtua-racing.svg",
+    alt: "Virtua Racing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

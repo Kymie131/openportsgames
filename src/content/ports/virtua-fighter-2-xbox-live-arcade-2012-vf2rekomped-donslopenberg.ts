@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const virtuaFighter2XboxLiveArcade2012Vf2rekompedDonslopenberg: Port = {
+  schema: "port",
+  id: "virtua-fighter-2-xbox-live-arcade-2012-vf2rekomped-donslopenberg",
+  title: "Virtua Fighter 2 (Xbox Live Arcade, 2012) — VF2reKOmped (DonSlopenberg)",
+  game: "Virtua Fighter 2",
+  developers: ["DonSlopenberg"],
+  publisher: "Sega",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.4", date: "2026-10-19" },
+  sources: ["https://github.com/DonSlopenberg/VF2reKOmped"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Virtua Fighter 2 is a 1994 fighting video game published by Sega for Xbox 360.",
+  summaryEs: "Virtua Fighter 2 es un videojuego de lucha de 1994 publicado por Sega para Xbox 360.",
+  notes: "Fan-made source port of Virtua Fighter 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Virtua Fighter 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/virtua-fighter-2.svg",
+    alt: "Virtua Fighter 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

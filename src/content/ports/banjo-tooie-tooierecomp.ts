@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const banjoTooieTooierecomp: Port = {
+  schema: "port",
+  id: "banjo-tooie-tooierecomp",
+  title: "Banjo Tooie (TooieRecomp)",
+  game: "Banjo Tooie",
+  developers: ["wesleytakatsu"],
+  publisher: "Rare",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-06" },
+  sources: ["https://github.com/wesleytakatsu/TooieRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Banjo Tooie is a 2000 platformer video game published by Rare for Nintendo 64.",
+  summaryEs: "Banjo Tooie es un videojuego de plataformas de 2000 publicado por Rare para Nintendo 64.",
+  notes: "Fan-made source port of Banjo Tooie. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Banjo Tooie. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/banjo-tooie.svg",
+    alt: "Banjo Tooie (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

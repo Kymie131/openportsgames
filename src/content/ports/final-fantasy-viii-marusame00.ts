@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyViiiMarusame00: Port = {
+  schema: "port",
+  id: "final-fantasy-viii-marusame00",
+  title: "Final Fantasy VIII (Marusame00)",
+  game: "Final Fantasy VIII",
+  developers: ["Marusame00"],
+  publisher: "Square",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-11-30" },
+  sources: ["https://github.com/Marusame00/ff8-recomp-anydump"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy VIII is a 1999 role-playing video game published by Square for PlayStation.",
+  summaryEs: "Final Fantasy VIII es un videojuego de rol de 1999 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Final Fantasy VIII. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VIII. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-viii.svg",
+    alt: "Final Fantasy VIII (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

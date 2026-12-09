@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonBattleRevolutionPcPort: Port = {
+  schema: "port",
+  id: "pokemon-battle-revolution-pc-port",
+  title: "Pokémon Battle Revolution PC Port",
+  game: "Pokemon Battle Revolution",
+  developers: ["wk0t"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.1", date: "2026-12-05" },
+  sources: ["https://github.com/wk0t/pbr-pc-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Pokemon Battle Revolution is a 2006 role-playing video game published by Nintendo for Wii.",
+  summaryEs: "Pokemon Battle Revolution es un videojuego de rol de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Pokemon Battle Revolution. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Battle Revolution. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-battle-revolution.svg",
+    alt: "Pokemon Battle Revolution (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

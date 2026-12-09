@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZBudokai2Openkai2: Port = {
+  schema: "port",
+  id: "dragon-ball-z-budokai-2-openkai2",
+  title: "Dragon Ball Z: Budokai 2 (OpenKai2)",
+  game: "Dragon Ball Z: Budokai 2",
+  developers: ["7v0biscuit"],
+  publisher: "Atari",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.19", date: "2026-12-09" },
+  sources: ["https://github.com/7v0biscuit/OpenKai2"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Budokai 2 is a 2003 action-adventure video game published by Atari for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Budokai 2 es un videojuego de acción y aventura de 2003 publicado por Atari para PlayStation 2.",
+  notes: "Fan-made source port of Dragon Ball Z: Budokai 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-2.svg",
+    alt: "Dragon Ball Z: Budokai 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

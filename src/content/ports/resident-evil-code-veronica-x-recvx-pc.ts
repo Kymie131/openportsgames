@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilCodeVeronicaXRecvxPc: Port = {
+  schema: "port",
+  id: "resident-evil-code-veronica-x-recvx-pc",
+  title: "Resident Evil Code: Veronica X (Recvx Pc)",
+  game: "Resident Evil Code: Veronica X",
+  developers: ["ViolentlyVia"],
+  publisher: "Capcom",
+  originalYear: 2000,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.3", date: "2026-11-11" },
+  sources: ["https://github.com/ViolentlyVia/recvx-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Resident Evil Code: Veronica X is a 2000 action-adventure video game published by Capcom for PlayStation 2.",
+  summaryEs: "Resident Evil Code: Veronica X es un videojuego de acción y aventura de 2000 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made decompilation of Resident Evil Code: Veronica X. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Resident Evil Code: Veronica X. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil-code-veronica-x.svg",
+    alt: "Resident Evil Code: Veronica X (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rogueGalaxyHd: Port = {
+  schema: "port",
+  id: "rogue-galaxy-hd",
+  title: "Rogue Galaxy HD",
+  game: "Rogue Galaxy",
+  developers: ["mathisto"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-05" },
+  sources: ["https://github.com/mathisto/rogue-galaxy-hd"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Rogue Galaxy is a 2005 role-playing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Rogue Galaxy es un videojuego de rol de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Rogue Galaxy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rogue Galaxy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rogue-galaxy.svg",
+    alt: "Rogue Galaxy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wiiPlayWiindowsplay: Port = {
+  schema: "port",
+  id: "wii-play-wiindowsplay",
+  title: "Wii Play (WiindowsPlay)",
+  game: "Wii Play",
+  developers: ["SNO2207"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha.1", date: "2026-10-18" },
+  sources: ["https://github.com/SNO2207/WiindowsPlay"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Wii Play is a 2006 action-adventure video game published by Nintendo for Wii.",
+  summaryEs: "Wii Play es un videojuego de acción y aventura de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Wii Play. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wii Play. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wii-play.svg",
+    alt: "Wii Play (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

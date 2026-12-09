@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const goldenSunTheBrokenSealGoldensunthebrokensealrecomp: Port = {
+  schema: "port",
+  id: "golden-sun-the-broken-seal-goldensunthebrokensealrecomp",
+  title: "Golden Sun: The Broken Seal (GoldenSunTheBrokenSealRecomp)",
+  game: "Golden Sun: The Broken Seal",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-14" },
+  sources: ["https://github.com/Zaxaerith/GoldenSunTheBrokenSealRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Golden Sun: The Broken Seal is a 2001 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Golden Sun: The Broken Seal es un videojuego de rol de 2001 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Golden Sun: The Broken Seal. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Golden Sun: The Broken Seal. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/golden-sun-the-broken-seal.svg",
+    alt: "Golden Sun: The Broken Seal (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

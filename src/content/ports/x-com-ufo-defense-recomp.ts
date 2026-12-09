@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xComUfoDefenseRecomp: Port = {
+  schema: "port",
+  id: "x-com-ufo-defense-recomp",
+  title: "X Com Ufo Defense Recomp",
+  game: "X-COM: UFO Defense",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "MicroProse",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/x-com-ufo-defense-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "X-COM: UFO Defense is a 1994 strategy video game published by MicroProse for PlayStation.",
+  summaryEs: "X-COM: UFO Defense es un videojuego de estrategia de 1994 publicado por MicroProse para PlayStation.",
+  notes: "Fan-made source port of X-COM: UFO Defense. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de X-COM: UFO Defense. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/x-com-ufo-defense.svg",
+    alt: "X-COM: UFO Defense (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

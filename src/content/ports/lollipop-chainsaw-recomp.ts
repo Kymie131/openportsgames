@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const lollipopChainsawRecomp: Port = {
+  schema: "port",
+  id: "lollipop-chainsaw-recomp",
+  title: "Lollipop Chainsaw Recomp",
+  game: "Lollipop Chainsaw",
+  developers: ["kxrxh"],
+  publisher: "Warner Bros. Interactive Entertainment",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.24", date: "2026-12-08" },
+  sources: ["https://github.com/kxrxh/lollipop-chainsaw-recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Lollipop Chainsaw is a 2012 action-adventure video game published by Warner Bros. Interactive Entertainment for Xbox 360.",
+  summaryEs: "Lollipop Chainsaw es un videojuego de acción y aventura de 2012 publicado por Warner Bros. Interactive Entertainment para Xbox 360.",
+  notes: "Fan-made source port of Lollipop Chainsaw. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Lollipop Chainsaw. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/lollipop-chainsaw.svg",
+    alt: "Lollipop Chainsaw (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

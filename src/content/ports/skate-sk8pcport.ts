@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skateSk8pcport: Port = {
+  schema: "port",
+  id: "skate-sk8pcport",
+  title: "Skate (sk8pcport)",
+  game: "Skate",
+  developers: ["5C8"],
+  publisher: "Electronic Arts",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-29" },
+  sources: ["https://github.com/5C8/sk8pcport"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Skate is a 2007 sports video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Skate es un videojuego de deportes de 2007 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Skate. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Skate. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/skate.svg",
+    alt: "Skate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

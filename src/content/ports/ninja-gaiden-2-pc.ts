@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ninjaGaiden2Pc: Port = {
+  schema: "port",
+  id: "ninja-gaiden-2-pc",
+  title: "Ninja Gaiden 2 PC",
+  game: "Ninja Gaiden II",
+  developers: ["Piscacho"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-18" },
+  sources: ["https://github.com/Piscacho/Ninja-Gaiden-2-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Ninja Gaiden II is a 2008 action-adventure video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Ninja Gaiden II es un videojuego de acción y aventura de 2008 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Ninja Gaiden II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ninja Gaiden II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ninja-gaiden-ii.svg",
+    alt: "Ninja Gaiden II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

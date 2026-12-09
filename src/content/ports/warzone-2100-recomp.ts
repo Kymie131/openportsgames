@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const warzone2100Recomp: Port = {
+  schema: "port",
+  id: "warzone-2100-recomp",
+  title: "Warzone 2100 Recomp",
+  game: "Warzone 2100",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Eidos Interactive",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/warzone-2100-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Warzone 2100 is a 1999 strategy video game published by Eidos Interactive for PlayStation.",
+  summaryEs: "Warzone 2100 es un videojuego de estrategia de 1999 publicado por Eidos Interactive para PlayStation.",
+  notes: "Fan-made source port of Warzone 2100. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Warzone 2100. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/warzone-2100.svg",
+    alt: "Warzone 2100 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

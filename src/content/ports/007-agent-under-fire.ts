@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port007AgentUnderFire: Port = {
+  schema: "port",
+  id: "007-agent-under-fire",
+  title: "007 Agent Under Fire",
+  game: "007: Agent Under Fire",
+  developers: ["SlyGuy23"],
+  publisher: "Electronic Arts",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-04" },
+  sources: ["https://github.com/SlyGuy23/Agent-Under-fire-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "007: Agent Under Fire is a 2001 shooter video game published by Electronic Arts for Xbox.",
+  summaryEs: "007: Agent Under Fire es un videojuego de disparos de 2001 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of 007: Agent Under Fire. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de 007: Agent Under Fire. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/007-agent-under-fire.svg",
+    alt: "007: Agent Under Fire (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mortalKombatKompleteEditionMk9ByLauta: Port = {
+  schema: "port",
+  id: "mortal-kombat-komplete-edition-mk9-by-lauta",
+  title: "Mortal Kombat: Komplete Edition (MK9 by Lauta)",
+  game: "Mortal Kombat: Komplete Edition",
+  developers: ["machinebreak"],
+  publisher: "Warner Bros. Games",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.4", date: "2026-11-25" },
+  sources: ["https://github.com/machinebreak/mk9-lauta"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Mortal Kombat: Komplete Edition is a 2011 fighting video game published by Warner Bros. Games for Xbox 360.",
+  summaryEs: "Mortal Kombat: Komplete Edition es un videojuego de lucha de 2011 publicado por Warner Bros. Games para Xbox 360.",
+  notes: "Fan-made source port of Mortal Kombat: Komplete Edition. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mortal Kombat: Komplete Edition. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mortal-kombat-komplete-edition.svg",
+    alt: "Mortal Kombat: Komplete Edition (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

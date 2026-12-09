@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSimpsonsGameThesimpsonsgamerewrite: Port = {
+  schema: "port",
+  id: "the-simpsons-game-thesimpsonsgamerewrite",
+  title: "The Simpsons Game (TheSimpsonsGameRewrite)",
+  game: "The Simpsons Game",
+  developers: ["GaetanVigner"],
+  publisher: "Electronic Arts",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.26", date: "2026-11-27" },
+  sources: ["https://github.com/GaetanVigner/TheSimpsonsGameRewrite"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "The Simpsons Game is a 2007 action-adventure video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "The Simpsons Game es un videojuego de acción y aventura de 2007 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of The Simpsons Game. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Simpsons Game. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-simpsons-game.svg",
+    alt: "The Simpsons Game (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

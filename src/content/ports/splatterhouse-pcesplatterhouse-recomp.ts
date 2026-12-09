@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const splatterhousePcesplatterhouseRecomp: Port = {
+  schema: "port",
+  id: "splatterhouse-pcesplatterhouse-recomp",
+  title: "Splatterhouse (Pcesplatterhouse Recomp)",
+  game: "Splatterhouse",
+  developers: ["ijezabella"],
+  publisher: "Namco",
+  originalYear: 1988,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-01" },
+  sources: ["https://github.com/ijezabella/pcesplatterhouse-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["TurboGrafx-16"],
+  summary: "Splatterhouse is a 1988 action-adventure video game published by Namco for TurboGrafx-16.",
+  summaryEs: "Splatterhouse es un videojuego de acción y aventura de 1988 publicado por Namco para TurboGrafx-16.",
+  notes: "Fan-made source port of Splatterhouse. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Splatterhouse. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/splatterhouse.svg",
+    alt: "Splatterhouse (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const descentIiRecomp: Port = {
+  schema: "port",
+  id: "descent-ii-recomp",
+  title: "Descent Ii Recomp",
+  game: "Descent II",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Interplay Productions",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/descent-ii-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Descent II is a 1996 shooter video game published by Interplay Productions for PlayStation.",
+  summaryEs: "Descent II es un videojuego de disparos de 1996 publicado por Interplay Productions para PlayStation.",
+  notes: "Fan-made source port of Descent II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Descent II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/descent-ii.svg",
+    alt: "Descent II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

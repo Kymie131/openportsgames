@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const zelda3Reborn: Port = {
+  schema: "port",
+  id: "zelda-3-reborn",
+  title: "Zelda 3 Reborn",
+  game: "The Legend of Zelda: A Link to the Past",
+  developers: ["xander-haj, snesrev and FaeranB"],
+  publisher: "Nintendo",
+  originalYear: 1991,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-21" },
+  sources: ["https://github.com/FaeranB/Zelda3-RecompBox"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "The Legend of Zelda: A Link to the Past is a 1991 action-adventure video game published by Nintendo for Super Nintendo.",
+  summaryEs: "The Legend of Zelda: A Link to the Past es un videojuego de acción y aventura de 1991 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made decompilation of The Legend of Zelda: A Link to the Past. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de The Legend of Zelda: A Link to the Past. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-to-the-past.svg",
+    alt: "The Legend of Zelda: A Link to the Past (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

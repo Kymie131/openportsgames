@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongCountry2DiddySKongQuest: Port = {
+  schema: "port",
+  id: "donkey-kong-country-2-diddy-s-kong-quest",
+  title: "Donkey Kong Country 2: Diddy's Kong Quest",
+  game: "Donkey Kong Country 2: Diddy's Kong Quest",
+  developers: ["mstan"],
+  publisher: "Nintendo",
+  originalYear: 1995,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.2", date: "2026-08-23" },
+  sources: ["https://github.com/mstan/DKC2Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Donkey Kong Country 2: Diddy's Kong Quest is a 1995 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Donkey Kong Country 2: Diddy's Kong Quest es un videojuego de plataformas de 1995 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made recompilation of Donkey Kong Country 2: Diddy's Kong Quest. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Donkey Kong Country 2: Diddy's Kong Quest. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country-2-diddy-s-kong-quest.svg",
+    alt: "Donkey Kong Country 2: Diddy's Kong Quest (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yoshiAndTheMysteriousBookYmrecomp: Port = {
+  schema: "port",
+  id: "yoshi-and-the-mysterious-book-ymrecomp",
+  title: "Yoshi and the Mysterious Book (YMRecomp)",
+  game: "Yoshi and the Mysterious Book",
+  developers: ["hashil-3503"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-26" },
+  sources: ["https://github.com/hashil-3503/YMRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Yoshi and the Mysterious Book is a 2026 platformer video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Yoshi and the Mysterious Book es un videojuego de plataformas de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Yoshi and the Mysterious Book. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yoshi and the Mysterious Book. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yoshi-and-the-mysterious-book.svg",
+    alt: "Yoshi and the Mysterious Book (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

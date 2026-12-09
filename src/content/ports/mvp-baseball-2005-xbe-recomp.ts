@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mvpBaseball2005XbeRecomp: Port = {
+  schema: "port",
+  id: "mvp-baseball-2005-xbe-recomp",
+  title: "MVP Baseball 2005 XBE Recomp",
+  game: "MVP Baseball 2005",
+  developers: ["maddog847"],
+  publisher: "Electronic Arts",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0-beta", date: "2026-10-24" },
+  sources: ["https://github.com/maddog847/MVP-Baseball-2005-XBERecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "MVP Baseball 2005 is a 2005 action-adventure video game published by Electronic Arts for Xbox.",
+  summaryEs: "MVP Baseball 2005 es un videojuego de acción y aventura de 2005 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of MVP Baseball 2005. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de MVP Baseball 2005. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mvp-baseball-2005.svg",
+    alt: "MVP Baseball 2005 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

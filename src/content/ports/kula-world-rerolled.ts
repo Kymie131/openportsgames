@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kulaWorldRerolled: Port = {
+  schema: "port",
+  id: "kula-world-rerolled",
+  title: "Kula World Rerolled",
+  game: "Kula World",
+  developers: ["zap0xfce2"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-25" },
+  sources: ["https://github.com/zap0xfce2/Kula-World-Rerolled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Kula World is a 1998 puzzle video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Kula World es un videojuego de puzles de 1998 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Kula World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kula World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kula-world.svg",
+    alt: "Kula World (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

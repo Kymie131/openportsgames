@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const legaiaRecomp: Port = {
+  schema: "port",
+  id: "legaia-recomp",
+  title: "Legaia Recomp",
+  game: "Legend of Legaia",
+  developers: ["RebelPatLive"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-11-05" },
+  sources: ["https://github.com/RebelPatLive/Legaia_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Legend of Legaia is a 1998 role-playing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Legend of Legaia es un videojuego de rol de 1998 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Legend of Legaia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Legend of Legaia. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/legend-of-legaia.svg",
+    alt: "Legend of Legaia (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

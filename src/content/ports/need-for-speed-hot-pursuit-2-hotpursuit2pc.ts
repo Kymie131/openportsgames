@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedHotPursuit2Hotpursuit2pc: Port = {
+  schema: "port",
+  id: "need-for-speed-hot-pursuit-2-hotpursuit2pc",
+  title: "Need for Speed: Hot Pursuit 2 (HotPursuit2PC)",
+  game: "Need for Speed: Hot Pursuit 2",
+  developers: ["awtomi"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-12-01" },
+  sources: ["https://github.com/awtomi/HotPursuit2PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Need for Speed: Hot Pursuit 2 is a 2002 racing video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "Need for Speed: Hot Pursuit 2 es un videojuego de carreras de 2002 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made source port of Need for Speed: Hot Pursuit 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Need for Speed: Hot Pursuit 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-hot-pursuit-2.svg",
+    alt: "Need for Speed: Hot Pursuit 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

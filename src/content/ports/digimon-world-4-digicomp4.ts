@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorld4Digicomp4: Port = {
+  schema: "port",
+  id: "digimon-world-4-digicomp4",
+  title: "Digimon World 4 (DIGICOMP4)",
+  game: "Digimon World 4",
+  developers: ["gorigamia"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-preview", date: "2026-11-23" },
+  sources: ["https://github.com/gorigamia/DIGICOMP4"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Digimon World 4 is a 2005 role-playing video game published by Bandai Namco Entertainment for PlayStation 2.",
+  summaryEs: "Digimon World 4 es un videojuego de rol de 2005 publicado por Bandai Namco Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Digimon World 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-world-4.svg",
+    alt: "Digimon World 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

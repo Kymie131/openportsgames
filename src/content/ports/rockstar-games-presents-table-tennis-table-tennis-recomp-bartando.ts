@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rockstarGamesPresentsTableTennisTableTennisRecompBartando: Port = {
+  schema: "port",
+  id: "rockstar-games-presents-table-tennis-table-tennis-recomp-bartando",
+  title: "Rockstar Games Presents Table Tennis — Table Tennis Recomp (bartando)",
+  game: "Rockstar Games Presents Table Tennis",
+  developers: ["bartando"],
+  publisher: "Unknown",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1-alpha.1", date: "2026-10-09" },
+  sources: ["https://github.com/bartando/ttrecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Rockstar Games Presents Table Tennis is a 2006 action-adventure video game published by Unknown for Xbox 360.",
+  summaryEs: "Rockstar Games Presents Table Tennis es un videojuego de acción y aventura de 2006 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made source port of Rockstar Games Presents Table Tennis. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rockstar Games Presents Table Tennis. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rockstar-games-presents-table-tennis.svg",
+    alt: "Rockstar Games Presents Table Tennis (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

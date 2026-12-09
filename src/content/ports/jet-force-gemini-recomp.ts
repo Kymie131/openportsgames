@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jetForceGeminiRecomp: Port = {
+  schema: "port",
+  id: "jet-force-gemini-recomp",
+  title: "Jet Force Gemini Recomp",
+  game: "Jet Force Gemini",
+  developers: ["TK22-26"],
+  publisher: "Rare Ltd.",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.2", date: "2026-12-06" },
+  sources: ["https://github.com/TK22-26/JetForceGemini-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Jet Force Gemini is a 1999 action-adventure video game published by Rare Ltd. for Nintendo 64.",
+  summaryEs: "Jet Force Gemini es un videojuego de acción y aventura de 1999 publicado por Rare Ltd. para Nintendo 64.",
+  notes: "Fan-made recompilation of Jet Force Gemini. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Jet Force Gemini. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jet-force-gemini.svg",
+    alt: "Jet Force Gemini (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

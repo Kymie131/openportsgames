@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicCdSoniccdrecomp: Port = {
+  schema: "port",
+  id: "sonic-cd-soniccdrecomp",
+  title: "Sonic CD (SonicCDRecomp)",
+  game: "Sonic CD",
+  developers: ["mstan"],
+  publisher: "Sega",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.9", date: "2026-12-08" },
+  sources: ["https://github.com/mstan/SonicCDRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega CD / Mega-CD"],
+  summary: "Sonic CD is a 1993 platformer video game published by Sega for Sega CD / Mega-CD.",
+  summaryEs: "Sonic CD es un videojuego de plataformas de 1993 publicado por Sega para Sega CD / Mega-CD.",
+  notes: "Fan-made source port of Sonic CD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sonic CD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-cd.svg",
+    alt: "Sonic CD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowOfTheColossusGenissonemilio: Port = {
+  schema: "port",
+  id: "shadow-of-the-colossus-genissonemilio",
+  title: "Shadow of the Colossus (GenissonEmilio)",
+  game: "Shadow of the Colossus",
+  developers: ["GenissonEmilio"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.28", date: "2026-12-09" },
+  sources: ["https://github.com/GenissonEmilio/ShadowOfTheColossusPC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Shadow of the Colossus is a 2005 action-adventure video game published by Sony Interactive Entertainment for PlayStation 2.",
+  summaryEs: "Shadow of the Colossus es un videojuego de acción y aventura de 2005 publicado por Sony Interactive Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Shadow of the Colossus. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Shadow of the Colossus. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/shadow-of-the-colossus.svg",
+    alt: "Shadow of the Colossus (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

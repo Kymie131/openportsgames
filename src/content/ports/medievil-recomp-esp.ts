@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const medievilRecompEsp: Port = {
+  schema: "port",
+  id: "medievil-recomp-esp",
+  title: "MediEvil Recomp ESP",
+  game: "MediEvil",
+  developers: ["Leproide"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.17", date: "2026-11-05" },
+  sources: ["https://github.com/Leproide/MediEvilRecomp-ESP"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "MediEvil is a 2019 action-adventure video game published by Sony Interactive Entertainment for PlayStation.",
+  summaryEs: "MediEvil es un videojuego de acción y aventura de 2019 publicado por Sony Interactive Entertainment para PlayStation.",
+  notes: "Fan-made recompilation of MediEvil. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de MediEvil. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/medievil.svg",
+    alt: "MediEvil (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

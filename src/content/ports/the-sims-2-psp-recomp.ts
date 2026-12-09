@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSims2PspRecomp: Port = {
+  schema: "port",
+  id: "the-sims-2-psp-recomp",
+  title: "The Sims 2 PSP Recomp",
+  game: "The Sims 2",
+  developers: ["tokenbroker"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.11", date: "2026-11-27" },
+  sources: ["https://github.com/tokenbroker/sims2-psp-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "The Sims 2 is a 2004 simulation video game published by Electronic Arts for PlayStation Portable.",
+  summaryEs: "The Sims 2 es un videojuego de simulación de 2004 publicado por Electronic Arts para PlayStation Portable.",
+  notes: "Fan-made source port of The Sims 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Sims 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims-2.svg",
+    alt: "The Sims 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

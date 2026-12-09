@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const c12FinalResistanceAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "c-12-final-resistance-alexbeavs-ps1-ports",
+  title: "C-12: Final Resistance (alexbeavs-ps1-ports)",
+  game: "C-12: Final Resistance",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/c-12-final-resistance-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "C-12: Final Resistance is a 2001 action-adventure video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "C-12: Final Resistance es un videojuego de acción y aventura de 2001 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of C-12: Final Resistance. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de C-12: Final Resistance. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/c-12-final-resistance.svg",
+    alt: "C-12: Final Resistance (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

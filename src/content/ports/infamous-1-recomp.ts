@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const infamous1Recomp: Port = {
+  schema: "port",
+  id: "infamous-1-recomp",
+  title: "inFAMOUS 1 Recomp",
+  game: "inFAMOUS",
+  developers: ["erikomis"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-12-01" },
+  sources: ["https://github.com/erikomis/infamous1-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "inFAMOUS is a 2009 action-adventure video game published by Sony Interactive Entertainment for PlayStation 3.",
+  summaryEs: "inFAMOUS es un videojuego de acción y aventura de 2009 publicado por Sony Interactive Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of inFAMOUS. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de inFAMOUS. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/infamous.svg",
+    alt: "inFAMOUS (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

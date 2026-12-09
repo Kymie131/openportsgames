@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const defJamFightForNyVhSsantos: Port = {
+  schema: "port",
+  id: "def-jam-fight-for-ny-vh-ssantos",
+  title: "Def Jam: Fight for NY (vh-ssantos)",
+  game: "Def Jam: Fight for NY",
+  developers: ["vh-ssantos"],
+  publisher: "EA",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-10-21" },
+  sources: ["https://github.com/vh-ssantos/DefJam-xbox-RE"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Def Jam: Fight for NY is a 2004 fighting video game published by EA for Xbox.",
+  summaryEs: "Def Jam: Fight for NY es un videojuego de lucha de 2004 publicado por EA para Xbox.",
+  notes: "Fan-made recompilation of Def Jam: Fight for NY. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Def Jam: Fight for NY. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/def-jam-fight-for-ny.svg",
+    alt: "Def Jam: Fight for NY (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

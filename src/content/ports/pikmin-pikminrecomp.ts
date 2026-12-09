@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pikminPikminrecomp: Port = {
+  schema: "port",
+  id: "pikmin-pikminrecomp",
+  title: "Pikmin (PikminRecomp)",
+  game: "Pikmin",
+  developers: ["noalexan"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4", date: "2026-11-24" },
+  sources: ["https://github.com/noalexan/PikminRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Pikmin is a 2001 strategy video game published by Nintendo for GameCube.",
+  summaryEs: "Pikmin es un videojuego de estrategia de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Pikmin. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pikmin. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pikmin.svg",
+    alt: "Pikmin (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

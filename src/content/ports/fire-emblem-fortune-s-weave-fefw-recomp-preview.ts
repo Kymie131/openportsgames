@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemFortuneSWeaveFefwRecompPreview: Port = {
+  schema: "port",
+  id: "fire-emblem-fortune-s-weave-fefw-recomp-preview",
+  title: "Fire Emblem: Fortune's Weave (FEFW Recomp Preview)",
+  game: "Fire Emblem: Fortune's Weave",
+  developers: ["GregorioRuiz98"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview.16", date: "2026-11-23" },
+  sources: ["https://github.com/GregorioRuiz98/fefw-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Fire Emblem: Fortune's Weave is a 2026 strategy video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Fire Emblem: Fortune's Weave es un videojuego de estrategia de 2026 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Fire Emblem: Fortune's Weave. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: Fortune's Weave. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-fortune-s-weave.svg",
+    alt: "Fire Emblem: Fortune's Weave (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fiveNightsAtFreddySFnaf1Recomp: Port = {
+  schema: "port",
+  id: "five-nights-at-freddy-s-fnaf-1-recomp",
+  title: "Five Nights at Freddy's (FNAF 1 Recomp)",
+  game: "Five Nights at Freddy's",
+  developers: ["Sergey004"],
+  publisher: "Scott Cawthon",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.94", date: "2026-11-19" },
+  sources: ["https://github.com/Sergey004/FNAF1-Recomp-proj"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Five Nights at Freddy's is a 2014 action-adventure video game published by Scott Cawthon for Xbox 360.",
+  summaryEs: "Five Nights at Freddy's es un videojuego de acción y aventura de 2014 publicado por Scott Cawthon para Xbox 360.",
+  notes: "Fan-made source port of Five Nights at Freddy's. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Five Nights at Freddy's. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/five-nights-at-freddy-s.svg",
+    alt: "Five Nights at Freddy's (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

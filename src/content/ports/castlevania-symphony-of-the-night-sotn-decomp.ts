@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaSymphonyOfTheNightSotnDecomp: Port = {
+  schema: "port",
+  id: "castlevania-symphony-of-the-night-sotn-decomp",
+  title: "Castlevania: Symphony of the Night (Sotn Decomp)",
+  game: "Castlevania: Symphony of the Night",
+  developers: ["rashevskyv"],
+  publisher: "Konami",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.200", date: "2026-12-02" },
+  sources: ["https://github.com/rashevskyv/sotn-decomp"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Castlevania: Symphony of the Night is a 1997 action-adventure video game published by Konami for PlayStation.",
+  summaryEs: "Castlevania: Symphony of the Night es un videojuego de acción y aventura de 1997 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Castlevania: Symphony of the Night. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania: Symphony of the Night. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-symphony-of-the-night.svg",
+    alt: "Castlevania: Symphony of the Night (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

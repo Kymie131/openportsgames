@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonPlatinumByXgcmodding: Port = {
+  schema: "port",
+  id: "pokemon-platinum-by-xgcmodding",
+  title: "Pokémon Platinum (by xgcModding)",
+  game: "Pokemon Platinum",
+  developers: ["xgcModding"],
+  publisher: "The Pokémon Company",
+  originalYear: 2008,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3", date: "2026-10-27" },
+  sources: ["https://github.com/xgcModding/platinum"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokemon Platinum is a 2008 role-playing video game published by The Pokémon Company for Nintendo DS.",
+  summaryEs: "Pokemon Platinum es un videojuego de rol de 2008 publicado por The Pokémon Company para Nintendo DS.",
+  notes: "Fan-made decompilation of Pokemon Platinum. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Pokemon Platinum. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-platinum.svg",
+    alt: "Pokemon Platinum (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

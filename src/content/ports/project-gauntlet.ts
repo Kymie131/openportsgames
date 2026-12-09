@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGauntlet: Port = {
+  schema: "port",
+  id: "project-gauntlet",
+  title: "Project Gauntlet",
+  game: "Gauntlet: Dark Legacy",
+  developers: ["760hdz-creator"],
+  publisher: "Midway Games",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.8", date: "2026-12-08" },
+  sources: ["https://github.com/760hdz-creator/Project-Gauntlet"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Gauntlet: Dark Legacy is a 2001 action-adventure video game published by Midway Games for Xbox.",
+  summaryEs: "Gauntlet: Dark Legacy es un videojuego de acción y aventura de 2001 publicado por Midway Games para Xbox.",
+  notes: "Fan-made source port of Gauntlet: Dark Legacy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gauntlet: Dark Legacy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gauntlet-dark-legacy.svg",
+    alt: "Gauntlet: Dark Legacy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

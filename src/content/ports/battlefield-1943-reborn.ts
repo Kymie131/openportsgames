@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const battlefield1943Reborn: Port = {
+  schema: "port",
+  id: "battlefield-1943-reborn",
+  title: "Battlefield 1943 Reborn",
+  game: "Battlefield 1943",
+  developers: ["TekRantGaming"],
+  publisher: "Electronic Arts",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.8.9", date: "2026-12-06" },
+  sources: ["https://github.com/TekRantGaming/Battlefield-1943-Reborn"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Battlefield 1943 is a 2009 shooter video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Battlefield 1943 es un videojuego de disparos de 2009 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Battlefield 1943. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Battlefield 1943. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/battlefield-1943.svg",
+    alt: "Battlefield 1943 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioAllStarsWorldSplitRecomp: Port = {
+  schema: "port",
+  id: "mario-all-stars-world-split-recomp",
+  title: "Mario All Stars World Split Recomp",
+  game: "Super Mario Bros.",
+  developers: ["Bentley734"],
+  publisher: "Nintendo",
+  originalYear: 1985,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-11-12" },
+  sources: ["https://github.com/Bentley734/Mario-All-Stars-World-Split-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Mario Bros. is a 1985 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario Bros. es un videojuego de plataformas de 1985 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Super Mario Bros.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Bros.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-bros.svg",
+    alt: "Super Mario Bros. (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

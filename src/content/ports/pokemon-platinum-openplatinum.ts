@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonPlatinumOpenplatinum: Port = {
+  schema: "port",
+  id: "pokemon-platinum-openplatinum",
+  title: "Pokemon Platinum (OpenPlatinum)",
+  game: "Pokemon Platinum",
+  developers: ["shinzarou-eng"],
+  publisher: "The Pokémon Company",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4", date: "2026-11-04" },
+  sources: ["https://github.com/shinzarou-eng/OpenPlatinum"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokemon Platinum is a 2008 role-playing video game published by The Pokémon Company for Nintendo DS.",
+  summaryEs: "Pokemon Platinum es un videojuego de rol de 2008 publicado por The Pokémon Company para Nintendo DS.",
+  notes: "Fan-made source port of Pokemon Platinum. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Platinum. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-platinum.svg",
+    alt: "Pokemon Platinum (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

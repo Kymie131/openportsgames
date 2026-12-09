@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const megaManLegends2MotherLode: Port = {
+  schema: "port",
+  id: "mega-man-legends-2-mother-lode",
+  title: "Mega Man Legends 2 (Mother Lode)",
+  game: "Mega Man Legends 2",
+  developers: ["Vedsuvius"],
+  publisher: "Capcom",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-03" },
+  sources: ["https://github.com/Vedsuvius/mother-lode"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man Legends 2 is a 2000 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Mega Man Legends 2 es un videojuego de acción y aventura de 2000 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Mega Man Legends 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mega Man Legends 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mega-man-legends-2.svg",
+    alt: "Mega Man Legends 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

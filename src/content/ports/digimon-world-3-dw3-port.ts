@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorld3Dw3Port: Port = {
+  schema: "port",
+  id: "digimon-world-3-dw3-port",
+  title: "Digimon World 3 (DW3 Port)",
+  game: "Digimon World 3",
+  developers: ["MxAlfredo"],
+  publisher: "Bandai",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.2.1", date: "2026-12-01" },
+  sources: ["https://github.com/MxAlfredo/dw3_port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Digimon World 3 is a 2002 role-playing video game published by Bandai for PlayStation.",
+  summaryEs: "Digimon World 3 es un videojuego de rol de 2002 publicado por Bandai para PlayStation.",
+  notes: "Fan-made source port of Digimon World 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-world-3.svg",
+    alt: "Digimon World 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

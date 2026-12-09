@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenobladeChroniclesDefinitiveEditionMonadoIi: Port = {
+  schema: "port",
+  id: "xenoblade-chronicles-definitive-edition-monado-ii",
+  title: "Xenoblade Chronicles: Definitive Edition (Monado II)",
+  game: "Xenoblade Chronicles: Definitive Edition",
+  developers: ["brendonbusker"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.30", date: "2026-11-19" },
+  sources: ["https://github.com/brendonbusker/Monado-II"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Xenoblade Chronicles: Definitive Edition is a 2020 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Xenoblade Chronicles: Definitive Edition es un videojuego de rol de 2020 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Xenoblade Chronicles: Definitive Edition. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Xenoblade Chronicles: Definitive Edition. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-definitive-edition.svg",
+    alt: "Xenoblade Chronicles: Definitive Edition (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

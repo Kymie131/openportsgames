@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marvelVsCapcomClashOfSuperHeroesRecomp: Port = {
+  schema: "port",
+  id: "marvel-vs-capcom-clash-of-super-heroes-recomp",
+  title: "Marvel Vs Capcom Clash Of Super Heroes Recomp",
+  game: "Marvel vs. Capcom: Clash of Super Heroes",
+  developers: ["omegakatana92"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.1", date: "2026-10-18" },
+  sources: ["https://github.com/omegakatana92/Marvel-vs-Capcom-Clash-of-Super-Heroes-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Marvel vs. Capcom: Clash of Super Heroes is a 1998 fighting video game published by Capcom for Arcade.",
+  summaryEs: "Marvel vs. Capcom: Clash of Super Heroes es un videojuego de lucha de 1998 publicado por Capcom para Arcade.",
+  notes: "Fan-made source port of Marvel vs. Capcom: Clash of Super Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Marvel vs. Capcom: Clash of Super Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/marvel-vs-capcom-clash-of-super-heroes.svg",
+    alt: "Marvel vs. Capcom: Clash of Super Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

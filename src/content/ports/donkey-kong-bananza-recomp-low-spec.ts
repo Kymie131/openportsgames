@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongBananzaRecompLowSpec: Port = {
+  schema: "port",
+  id: "donkey-kong-bananza-recomp-low-spec",
+  title: "Donkey Kong Bananza Recomp (Low-Spec)",
+  game: "Donkey Kong Bananza",
+  developers: ["evolis-game"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.3", date: "2026-12-06" },
+  sources: ["https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Donkey Kong Bananza is a 2025 platformer video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Donkey Kong Bananza es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Donkey Kong Bananza. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Bananza. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-bananza.svg",
+    alt: "Donkey Kong Bananza (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

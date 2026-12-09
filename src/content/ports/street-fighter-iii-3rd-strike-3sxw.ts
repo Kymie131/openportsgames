@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetFighterIii3rdStrike3sxw: Port = {
+  schema: "port",
+  id: "street-fighter-iii-3rd-strike-3sxw",
+  title: "Street Fighter III: 3rd Strike (3SXW)",
+  game: "Street Fighter III: 3rd Strike",
+  developers: ["guimaraf"],
+  publisher: "Capcom",
+  originalYear: 1999,
+  portType: "decompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.2", date: "2026-12-07" },
+  sources: ["https://github.com/guimaraf/3sxw"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Street Fighter III: 3rd Strike is a 1999 fighting video game published by Capcom for PlayStation 2.",
+  summaryEs: "Street Fighter III: 3rd Strike es un videojuego de lucha de 1999 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made decompilation of Street Fighter III: 3rd Strike. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Street Fighter III: 3rd Strike. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/street-fighter-iii-3rd-strike.svg",
+    alt: "Street Fighter III: 3rd Strike (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

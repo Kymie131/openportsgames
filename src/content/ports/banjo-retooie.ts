@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const banjoRetooie: Port = {
+  schema: "port",
+  id: "banjo-retooie",
+  title: "Banjo ReTooie",
+  game: "Banjo Tooie",
+  developers: ["Locme"],
+  publisher: "Rare",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9", date: "2026-11-17" },
+  sources: ["https://github.com/Locme/Banjo-ReTooie"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Banjo Tooie is a 2000 platformer video game published by Rare for Nintendo 64.",
+  summaryEs: "Banjo Tooie es un videojuego de plataformas de 2000 publicado por Rare para Nintendo 64.",
+  notes: "Fan-made source port of Banjo Tooie. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Banjo Tooie. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/banjo-tooie.svg",
+    alt: "Banjo Tooie (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kirbyTheAmazingMirrorKamo: Port = {
+  schema: "port",
+  id: "kirby-the-amazing-mirror-kamo",
+  title: "Kirby & The Amazing Mirror (KAMO)",
+  game: "Kirby & The Amazing Mirror",
+  developers: ["OmegaElMegadivo"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.0", date: "2026-12-06" },
+  sources: ["https://github.com/OmegaElMegadivo/KAMO"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Kirby & The Amazing Mirror is a 2004 action-adventure video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Kirby & The Amazing Mirror es un videojuego de acción y aventura de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Kirby & The Amazing Mirror. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kirby & The Amazing Mirror. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kirby-the-amazing-mirror.svg",
+    alt: "Kirby & The Amazing Mirror (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

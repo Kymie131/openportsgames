@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const legendsClassic: Port = {
+  schema: "port",
+  id: "legends-classic",
+  title: "Legends Classic",
+  game: "X-Men Legends",
+  developers: ["ChronoRixun"],
+  publisher: "Activision",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.1", date: "2026-11-18" },
+  sources: ["https://github.com/ChronoRixun/legends-classic"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "X-Men Legends is a 2004 action-adventure video game published by Activision for Xbox.",
+  summaryEs: "X-Men Legends es un videojuego de acción y aventura de 2004 publicado por Activision para Xbox.",
+  notes: "Fan-made source port of X-Men Legends. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de X-Men Legends. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/x-men-legends.svg",
+    alt: "X-Men Legends (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

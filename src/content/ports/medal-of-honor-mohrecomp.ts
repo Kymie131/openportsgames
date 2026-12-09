@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const medalOfHonorMohrecomp: Port = {
+  schema: "port",
+  id: "medal-of-honor-mohrecomp",
+  title: "Medal of Honor (MOHRecomp)",
+  game: "Medal of Honor",
+  developers: ["Cr1TiKa7"],
+  publisher: "Electronic Arts",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-11" },
+  sources: ["https://github.com/Cr1TiKa7/MOHRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Medal of Honor is a 1999 shooter video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Medal of Honor es un videojuego de disparos de 1999 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Medal of Honor. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Medal of Honor. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/medal-of-honor.svg",
+    alt: "Medal of Honor (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

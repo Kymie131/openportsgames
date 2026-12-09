@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const legendOfManaRecompiled: Port = {
+  schema: "port",
+  id: "legend-of-mana-recompiled",
+  title: "Legend of Mana: Recompiled",
+  game: "Legend of Mana",
+  developers: ["TechnicallyComputers"],
+  publisher: "Square Enix",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-10-01" },
+  sources: ["https://github.com/TechnicallyComputers/Legend-of-Mana-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Legend of Mana is a 1999 role-playing video game published by Square Enix for PlayStation.",
+  summaryEs: "Legend of Mana es un videojuego de rol de 1999 publicado por Square Enix para PlayStation.",
+  notes: "Fan-made source port of Legend of Mana. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Legend of Mana. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/legend-of-mana.svg",
+    alt: "Legend of Mana (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

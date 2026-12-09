@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const seriousSamNextEncounterSsneNative: Port = {
+  schema: "port",
+  id: "serious-sam-next-encounter-ssne-native",
+  title: "Serious Sam: Next Encounter (SSNE Native)",
+  game: "Serious Sam: Next Encounter",
+  developers: ["SashexSRB"],
+  publisher: "Global Star Software",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.7", date: "2026-11-08" },
+  sources: ["https://github.com/SashexSRB/SSNE-Native"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Serious Sam: Next Encounter is a 2004 shooter video game published by Global Star Software for GameCube.",
+  summaryEs: "Serious Sam: Next Encounter es un videojuego de disparos de 2004 publicado por Global Star Software para GameCube.",
+  notes: "Fan-made recompilation of Serious Sam: Next Encounter. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Serious Sam: Next Encounter. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/serious-sam-next-encounter.svg",
+    alt: "Serious Sam: Next Encounter (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

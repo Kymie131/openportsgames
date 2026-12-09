@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guitarHeroWarriorsOfRockPc: Port = {
+  schema: "port",
+  id: "guitar-hero-warriors-of-rock-pc",
+  title: "Guitar Hero Warriors Of Rock PC",
+  game: "Guitar Hero: Warriors of Rock",
+  developers: ["Piscacho"],
+  publisher: "Activision",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.0", date: "2026-11-07" },
+  sources: ["https://github.com/Piscacho/Guitar-Hero-Warriors-of-Rock-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Guitar Hero: Warriors of Rock is a 2010 music video game published by Activision for Xbox 360.",
+  summaryEs: "Guitar Hero: Warriors of Rock es un videojuego de música de 2010 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Guitar Hero: Warriors of Rock. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Guitar Hero: Warriors of Rock. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/guitar-hero-warriors-of-rock.svg",
+    alt: "Guitar Hero: Warriors of Rock (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

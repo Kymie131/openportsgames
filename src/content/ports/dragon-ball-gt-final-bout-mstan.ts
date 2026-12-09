@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallGtFinalBoutMstan: Port = {
+  schema: "port",
+  id: "dragon-ball-gt-final-bout-mstan",
+  title: "Dragon Ball GT: Final Bout (mstan)",
+  game: "Dragon Ball GT: Final Bout",
+  developers: ["mstan"],
+  publisher: "Bandai",
+  originalYear: 1997,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-11-28" },
+  sources: ["https://github.com/mstan/DragonBallGTFinalBoutRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Dragon Ball GT: Final Bout is a 1997 fighting video game published by Bandai for PlayStation.",
+  summaryEs: "Dragon Ball GT: Final Bout es un videojuego de lucha de 1997 publicado por Bandai para PlayStation.",
+  notes: "Fan-made recompilation of Dragon Ball GT: Final Bout. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Dragon Ball GT: Final Bout. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-gt-final-bout.svg",
+    alt: "Dragon Ball GT: Final Bout (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

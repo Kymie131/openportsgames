@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gdSMelee: Port = {
+  schema: "port",
+  id: "gd-s-melee",
+  title: "GD's Melee",
+  game: "Super Smash Bros. Melee",
+  developers: ["GurekamDhillon"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-10-15" },
+  sources: ["https://github.com/GurekamDhillon/gd-melee-workspace"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Super Smash Bros. Melee is a 2001 fighting video game published by Nintendo for GameCube.",
+  summaryEs: "Super Smash Bros. Melee es un videojuego de lucha de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Super Smash Bros. Melee. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. Melee. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros-melee.svg",
+    alt: "Super Smash Bros. Melee (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

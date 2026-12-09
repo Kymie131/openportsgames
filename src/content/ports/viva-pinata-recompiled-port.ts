@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vivaPinataRecompiledPort: Port = {
+  schema: "port",
+  id: "viva-pinata-recompiled-port",
+  title: "Viva Pinata Recompiled Port",
+  game: "Viva Piñata",
+  developers: ["txdim25-del"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta", date: "2026-10-18" },
+  sources: ["https://github.com/txdim25-del/Viva-Pinata-Recompiled-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Viva Piñata is a 2006 simulation video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Viva Piñata es un videojuego de simulación de 2006 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Viva Piñata. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Viva Piñata. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/viva-pinata.svg",
+    alt: "Viva Piñata (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

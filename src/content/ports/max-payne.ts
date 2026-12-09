@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const maxPayne: Port = {
+  schema: "port",
+  id: "max-payne",
+  title: "Max Payne",
+  game: "Max Payne",
+  developers: ["endmgs"],
+  publisher: "Rockstar Games",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-17" },
+  sources: ["https://github.com/endmgs/payne-recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Max Payne is a 2001 shooter video game published by Rockstar Games for Xbox.",
+  summaryEs: "Max Payne es un videojuego de disparos de 2001 publicado por Rockstar Games para Xbox.",
+  notes: "Fan-made recompilation of Max Payne. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Max Payne. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/max-payne.svg",
+    alt: "Max Payne (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

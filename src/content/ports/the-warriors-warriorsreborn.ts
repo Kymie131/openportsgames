@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theWarriorsWarriorsreborn: Port = {
+  schema: "port",
+  id: "the-warriors-warriorsreborn",
+  title: "The Warriors (WarriorsReborn)",
+  game: "The Warriors",
+  developers: ["mattiasribera"],
+  publisher: "Rockstar Games",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-01" },
+  sources: ["https://github.com/mattiasribera/WarriorsReborn"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "The Warriors is a 2005 action-adventure video game published by Rockstar Games for Xbox.",
+  summaryEs: "The Warriors es un videojuego de acción y aventura de 2005 publicado por Rockstar Games para Xbox.",
+  notes: "Fan-made source port of The Warriors. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Warriors. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-warriors.svg",
+    alt: "The Warriors (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

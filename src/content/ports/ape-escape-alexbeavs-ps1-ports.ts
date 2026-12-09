@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const apeEscapeAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "ape-escape-alexbeavs-ps1-ports",
+  title: "Ape Escape (alexbeavs-ps1-ports)",
+  game: "Ape Escape",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.8", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/ape-escape-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Ape Escape is a 1999 platformer video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Ape Escape es un videojuego de plataformas de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Ape Escape. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ape Escape. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ape-escape.svg",
+    alt: "Ape Escape (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

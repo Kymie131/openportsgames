@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const topGearThebradshaw: Port = {
+  schema: "port",
+  id: "top-gear-thebradshaw",
+  title: "Top Gear (thebradshaw)",
+  game: "Top Gear",
+  developers: ["thebradshaw"],
+  publisher: "Kemco",
+  originalYear: 1992,
+  portType: "decompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.1.0", date: "2026-12-04" },
+  sources: ["https://github.com/thebradshaw/topgear-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Top Gear is a 1992 racing video game published by Kemco for Super Nintendo.",
+  summaryEs: "Top Gear es un videojuego de carreras de 1992 publicado por Kemco para Super Nintendo.",
+  notes: "Fan-made decompilation of Top Gear. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Top Gear. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/top-gear.svg",
+    alt: "Top Gear (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

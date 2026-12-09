@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pandemoniumRecomp: Port = {
+  schema: "port",
+  id: "pandemonium-recomp",
+  title: "Pandemonium Recomp",
+  game: "Pandemonium!",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Crystal Dynamics",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/pandemonium-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Pandemonium! is a 1996 platformer video game published by Crystal Dynamics for PlayStation.",
+  summaryEs: "Pandemonium! es un videojuego de plataformas de 1996 publicado por Crystal Dynamics para PlayStation.",
+  notes: "Fan-made source port of Pandemonium!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pandemonium!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pandemonium.svg",
+    alt: "Pandemonium! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

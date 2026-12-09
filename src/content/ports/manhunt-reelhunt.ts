@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const manhuntReelhunt: Port = {
+  schema: "port",
+  id: "manhunt-reelhunt",
+  title: "Manhunt (reelhunt)",
+  game: "Manhunt",
+  developers: ["IhorRomanovych"],
+  publisher: "Rockstar Games",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-10" },
+  sources: ["https://github.com/IhorRomanovych/reelhunt"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Manhunt is a 2003 action-adventure video game published by Rockstar Games for PlayStation 2.",
+  summaryEs: "Manhunt es un videojuego de acción y aventura de 2003 publicado por Rockstar Games para PlayStation 2.",
+  notes: "Fan-made source port of Manhunt. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Manhunt. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/manhunt.svg",
+    alt: "Manhunt (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harryPotterAndTheChamberOfSecretsHp2Recompiled: Port = {
+  schema: "port",
+  id: "harry-potter-and-the-chamber-of-secrets-hp2-recompiled",
+  title: "Harry Potter and the Chamber of Secrets (HP2 Recompiled)",
+  game: "Harry Potter and the Chamber of Secrets",
+  developers: ["Barthes-Recompiled"],
+  publisher: "EA Games",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-11-01" },
+  sources: ["https://github.com/Barthes-Recompiled/HP2-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Harry Potter and the Chamber of Secrets is a 2002 action-adventure video game published by EA Games for Xbox.",
+  summaryEs: "Harry Potter and the Chamber of Secrets es un videojuego de acción y aventura de 2002 publicado por EA Games para Xbox.",
+  notes: "Fan-made source port of Harry Potter and the Chamber of Secrets. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Harry Potter and the Chamber of Secrets. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-chamber-of-secrets.svg",
+    alt: "Harry Potter and the Chamber of Secrets (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

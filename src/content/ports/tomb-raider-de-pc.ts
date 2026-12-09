@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tombRaiderDePc: Port = {
+  schema: "port",
+  id: "tomb-raider-de-pc",
+  title: "Tomb Raider DE PC",
+  game: "Tomb Raider",
+  developers: ["drakenabarion"],
+  publisher: "Eidos Interactive",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-10-25" },
+  sources: ["https://github.com/drakenabarion/tombraider_pc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Tomb Raider is a 1996 action-adventure video game published by Eidos Interactive for PlayStation 4.",
+  summaryEs: "Tomb Raider es un videojuego de acción y aventura de 1996 publicado por Eidos Interactive para PlayStation 4.",
+  notes: "Fan-made source port of Tomb Raider. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tomb Raider. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tomb-raider.svg",
+    alt: "Tomb Raider (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

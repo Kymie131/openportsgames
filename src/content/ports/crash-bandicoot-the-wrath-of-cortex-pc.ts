@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashBandicootTheWrathOfCortexPc: Port = {
+  schema: "port",
+  id: "crash-bandicoot-the-wrath-of-cortex-pc",
+  title: "Crash Bandicoot: The Wrath of Cortex PC",
+  game: "Crash Bandicoot: The Wrath of Cortex",
+  developers: ["Miguel0827"],
+  publisher: "Unknown",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.1", date: "2026-11-14" },
+  sources: ["https://github.com/Miguel0827/Crash-Wrath-of-Cortex-PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Crash Bandicoot: The Wrath of Cortex is a 2001 platformer video game published by Unknown for PlayStation 2.",
+  summaryEs: "Crash Bandicoot: The Wrath of Cortex es un videojuego de plataformas de 2001 publicado por Unknown para PlayStation 2.",
+  notes: "Fan-made source port of Crash Bandicoot: The Wrath of Cortex. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot: The Wrath of Cortex. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-bandicoot-the-wrath-of-cortex.svg",
+    alt: "Crash Bandicoot: The Wrath of Cortex (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

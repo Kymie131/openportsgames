@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const snatcher: Port = {
+  schema: "port",
+  id: "snatcher",
+  title: "Snatcher",
+  game: "Snatcher",
+  developers: ["bgyss"],
+  publisher: "Konami",
+  originalYear: 1994,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc1", date: "2026-10-05" },
+  sources: ["https://github.com/bgyss/snatcher-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega CD / Mega-CD"],
+  summary: "Snatcher is a 1994 action-adventure video game published by Konami for Sega CD / Mega-CD.",
+  summaryEs: "Snatcher es un videojuego de acción y aventura de 1994 publicado por Konami para Sega CD / Mega-CD.",
+  notes: "Fan-made recompilation of Snatcher. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Snatcher. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/snatcher.svg",
+    alt: "Snatcher (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

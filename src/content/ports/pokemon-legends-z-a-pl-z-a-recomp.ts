@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonLegendsZAPlZARecomp: Port = {
+  schema: "port",
+  id: "pokemon-legends-z-a-pl-z-a-recomp",
+  title: "Pokémon Legends: Z-A (PL:Z-A Recomp)",
+  game: "Pokémon Legends: Z-A",
+  developers: ["MrWifi1143"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.1", date: "2026-11-22" },
+  sources: ["https://github.com/MrWifi1143/ZA-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Legends: Z-A is a 2025 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Pokémon Legends: Z-A es un videojuego de rol de 2025 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Pokémon Legends: Z-A. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Legends: Z-A. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-legends-z-a.svg",
+    alt: "Pokémon Legends: Z-A (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

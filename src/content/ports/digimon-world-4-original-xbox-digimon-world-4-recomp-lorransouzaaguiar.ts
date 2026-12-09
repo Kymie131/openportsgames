@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorld4OriginalXboxDigimonWorld4RecompLorransouzaaguiar: Port = {
+  schema: "port",
+  id: "digimon-world-4-original-xbox-digimon-world-4-recomp-lorransouzaaguiar",
+  title: "Digimon World 4 (original Xbox) / Digimon-World-4-Recomp (lorransouzaaguiar)",
+  game: "Digimon World 4",
+  developers: ["lorransouzaaguiar"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-26" },
+  sources: ["https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Digimon World 4 is a 2005 role-playing video game published by Bandai Namco Entertainment for Xbox.",
+  summaryEs: "Digimon World 4 es un videojuego de rol de 2005 publicado por Bandai Namco Entertainment para Xbox.",
+  notes: "Fan-made source port of Digimon World 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-world-4.svg",
+    alt: "Digimon World 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

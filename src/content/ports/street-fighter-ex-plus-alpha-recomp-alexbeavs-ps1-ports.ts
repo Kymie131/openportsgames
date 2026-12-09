@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetFighterExPlusAlphaRecompAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "street-fighter-ex-plus-alpha-recomp-alexbeavs-ps1-ports",
+  title: "Street Fighter Ex Plus Alpha Recomp",
+  game: "Street Fighter EX Plus Alpha",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Capcom",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/street-fighter-ex-plus-alpha-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Street Fighter EX Plus Alpha is a 1997 fighting video game published by Capcom for PlayStation.",
+  summaryEs: "Street Fighter EX Plus Alpha es un videojuego de lucha de 1997 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Street Fighter EX Plus Alpha. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Street Fighter EX Plus Alpha. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/street-fighter-ex-plus-alpha.svg",
+    alt: "Street Fighter EX Plus Alpha (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

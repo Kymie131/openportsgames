@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperMarioRecompiled: Port = {
+  schema: "port",
+  id: "paper-mario-recompiled",
+  title: "Paper Mario: Recompiled",
+  game: "Paper Mario",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.18", date: "2026-12-02" },
+  sources: ["https://github.com/n64hub/paper-mario-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Paper Mario is a 2000 role-playing video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Paper Mario es un videojuego de rol de 2000 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Paper Mario. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Paper Mario. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/paper-mario.svg",
+    alt: "Paper Mario (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

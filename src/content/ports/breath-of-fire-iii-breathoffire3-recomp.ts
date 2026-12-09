@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const breathOfFireIiiBreathoffire3Recomp: Port = {
+  schema: "port",
+  id: "breath-of-fire-iii-breathoffire3-recomp",
+  title: "Breath of Fire III (BreathOfFire3 Recomp)",
+  game: "Breath of Fire III",
+  developers: ["Benexdrake"],
+  publisher: "Capcom",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-24" },
+  sources: ["https://github.com/Benexdrake/BreathOfFire3-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Breath of Fire III is a 1997 role-playing video game published by Capcom for PlayStation.",
+  summaryEs: "Breath of Fire III es un videojuego de rol de 1997 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Breath of Fire III. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Breath of Fire III. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/breath-of-fire-iii.svg",
+    alt: "Breath of Fire III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

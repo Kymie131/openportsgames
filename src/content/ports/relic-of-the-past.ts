@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const relicOfThePast: Port = {
+  schema: "port",
+  id: "relic-of-the-past",
+  title: "Relic of the Past",
+  game: "The Legend of Zelda: A Link to the Past",
+  developers: ["drizztdourden08"],
+  publisher: "Nintendo",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.22.1", date: "2026-12-05" },
+  sources: ["https://github.com/drizztdourden08/relic-of-the-past"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "The Legend of Zelda: A Link to the Past is a 1991 action-adventure video game published by Nintendo for Super Nintendo.",
+  summaryEs: "The Legend of Zelda: A Link to the Past es un videojuego de acción y aventura de 1991 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of The Legend of Zelda: A Link to the Past. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: A Link to the Past. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-to-the-past.svg",
+    alt: "The Legend of Zelda: A Link to the Past (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

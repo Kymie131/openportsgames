@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tetrisNestris: Port = {
+  schema: "port",
+  id: "tetris-nestris",
+  title: "Tetris (NESTRIS)",
+  game: "Tetris",
+  developers: ["Elanif"],
+  publisher: "Nintendo",
+  originalYear: 1989,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2025-12-13" },
+  sources: ["https://github.com/Elanif/NESTRIS"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Tetris is a 1989 puzzle video game published by Nintendo for Nintendo Entertainment System.",
+  summaryEs: "Tetris es un videojuego de puzles de 1989 publicado por Nintendo para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Tetris. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tetris. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tetris.svg",
+    alt: "Tetris (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyIvFfIvRecomp: Port = {
+  schema: "port",
+  id: "final-fantasy-iv-ff-iv-recomp",
+  title: "Final Fantasy IV (FF IV Recomp)",
+  game: "Final Fantasy IV",
+  developers: ["aitorcachero"],
+  publisher: "Square Enix",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-IV-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy IV is a 2007 role-playing video game published by Square Enix for Super Nintendo.",
+  summaryEs: "Final Fantasy IV es un videojuego de rol de 2007 publicado por Square Enix para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy IV. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy IV. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-iv.svg",
+    alt: "Final Fantasy IV (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

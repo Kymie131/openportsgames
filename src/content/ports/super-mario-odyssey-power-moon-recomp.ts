@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioOdysseyPowerMoonRecomp: Port = {
+  schema: "port",
+  id: "super-mario-odyssey-power-moon-recomp",
+  title: "Super Mario Odyssey (Power Moon Recomp)",
+  game: "Super Mario Odyssey",
+  developers: ["dos-ise"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.30", date: "2026-11-16" },
+  sources: ["https://github.com/dos-ise/power-moon-recomp-k10"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Mario Odyssey is a 2017 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Super Mario Odyssey es un videojuego de plataformas de 2017 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Super Mario Odyssey. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Odyssey. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-odyssey.svg",
+    alt: "Super Mario Odyssey (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

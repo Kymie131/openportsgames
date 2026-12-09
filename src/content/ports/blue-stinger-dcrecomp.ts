@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blueStingerDcrecomp: Port = {
+  schema: "port",
+  id: "blue-stinger-dcrecomp",
+  title: "Blue Stinger (DCRecomp)",
+  game: "Blue Stinger",
+  developers: ["DCRecomp"],
+  publisher: "Sega",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.7-5", date: "2026-11-21" },
+  sources: ["https://github.com/DCRecomp/BlueStingerRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "Blue Stinger is a 1999 action-adventure video game published by Sega for Dreamcast.",
+  summaryEs: "Blue Stinger es un videojuego de acción y aventura de 1999 publicado por Sega para Dreamcast.",
+  notes: "Fan-made source port of Blue Stinger. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Blue Stinger. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/blue-stinger.svg",
+    alt: "Blue Stinger (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

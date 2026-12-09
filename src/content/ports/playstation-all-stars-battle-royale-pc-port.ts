@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const playstationAllStarsBattleRoyalePcPort: Port = {
+  schema: "port",
+  id: "playstation-all-stars-battle-royale-pc-port",
+  title: "PlayStation All-Stars Battle Royale PC Port",
+  game: "PlayStation All-Stars Battle Royale",
+  developers: ["samuelMadureira23"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.5", date: "2026-12-09" },
+  sources: ["https://github.com/samuelMadureira23/allstars-port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "PlayStation All-Stars Battle Royale is a 2012 fighting video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "PlayStation All-Stars Battle Royale es un videojuego de lucha de 2012 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of PlayStation All-Stars Battle Royale. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de PlayStation All-Stars Battle Royale. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/playstation-all-stars-battle-royale.svg",
+    alt: "PlayStation All-Stars Battle Royale (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

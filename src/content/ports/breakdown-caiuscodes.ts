@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const breakdownCaiuscodes: Port = {
+  schema: "port",
+  id: "breakdown-caiuscodes",
+  title: "Breakdown (CaiusCodes)",
+  game: "Breakdown",
+  developers: ["CaiusCodes"],
+  publisher: "Unknown",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.1", date: "2026-12-07" },
+  sources: ["https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Breakdown is a 2004 action-adventure video game published by Unknown for Xbox.",
+  summaryEs: "Breakdown es un videojuego de acción y aventura de 2004 publicado por Unknown para Xbox.",
+  notes: "Fan-made source port of Breakdown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Breakdown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/breakdown.svg",
+    alt: "Breakdown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

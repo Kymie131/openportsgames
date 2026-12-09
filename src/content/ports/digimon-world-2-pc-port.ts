@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorld2PcPort: Port = {
+  schema: "port",
+  id: "digimon-world-2-pc-port",
+  title: "Digimon World 2 PC Port",
+  game: "Digimon World 2",
+  developers: ["emrah1818"],
+  publisher: "Bandai",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.0", date: "2026-11-08" },
+  sources: ["https://github.com/emrah1818/dw2-pc-port"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Digimon World 2 is a 2000 role-playing video game published by Bandai for PlayStation.",
+  summaryEs: "Digimon World 2 es un videojuego de rol de 2000 publicado por Bandai para PlayStation.",
+  notes: "Fan-made source port of Digimon World 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-world-2.svg",
+    alt: "Digimon World 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

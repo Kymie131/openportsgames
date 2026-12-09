@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const counterStrikeXb: Port = {
+  schema: "port",
+  id: "counter-strike-xb",
+  title: "Counter-Strike XB",
+  game: "Counter Strike",
+  developers: ["dalves408"],
+  publisher: "Valve",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.7", date: "2026-11-21" },
+  sources: ["https://github.com/dalves408/CounterStrikeXB"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Counter Strike is a 2000 shooter video game published by Valve for Xbox.",
+  summaryEs: "Counter Strike es un videojuego de disparos de 2000 publicado por Valve para Xbox.",
+  notes: "Fan-made source port of Counter Strike. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Counter Strike. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/counter-strike.svg",
+    alt: "Counter Strike (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

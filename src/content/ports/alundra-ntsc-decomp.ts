@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const alundraNtscDecomp: Port = {
+  schema: "port",
+  id: "alundra-ntsc-decomp",
+  title: "Alundra NTSC Decomp",
+  game: "Alundra",
+  developers: ["SkyPilotSamurai"],
+  publisher: "Psygnosis",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.99.3", date: "2026-12-06" },
+  sources: ["https://github.com/SkyPilotSamurai/Alundra-NTSC-Decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Alundra is a 1997 action-adventure video game published by Psygnosis for PlayStation.",
+  summaryEs: "Alundra es un videojuego de acción y aventura de 1997 publicado por Psygnosis para PlayStation.",
+  notes: "Fan-made source port of Alundra. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Alundra. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/alundra.svg",
+    alt: "Alundra (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wwfSmackdown2KnowYourRoleRecomp: Port = {
+  schema: "port",
+  id: "wwf-smackdown-2-know-your-role-recomp",
+  title: "WWF SmackDown! 2: Know Your Role Recomp",
+  game: "WWF SmackDown! 2: Know Your Role",
+  developers: ["Comfubar"],
+  publisher: "THQ",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-09-30" },
+  sources: ["https://github.com/Comfubar/KnowYourRoleRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "WWF SmackDown! 2: Know Your Role is a 2000 sports video game published by THQ for PlayStation.",
+  summaryEs: "WWF SmackDown! 2: Know Your Role es un videojuego de deportes de 2000 publicado por THQ para PlayStation.",
+  notes: "Fan-made source port of WWF SmackDown! 2: Know Your Role. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de WWF SmackDown! 2: Know Your Role. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwf-smackdown-2-know-your-role.svg",
+    alt: "WWF SmackDown! 2: Know Your Role (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

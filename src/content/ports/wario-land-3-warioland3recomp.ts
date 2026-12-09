@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const warioLand3Warioland3recomp: Port = {
+  schema: "port",
+  id: "wario-land-3-warioland3recomp",
+  title: "Wario Land 3 (WarioLand3Recomp)",
+  game: "Wario Land 3",
+  developers: ["GameRecomp"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-05" },
+  sources: ["https://github.com/GameRecomp/WarioLand3Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Color"],
+  summary: "Wario Land 3 is a 2000 platformer video game published by Nintendo for Game Boy Color.",
+  summaryEs: "Wario Land 3 es un videojuego de plataformas de 2000 publicado por Nintendo para Game Boy Color.",
+  notes: "Fan-made source port of Wario Land 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wario Land 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wario-land-3.svg",
+    alt: "Wario Land 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

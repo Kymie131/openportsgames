@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ptPcIgnusloki: Port = {
+  schema: "port",
+  id: "pt-pc-ignusloki",
+  title: "Pt Pc",
+  game: "P.T.",
+  developers: ["ignusloki"],
+  publisher: "Kojima Productions",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.3", date: "2026-11-25" },
+  sources: ["https://github.com/ignusloki/pt-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "P.T. is a 2014 action-adventure video game published by Kojima Productions for PlayStation 4.",
+  summaryEs: "P.T. es un videojuego de acción y aventura de 2014 publicado por Kojima Productions para PlayStation 4.",
+  notes: "Fan-made source port of P.T.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de P.T.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/p-t.svg",
+    alt: "P.T. (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

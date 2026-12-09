@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crackdownRecompPacificCityRecompiled: Port = {
+  schema: "port",
+  id: "crackdown-recomp-pacific-city-recompiled",
+  title: "Crackdown Recomp",
+  game: "Crackdown",
+  developers: ["pacific-city-recompiled"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.2", date: "2026-11-01" },
+  sources: ["https://github.com/pacific-city-recompiled/crackdown-recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Crackdown is a 2007 open-world video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Crackdown es un videojuego de mundo abierto de 2007 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Crackdown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crackdown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crackdown.svg",
+    alt: "Crackdown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

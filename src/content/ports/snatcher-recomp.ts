@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const snatcherRecomp: Port = {
+  schema: "port",
+  id: "snatcher-recomp",
+  title: "Snatcher Recomp",
+  game: "Snatcher",
+  developers: ["aitorcachero"],
+  publisher: "Konami",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.6", date: "2026-11-09" },
+  sources: ["https://github.com/aitorcachero/Snatcher-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Snatcher is a 1994 action-adventure video game published by Konami for Sega Mega Drive / Genesis.",
+  summaryEs: "Snatcher es un videojuego de acción y aventura de 1994 publicado por Konami para Sega Mega Drive / Genesis.",
+  notes: "Fan-made source port of Snatcher. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Snatcher. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/snatcher.svg",
+    alt: "Snatcher (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

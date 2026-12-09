@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const topSpin4Launcher: Port = {
+  schema: "port",
+  id: "top-spin-4-launcher",
+  title: "Top Spin 4 Launcher",
+  game: "Top Spin 4",
+  developers: ["Mabec-games"],
+  publisher: "2K Sports",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-11-16" },
+  sources: ["https://github.com/Mabec-games/Top-Spin-4-Launcher"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Top Spin 4 is a 2011 sports video game published by 2K Sports for Xbox 360.",
+  summaryEs: "Top Spin 4 es un videojuego de deportes de 2011 publicado por 2K Sports para Xbox 360.",
+  notes: "Fan-made source port of Top Spin 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Top Spin 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/top-spin-4.svg",
+    alt: "Top Spin 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

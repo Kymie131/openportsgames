@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLordOfTheRingsTheReturnOfTheKingRotkRecompiled: Port = {
+  schema: "port",
+  id: "the-lord-of-the-rings-the-return-of-the-king-rotk-recompiled",
+  title: "The Lord of the Rings: The Return of the King (ROTK Recompiled)",
+  game: "The Lord of the Rings: The Return of the King",
+  developers: ["Lillypad-14"],
+  publisher: "Electronic Arts",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.3", date: "2026-11-09" },
+  sources: ["https://github.com/Lillypad-14/rotk-recompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "The Lord of the Rings: The Return of the King is a 2003 action-adventure video game published by Electronic Arts for Game Boy Advance.",
+  summaryEs: "The Lord of the Rings: The Return of the King es un videojuego de acción y aventura de 2003 publicado por Electronic Arts para Game Boy Advance.",
+  notes: "Fan-made source port of The Lord of the Rings: The Return of the King. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Lord of the Rings: The Return of the King. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-lord-of-the-rings-the-return-of-the-king.svg",
+    alt: "The Lord of the Rings: The Return of the King (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

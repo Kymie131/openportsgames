@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const animalCrossingFlyngmt: Port = {
+  schema: "port",
+  id: "animal-crossing-flyngmt",
+  title: "Animal Crossing (flyngmt)",
+  game: "Animal Crossing",
+  developers: ["flyngmt"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-02" },
+  sources: ["https://github.com/flyngmt/Nookery"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Animal Crossing is a 2001 simulation video game published by Nintendo for GameCube.",
+  summaryEs: "Animal Crossing es un videojuego de simulación de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Animal Crossing. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Animal Crossing. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/animal-crossing.svg",
+    alt: "Animal Crossing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

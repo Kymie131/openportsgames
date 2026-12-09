@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemTheSacredStonesFe8PcPort: Port = {
+  schema: "port",
+  id: "fire-emblem-the-sacred-stones-fe8-pc-port",
+  title: "Fire Emblem: The Sacred Stones (FE8 PC Port)",
+  game: "Fire Emblem: The Sacred Stones",
+  developers: ["FT775"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.34.1", date: "2026-11-27" },
+  sources: ["https://github.com/FT775/fe8-pc-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Fire Emblem: The Sacred Stones is a 2004 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Fire Emblem: The Sacred Stones es un videojuego de rol de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Fire Emblem: The Sacred Stones. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: The Sacred Stones. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-the-sacred-stones.svg",
+    alt: "Fire Emblem: The Sacred Stones (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

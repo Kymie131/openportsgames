@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaALinkBetweenWorldsLorule: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-a-link-between-worlds-lorule",
+  title: "The Legend of Zelda: A Link Between Worlds (lorule)",
+  game: "The Legend of Zelda: A Link Between Worlds",
+  developers: ["Azrapha3l"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-06" },
+  sources: ["https://github.com/Azrapha3l/lorule"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "The Legend of Zelda: A Link Between Worlds is a 2013 action-adventure video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "The Legend of Zelda: A Link Between Worlds es un videojuego de acción y aventura de 2013 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of The Legend of Zelda: A Link Between Worlds. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: A Link Between Worlds. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-between-worlds.svg",
+    alt: "The Legend of Zelda: A Link Between Worlds (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

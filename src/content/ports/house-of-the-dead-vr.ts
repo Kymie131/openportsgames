@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const houseOfTheDeadVr: Port = {
+  schema: "port",
+  id: "house-of-the-dead-vr",
+  title: "House Of The Dead Vr",
+  game: "The House of the Dead",
+  developers: ["MrSco"],
+  publisher: "Sega",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.2", date: "2026-12-07" },
+  sources: ["https://github.com/MrSco/house-of-the-dead-vr"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "The House of the Dead is a 1996 shooter video game published by Sega for Arcade.",
+  summaryEs: "The House of the Dead es un videojuego de disparos de 1996 publicado por Sega para Arcade.",
+  notes: "Fan-made source port of The House of the Dead. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The House of the Dead. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead.svg",
+    alt: "The House of the Dead (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

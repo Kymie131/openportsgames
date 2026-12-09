@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dune2000Ps1PcPort: Port = {
+  schema: "port",
+  id: "dune-2000-ps1-pc-port",
+  title: "Dune 2000 PS1 PC Port",
+  game: "Dune 2000",
+  developers: ["AntisXP"],
+  publisher: "Westwood Studios",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-15" },
+  sources: ["https://github.com/AntisXP/Dune-2000-PS1-PC-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Dune 2000 is a 1998 strategy video game published by Westwood Studios for PlayStation.",
+  summaryEs: "Dune 2000 es un videojuego de estrategia de 1998 publicado por Westwood Studios para PlayStation.",
+  notes: "Fan-made source port of Dune 2000. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dune 2000. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dune-2000.svg",
+    alt: "Dune 2000 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

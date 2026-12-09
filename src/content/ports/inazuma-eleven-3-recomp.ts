@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const inazumaEleven3Recomp: Port = {
+  schema: "port",
+  id: "inazuma-eleven-3-recomp",
+  title: "Inazuma Eleven 3 Recomp",
+  game: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre",
+  developers: ["VitorL02"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3", date: "2026-11-26" },
+  sources: ["https://github.com/VitorL02/inazumaEleven3Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre is a 2000 action-adventure video game published by Unknown for Nintendo DS.",
+  summaryEs: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre es un videojuego de acción y aventura de 2000 publicado por Unknown para Nintendo DS.",
+  notes: "Fan-made source port of Inazuma Eleven 3: Sekai e no Chousen!! The Ogre. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Inazuma Eleven 3: Sekai e no Chousen!! The Ogre. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/inazuma-eleven-3-sekai-e-no-chousen-the-ogre.svg",
+    alt: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

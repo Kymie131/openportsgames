@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sengokuBasara4SumeragiNativePcPort: Port = {
+  schema: "port",
+  id: "sengoku-basara-4-sumeragi-native-pc-port",
+  title: "Sengoku Basara 4 Sumeragi Native PC Port",
+  game: "Sengoku BASARA 4 Sumeragi",
+  developers: ["krixsan"],
+  publisher: "Capcom",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.1.2", date: "2026-11-18" },
+  sources: ["https://github.com/krixsan/Basara-4-Sumeragi-Native-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Sengoku BASARA 4 Sumeragi is a 2015 action-adventure video game published by Capcom for PlayStation 4.",
+  summaryEs: "Sengoku BASARA 4 Sumeragi es un videojuego de acción y aventura de 2015 publicado por Capcom para PlayStation 4.",
+  notes: "Fan-made source port of Sengoku BASARA 4 Sumeragi. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sengoku BASARA 4 Sumeragi. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sengoku-basara-4-sumeragi.svg",
+    alt: "Sengoku BASARA 4 Sumeragi (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongBananzaTeasergames: Port = {
+  schema: "port",
+  id: "donkey-kong-bananza-teasergames",
+  title: "Donkey Kong Bananza (teasergames)",
+  game: "Donkey Kong Bananza",
+  developers: ["teasergames"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-11-15" },
+  sources: ["https://github.com/teasergames/dbk-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Donkey Kong Bananza is a 2025 platformer video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Donkey Kong Bananza es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made recompilation of Donkey Kong Bananza. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Donkey Kong Bananza. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-bananza.svg",
+    alt: "Donkey Kong Bananza (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

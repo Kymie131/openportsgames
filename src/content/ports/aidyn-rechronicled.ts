@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aidynRechronicled: Port = {
+  schema: "port",
+  id: "aidyn-rechronicled",
+  title: "Aidyn ReChronicled",
+  game: "Aidyn Chronicles: The First Mage",
+  developers: ["spitzdano"],
+  publisher: "THQ",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.4", date: "2026-12-02" },
+  sources: ["https://github.com/spitzdano/AidynReChronicled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Aidyn Chronicles: The First Mage is a 2001 action-adventure video game published by THQ for Nintendo 64.",
+  summaryEs: "Aidyn Chronicles: The First Mage es un videojuego de acción y aventura de 2001 publicado por THQ para Nintendo 64.",
+  notes: "Fan-made source port of Aidyn Chronicles: The First Mage. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Aidyn Chronicles: The First Mage. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/aidyn-chronicles-the-first-mage.svg",
+    alt: "Aidyn Chronicles: The First Mage (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

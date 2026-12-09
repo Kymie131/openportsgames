@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const angryBirdsTrilogyRecompiled: Port = {
+  schema: "port",
+  id: "angry-birds-trilogy-recompiled",
+  title: "Angry Birds Trilogy Recompiled",
+  game: "Angry Birds Trilogy",
+  developers: ["nvd123-YT"],
+  publisher: "Rovio Entertainment",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-15" },
+  sources: ["https://github.com/nvd123-YT/AngryBirdsRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Angry Birds Trilogy is a 2012 puzzle video game published by Rovio Entertainment for Nintendo 3DS.",
+  summaryEs: "Angry Birds Trilogy es un videojuego de puzles de 2012 publicado por Rovio Entertainment para Nintendo 3DS.",
+  notes: "Fan-made source port of Angry Birds Trilogy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Angry Birds Trilogy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/angry-birds-trilogy.svg",
+    alt: "Angry Birds Trilogy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

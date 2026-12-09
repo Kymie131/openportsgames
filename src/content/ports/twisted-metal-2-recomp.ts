@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const twistedMetal2Recomp: Port = {
+  schema: "port",
+  id: "twisted-metal-2-recomp",
+  title: "Twisted Metal 2 Recomp",
+  game: "Twisted Metal 2",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/twisted-metal-2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Twisted Metal 2 is a 1996 action-adventure video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Twisted Metal 2 es un videojuego de acción y aventura de 1996 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Twisted Metal 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Twisted Metal 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/twisted-metal-2.svg",
+    alt: "Twisted Metal 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

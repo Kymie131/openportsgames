@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gauntletDarkLegacyGauntletdlredone: Port = {
+  schema: "port",
+  id: "gauntlet-dark-legacy-gauntletdlredone",
+  title: "Gauntlet: Dark Legacy (GauntletDLRedone)",
+  game: "Gauntlet: Dark Legacy",
+  developers: ["jeddhor"],
+  publisher: "Midway Games",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.6", date: "2026-11-21" },
+  sources: ["https://github.com/jeddhor/GauntletDLRedone"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Gauntlet: Dark Legacy is a 2001 action-adventure video game published by Midway Games for PlayStation 2.",
+  summaryEs: "Gauntlet: Dark Legacy es un videojuego de acción y aventura de 2001 publicado por Midway Games para PlayStation 2.",
+  notes: "Fan-made source port of Gauntlet: Dark Legacy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gauntlet: Dark Legacy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gauntlet-dark-legacy.svg",
+    alt: "Gauntlet: Dark Legacy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

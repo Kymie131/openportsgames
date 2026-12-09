@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMario64Recompiled: Port = {
+  schema: "port",
+  id: "super-mario-64-recompiled",
+  title: "Super Mario 64: Recompiled",
+  game: "Super Mario 64",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 1996,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.16", date: "2026-11-20" },
+  sources: ["https://github.com/n64hub/super-mario-64-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Super Mario 64 is a 1996 platformer video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Super Mario 64 es un videojuego de plataformas de 1996 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made recompilation of Super Mario 64. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Mario 64. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-64.svg",
+    alt: "Super Mario 64 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

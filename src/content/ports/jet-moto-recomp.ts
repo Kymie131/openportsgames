@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jetMotoRecomp: Port = {
+  schema: "port",
+  id: "jet-moto-recomp",
+  title: "Jet Moto Recomp",
+  game: "Jet Moto",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/jet-moto-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Jet Moto is a 1996 racing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Jet Moto es un videojuego de carreras de 1996 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Jet Moto. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Jet Moto. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jet-moto.svg",
+    alt: "Jet Moto (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

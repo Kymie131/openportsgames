@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const splatoonGambit: Port = {
+  schema: "port",
+  id: "splatoon-gambit",
+  title: "Splatoon (Gambit)",
+  game: "Splatoon",
+  developers: ["ApfelTeeSaft"],
+  publisher: "Nintendo",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-10-19" },
+  sources: ["https://github.com/ApfelTeeSaft/Gambit"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii U"],
+  summary: "Splatoon is a 2015 shooter video game published by Nintendo for Wii U.",
+  summaryEs: "Splatoon es un videojuego de disparos de 2015 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of Splatoon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Splatoon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/splatoon.svg",
+    alt: "Splatoon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

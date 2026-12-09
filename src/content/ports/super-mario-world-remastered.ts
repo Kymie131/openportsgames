@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioWorldRemastered: Port = {
+  schema: "port",
+  id: "super-mario-world-remastered",
+  title: "Super Mario World Remastered",
+  game: "Super Mario World",
+  developers: ["JHDev2006"],
+  publisher: "Nintendo",
+  originalYear: 1990,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2025-03-07" },
+  sources: ["https://github.com/JHDev2006/Super-Mario-World-Remastered-Public"],
+  license: { spdx: "ISC" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Mario World is a 1990 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario World es un videojuego de plataformas de 1990 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Super Mario World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-world.svg",
+    alt: "Super Mario World (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

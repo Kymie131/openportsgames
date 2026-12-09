@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const psxToyStory2: Port = {
+  schema: "port",
+  id: "psx-toy-story-2",
+  title: "Psx Toy Story 2",
+  game: "Toy Story 2: Buzz Lightyear to the Rescue!",
+  developers: ["SomeoneIsWorking"],
+  publisher: "Activision",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-15" },
+  sources: ["https://github.com/SomeoneIsWorking/psx-toy-story-2"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Toy Story 2: Buzz Lightyear to the Rescue! is a 1999 platformer video game published by Activision for PlayStation.",
+  summaryEs: "Toy Story 2: Buzz Lightyear to the Rescue! es un videojuego de plataformas de 1999 publicado por Activision para PlayStation.",
+  notes: "Fan-made source port of Toy Story 2: Buzz Lightyear to the Rescue!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Toy Story 2: Buzz Lightyear to the Rescue!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/toy-story-2-buzz-lightyear-to-the-rescue.svg",
+    alt: "Toy Story 2: Buzz Lightyear to the Rescue! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

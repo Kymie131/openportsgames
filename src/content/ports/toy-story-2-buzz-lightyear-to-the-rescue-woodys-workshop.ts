@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const toyStory2BuzzLightyearToTheRescueWoodysWorkshop: Port = {
+  schema: "port",
+  id: "toy-story-2-buzz-lightyear-to-the-rescue-woodys-workshop",
+  title: "Toy Story 2: Buzz Lightyear to the Rescue (woodys-workshop)",
+  game: "Toy Story 2: Buzz Lightyear to the Rescue",
+  developers: ["woodys-workshop"],
+  publisher: "Activision",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-12" },
+  sources: ["https://github.com/woodys-workshop/SpaceRanger"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Toy Story 2: Buzz Lightyear to the Rescue is a 1999 platformer video game published by Activision for Nintendo 64.",
+  summaryEs: "Toy Story 2: Buzz Lightyear to the Rescue es un videojuego de plataformas de 1999 publicado por Activision para Nintendo 64.",
+  notes: "Fan-made recompilation of Toy Story 2: Buzz Lightyear to the Rescue. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Toy Story 2: Buzz Lightyear to the Rescue. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/toy-story-2-buzz-lightyear-to-the-rescue.svg",
+    alt: "Toy Story 2: Buzz Lightyear to the Rescue (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

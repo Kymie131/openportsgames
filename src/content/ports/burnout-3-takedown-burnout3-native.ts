@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnout3TakedownBurnout3Native: Port = {
+  schema: "port",
+  id: "burnout-3-takedown-burnout3-native",
+  title: "Burnout 3: Takedown (Burnout3 Native)",
+  game: "Burnout 3: Takedown",
+  developers: ["u0rhs"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.4.0", date: "2026-11-24" },
+  sources: ["https://github.com/u0rhs/burnout3-native"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Burnout 3: Takedown is a 2004 racing video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "Burnout 3: Takedown es un videojuego de carreras de 2004 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made source port of Burnout 3: Takedown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Burnout 3: Takedown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/burnout-3-takedown.svg",
+    alt: "Burnout 3: Takedown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

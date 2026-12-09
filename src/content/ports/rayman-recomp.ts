@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const raymanRecomp: Port = {
+  schema: "port",
+  id: "rayman-recomp",
+  title: "Rayman Recomp",
+  game: "Rayman",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Ubisoft",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/rayman-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Rayman is a 1995 platformer video game published by Ubisoft for PlayStation.",
+  summaryEs: "Rayman es un videojuego de plataformas de 1995 publicado por Ubisoft para PlayStation.",
+  notes: "Fan-made source port of Rayman. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rayman. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rayman.svg",
+    alt: "Rayman (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

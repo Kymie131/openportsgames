@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yakuzaPcPort: Port = {
+  schema: "port",
+  id: "yakuza-pc-port",
+  title: "Yakuza (PC Port)",
+  game: "Yakuza",
+  developers: ["IvanBarbosaFilho"],
+  publisher: "Unknown",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.0", date: "2026-11-21" },
+  sources: ["https://github.com/IvanBarbosaFilho/Yakuza-Pc-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Yakuza is a 2005 action-adventure video game published by Unknown for PlayStation 2.",
+  summaryEs: "Yakuza es un videojuego de acción y aventura de 2005 publicado por Unknown para PlayStation 2.",
+  notes: "Fan-made source port of Yakuza. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yakuza. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yakuza.svg",
+    alt: "Yakuza (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

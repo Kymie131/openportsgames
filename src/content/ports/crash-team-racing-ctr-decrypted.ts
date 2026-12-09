@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashTeamRacingCtrDecrypted: Port = {
+  schema: "port",
+  id: "crash-team-racing-ctr-decrypted",
+  title: "Crash Team Racing (CTR Decrypted)",
+  game: "Crash Team Racing",
+  developers: ["Decryptu"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.20.3", date: "2026-12-02" },
+  sources: ["https://github.com/Decryptu/ctr-decrypted"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Crash Team Racing is a 1999 racing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Crash Team Racing es un videojuego de carreras de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Crash Team Racing. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash Team Racing. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-team-racing.svg",
+    alt: "Crash Team Racing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

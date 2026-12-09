@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const syndicateWarsRecomp: Port = {
+  schema: "port",
+  id: "syndicate-wars-recomp",
+  title: "Syndicate Wars Recomp",
+  game: "Syndicate Wars",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Electronic Arts",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/syndicate-wars-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Syndicate Wars is a 1996 action-adventure video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Syndicate Wars es un videojuego de acción y aventura de 1996 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Syndicate Wars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Syndicate Wars. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/syndicate-wars.svg",
+    alt: "Syndicate Wars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

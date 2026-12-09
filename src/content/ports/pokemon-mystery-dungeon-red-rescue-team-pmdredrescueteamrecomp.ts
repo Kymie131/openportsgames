@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonMysteryDungeonRedRescueTeamPmdredrescueteamrecomp: Port = {
+  schema: "port",
+  id: "pokemon-mystery-dungeon-red-rescue-team-pmdredrescueteamrecomp",
+  title: "Pokemon Mystery Dungeon: Red Rescue Team (PMDRedRescueTeamRecomp)",
+  game: "Pokemon Mystery Dungeon: Red Rescue Team",
+  developers: ["Spacekillerz"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.5", date: "2026-10-27" },
+  sources: ["https://github.com/Spacekillerz/PMDRedRescueTeamRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Pokemon Mystery Dungeon: Red Rescue Team is a 2005 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Pokemon Mystery Dungeon: Red Rescue Team es un videojuego de rol de 2005 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Pokemon Mystery Dungeon: Red Rescue Team. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Mystery Dungeon: Red Rescue Team. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-red-rescue-team.svg",
+    alt: "Pokemon Mystery Dungeon: Red Rescue Team (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

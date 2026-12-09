@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonMysteryDungeonExplorersOfSkySkypc: Port = {
+  schema: "port",
+  id: "pokemon-mystery-dungeon-explorers-of-sky-skypc",
+  title: "Pokémon Mystery Dungeon: Explorers of Sky (SkyPC)",
+  game: "Pokémon Mystery Dungeon: Explorers of Sky",
+  developers: ["AiODillen"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.9-3-alpha", date: "2026-12-08" },
+  sources: ["https://github.com/AiODillen/SkyPC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokémon Mystery Dungeon: Explorers of Sky is a 2009 role-playing video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Pokémon Mystery Dungeon: Explorers of Sky es un videojuego de rol de 2009 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Pokémon Mystery Dungeon: Explorers of Sky. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Mystery Dungeon: Explorers of Sky. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-explorers-of-sky.svg",
+    alt: "Pokémon Mystery Dungeon: Explorers of Sky (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

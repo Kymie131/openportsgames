@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crusaderNoRemorseRecomp: Port = {
+  schema: "port",
+  id: "crusader-no-remorse-recomp",
+  title: "Crusader No Remorse Recomp",
+  game: "Crusader: No Remorse",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Electronic Arts",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/crusader-no-remorse-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Crusader: No Remorse is a 1995 action-adventure video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Crusader: No Remorse es un videojuego de acción y aventura de 1995 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Crusader: No Remorse. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crusader: No Remorse. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crusader-no-remorse.svg",
+    alt: "Crusader: No Remorse (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

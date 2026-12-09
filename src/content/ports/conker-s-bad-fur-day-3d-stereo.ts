@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const conkerSBadFurDay3dStereo: Port = {
+  schema: "port",
+  id: "conker-s-bad-fur-day-3d-stereo",
+  title: "Conker's Bad Fur Day (3D Stereo)",
+  game: "Conker's Bad Fur Day",
+  developers: ["agrofubris"],
+  publisher: "Rare",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4-stereo", date: "2026-11-17" },
+  sources: ["https://github.com/agrofubris/conker-3d-stereo"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Conker's Bad Fur Day is a 2001 platformer video game published by Rare for Nintendo 64.",
+  summaryEs: "Conker's Bad Fur Day es un videojuego de plataformas de 2001 publicado por Rare para Nintendo 64.",
+  notes: "Fan-made source port of Conker's Bad Fur Day. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Conker's Bad Fur Day. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/conker-s-bad-fur-day.svg",
+    alt: "Conker's Bad Fur Day (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

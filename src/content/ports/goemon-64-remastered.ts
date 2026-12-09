@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const goemon64Remastered: Port = {
+  schema: "port",
+  id: "goemon-64-remastered",
+  title: "Goemon 64 Remastered",
+  game: "Mystical Ninja Starring Goemon",
+  developers: ["spacefarergames"],
+  publisher: "Konami",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-05-20" },
+  sources: ["https://github.com/spacefarergames/Goemon64Remastered"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Mystical Ninja Starring Goemon is a 1997 action-adventure video game published by Konami for Nintendo 64.",
+  summaryEs: "Mystical Ninja Starring Goemon es un videojuego de acción y aventura de 1997 publicado por Konami para Nintendo 64.",
+  notes: "Fan-made source port of Mystical Ninja Starring Goemon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mystical Ninja Starring Goemon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mystical-ninja-starring-goemon.svg",
+    alt: "Mystical Ninja Starring Goemon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

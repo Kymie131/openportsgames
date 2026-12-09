@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const zeldaInsideTheDream: Port = {
+  schema: "port",
+  id: "zelda-inside-the-dream",
+  title: "Zelda: Inside The Dream",
+  game: "Zelda II: The Adventure of Link",
+  developers: ["jacquesdupontd"],
+  publisher: "Nintendo",
+  originalYear: 1987,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-17" },
+  sources: ["https://github.com/jacquesdupontd/zelda-inside-the-dream"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Zelda II: The Adventure of Link is a 1987 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Zelda II: The Adventure of Link es un videojuego de acción y aventura de 1987 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Zelda II: The Adventure of Link. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Zelda II: The Adventure of Link. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/zelda-ii-the-adventure-of-link.svg",
+    alt: "Zelda II: The Adventure of Link (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

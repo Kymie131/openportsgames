@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tonyHawkSProSkater3Thps364Recomp: Port = {
+  schema: "port",
+  id: "tony-hawk-s-pro-skater-3-thps3-64-recomp",
+  title: "Tony Hawk's Pro Skater 3 (THPS3 64 Recomp)",
+  game: "Tony Hawk's Pro Skater 3",
+  developers: ["THPS64Recomp"],
+  publisher: "Activision",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-08" },
+  sources: ["https://github.com/THPS64Recomp/THPS3-64Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Tony Hawk's Pro Skater 3 is a 2001 sports video game published by Activision for Nintendo 64.",
+  summaryEs: "Tony Hawk's Pro Skater 3 es un videojuego de deportes de 2001 publicado por Activision para Nintendo 64.",
+  notes: "Fan-made recompilation of Tony Hawk's Pro Skater 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tony Hawk's Pro Skater 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-3.svg",
+    alt: "Tony Hawk's Pro Skater 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

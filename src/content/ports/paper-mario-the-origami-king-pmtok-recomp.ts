@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperMarioTheOrigamiKingPmtokRecomp: Port = {
+  schema: "port",
+  id: "paper-mario-the-origami-king-pmtok-recomp",
+  title: "Paper Mario: The Origami King (PMTOK Recomp)",
+  game: "Paper Mario: The Origami King",
+  developers: ["ElKiro1311"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.12.0-alpha", date: "2026-12-01" },
+  sources: ["https://github.com/ElKiro1311/pmtok-recompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Paper Mario: The Origami King is a 2020 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Paper Mario: The Origami King es un videojuego de rol de 2020 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Paper Mario: The Origami King. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Paper Mario: The Origami King. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/paper-mario-the-origami-king.svg",
+    alt: "Paper Mario: The Origami King (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

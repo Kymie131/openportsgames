@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const heartOfDarknessRecomp: Port = {
+  schema: "port",
+  id: "heart-of-darkness-recomp",
+  title: "Heart Of Darkness Recomp",
+  game: "Heart of Darkness",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Infogrames",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/heart-of-darkness-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Heart of Darkness is a 1998 platformer video game published by Infogrames for PlayStation.",
+  summaryEs: "Heart of Darkness es un videojuego de plataformas de 1998 publicado por Infogrames para PlayStation.",
+  notes: "Fan-made source port of Heart of Darkness. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Heart of Darkness. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/heart-of-darkness.svg",
+    alt: "Heart of Darkness (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

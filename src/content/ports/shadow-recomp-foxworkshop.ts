@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowRecompFoxworkshop: Port = {
+  schema: "port",
+  id: "shadow-recomp-foxworkshop",
+  title: "Shadow Recomp",
+  game: "Shadow the Hedgehog",
+  developers: ["FoxWorkshop"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-23" },
+  sources: ["https://github.com/FoxWorkshop/ShadowRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Shadow the Hedgehog is a 2005 platformer video game published by Nintendo for Xbox.",
+  summaryEs: "Shadow the Hedgehog es un videojuego de plataformas de 2005 publicado por Nintendo para Xbox.",
+  notes: "Fan-made recompilation of Shadow the Hedgehog. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Shadow the Hedgehog. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/shadow-the-hedgehog.svg",
+    alt: "Shadow the Hedgehog (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const narutoRiseOfANinjaPcPort: Port = {
+  schema: "port",
+  id: "naruto-rise-of-a-ninja-pc-port",
+  title: "Naruto Rise Of A Ninja PC Port",
+  game: "Naruto: Rise of a Ninja",
+  developers: ["madkils"],
+  publisher: "Ubisoft",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta1", date: "2026-10-02" },
+  sources: ["https://github.com/madkils/Naruto-Rise-of-a-Ninja-PC-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Naruto: Rise of a Ninja is a 2007 fighting video game published by Ubisoft for Xbox 360.",
+  summaryEs: "Naruto: Rise of a Ninja es un videojuego de lucha de 2007 publicado por Ubisoft para Xbox 360.",
+  notes: "Fan-made source port of Naruto: Rise of a Ninja. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Naruto: Rise of a Ninja. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/naruto-rise-of-a-ninja.svg",
+    alt: "Naruto: Rise of a Ninja (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

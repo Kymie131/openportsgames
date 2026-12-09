@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowTheHedgehogNukkoroRecomp: Port = {
+  schema: "port",
+  id: "shadow-the-hedgehog-nukkoro-recomp",
+  title: "Shadow the Hedgehog (Nukkoro Recomp)",
+  game: "Shadow the Hedgehog",
+  developers: ["ZenKazeX"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.5", date: "2026-11-27" },
+  sources: ["https://github.com/ZenKazeX/NukkoroRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Shadow the Hedgehog is a 2005 platformer video game published by Nintendo for GameCube.",
+  summaryEs: "Shadow the Hedgehog es un videojuego de plataformas de 2005 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Shadow the Hedgehog. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Shadow the Hedgehog. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/shadow-the-hedgehog.svg",
+    alt: "Shadow the Hedgehog (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

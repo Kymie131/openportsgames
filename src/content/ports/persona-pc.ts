@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const personaPc: Port = {
+  schema: "port",
+  id: "persona-pc",
+  title: "Persona PC",
+  game: "Megami Ibunroku Persona",
+  developers: ["ztz909"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-19" },
+  sources: ["https://github.com/ztz909/megami-ibunroku-persona-pc-recompile"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Megami Ibunroku Persona is a 2000 action-adventure video game published by Unknown for PlayStation.",
+  summaryEs: "Megami Ibunroku Persona es un videojuego de acción y aventura de 2000 publicado por Unknown para PlayStation.",
+  notes: "Fan-made source port of Megami Ibunroku Persona. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Megami Ibunroku Persona. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/megami-ibunroku-persona.svg",
+    alt: "Megami Ibunroku Persona (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

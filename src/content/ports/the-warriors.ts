@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theWarriors: Port = {
+  schema: "port",
+  id: "the-warriors",
+  title: "The Warriors",
+  game: "The Warriors",
+  developers: ["ilse31"],
+  publisher: "Rockstar Games",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-27" },
+  sources: ["https://github.com/ilse31/the-warriors"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "The Warriors is a 2005 action-adventure video game published by Rockstar Games for PlayStation 2.",
+  summaryEs: "The Warriors es un videojuego de acción y aventura de 2005 publicado por Rockstar Games para PlayStation 2.",
+  notes: "Fan-made source port of The Warriors. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Warriors. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-warriors.svg",
+    alt: "The Warriors (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

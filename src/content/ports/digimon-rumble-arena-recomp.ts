@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonRumbleArenaRecomp: Port = {
+  schema: "port",
+  id: "digimon-rumble-arena-recomp",
+  title: "Digimon Rumble Arena Recomp",
+  game: "Digimon Rumble Arena",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Bandai",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/digimon-rumble-arena-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Digimon Rumble Arena is a 2001 action-adventure video game published by Bandai for PlayStation.",
+  summaryEs: "Digimon Rumble Arena es un videojuego de acción y aventura de 2001 publicado por Bandai para PlayStation.",
+  notes: "Fan-made source port of Digimon Rumble Arena. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon Rumble Arena. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-rumble-arena.svg",
+    alt: "Digimon Rumble Arena (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crash2Pc: Port = {
+  schema: "port",
+  id: "crash-2-pc",
+  title: "Crash 2 PC",
+  game: "Crash Bandicoot 2: Cortex Strikes Back",
+  developers: ["Gabriel-TwoBits"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-10-24" },
+  sources: ["https://github.com/Gabriel-TwoBits/crash2-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Crash Bandicoot 2: Cortex Strikes Back is a 1997 platformer video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Crash Bandicoot 2: Cortex Strikes Back es un videojuego de plataformas de 1997 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Crash Bandicoot 2: Cortex Strikes Back. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot 2: Cortex Strikes Back. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-bandicoot-2-cortex-strikes-back.svg",
+    alt: "Crash Bandicoot 2: Cortex Strikes Back (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

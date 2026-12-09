@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const snowboardKidsRecomp: Port = {
+  schema: "port",
+  id: "snowboard-kids-recomp",
+  title: "Snowboard Kids Recomp",
+  game: "Snowboard Kids",
+  developers: ["HikariLucy"],
+  publisher: "Atlus",
+  originalYear: 1997,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.0-beta.1", date: "2026-09-29" },
+  sources: ["https://github.com/HikariLucy/SnowboardKids-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Snowboard Kids is a 1997 racing video game published by Atlus for Nintendo 64.",
+  summaryEs: "Snowboard Kids es un videojuego de carreras de 1997 publicado por Atlus para Nintendo 64.",
+  notes: "Fan-made recompilation of Snowboard Kids. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Snowboard Kids. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/snowboard-kids.svg",
+    alt: "Snowboard Kids (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

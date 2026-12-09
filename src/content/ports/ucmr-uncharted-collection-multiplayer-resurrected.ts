@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ucmrUnchartedCollectionMultiplayerResurrected: Port = {
+  schema: "port",
+  id: "ucmr-uncharted-collection-multiplayer-resurrected",
+  title: "UCMR: Uncharted Collection Multiplayer Resurrected",
+  game: "Uncharted: The Nathan Drake Collection",
+  developers: ["UC-Resurrected"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.10.182", date: "2026-12-01" },
+  sources: ["https://github.com/UC-Resurrected/UCMR"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Uncharted: The Nathan Drake Collection is a 2015 action-adventure video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "Uncharted: The Nathan Drake Collection es un videojuego de acción y aventura de 2015 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of Uncharted: The Nathan Drake Collection. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Uncharted: The Nathan Drake Collection. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/uncharted-the-nathan-drake-collection.svg",
+    alt: "Uncharted: The Nathan Drake Collection (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

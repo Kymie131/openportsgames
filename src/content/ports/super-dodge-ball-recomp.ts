@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superDodgeBallRecomp: Port = {
+  schema: "port",
+  id: "super-dodge-ball-recomp",
+  title: "Super Dodge Ball Recomp",
+  game: "Super Dodge Ball",
+  developers: ["saftle"],
+  publisher: "Technos Japan",
+  originalYear: 1988,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-02" },
+  sources: ["https://github.com/saftle/Super-Dodge-Ball-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Super Dodge Ball is a 1988 sports video game published by Technos Japan for Nintendo Entertainment System.",
+  summaryEs: "Super Dodge Ball es un videojuego de deportes de 1988 publicado por Technos Japan para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Super Dodge Ball. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Dodge Ball. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-dodge-ball.svg",
+    alt: "Super Dodge Ball (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

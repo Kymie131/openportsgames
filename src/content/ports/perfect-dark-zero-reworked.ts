@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const perfectDarkZeroReworked: Port = {
+  schema: "port",
+  id: "perfect-dark-zero-reworked",
+  title: "Perfect Dark Zero Reworked",
+  game: "Perfect Dark Zero",
+  developers: ["zerocoregithub"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.0-rc1", date: "2026-10-19" },
+  sources: ["https://github.com/zerocoregithub/PerfectDarkZeroReworked"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Perfect Dark Zero is a 2005 shooter video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Perfect Dark Zero es un videojuego de disparos de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Perfect Dark Zero. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Perfect Dark Zero. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/perfect-dark-zero.svg",
+    alt: "Perfect Dark Zero (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

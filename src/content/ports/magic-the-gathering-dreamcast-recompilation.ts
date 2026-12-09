@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const magicTheGatheringDreamcastRecompilation: Port = {
+  schema: "port",
+  id: "magic-the-gathering-dreamcast-recompilation",
+  title: "Magic: The Gathering (Dreamcast Recompilation)",
+  game: "Magic: The Gathering",
+  developers: ["matrixblad77"],
+  publisher: "MicroProse",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha.1", date: "2026-12-04" },
+  sources: ["https://github.com/matrixblad77/mtg-dreamcast-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "Magic: The Gathering is a 1997 action-adventure video game published by MicroProse for Dreamcast.",
+  summaryEs: "Magic: The Gathering es un videojuego de acción y aventura de 1997 publicado por MicroProse para Dreamcast.",
+  notes: "Fan-made source port of Magic: The Gathering. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Magic: The Gathering. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/magic-the-gathering.svg",
+    alt: "Magic: The Gathering (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

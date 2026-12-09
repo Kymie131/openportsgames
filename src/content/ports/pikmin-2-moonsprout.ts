@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pikmin2Moonsprout: Port = {
+  schema: "port",
+  id: "pikmin-2-moonsprout",
+  title: "Pikmin 2 (moonsprout)",
+  game: "Pikmin 2",
+  developers: ["owallzz"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc.4", date: "2026-11-26" },
+  sources: ["https://github.com/owallzz/moonsprout"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Pikmin 2 is a 2004 strategy video game published by Nintendo for GameCube.",
+  summaryEs: "Pikmin 2 es un videojuego de estrategia de 2004 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Pikmin 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pikmin 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pikmin-2.svg",
+    alt: "Pikmin 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioParty2Mp2recomp: Port = {
+  schema: "port",
+  id: "mario-party-2-mp2recomp",
+  title: "Mario Party 2 (mp2Recomp)",
+  game: "Mario Party 2",
+  developers: ["ajcohn716"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.3", date: "2026-11-20" },
+  sources: ["https://github.com/ajcohn716/mp2Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Mario Party 2 is a 1999 puzzle video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Mario Party 2 es un videojuego de puzles de 1999 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Mario Party 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Party 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-party-2.svg",
+    alt: "Mario Party 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

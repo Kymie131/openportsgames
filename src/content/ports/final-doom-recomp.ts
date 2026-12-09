@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalDoomRecomp: Port = {
+  schema: "port",
+  id: "final-doom-recomp",
+  title: "Final Doom Recomp",
+  game: "Final Doom",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Atari, Inc.",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/final-doom-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Final Doom is a 1996 shooter video game published by Atari, Inc. for PlayStation.",
+  summaryEs: "Final Doom es un videojuego de disparos de 1996 publicado por Atari, Inc. para PlayStation.",
+  notes: "Fan-made source port of Final Doom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Doom. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-doom.svg",
+    alt: "Final Doom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hyruleWarriorsAgeOfCalamityAocRecomp: Port = {
+  schema: "port",
+  id: "hyrule-warriors-age-of-calamity-aoc-recomp",
+  title: "Hyrule Warriors: Age of Calamity (AoC Recomp)",
+  game: "Hyrule Warriors: Age of Calamity",
+  developers: ["Azzulin"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.11", date: "2026-12-03" },
+  sources: ["https://github.com/Azzulin/EXCUUUUSE-ME-PRINCESS-"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Hyrule Warriors: Age of Calamity is a 2020 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Hyrule Warriors: Age of Calamity es un videojuego de acción y aventura de 2020 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Hyrule Warriors: Age of Calamity. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Hyrule Warriors: Age of Calamity. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hyrule-warriors-age-of-calamity.svg",
+    alt: "Hyrule Warriors: Age of Calamity (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

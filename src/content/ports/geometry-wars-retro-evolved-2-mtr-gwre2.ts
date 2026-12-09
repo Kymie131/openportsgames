@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const geometryWarsRetroEvolved2MtrGwre2: Port = {
+  schema: "port",
+  id: "geometry-wars-retro-evolved-2-mtr-gwre2",
+  title: "Geometry Wars: Retro Evolved 2 (MTR GWRE2)",
+  game: "Geometry Wars: Retro Evolved 2",
+  developers: ["MissingThePixel"],
+  publisher: "Unknown",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-10-08" },
+  sources: ["https://github.com/MissingThePixel/MTR-GWRE2"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Geometry Wars: Retro Evolved 2 is a 2008 action-adventure video game published by Unknown for Xbox 360.",
+  summaryEs: "Geometry Wars: Retro Evolved 2 es un videojuego de acción y aventura de 2008 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made source port of Geometry Wars: Retro Evolved 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Geometry Wars: Retro Evolved 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/geometry-wars-retro-evolved-2.svg",
+    alt: "Geometry Wars: Retro Evolved 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

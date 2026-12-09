@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaBreathOfTheWildSavagewindrecompTbench: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-breath-of-the-wild-savagewindrecomp-tbench",
+  title: "The Legend of Zelda: Breath of the Wild (SavageWindRecomp Tbench)",
+  game: "The Legend of Zelda: Breath of the Wild",
+  developers: ["naufalalamsyah453"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1-alpha.3-mousefix", date: "2026-10-31" },
+  sources: ["https://github.com/naufalalamsyah453/SavageWindRecomp-Tbench"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Breath of the Wild is a 2017 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "The Legend of Zelda: Breath of the Wild es un videojuego de acción y aventura de 2017 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of The Legend of Zelda: Breath of the Wild. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Breath of the Wild. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-breath-of-the-wild.svg",
+    alt: "The Legend of Zelda: Breath of the Wild (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

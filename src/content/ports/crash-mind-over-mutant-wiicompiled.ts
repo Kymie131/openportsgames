@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashMindOverMutantWiicompiled: Port = {
+  schema: "port",
+  id: "crash-mind-over-mutant-wiicompiled",
+  title: "Crash: Mind over Mutant - Wiicompiled",
+  game: "Crash: Mind over Mutant",
+  developers: ["jaylikesbunda"],
+  publisher: "Activision",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-15" },
+  sources: ["https://github.com/jaylikesbunda/MindOverMutant-Wiicompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Crash: Mind over Mutant is a 2008 platformer video game published by Activision for Wii.",
+  summaryEs: "Crash: Mind over Mutant es un videojuego de plataformas de 2008 publicado por Activision para Wii.",
+  notes: "Fan-made source port of Crash: Mind over Mutant. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash: Mind over Mutant. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-mind-over-mutant.svg",
+    alt: "Crash: Mind over Mutant (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

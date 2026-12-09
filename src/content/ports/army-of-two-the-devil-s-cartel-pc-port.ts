@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const armyOfTwoTheDevilSCartelPcPort: Port = {
+  schema: "port",
+  id: "army-of-two-the-devil-s-cartel-pc-port",
+  title: "Army of Two: The Devil's Cartel PC Port",
+  game: "Army of Two: The Devil's Cartel",
+  developers: ["Aytp-lab"],
+  publisher: "Electronic Arts",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-12" },
+  sources: ["https://github.com/Aytp-lab/Ueberkill---Army-of-Two-The-Devil-s-Cartel-PC-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Army of Two: The Devil's Cartel is a 2013 shooter video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Army of Two: The Devil's Cartel es un videojuego de disparos de 2013 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Army of Two: The Devil's Cartel. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Army of Two: The Devil's Cartel. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/army-of-two-the-devil-s-cartel.svg",
+    alt: "Army of Two: The Devil's Cartel (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

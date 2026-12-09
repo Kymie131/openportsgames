@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenogearsExMachina: Port = {
+  schema: "port",
+  id: "xenogears-ex-machina",
+  title: "Xenogears: Ex Machina",
+  game: "Xenogears",
+  developers: ["brianblakely"],
+  publisher: "Square",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.26", date: "2026-12-08" },
+  sources: ["https://github.com/brianblakely/xenogears-ex-machina"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Xenogears is a 1998 role-playing video game published by Square for PlayStation.",
+  summaryEs: "Xenogears es un videojuego de rol de 1998 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Xenogears. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Xenogears. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/xenogears.svg",
+    alt: "Xenogears (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const timesplittersFuturePerfectThedoffman: Port = {
+  schema: "port",
+  id: "timesplitters-future-perfect-thedoffman",
+  title: "TimeSplitters: Future Perfect (TheDoffman)",
+  game: "TimeSplitters: Future Perfect",
+  developers: ["TheDoffman"],
+  publisher: "Electronic Arts",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.2", date: "2026-11-28" },
+  sources: ["https://github.com/TheDoffman/timesplitters-future-perfect-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "TimeSplitters: Future Perfect is a 2005 shooter video game published by Electronic Arts for Xbox.",
+  summaryEs: "TimeSplitters: Future Perfect es un videojuego de disparos de 2005 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made recompilation of TimeSplitters: Future Perfect. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de TimeSplitters: Future Perfect. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/timesplitters-future-perfect.svg",
+    alt: "TimeSplitters: Future Perfect (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

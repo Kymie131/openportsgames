@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokopiaPs5Port: Port = {
+  schema: "port",
+  id: "pokopia-ps5-port",
+  title: "Pokopia PS5 Port",
+  game: "Pokemon Pokopia",
+  developers: ["KongaTime"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.1", date: "2026-12-02" },
+  sources: ["https://github.com/KongaTime/pokopia-ps5-port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Pokemon Pokopia is a 2026 simulation video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Pokemon Pokopia es un videojuego de simulación de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Pokemon Pokopia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Pokopia. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-pokopia.svg",
+    alt: "Pokemon Pokopia (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

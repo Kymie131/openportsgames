@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const proEvolutionSoccer2017Pro17port: Port = {
+  schema: "port",
+  id: "pro-evolution-soccer-2017-pro17port",
+  title: "Pro Evolution Soccer 2017 (PRO17PORT)",
+  game: "Pro Evolution Soccer 2017",
+  developers: ["MADPRM"],
+  publisher: "Konami",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.3-beta", date: "2026-11-21" },
+  sources: ["https://github.com/MADPRM/PRO17PORT"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Pro Evolution Soccer 2017 is a 2017 sports video game published by Konami for PlayStation 4.",
+  summaryEs: "Pro Evolution Soccer 2017 es un videojuego de deportes de 2017 publicado por Konami para PlayStation 4.",
+  notes: "Fan-made source port of Pro Evolution Soccer 2017. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pro Evolution Soccer 2017. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pro-evolution-soccer-2017.svg",
+    alt: "Pro Evolution Soccer 2017 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

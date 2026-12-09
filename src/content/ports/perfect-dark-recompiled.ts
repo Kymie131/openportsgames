@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const perfectDarkRecompiled: Port = {
+  schema: "port",
+  id: "perfect-dark-recompiled",
+  title: "Perfect Dark: Recompiled",
+  game: "Perfect Dark",
+  developers: ["n64hub"],
+  publisher: "Id Software",
+  originalYear: 1993,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.16", date: "2026-11-18" },
+  sources: ["https://github.com/n64hub/perfect-dark-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Perfect Dark is a 1993 shooter video game published by Id Software for Nintendo 64.",
+  summaryEs: "Perfect Dark es un videojuego de disparos de 1993 publicado por Id Software para Nintendo 64.",
+  notes: "Fan-made recompilation of Perfect Dark. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Perfect Dark. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/perfect-dark.svg",
+    alt: "Perfect Dark (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

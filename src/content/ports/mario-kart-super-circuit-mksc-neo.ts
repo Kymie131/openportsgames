@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKartSuperCircuitMkscNeo: Port = {
+  schema: "port",
+  id: "mario-kart-super-circuit-mksc-neo",
+  title: "Mario Kart: Super Circuit (MKSC Neo)",
+  game: "Mario Kart: Super Circuit",
+  developers: ["arcanite24"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-08" },
+  sources: ["https://github.com/arcanite24/mksc-neo"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Mario Kart: Super Circuit is a 2001 racing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Mario Kart: Super Circuit es un videojuego de carreras de 2001 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Mario Kart: Super Circuit. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Kart: Super Circuit. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-kart-super-circuit.svg",
+    alt: "Mario Kart: Super Circuit (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

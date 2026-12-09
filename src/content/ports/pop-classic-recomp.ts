@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const popClassicRecomp: Port = {
+  schema: "port",
+  id: "pop-classic-recomp",
+  title: "PoP Classic Recomp",
+  game: "Prince of Persia Classic",
+  developers: ["willisit-sudo"],
+  publisher: "Ubisoft",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-11-20" },
+  sources: ["https://github.com/willisit-sudo/pop-classic-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Prince of Persia Classic is a 2007 action-adventure video game published by Ubisoft for Xbox 360.",
+  summaryEs: "Prince of Persia Classic es un videojuego de acción y aventura de 2007 publicado por Ubisoft para Xbox 360.",
+  notes: "Fan-made source port of Prince of Persia Classic. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Prince of Persia Classic. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/prince-of-persia-classic.svg",
+    alt: "Prince of Persia Classic (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

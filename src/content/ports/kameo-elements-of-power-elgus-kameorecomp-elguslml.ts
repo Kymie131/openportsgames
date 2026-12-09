@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kameoElementsOfPowerElgusKameorecompElguslml: Port = {
+  schema: "port",
+  id: "kameo-elements-of-power-elgus-kameorecomp-elguslml",
+  title: "Kameo: Elements of Power — ElGus KameoRecomp (ElGuslml)",
+  game: "Kameo: Elements of Power",
+  developers: ["ElGuslml"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-23" },
+  sources: ["https://github.com/ElGuslml/KameoRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Kameo: Elements of Power is a 2005 action-adventure video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Kameo: Elements of Power es un videojuego de acción y aventura de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Kameo: Elements of Power. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kameo: Elements of Power. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kameo-elements-of-power.svg",
+    alt: "Kameo: Elements of Power (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

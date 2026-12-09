@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweSmackdownVsRaw2008WweCollection: Port = {
+  schema: "port",
+  id: "wwe-smackdown-vs-raw-2008-wwe-collection",
+  title: "WWE SmackDown vs. Raw 2008 (WWE Collection)",
+  game: "WWE SmackDown vs. Raw 2008",
+  developers: ["tioitachinho"],
+  publisher: "THQ",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-01" },
+  sources: ["https://github.com/tioitachinho/wwe-svr-collection"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "WWE SmackDown vs. Raw 2008 is a 2007 sports video game published by THQ for Xbox 360.",
+  summaryEs: "WWE SmackDown vs. Raw 2008 es un videojuego de deportes de 2007 publicado por THQ para Xbox 360.",
+  notes: "Fan-made source port of WWE SmackDown vs. Raw 2008. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de WWE SmackDown vs. Raw 2008. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-smackdown-vs-raw-2008.svg",
+    alt: "WWE SmackDown vs. Raw 2008 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

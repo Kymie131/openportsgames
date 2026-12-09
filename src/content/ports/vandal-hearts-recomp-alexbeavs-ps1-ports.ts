@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vandalHeartsRecompAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "vandal-hearts-recomp-alexbeavs-ps1-ports",
+  title: "Vandal Hearts Recomp",
+  game: "Vandal Hearts",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Konami",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/vandal-hearts-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Vandal Hearts is a 1996 strategy video game published by Konami for PlayStation.",
+  summaryEs: "Vandal Hearts es un videojuego de estrategia de 1996 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Vandal Hearts. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Vandal Hearts. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/vandal-hearts.svg",
+    alt: "Vandal Hearts (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

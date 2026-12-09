@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halo2Recomp: Port = {
+  schema: "port",
+  id: "halo-2-recomp",
+  title: "Halo 2 Recomp",
+  game: "Halo 2",
+  developers: ["dalves408"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.9", date: "2026-12-03" },
+  sources: ["https://github.com/dalves408/halo2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Halo 2 is a 2004 shooter video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Halo 2 es un videojuego de disparos de 2004 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Halo 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Halo 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/halo-2.svg",
+    alt: "Halo 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

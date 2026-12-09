@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo4Moonengine: Port = {
+  schema: "port",
+  id: "gran-turismo-4-moonengine",
+  title: "Gran Turismo 4 (MoonEngine)",
+  game: "Gran Turismo 4",
+  developers: ["Jonhline"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-11-23" },
+  sources: ["https://github.com/CastleLine/MoonEngine"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Gran Turismo 4 is a 2004 racing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Gran Turismo 4 es un videojuego de carreras de 2004 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Gran Turismo 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-4.svg",
+    alt: "Gran Turismo 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

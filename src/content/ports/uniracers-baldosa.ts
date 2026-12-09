@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const uniracersBaldosa: Port = {
+  schema: "port",
+  id: "uniracers-baldosa",
+  title: "Uniracers (baldosa)",
+  game: "Uniracers",
+  developers: ["baldosa"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-10-09" },
+  sources: ["https://github.com/baldosa/uniracers-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Uniracers is a 1994 racing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Uniracers es un videojuego de carreras de 1994 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Uniracers. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Uniracers. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/uniracers.svg",
+    alt: "Uniracers (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

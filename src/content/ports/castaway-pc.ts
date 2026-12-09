@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castawayPc: Port = {
+  schema: "port",
+  id: "castaway-pc",
+  title: "Castaway PC",
+  game: "The Sims 2: Castaway",
+  developers: ["SuperTimmothy"],
+  publisher: "Electronic Arts",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.9-1", date: "2026-11-30" },
+  sources: ["https://github.com/SuperTimmothy/Sims2Castway-PC-Port"],
+  license: { spdx: "Unlicense" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "The Sims 2: Castaway is a 2007 simulation video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "The Sims 2: Castaway es un videojuego de simulación de 2007 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made source port of The Sims 2: Castaway. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Sims 2: Castaway. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims-2-castaway.svg",
+    alt: "The Sims 2: Castaway (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

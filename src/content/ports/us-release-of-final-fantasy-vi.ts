@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const usReleaseOfFinalFantasyVi: Port = {
+  schema: "port",
+  id: "us-release-of-final-fantasy-vi",
+  title: "US release of Final Fantasy VI",
+  game: "Final Fantasy III",
+  developers: ["aitorcachero"],
+  publisher: "Square Enix",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-III-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy III is a 2006 role-playing video game published by Square Enix for Super Nintendo.",
+  summaryEs: "Final Fantasy III es un videojuego de rol de 2006 publicado por Square Enix para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy III. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy III. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-iii.svg",
+    alt: "Final Fantasy III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

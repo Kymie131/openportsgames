@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const armyMenSargeSHeroesRecompiled: Port = {
+  schema: "port",
+  id: "army-men-sarge-s-heroes-recompiled",
+  title: "Army Men: Sarge's Heroes — Recompiled",
+  game: "Army Men: Sarge's Heroes",
+  developers: ["theurbanninja1993-sketch"],
+  publisher: "3DO",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-11-05" },
+  sources: ["https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "Army Men: Sarge's Heroes is a 1999 action-adventure video game published by 3DO for Dreamcast.",
+  summaryEs: "Army Men: Sarge's Heroes es un videojuego de acción y aventura de 1999 publicado por 3DO para Dreamcast.",
+  notes: "Fan-made source port of Army Men: Sarge's Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Army Men: Sarge's Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/army-men-sarge-s-heroes.svg",
+    alt: "Army Men: Sarge's Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const megaManLegendsVulob1: Port = {
+  schema: "port",
+  id: "mega-man-legends-vulob1",
+  title: "Mega Man Legends (VuloB1)",
+  game: "Mega Man Legends",
+  developers: ["VuloB1"],
+  publisher: "Capcom",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-15" },
+  sources: ["https://github.com/VuloB1/MegaManLegendsRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man Legends is a 1997 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Mega Man Legends es un videojuego de acción y aventura de 1997 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Mega Man Legends. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mega Man Legends. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mega-man-legends.svg",
+    alt: "Mega Man Legends (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

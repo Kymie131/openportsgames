@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidZeroMissionMetroidzeromissionrecomp: Port = {
+  schema: "port",
+  id: "metroid-zero-mission-metroidzeromissionrecomp",
+  title: "Metroid: Zero Mission (MetroidZeroMissionRecomp)",
+  game: "Metroid: Zero Mission",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-14" },
+  sources: ["https://github.com/Zaxaerith/MetroidZeroMissionRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Metroid: Zero Mission is a 2004 action-adventure video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Metroid: Zero Mission es un videojuego de acción y aventura de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Metroid: Zero Mission. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Metroid: Zero Mission. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-zero-mission.svg",
+    alt: "Metroid: Zero Mission (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

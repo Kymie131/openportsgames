@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nflStreet2Nflstreet2Recomp: Port = {
+  schema: "port",
+  id: "nfl-street-2-nflstreet2-recomp",
+  title: "NFL Street 2 (NFLStreet2 Recomp)",
+  game: "NFL Street 2",
+  developers: ["rac08241988"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-12-07" },
+  sources: ["https://github.com/rac08241988/NFLStreet2-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "NFL Street 2 is a 2004 action-adventure video game published by Electronic Arts for GameCube.",
+  summaryEs: "NFL Street 2 es un videojuego de acción y aventura de 2004 publicado por Electronic Arts para GameCube.",
+  notes: "Fan-made source port of NFL Street 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de NFL Street 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/nfl-street-2.svg",
+    alt: "NFL Street 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

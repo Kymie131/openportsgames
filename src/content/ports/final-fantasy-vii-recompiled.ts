@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyViiRecompiled: Port = {
+  schema: "port",
+  id: "final-fantasy-vii-recompiled",
+  title: "Final Fantasy VII: Recompiled",
+  game: "Final Fantasy VII",
+  developers: ["TechnicallyComputers"],
+  publisher: "Square",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-10-01" },
+  sources: ["https://github.com/TechnicallyComputers/Final-Fantasy-VII"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy VII is a 1997 role-playing video game published by Square for PlayStation.",
+  summaryEs: "Final Fantasy VII es un videojuego de rol de 1997 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Final Fantasy VII. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VII. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-vii.svg",
+    alt: "Final Fantasy VII (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

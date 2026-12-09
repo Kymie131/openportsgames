@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaTheWindWakerHdVrWakerhd: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-the-wind-waker-hd-vr-wakerhd",
+  title: "The Legend of Zelda: The Wind Waker HD (VR WakerHD)",
+  game: "The Legend of Zelda: The Wind Waker HD",
+  developers: ["VR-WakerHD"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.0", date: "2026-12-05" },
+  sources: ["https://github.com/VR-WakerHD/VR-WakerHD"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii U"],
+  summary: "The Legend of Zelda: The Wind Waker HD is a 2013 action-adventure video game published by Nintendo for Wii U.",
+  summaryEs: "The Legend of Zelda: The Wind Waker HD es un videojuego de acción y aventura de 2013 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of The Legend of Zelda: The Wind Waker HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: The Wind Waker HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-wind-waker-hd.svg",
+    alt: "The Legend of Zelda: The Wind Waker HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

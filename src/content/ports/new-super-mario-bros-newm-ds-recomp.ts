@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const newSuperMarioBrosNewmDsRecomp: Port = {
+  schema: "port",
+  id: "new-super-mario-bros-newm-ds-recomp",
+  title: "New Super Mario Bros. (NewM DS Recomp)",
+  game: "New Super Mario Bros.",
+  developers: ["guimaraf"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-21" },
+  sources: ["https://github.com/guimaraf/newM-DS-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "New Super Mario Bros. is a 2006 platformer video game published by Nintendo for Nintendo DS.",
+  summaryEs: "New Super Mario Bros. es un videojuego de plataformas de 2006 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of New Super Mario Bros.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de New Super Mario Bros.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/new-super-mario-bros.svg",
+    alt: "New Super Mario Bros. (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

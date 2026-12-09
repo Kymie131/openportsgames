@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const azureDreamsHdRecompilation: Port = {
+  schema: "port",
+  id: "azure-dreams-hd-recompilation",
+  title: "Azure Dreams HD Recompilation",
+  game: "Azure Dreams",
+  developers: ["PotionDweller"],
+  publisher: "Konami",
+  originalYear: 1997,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-11-27" },
+  sources: ["https://github.com/PotionDweller/Azure-Dreams-HD-Recompilation"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Azure Dreams is a 1997 role-playing video game published by Konami for PlayStation.",
+  summaryEs: "Azure Dreams es un videojuego de rol de 1997 publicado por Konami para PlayStation.",
+  notes: "Fan-made recompilation of Azure Dreams. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Azure Dreams. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/azure-dreams.svg",
+    alt: "Azure Dreams (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

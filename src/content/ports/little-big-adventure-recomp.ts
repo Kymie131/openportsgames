@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const littleBigAdventureRecomp: Port = {
+  schema: "port",
+  id: "little-big-adventure-recomp",
+  title: "Little Big Adventure Recomp",
+  game: "Little Big Adventure",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Electronic Arts",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/little-big-adventure-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Little Big Adventure is a 1994 action-adventure video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Little Big Adventure es un videojuego de acción y aventura de 1994 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Little Big Adventure. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Little Big Adventure. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/little-big-adventure.svg",
+    alt: "Little Big Adventure (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const persona2InnocentSinPersona2isrecompile: Port = {
+  schema: "port",
+  id: "persona-2-innocent-sin-persona2isrecompile",
+  title: "Persona 2: Innocent Sin (Persona2ISRecompile)",
+  game: "Persona 2: Innocent Sin",
+  developers: ["flmoraes01"],
+  publisher: "Atlus",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3-beta-w64", date: "2026-10-23" },
+  sources: ["https://github.com/flmoraes01/Persona2ISRecompile"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Persona 2: Innocent Sin is a 1999 role-playing video game published by Atlus for PlayStation Portable.",
+  summaryEs: "Persona 2: Innocent Sin es un videojuego de rol de 1999 publicado por Atlus para PlayStation Portable.",
+  notes: "Fan-made source port of Persona 2: Innocent Sin. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Persona 2: Innocent Sin. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/persona-2-innocent-sin.svg",
+    alt: "Persona 2: Innocent Sin (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gearsOfWarJudgmentPc: Port = {
+  schema: "port",
+  id: "gears-of-war-judgment-pc",
+  title: "Gears Of War Judgment Pc",
+  game: "Gears of War: Judgment",
+  developers: ["Piscacho"],
+  publisher: "Microsoft Studios",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-18" },
+  sources: ["https://github.com/Piscacho/Gears-of-war-judgment-Pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Gears of War: Judgment is a 2013 shooter video game published by Microsoft Studios for Xbox 360.",
+  summaryEs: "Gears of War: Judgment es un videojuego de disparos de 2013 publicado por Microsoft Studios para Xbox 360.",
+  notes: "Fan-made source port of Gears of War: Judgment. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gears of War: Judgment. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gears-of-war-judgment.svg",
+    alt: "Gears of War: Judgment (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

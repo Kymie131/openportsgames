@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superSmashBrosRecompiled: Port = {
+  schema: "port",
+  id: "super-smash-bros-recompiled",
+  title: "Super Smash Bros.: Recompiled",
+  game: "Super Smash Bros.",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.14", date: "2026-11-18" },
+  sources: ["https://github.com/n64hub/super-smash-bros-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Super Smash Bros. is a 1999 fighting video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Super Smash Bros. es un videojuego de lucha de 1999 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Super Smash Bros.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros.svg",
+    alt: "Super Smash Bros. (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

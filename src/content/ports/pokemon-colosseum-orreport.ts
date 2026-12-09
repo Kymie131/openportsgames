@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonColosseumOrreport: Port = {
+  schema: "port",
+  id: "pokemon-colosseum-orreport",
+  title: "Pokémon Colosseum (OrrePort)",
+  game: "Pokémon Colosseum",
+  developers: ["snatcherLeo"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-25" },
+  sources: ["https://github.com/snatcherLeo/OrrePort"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Pokémon Colosseum is a 2003 role-playing video game published by Nintendo for GameCube.",
+  summaryEs: "Pokémon Colosseum es un videojuego de rol de 2003 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Pokémon Colosseum. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Colosseum. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-colosseum.svg",
+    alt: "Pokémon Colosseum (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

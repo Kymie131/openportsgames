@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioOdysseyTobySym: Port = {
+  schema: "port",
+  id: "super-mario-odyssey-toby-sym",
+  title: "Super Mario Odyssey (toby-sym)",
+  game: "Super Mario Odyssey",
+  developers: ["toby-sym"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-10" },
+  sources: ["https://github.com/toby-sym/smo2pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Mario Odyssey is a 2017 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Super Mario Odyssey es un videojuego de plataformas de 2017 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Super Mario Odyssey. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Mario Odyssey. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-odyssey.svg",
+    alt: "Super Mario Odyssey (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

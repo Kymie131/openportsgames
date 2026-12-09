@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guardiansOfHeroesStaticRecomp: Port = {
+  schema: "port",
+  id: "guardians-of-heroes-static-recomp",
+  title: "Guardians Of Heroes Static Recomp",
+  game: "Guardian Heroes",
+  developers: ["trev82usa"],
+  publisher: "Sega",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-11-19" },
+  sources: ["https://github.com/trev82usa/Guardians-of-Heroes-static-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Guardian Heroes is a 2011 action-adventure video game published by Sega for Xbox 360.",
+  summaryEs: "Guardian Heroes es un videojuego de acción y aventura de 2011 publicado por Sega para Xbox 360.",
+  notes: "Fan-made source port of Guardian Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Guardian Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/guardian-heroes.svg",
+    alt: "Guardian Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

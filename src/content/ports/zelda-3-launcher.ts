@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const zelda3Launcher: Port = {
+  schema: "port",
+  id: "zelda-3-launcher",
+  title: "Zelda 3 Launcher",
+  game: "The Legend of Zelda: A Link to the Past",
+  developers: ["RadzPrower"],
+  publisher: "Nintendo",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.7.0", date: "2026-10-20" },
+  sources: ["https://github.com/RadzPrower/Zelda-3-Launcher"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "The Legend of Zelda: A Link to the Past is a 1991 action-adventure video game published by Nintendo for Super Nintendo.",
+  summaryEs: "The Legend of Zelda: A Link to the Past es un videojuego de acción y aventura de 1991 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of The Legend of Zelda: A Link to the Past. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: A Link to the Past. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-to-the-past.svg",
+    alt: "The Legend of Zelda: A Link to the Past (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

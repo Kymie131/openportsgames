@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfSwordAndFairyPalSaturnRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-sword-and-fairy-pal-saturn-recomp",
+  title: "The Legend of Sword and Fairy (PAL Saturn Recomp)",
+  game: "The Legend of Sword and Fairy",
+  developers: ["yifengling0"],
+  publisher: "Softstar Entertainment",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview.6", date: "2026-10-25" },
+  sources: ["https://github.com/yifengling0/pal-saturn-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Saturn"],
+  summary: "The Legend of Sword and Fairy is a 1995 role-playing video game published by Softstar Entertainment for Sega Saturn.",
+  summaryEs: "The Legend of Sword and Fairy es un videojuego de rol de 1995 publicado por Softstar Entertainment para Sega Saturn.",
+  notes: "Fan-made source port of The Legend of Sword and Fairy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Sword and Fairy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-sword-and-fairy.svg",
+    alt: "The Legend of Sword and Fairy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

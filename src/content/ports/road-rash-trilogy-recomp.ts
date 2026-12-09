@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const roadRashTrilogyRecomp: Port = {
+  schema: "port",
+  id: "road-rash-trilogy-recomp",
+  title: "Road Rash Trilogy Recomp",
+  game: "Road Rash",
+  developers: ["BTr-RJ"],
+  publisher: "Electronic Arts",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.70", date: "2026-11-15" },
+  sources: ["https://github.com/BTr-RJ/RoadRashTrilogy_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Road Rash is a 1994 racing video game published by Electronic Arts for Sega Mega Drive / Genesis.",
+  summaryEs: "Road Rash es un videojuego de carreras de 1994 publicado por Electronic Arts para Sega Mega Drive / Genesis.",
+  notes: "Fan-made source port of Road Rash. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Road Rash. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/road-rash.svg",
+    alt: "Road Rash (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

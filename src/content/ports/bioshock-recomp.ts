@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bioshockRecomp: Port = {
+  schema: "port",
+  id: "bioshock-recomp",
+  title: "BioShock Recomp",
+  game: "BioShock",
+  developers: ["DuckyNerdball"],
+  publisher: "2K Games",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-25" },
+  sources: ["https://github.com/DuckyNerdball/BioShock360ProductRelease"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "BioShock is a 2007 shooter video game published by 2K Games for Xbox 360.",
+  summaryEs: "BioShock es un videojuego de disparos de 2007 publicado por 2K Games para Xbox 360.",
+  notes: "Fan-made source port of BioShock. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de BioShock. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bioshock.svg",
+    alt: "BioShock (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

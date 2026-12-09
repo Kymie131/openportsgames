@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const animalCrossingCityFolkSuitcase: Port = {
+  schema: "port",
+  id: "animal-crossing-city-folk-suitcase",
+  title: "Animal Crossing: City Folk (suitcase)",
+  game: "Animal Crossing: City Folk",
+  developers: ["Cuyler36"],
+  publisher: "Nintendo",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-16" },
+  sources: ["https://github.com/Cuyler36/suitcase"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Animal Crossing: City Folk is a 2008 simulation video game published by Nintendo for Wii.",
+  summaryEs: "Animal Crossing: City Folk es un videojuego de simulación de 2008 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Animal Crossing: City Folk. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Animal Crossing: City Folk. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/animal-crossing-city-folk.svg",
+    alt: "Animal Crossing: City Folk (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const orbitalsTogether: Port = {
+  schema: "port",
+  id: "orbitals-together",
+  title: "Orbitals Together",
+  game: "Orbitals",
+  developers: ["sinedgiveaways"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.14", date: "2026-12-08" },
+  sources: ["https://github.com/sinedgiveaways/Orbitals-Together"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Orbitals is a 2025 action-adventure video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Orbitals es un videojuego de acción y aventura de 2025 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Orbitals. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Orbitals. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/orbitals.svg",
+    alt: "Orbitals (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

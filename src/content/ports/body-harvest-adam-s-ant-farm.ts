@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bodyHarvestAdamSAntFarm: Port = {
+  schema: "port",
+  id: "body-harvest-adam-s-ant-farm",
+  title: "Body Harvest (Adam's Ant Farm)",
+  game: "Body Harvest",
+  developers: ["LunarLaurus"],
+  publisher: "Gremlin Interactive",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.11.14", date: "2026-11-12" },
+  sources: ["https://github.com/LunarLaurus/adams-ant-farm-recomp"],
+  license: { spdx: "Apache-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Body Harvest is a 1998 action-adventure video game published by Gremlin Interactive for Nintendo 64.",
+  summaryEs: "Body Harvest es un videojuego de acción y aventura de 1998 publicado por Gremlin Interactive para Nintendo 64.",
+  notes: "Fan-made recompilation of Body Harvest. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Body Harvest. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/body-harvest.svg",
+    alt: "Body Harvest (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halo2OpenHalo2Andrewnakas: Port = {
+  schema: "port",
+  id: "halo-2-open-halo-2-andrewnakas",
+  title: "Halo 2 — Open Halo 2 (andrewnakas)",
+  game: "Halo 2",
+  developers: ["andrewnakas"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-18" },
+  sources: ["https://github.com/andrewnakas/openhalo2"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Halo 2 is a 2004 shooter video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Halo 2 es un videojuego de disparos de 2004 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Halo 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Halo 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/halo-2.svg",
+    alt: "Halo 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

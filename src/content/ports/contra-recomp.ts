@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const contraRecomp: Port = {
+  schema: "port",
+  id: "contra-recomp",
+  title: "Contra Recomp",
+  game: "Contra",
+  developers: ["gabbycat4"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-15" },
+  sources: ["https://github.com/gabbycat4/ContraRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Contra is a 2000 action-adventure video game published by Unknown for Nintendo Entertainment System.",
+  summaryEs: "Contra es un videojuego de acción y aventura de 2000 publicado por Unknown para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Contra. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Contra. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/contra.svg",
+    alt: "Contra (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoVFivepocket: Port = {
+  schema: "port",
+  id: "grand-theft-auto-v-fivepocket",
+  title: "Grand Theft Auto V (FivePocket)",
+  game: "Grand Theft Auto V",
+  developers: ["marcm0de"],
+  publisher: "Rockstar Games",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.0", date: "2026-11-28" },
+  sources: ["https://github.com/marcm0de/FivePocket"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Grand Theft Auto V is a 2013 open-world video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Grand Theft Auto V es un videojuego de mundo abierto de 2013 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made source port of Grand Theft Auto V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto V. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-v.svg",
+    alt: "Grand Theft Auto V (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

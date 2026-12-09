@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const granTurismo6Pc: Port = {
+  schema: "port",
+  id: "gran-turismo-6-pc",
+  title: "Gran Turismo 6 PC",
+  game: "Gran Turismo 6",
+  developers: ["Mabec-games"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.3", date: "2026-11-09" },
+  sources: ["https://github.com/Mabec-games/Gran-Turismo-6-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Gran Turismo 6 is a 2013 racing video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Gran Turismo 6 es un videojuego de carreras de 2013 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of Gran Turismo 6. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 6. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gran-turismo-6.svg",
+    alt: "Gran Turismo 6 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

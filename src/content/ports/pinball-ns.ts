@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pinballNs: Port = {
+  schema: "port",
+  id: "pinball-ns",
+  title: "Pinball NS",
+  game: "Pokémon Pinball",
+  developers: ["ReiniShari"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.9", date: "2026-10-28" },
+  sources: ["https://github.com/ReiniShari/Pinball-NS"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Color"],
+  summary: "Pokémon Pinball is a 1999 role-playing video game published by Nintendo for Game Boy Color.",
+  summaryEs: "Pokémon Pinball es un videojuego de rol de 1999 publicado por Nintendo para Game Boy Color.",
+  notes: "Fan-made source port of Pokémon Pinball. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Pinball. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-pinball.svg",
+    alt: "Pokémon Pinball (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const persona4Izanagi: Port = {
+  schema: "port",
+  id: "persona-4-izanagi",
+  title: "Persona 4 (Izanagi)",
+  game: "Persona 4",
+  developers: ["Raikaru"],
+  publisher: "Atlus",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-07" },
+  sources: ["https://github.com/Raikaru/Izanagi"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Persona 4 is a 2008 role-playing video game published by Atlus for PlayStation 2.",
+  summaryEs: "Persona 4 es un videojuego de rol de 2008 publicado por Atlus para PlayStation 2.",
+  notes: "Fan-made source port of Persona 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Persona 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/persona-4.svg",
+    alt: "Persona 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

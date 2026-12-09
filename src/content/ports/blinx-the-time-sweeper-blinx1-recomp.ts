@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blinxTheTimeSweeperBlinx1Recomp: Port = {
+  schema: "port",
+  id: "blinx-the-time-sweeper-blinx1-recomp",
+  title: "BLiNX: The Time Sweeper (Blinx1 Recomp)",
+  game: "BLiNX: The Time Sweeper",
+  developers: ["apexJCL"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.4", date: "2026-12-05" },
+  sources: ["https://github.com/apexJCL/blinx1-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "BLiNX: The Time Sweeper is a 2002 platformer video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "BLiNX: The Time Sweeper es un videojuego de plataformas de 2002 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of BLiNX: The Time Sweeper. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de BLiNX: The Time Sweeper. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/blinx-the-time-sweeper.svg",
+    alt: "BLiNX: The Time Sweeper (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

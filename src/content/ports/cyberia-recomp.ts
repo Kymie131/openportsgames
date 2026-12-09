@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cyberiaRecomp: Port = {
+  schema: "port",
+  id: "cyberia-recomp",
+  title: "Cyberia Recomp",
+  game: "Cyberia",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Interplay",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/cyberia-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Cyberia is a 1994 action-adventure video game published by Interplay for PlayStation.",
+  summaryEs: "Cyberia es un videojuego de acción y aventura de 1994 publicado por Interplay para PlayStation.",
+  notes: "Fan-made source port of Cyberia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Cyberia. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cyberia.svg",
+    alt: "Cyberia (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDuty3Zenit2893Cmyk: Port = {
+  schema: "port",
+  id: "call-of-duty-3-zenit2893-cmyk",
+  title: "Call of Duty 3 (zenit2893-cmyk)",
+  game: "Call of Duty 3",
+  developers: ["zenit2893-cmyk"],
+  publisher: "Activision",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.1", date: "2026-10-29" },
+  sources: ["https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty 3 is a 2006 shooter video game published by Activision for Xbox 360.",
+  summaryEs: "Call of Duty 3 es un videojuego de disparos de 2006 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Call of Duty 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Call of Duty 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-3.svg",
+    alt: "Call of Duty 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

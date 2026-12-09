@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gearsOfWar3Pc: Port = {
+  schema: "port",
+  id: "gears-of-war-3-pc",
+  title: "Gears of War 3 PC",
+  game: "Gears of War 3",
+  developers: ["Piscacho"],
+  publisher: "Microsoft Studios",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-11-21" },
+  sources: ["https://github.com/Piscacho/Gears-of-War-3-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Gears of War 3 is a 2011 shooter video game published by Microsoft Studios for Xbox 360.",
+  summaryEs: "Gears of War 3 es un videojuego de disparos de 2011 publicado por Microsoft Studios para Xbox 360.",
+  notes: "Fan-made source port of Gears of War 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gears of War 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gears-of-war-3.svg",
+    alt: "Gears of War 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

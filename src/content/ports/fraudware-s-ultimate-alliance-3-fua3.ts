@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fraudwareSUltimateAlliance3Fua3: Port = {
+  schema: "port",
+  id: "fraudware-s-ultimate-alliance-3-fua3",
+  title: "Fraudware's Ultimate Alliance 3 (FUA3)",
+  game: "Marvel Ultimate Alliance 3: The Black Order",
+  developers: ["Fraudware"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.2", date: "2026-12-05" },
+  sources: ["https://github.com/Fraudware/FUA3"],
+  license: { spdx: "Apache-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Marvel Ultimate Alliance 3: The Black Order is a 2019 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Marvel Ultimate Alliance 3: The Black Order es un videojuego de acción y aventura de 2019 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Marvel Ultimate Alliance 3: The Black Order. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Marvel Ultimate Alliance 3: The Black Order. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/marvel-ultimate-alliance-3-the-black-order.svg",
+    alt: "Marvel Ultimate Alliance 3: The Black Order (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

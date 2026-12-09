@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guardianHeroesHdRemaster: Port = {
+  schema: "port",
+  id: "guardian-heroes-hd-remaster",
+  title: "Guardian Heroes HD Remaster",
+  game: "Guardian Heroes",
+  developers: ["faligame"],
+  publisher: "Sega",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-16" },
+  sources: ["https://github.com/faligame/Guardian-Heroes-HD-Remaster"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Saturn"],
+  summary: "Guardian Heroes is a 2011 action-adventure video game published by Sega for Sega Saturn.",
+  summaryEs: "Guardian Heroes es un videojuego de acción y aventura de 2011 publicado por Sega para Sega Saturn.",
+  notes: "Fan-made source port of Guardian Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Guardian Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/guardian-heroes.svg",
+    alt: "Guardian Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

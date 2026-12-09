@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rockNRollRacingCris9870: Port = {
+  schema: "port",
+  id: "rock-n-roll-racing-cris9870",
+  title: "Rock n' Roll Racing (Cris9870)",
+  game: "Rock n' Roll Racing",
+  developers: ["Cris9870"],
+  publisher: "Interplay Entertainment",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-11-06" },
+  sources: ["https://github.com/Cris9870/rock-and-roll-racing-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Rock n' Roll Racing is a 1993 racing video game published by Interplay Entertainment for Super Nintendo.",
+  summaryEs: "Rock n' Roll Racing es un videojuego de carreras de 1993 publicado por Interplay Entertainment para Super Nintendo.",
+  notes: "Fan-made source port of Rock n' Roll Racing. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rock n' Roll Racing. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rock-n-roll-racing.svg",
+    alt: "Rock n' Roll Racing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

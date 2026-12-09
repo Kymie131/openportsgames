@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilOriginalPlaystationUsaRecompJmingardi: Port = {
+  schema: "port",
+  id: "resident-evil-original-playstation-usa-recomp-jmingardi",
+  title: "Resident Evil (original PlayStation USA) / REcomp (jmingardi)",
+  game: "Resident Evil",
+  developers: ["jmingardi"],
+  publisher: "Capcom",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.4", date: "2026-11-16" },
+  sources: ["https://github.com/jmingardi/REcomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Resident Evil is a 1996 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Resident Evil es un videojuego de acción y aventura de 1996 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Resident Evil. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resident Evil. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil.svg",
+    alt: "Resident Evil (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

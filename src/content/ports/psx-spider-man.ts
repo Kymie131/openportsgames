@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const psxSpiderMan: Port = {
+  schema: "port",
+  id: "psx-spider-man",
+  title: "Psx Spider Man",
+  game: "Spider Man",
+  developers: ["SomeoneIsWorking"],
+  publisher: "Activision",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-15" },
+  sources: ["https://github.com/SomeoneIsWorking/psx-spider-man"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Spider Man is a 2000 action-adventure video game published by Activision for PlayStation.",
+  summaryEs: "Spider Man es un videojuego de acción y aventura de 2000 publicado por Activision para PlayStation.",
+  notes: "Fan-made source port of Spider Man. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Spider Man. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/spider-man.svg",
+    alt: "Spider Man (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

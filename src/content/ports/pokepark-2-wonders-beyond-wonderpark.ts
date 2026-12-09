@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokepark2WondersBeyondWonderpark: Port = {
+  schema: "port",
+  id: "pokepark-2-wonders-beyond-wonderpark",
+  title: "PokéPark 2: Wonders Beyond (Wonderpark)",
+  game: "PokéPark 2: Wonders Beyond",
+  developers: ["Dvrkie13"],
+  publisher: "Nintendo",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-beta", date: "2026-11-22" },
+  sources: ["https://github.com/Dvrkie13/Wonderpark"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "PokéPark 2: Wonders Beyond is a 2011 action-adventure video game published by Nintendo for Wii.",
+  summaryEs: "PokéPark 2: Wonders Beyond es un videojuego de acción y aventura de 2011 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of PokéPark 2: Wonders Beyond. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de PokéPark 2: Wonders Beyond. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokepark-2-wonders-beyond.svg",
+    alt: "PokéPark 2: Wonders Beyond (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

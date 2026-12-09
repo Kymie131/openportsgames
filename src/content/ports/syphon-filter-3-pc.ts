@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const syphonFilter3Pc: Port = {
+  schema: "port",
+  id: "syphon-filter-3-pc",
+  title: "Syphon Filter 3 PC",
+  game: "Syphon Filter 3",
+  developers: ["astromen2009"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.1", date: "2026-11-09" },
+  sources: ["https://github.com/astromen2009/Syphon-Filter-3-pc-port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Syphon Filter 3 is a 2001 shooter video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Syphon Filter 3 es un videojuego de disparos de 2001 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Syphon Filter 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Syphon Filter 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/syphon-filter-3.svg",
+    alt: "Syphon Filter 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

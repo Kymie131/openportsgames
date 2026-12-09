@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvil2ClaireDisc: Port = {
+  schema: "port",
+  id: "resident-evil-2-claire-disc",
+  title: "Resident Evil 2 (Claire disc)",
+  game: "Resident Evil 2",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/resident-evil-2-claire-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Resident Evil 2 is a 1998 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Resident Evil 2 es un videojuego de acción y aventura de 1998 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Resident Evil 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resident Evil 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil-2.svg",
+    alt: "Resident Evil 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mortalKombatShaolinMonksOpenshao: Port = {
+  schema: "port",
+  id: "mortal-kombat-shaolin-monks-openshao",
+  title: "Mortal Kombat: Shaolin Monks (OpenShao)",
+  game: "Mortal Kombat: Shaolin Monks",
+  developers: ["OAleex"],
+  publisher: "Midway Games",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-11-21" },
+  sources: ["https://github.com/OAleex/OpenShao"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Mortal Kombat: Shaolin Monks is a 2005 fighting video game published by Midway Games for Xbox.",
+  summaryEs: "Mortal Kombat: Shaolin Monks es un videojuego de lucha de 2005 publicado por Midway Games para Xbox.",
+  notes: "Fan-made recompilation of Mortal Kombat: Shaolin Monks. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Mortal Kombat: Shaolin Monks. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mortal-kombat-shaolin-monks.svg",
+    alt: "Mortal Kombat: Shaolin Monks (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonPinballRubySapphireJvppbport: Port = {
+  schema: "port",
+  id: "pokemon-pinball-ruby-sapphire-jvppbport",
+  title: "Pokémon Pinball: Ruby & Sapphire (JVPPBPort)",
+  game: "Pokémon Pinball: Ruby & Sapphire",
+  developers: ["jonnisvibes"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-07" },
+  sources: ["https://github.com/jonnisvibes/jvppbport"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Pokémon Pinball: Ruby & Sapphire is a 2003 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Pokémon Pinball: Ruby & Sapphire es un videojuego de rol de 2003 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Pokémon Pinball: Ruby & Sapphire. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Pinball: Ruby & Sapphire. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-pinball-ruby-sapphire.svg",
+    alt: "Pokémon Pinball: Ruby & Sapphire (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

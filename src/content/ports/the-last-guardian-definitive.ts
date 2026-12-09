@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLastGuardianDefinitive: Port = {
+  schema: "port",
+  id: "the-last-guardian-definitive",
+  title: "The Last Guardian Definitive",
+  game: "The Last Guardian",
+  developers: ["tabnul"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2016,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.19.2-release", date: "2026-12-08" },
+  sources: ["https://github.com/tabnul/the-last-guardian-definitive"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "The Last Guardian is a 2016 action-adventure video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "The Last Guardian es un videojuego de acción y aventura de 2016 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of The Last Guardian. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Last Guardian. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-last-guardian.svg",
+    alt: "The Last Guardian (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

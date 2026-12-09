@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectUnderground: Port = {
+  schema: "port",
+  id: "project-underground",
+  title: "Project Underground",
+  game: "Tony Hawk's Underground",
+  developers: ["760hdz-creator"],
+  publisher: "Activision",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-04" },
+  sources: ["https://github.com/760hdz-creator/Project-Underground"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Tony Hawk's Underground is a 2003 sports video game published by Activision for Xbox.",
+  summaryEs: "Tony Hawk's Underground es un videojuego de deportes de 2003 publicado por Activision para Xbox.",
+  notes: "Fan-made source port of Tony Hawk's Underground. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tony Hawk's Underground. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-underground.svg",
+    alt: "Tony Hawk's Underground (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

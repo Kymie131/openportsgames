@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nflHeadCoach09Pc: Port = {
+  schema: "port",
+  id: "nfl-head-coach-09-pc",
+  title: "Nfl Head Coach 09 Pc",
+  game: "NFL Head Coach 09",
+  developers: ["ibukun5588"],
+  publisher: "EA Sports",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.3", date: "2026-10-28" },
+  sources: ["https://github.com/ibukun5588/nfl-head-coach-09-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "NFL Head Coach 09 is a 2008 action-adventure video game published by EA Sports for Xbox 360.",
+  summaryEs: "NFL Head Coach 09 es un videojuego de acción y aventura de 2008 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made source port of NFL Head Coach 09. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de NFL Head Coach 09. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/nfl-head-coach-09.svg",
+    alt: "NFL Head Coach 09 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

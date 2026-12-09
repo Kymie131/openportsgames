@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const conkerRecomp: Port = {
+  schema: "port",
+  id: "conker-recomp",
+  title: "Conker Recomp",
+  game: "Conker: Live & Reloaded",
+  developers: ["Txukie"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.0", date: "2026-11-18" },
+  sources: ["https://github.com/Txukie/xboxrecomp-conker"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Conker: Live & Reloaded is a 2005 platformer video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Conker: Live & Reloaded es un videojuego de plataformas de 2005 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Conker: Live & Reloaded. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Conker: Live & Reloaded. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
+    alt: "Conker: Live & Reloaded (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

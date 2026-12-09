@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const muppetRacemaniaRustmaniaRacingRayMW: Port = {
+  schema: "port",
+  id: "muppet-racemania-rustmania-racing-ray-m-w",
+  title: "Muppet RaceMania — RustMania Racing (Ray-m-w)",
+  game: "Muppet RaceMania",
+  developers: ["Ray-m-w"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-18" },
+  sources: ["https://github.com/Ray-m-w/RustMania-Racing"],
+  license: { spdx: "Apache-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Muppet RaceMania is a 2000 racing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Muppet RaceMania es un videojuego de carreras de 2000 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Muppet RaceMania. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Muppet RaceMania. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/muppet-racemania.svg",
+    alt: "Muppet RaceMania (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

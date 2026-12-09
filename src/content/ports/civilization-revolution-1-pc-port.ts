@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const civilizationRevolution1PcPort: Port = {
+  schema: "port",
+  id: "civilization-revolution-1-pc-port",
+  title: "Civilization Revolution 1 PC Port",
+  game: "Sid Meier's Civilization Revolution",
+  developers: ["CapTiveEel20"],
+  publisher: "2K Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2", date: "2026-11-14" },
+  sources: ["https://github.com/CapTiveEel20/civrev-port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Sid Meier's Civilization Revolution is a 2008 strategy video game published by 2K Games for PlayStation 3.",
+  summaryEs: "Sid Meier's Civilization Revolution es un videojuego de estrategia de 2008 publicado por 2K Games para PlayStation 3.",
+  notes: "Fan-made source port of Sid Meier's Civilization Revolution. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sid Meier's Civilization Revolution. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sid-meier-s-civilization-revolution.svg",
+    alt: "Sid Meier's Civilization Revolution (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

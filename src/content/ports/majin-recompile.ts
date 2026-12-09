@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const majinRecompile: Port = {
+  schema: "port",
+  id: "majin-recompile",
+  title: "Majin Recompile",
+  game: "Majin and the Forsaken Kingdom",
+  developers: ["GM-0856"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha.4", date: "2026-11-30" },
+  sources: ["https://github.com/GM-0856/majin-recompile"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Majin and the Forsaken Kingdom is a 2010 action-adventure video game published by Bandai Namco Games for Xbox 360.",
+  summaryEs: "Majin and the Forsaken Kingdom es un videojuego de acción y aventura de 2010 publicado por Bandai Namco Games para Xbox 360.",
+  notes: "Fan-made source port of Majin and the Forsaken Kingdom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Majin and the Forsaken Kingdom. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/majin-and-the-forsaken-kingdom.svg",
+    alt: "Majin and the Forsaken Kingdom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

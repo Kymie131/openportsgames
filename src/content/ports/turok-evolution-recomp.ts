@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const turokEvolutionRecomp: Port = {
+  schema: "port",
+  id: "turok-evolution-recomp",
+  title: "Turok Evolution Recomp",
+  game: "Turok: Evolution",
+  developers: ["danfreitas97"],
+  publisher: "Acclaim Entertainment",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-09" },
+  sources: ["https://github.com/danfreitas97/turok-evolution-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Turok: Evolution is a 2002 shooter video game published by Acclaim Entertainment for Xbox.",
+  summaryEs: "Turok: Evolution es un videojuego de disparos de 2002 publicado por Acclaim Entertainment para Xbox.",
+  notes: "Fan-made source port of Turok: Evolution. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Turok: Evolution. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/turok-evolution.svg",
+    alt: "Turok: Evolution (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

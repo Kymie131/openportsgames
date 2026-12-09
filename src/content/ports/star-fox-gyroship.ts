@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starFoxGyroship: Port = {
+  schema: "port",
+  id: "star-fox-gyroship",
+  title: "Star Fox (Gyroship)",
+  game: "Star Fox",
+  developers: ["Gelules"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-22" },
+  sources: ["https://github.com/Gelules/Gyroship"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Star Fox is a 2026 shooter video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Star Fox es un videojuego de disparos de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Star Fox. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Star Fox. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/star-fox.svg",
+    alt: "Star Fox (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

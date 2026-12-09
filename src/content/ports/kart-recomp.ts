@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kartRecomp: Port = {
+  schema: "port",
+  id: "kart-recomp",
+  title: "Kart Recomp",
+  game: "Mario Kart World",
+  developers: ["MIXIDtheSilly"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-11-17" },
+  sources: ["https://github.com/MIXIDtheSilly/kart-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Mario Kart World is a 2025 racing video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Mario Kart World es un videojuego de carreras de 2025 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Mario Kart World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Kart World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-kart-world.svg",
+    alt: "Mario Kart World (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

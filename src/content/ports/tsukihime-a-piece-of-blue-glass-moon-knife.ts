@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tsukihimeAPieceOfBlueGlassMoonKnife: Port = {
+  schema: "port",
+  id: "tsukihime-a-piece-of-blue-glass-moon-knife",
+  title: "Tsukihime -A piece of blue glass moon- (knife)",
+  game: "Tsukihime -A piece of blue glass moon-",
+  developers: ["AuroraWright"],
+  publisher: "Type-Moon",
+  originalYear: 2021,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.10", date: "2026-10-31" },
+  sources: ["https://github.com/AuroraWright/knife"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Tsukihime -A piece of blue glass moon- is a 2021 role-playing video game published by Type-Moon for Nintendo Switch.",
+  summaryEs: "Tsukihime -A piece of blue glass moon- es un videojuego de rol de 2021 publicado por Type-Moon para Nintendo Switch.",
+  notes: "Fan-made source port of Tsukihime -A piece of blue glass moon-. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tsukihime -A piece of blue glass moon-. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tsukihime-a-piece-of-blue-glass-moon.svg",
+    alt: "Tsukihime -A piece of blue glass moon- (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

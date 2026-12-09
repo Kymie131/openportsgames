@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fZeroXRecompiled: Port = {
+  schema: "port",
+  id: "f-zero-x-recompiled",
+  title: "F-Zero X: Recompiled",
+  game: "F-Zero X",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.16", date: "2026-11-18" },
+  sources: ["https://github.com/n64hub/f-zero-x-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "F-Zero X is a 1998 racing video game published by Nintendo for Nintendo 64.",
+  summaryEs: "F-Zero X es un videojuego de carreras de 1998 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of F-Zero X. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de F-Zero X. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/f-zero-x.svg",
+    alt: "F-Zero X (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

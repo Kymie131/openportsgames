@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marbleBlastGoldOpenmbg: Port = {
+  schema: "port",
+  id: "marble-blast-gold-openmbg",
+  title: "Marble Blast Gold (OpenMBG)",
+  game: "Marble Blast Gold",
+  developers: ["The-New-Platinum-Team"],
+  publisher: "GarageGames",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.2.1", date: "2026-04-25" },
+  sources: ["https://github.com/The-New-Platinum-Team/OpenMBG"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Marble Blast Gold is a 2003 puzzle video game published by GarageGames for Xbox.",
+  summaryEs: "Marble Blast Gold es un videojuego de puzles de 2003 publicado por GarageGames para Xbox.",
+  notes: "Fan-made source port of Marble Blast Gold. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Marble Blast Gold. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/marble-blast-gold.svg",
+    alt: "Marble Blast Gold (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

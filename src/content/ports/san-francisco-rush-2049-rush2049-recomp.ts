@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sanFranciscoRush2049Rush2049Recomp: Port = {
+  schema: "port",
+  id: "san-francisco-rush-2049-rush2049-recomp",
+  title: "San Francisco Rush 2049 (Rush2049 Recomp)",
+  game: "San Francisco Rush 2049",
+  developers: ["Cris9870"],
+  publisher: "Midway",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-03" },
+  sources: ["https://github.com/Cris9870/rush2049-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "San Francisco Rush 2049 is a 1999 racing video game published by Midway for Dreamcast.",
+  summaryEs: "San Francisco Rush 2049 es un videojuego de carreras de 1999 publicado por Midway para Dreamcast.",
+  notes: "Fan-made source port of San Francisco Rush 2049. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de San Francisco Rush 2049. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/san-francisco-rush-2049.svg",
+    alt: "San Francisco Rush 2049 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

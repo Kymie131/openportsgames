@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenobladeChronicles2Xc2recomp: Port = {
+  schema: "port",
+  id: "xenoblade-chronicles-2-xc2recomp",
+  title: "Xenoblade Chronicles 2 (XC2Recomp)",
+  game: "Xenoblade Chronicles 2",
+  developers: ["nyx2sw"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.8", date: "2026-12-02" },
+  sources: ["https://github.com/nyx2sw/XC2Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Xenoblade Chronicles 2 is a 2017 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Xenoblade Chronicles 2 es un videojuego de rol de 2017 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Xenoblade Chronicles 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Xenoblade Chronicles 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-2.svg",
+    alt: "Xenoblade Chronicles 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

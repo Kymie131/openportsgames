@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kirbyAndTheForgottenLandInhale: Port = {
+  schema: "port",
+  id: "kirby-and-the-forgotten-land-inhale",
+  title: "Kirby and the Forgotten Land (Inhale)",
+  game: "Kirby and the Forgotten Land",
+  developers: ["mario-ttide"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.2", date: "2026-12-04" },
+  sources: ["https://github.com/mario-ttide/Inhale"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Kirby and the Forgotten Land is a 2022 platformer video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Kirby and the Forgotten Land es un videojuego de plataformas de 2022 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Kirby and the Forgotten Land. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kirby and the Forgotten Land. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kirby-and-the-forgotten-land.svg",
+    alt: "Kirby and the Forgotten Land (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

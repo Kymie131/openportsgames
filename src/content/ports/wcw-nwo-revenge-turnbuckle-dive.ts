@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wcwNwoRevengeTurnbuckleDive: Port = {
+  schema: "port",
+  id: "wcw-nwo-revenge-turnbuckle-dive",
+  title: "WCW/nWo Revenge (Turnbuckle Dive)",
+  game: "WCW/nWo Revenge",
+  developers: ["soulsdweeb212"],
+  publisher: "THQ",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.3", date: "2026-12-07" },
+  sources: ["https://github.com/soulsdweeb212/turnbuckle-dive"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "WCW/nWo Revenge is a 1998 fighting video game published by THQ for Nintendo 64.",
+  summaryEs: "WCW/nWo Revenge es un videojuego de lucha de 1998 publicado por THQ para Nintendo 64.",
+  notes: "Fan-made source port of WCW/nWo Revenge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de WCW/nWo Revenge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wcw-nwo-revenge.svg",
+    alt: "WCW/nWo Revenge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

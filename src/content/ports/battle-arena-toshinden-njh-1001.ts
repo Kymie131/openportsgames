@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const battleArenaToshindenNjh1001: Port = {
+  schema: "port",
+  id: "battle-arena-toshinden-njh-1001",
+  title: "Battle Arena Toshinden (NJH-1001)",
+  game: "Battle Arena Toshinden",
+  developers: ["NJH-1001"],
+  publisher: "Takara",
+  originalYear: 1995,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-09-07" },
+  sources: ["https://github.com/NJH-1001/BATRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Battle Arena Toshinden is a 1995 fighting video game published by Takara for PlayStation.",
+  summaryEs: "Battle Arena Toshinden es un videojuego de lucha de 1995 publicado por Takara para PlayStation.",
+  notes: "Fan-made recompilation of Battle Arena Toshinden. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Battle Arena Toshinden. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/battle-arena-toshinden.svg",
+    alt: "Battle Arena Toshinden (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

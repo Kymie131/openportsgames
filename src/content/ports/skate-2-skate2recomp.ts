@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skate2Skate2recomp: Port = {
+  schema: "port",
+  id: "skate-2-skate2recomp",
+  title: "Skate 2 (skate2recomp)",
+  game: "Skate 2",
+  developers: ["ASarafanov"],
+  publisher: "Electronic Arts",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-11-13" },
+  sources: ["https://github.com/ASarafanov/skate2recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Skate 2 is a 2009 sports video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Skate 2 es un videojuego de deportes de 2009 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Skate 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Skate 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/skate-2.svg",
+    alt: "Skate 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

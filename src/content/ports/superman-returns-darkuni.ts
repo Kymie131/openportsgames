@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const supermanReturnsDarkuni: Port = {
+  schema: "port",
+  id: "superman-returns-darkuni",
+  title: "Superman Returns (darkuni)",
+  game: "Superman Returns",
+  developers: ["darkuni"],
+  publisher: "Electronic Arts",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-05" },
+  sources: ["https://github.com/darkuni/superman-returns-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Superman Returns is a 2006 action-adventure video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Superman Returns es un videojuego de acción y aventura de 2006 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Superman Returns. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Superman Returns. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/superman-returns.svg",
+    alt: "Superman Returns (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

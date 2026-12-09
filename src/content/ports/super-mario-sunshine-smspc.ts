@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioSunshineSmspc: Port = {
+  schema: "port",
+  id: "super-mario-sunshine-smspc",
+  title: "Super Mario Sunshine (SMSPC)",
+  game: "Super Mario Sunshine",
+  developers: ["ZomZed"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-10-18" },
+  sources: ["https://github.com/ZomZed/SMSPC"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Super Mario Sunshine is a 2002 platformer video game published by Nintendo for GameCube.",
+  summaryEs: "Super Mario Sunshine es un videojuego de plataformas de 2002 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Super Mario Sunshine. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Sunshine. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
+    alt: "Super Mario Sunshine (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

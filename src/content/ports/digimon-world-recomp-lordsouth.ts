@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorldRecompLordsouth: Port = {
+  schema: "port",
+  id: "digimon-world-recomp-lordsouth",
+  title: "Digimon World Recomp",
+  game: "Digimon World",
+  developers: ["Lordsouth"],
+  publisher: "Bandai",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.0", date: "2026-12-08" },
+  sources: ["https://github.com/Lordsouth/psx-recomp-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Digimon World is a 1999 role-playing video game published by Bandai for PlayStation.",
+  summaryEs: "Digimon World es un videojuego de rol de 1999 publicado por Bandai para PlayStation.",
+  notes: "Fan-made source port of Digimon World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-world.svg",
+    alt: "Digimon World (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

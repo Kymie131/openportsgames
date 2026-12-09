@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const beetleRecomp: Port = {
+  schema: "port",
+  id: "beetle-recomp",
+  title: "Beetle Recomp",
+  game: "Beetle Adventure Racing!",
+  developers: ["bryankruman"],
+  publisher: "Electronic Arts",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-07-04" },
+  sources: ["https://github.com/bryankruman/BeetleRecomp"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Beetle Adventure Racing! is a 1999 racing video game published by Electronic Arts for Nintendo 64.",
+  summaryEs: "Beetle Adventure Racing! es un videojuego de carreras de 1999 publicado por Electronic Arts para Nintendo 64.",
+  notes: "Fan-made recompilation of Beetle Adventure Racing!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Beetle Adventure Racing!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/beetle-adventure-racing.svg",
+    alt: "Beetle Adventure Racing! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

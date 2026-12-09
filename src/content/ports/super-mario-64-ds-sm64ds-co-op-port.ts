@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMario64DsSm64dsCoOpPort: Port = {
+  schema: "port",
+  id: "super-mario-64-ds-sm64ds-co-op-port",
+  title: "Super Mario 64 DS (SM64DS Co-op Port)",
+  game: "Super Mario 64 DS",
+  developers: ["SCOPIC64"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2-code", date: "2026-09-20" },
+  sources: ["https://github.com/SCOPIC64/sm64ds-coop-port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Super Mario 64 DS is a 2004 platformer video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Super Mario 64 DS es un videojuego de plataformas de 2004 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Super Mario 64 DS. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario 64 DS. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-64-ds.svg",
+    alt: "Super Mario 64 DS (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

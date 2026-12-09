@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonRedBlueOldamber: Port = {
+  schema: "port",
+  id: "pokemon-red-blue-oldamber",
+  title: "Pokemon Red/Blue (oldamber)",
+  game: "Pokemon Red/Blue",
+  developers: ["spiritsnails"],
+  publisher: "Nintendo",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.4", date: "2026-09-03" },
+  sources: ["https://github.com/spiritsnails/indigoporteau"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy"],
+  summary: "Pokemon Red/Blue is a 1996 role-playing video game published by Nintendo for Game Boy.",
+  summaryEs: "Pokemon Red/Blue es un videojuego de rol de 1996 publicado por Nintendo para Game Boy.",
+  notes: "Fan-made source port of Pokemon Red/Blue. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Red/Blue. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-red-blue.svg",
+    alt: "Pokemon Red/Blue (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

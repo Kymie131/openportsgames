@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wiiSportsWuhucompiled: Port = {
+  schema: "port",
+  id: "wii-sports-wuhucompiled",
+  title: "Wii Sports (WuhuCompiled)",
+  game: "Wii Sports",
+  developers: ["franalepe"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-12-05" },
+  sources: ["https://github.com/franalepe/WuhuCompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Wii Sports is a 2006 sports video game published by Nintendo for Wii.",
+  summaryEs: "Wii Sports es un videojuego de deportes de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Wii Sports. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wii Sports. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wii-sports.svg",
+    alt: "Wii Sports (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonScarletVioletPokinative: Port = {
+  schema: "port",
+  id: "pokemon-scarlet-violet-pokinative",
+  title: "Pokémon Scarlet & Violet (PokiNative)",
+  game: "Pokémon Scarlet & Violet",
+  developers: ["privacymatters42069-del"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-12-07" },
+  sources: ["https://github.com/privacymatters42069-del/PokiNative"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Scarlet & Violet is a 2022 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Pokémon Scarlet & Violet es un videojuego de rol de 2022 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Pokémon Scarlet & Violet. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Scarlet & Violet. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-scarlet-violet.svg",
+    alt: "Pokémon Scarlet & Violet (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const timesplitters2XbeRecomp: Port = {
+  schema: "port",
+  id: "timesplitters-2-xbe-recomp",
+  title: "TimeSplitters 2 XBE Recomp",
+  game: "TimeSplitters 2",
+  developers: ["navasemanuel-lab"],
+  publisher: "Eidos Interactive",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-11-16" },
+  sources: ["https://github.com/navasemanuel-lab/TimeSplitters-2-XBERecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "TimeSplitters 2 is a 2002 shooter video game published by Eidos Interactive for Xbox.",
+  summaryEs: "TimeSplitters 2 es un videojuego de disparos de 2002 publicado por Eidos Interactive para Xbox.",
+  notes: "Fan-made source port of TimeSplitters 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de TimeSplitters 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/timesplitters-2.svg",
+    alt: "TimeSplitters 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rageRacerRrpc: Port = {
+  schema: "port",
+  id: "rage-racer-rrpc",
+  title: "Rage Racer (rrpc)",
+  game: "Rage Racer",
+  developers: ["pulsethread"],
+  publisher: "Namco",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.30", date: "2026-10-24" },
+  sources: ["https://github.com/pulsethread/rrpc"],
+  license: { spdx: "Unlicense" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Rage Racer is a 1996 racing video game published by Namco for PlayStation.",
+  summaryEs: "Rage Racer es un videojuego de carreras de 1996 publicado por Namco para PlayStation.",
+  notes: "Fan-made source port of Rage Racer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rage Racer. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rage-racer.svg",
+    alt: "Rage Racer (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

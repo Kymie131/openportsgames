@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bloodborneNightwatchcoop: Port = {
+  schema: "port",
+  id: "bloodborne-nightwatchcoop",
+  title: "Bloodborne (NightwatchCoop)",
+  game: "Bloodborne",
+  developers: ["vladtepes22"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.4-beta.3", date: "2026-12-06" },
+  sources: ["https://github.com/vladtepes22/NightwatchCoop"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Bloodborne is a 2015 action-adventure video game published by Sony Computer Entertainment for PlayStation 4.",
+  summaryEs: "Bloodborne es un videojuego de acción y aventura de 2015 publicado por Sony Computer Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of Bloodborne. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bloodborne. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bloodborne.svg",
+    alt: "Bloodborne (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

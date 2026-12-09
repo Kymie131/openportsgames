@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const callOfDutyBlackOpsCodborewrite: Port = {
+  schema: "port",
+  id: "call-of-duty-black-ops-codborewrite",
+  title: "Call of Duty: Black Ops (CoDBoRewrite)",
+  game: "Call of Duty: Black Ops",
+  developers: ["GaetanVigner"],
+  publisher: "Activision",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.27", date: "2026-11-27" },
+  sources: ["https://github.com/GaetanVigner/CoDBoRewrite"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Call of Duty: Black Ops is a 2010 shooter video game published by Activision for Xbox 360.",
+  summaryEs: "Call of Duty: Black Ops es un videojuego de disparos de 2010 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Call of Duty: Black Ops. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Call of Duty: Black Ops. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops.svg",
+    alt: "Call of Duty: Black Ops (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

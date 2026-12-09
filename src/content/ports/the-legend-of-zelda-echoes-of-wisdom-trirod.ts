@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaEchoesOfWisdomTrirod: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-echoes-of-wisdom-trirod",
+  title: "The Legend of Zelda: Echoes of Wisdom (TriRod)",
+  game: "The Legend of Zelda: Echoes of Wisdom",
+  developers: ["Azrapha3l"],
+  publisher: "Nintendo",
+  originalYear: 2024,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.1", date: "2026-12-02" },
+  sources: ["https://github.com/Azrapha3l/trirod"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Echoes of Wisdom is a 2024 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "The Legend of Zelda: Echoes of Wisdom es un videojuego de acción y aventura de 2024 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of The Legend of Zelda: Echoes of Wisdom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Echoes of Wisdom. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-echoes-of-wisdom.svg",
+    alt: "The Legend of Zelda: Echoes of Wisdom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

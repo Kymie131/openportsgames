@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const torchlightRecomp: Port = {
+  schema: "port",
+  id: "torchlight-recomp",
+  title: "Torchlight Recomp",
+  game: "Torchlight",
+  developers: ["YaPeL"],
+  publisher: "Unknown",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-21" },
+  sources: ["https://github.com/YaPeL/torchlight-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Torchlight is a 2009 role-playing video game published by Unknown for Xbox 360.",
+  summaryEs: "Torchlight es un videojuego de rol de 2009 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made source port of Torchlight. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Torchlight. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/torchlight.svg",
+    alt: "Torchlight (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

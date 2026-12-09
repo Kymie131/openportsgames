@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rayman2TheGreatEscapeRayman2Dc: Port = {
+  schema: "port",
+  id: "rayman-2-the-great-escape-rayman2-dc",
+  title: "Rayman 2: The Great Escape (Rayman2 Dc)",
+  game: "Rayman 2: The Great Escape",
+  developers: ["LoptrGit"],
+  publisher: "Ubisoft",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.23", date: "2026-12-08" },
+  sources: ["https://github.com/LoptrGit/rayman2-dc-port"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "Rayman 2: The Great Escape is a 1999 platformer video game published by Ubisoft for Dreamcast.",
+  summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para Dreamcast.",
+  notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rayman-2-the-great-escape.svg",
+    alt: "Rayman 2: The Great Escape (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

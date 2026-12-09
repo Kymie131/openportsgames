@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKartDsMkdsrust: Port = {
+  schema: "port",
+  id: "mario-kart-ds-mkdsrust",
+  title: "Mario Kart DS (MKDSrust)",
+  game: "Mario Kart DS",
+  developers: ["CameronStorer"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.3.1", date: "2026-12-08" },
+  sources: ["https://github.com/CameronStorer/MKDSrust"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Mario Kart DS is a 2005 racing video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Mario Kart DS es un videojuego de carreras de 2005 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Mario Kart DS. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Kart DS. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-kart-ds.svg",
+    alt: "Mario Kart DS (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

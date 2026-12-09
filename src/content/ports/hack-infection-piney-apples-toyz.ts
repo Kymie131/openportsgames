@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hackInfectionPineyApplesToyz: Port = {
+  schema: "port",
+  id: "hack-infection-piney-apples-toyz",
+  title: ".hack//Infection / piney_apples (Toyz)",
+  game: ".hack//Infection",
+  developers: ["Toyz"],
+  publisher: "Bandai",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-06" },
+  sources: ["https://github.com/Toyz/piney_apples"],
+  license: { spdx: "Apache-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: ".hack//Infection is a 2002 role-playing video game published by Bandai for PlayStation 2.",
+  summaryEs: ".hack//Infection es un videojuego de rol de 2002 publicado por Bandai para PlayStation 2.",
+  notes: "Fan-made source port of .hack//Infection. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de .hack//Infection. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hack-infection.svg",
+    alt: ".hack//Infection (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port1080SnowboardingRecompiled: Port = {
+  schema: "port",
+  id: "1080-snowboarding-recompiled",
+  title: "1080° Snowboarding: Recompiled",
+  game: "1080° Snowboarding",
+  developers: ["thebradshaw"],
+  publisher: "Nintendo",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.4", date: "2026-12-03" },
+  sources: ["https://github.com/thebradshaw/1080-Snowboarding-decomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "1080° Snowboarding is a 1998 action-adventure video game published by Nintendo for Nintendo 64.",
+  summaryEs: "1080° Snowboarding es un videojuego de acción y aventura de 1998 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made recompilation of 1080° Snowboarding. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de 1080° Snowboarding. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/1080-snowboarding.svg",
+    alt: "1080° Snowboarding (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

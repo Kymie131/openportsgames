@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const infamous2Bhuiyah: Port = {
+  schema: "port",
+  id: "infamous-2-bhuiyah",
+  title: "Infamous 2 (bhuiyah)",
+  game: "Infamous 2",
+  developers: ["bhuiyah"],
+  publisher: "Sucker Punch Productions",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.48", date: "2026-11-27" },
+  sources: ["https://github.com/bhuiyah/infamous2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Infamous 2 is a 2011 action-adventure video game published by Sucker Punch Productions for PlayStation 3.",
+  summaryEs: "Infamous 2 es un videojuego de acción y aventura de 2011 publicado por Sucker Punch Productions para PlayStation 3.",
+  notes: "Fan-made source port of Infamous 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Infamous 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/infamous-2.svg",
+    alt: "Infamous 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

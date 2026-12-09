@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongCountry3DixieKongSDoubleTroubleDkc3Recomp: Port = {
+  schema: "port",
+  id: "donkey-kong-country-3-dixie-kong-s-double-trouble-dkc-3-recomp",
+  title: "Donkey Kong Country 3: Dixie Kong's Double Trouble! (DKC 3 Recomp)",
+  game: "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  developers: ["aitorcachero"],
+  publisher: "Nintendo",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-12" },
+  sources: ["https://github.com/aitorcachero/DKC-3-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Donkey Kong Country 3: Dixie Kong's Double Trouble! is a 1996 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Donkey Kong Country 3: Dixie Kong's Double Trouble! es un videojuego de plataformas de 1996 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Donkey Kong Country 3: Dixie Kong's Double Trouble!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country 3: Dixie Kong's Double Trouble!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country-3-dixie-kong-s-double-trouble.svg",
+    alt: "Donkey Kong Country 3: Dixie Kong's Double Trouble! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

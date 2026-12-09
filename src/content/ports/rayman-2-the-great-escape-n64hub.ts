@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rayman2TheGreatEscapeN64hub: Port = {
+  schema: "port",
+  id: "rayman-2-the-great-escape-n64hub",
+  title: "Rayman 2: The Great Escape (n64hub)",
+  game: "Rayman 2: The Great Escape",
+  developers: ["n64hub"],
+  publisher: "Ubisoft",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.22", date: "2026-11-23" },
+  sources: ["https://github.com/n64hub/rayman-2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Rayman 2: The Great Escape is a 1999 platformer video game published by Ubisoft for Nintendo 64.",
+  summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para Nintendo 64.",
+  notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rayman-2-the-great-escape.svg",
+    alt: "Rayman 2: The Great Escape (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

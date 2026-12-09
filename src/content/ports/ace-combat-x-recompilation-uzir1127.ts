@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aceCombatXRecompilationUzir1127: Port = {
+  schema: "port",
+  id: "ace-combat-x-recompilation-uzir1127",
+  title: "Ace Combat X Recompilation (uzir1127)",
+  game: "Ace Combat X: Skies of Deception",
+  developers: ["uzir1127"],
+  publisher: "Namco",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc2", date: "2026-10-28" },
+  sources: ["https://github.com/uzir1127/AC-X-Windows-Native-Recompilation"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Ace Combat X: Skies of Deception is a 2006 shooter video game published by Namco for PlayStation Portable.",
+  summaryEs: "Ace Combat X: Skies of Deception es un videojuego de disparos de 2006 publicado por Namco para PlayStation Portable.",
+  notes: "Fan-made source port of Ace Combat X: Skies of Deception. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ace Combat X: Skies of Deception. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ace-combat-x-skies-of-deception.svg",
+    alt: "Ace Combat X: Skies of Deception (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

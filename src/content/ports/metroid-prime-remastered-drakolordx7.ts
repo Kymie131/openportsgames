@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidPrimeRemasteredDrakolordx7: Port = {
+  schema: "port",
+  id: "metroid-prime-remastered-drakolordx7",
+  title: "Metroid Prime Remastered (drakolordx7)",
+  game: "Metroid Prime",
+  developers: ["drakolordx7"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-11-02" },
+  sources: ["https://github.com/drakolordx7/MetroidPrimeRemasteredRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Metroid Prime is a 2002 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Metroid Prime es un videojuego de acción y aventura de 2002 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Metroid Prime. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metroid Prime. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-prime.svg",
+    alt: "Metroid Prime (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

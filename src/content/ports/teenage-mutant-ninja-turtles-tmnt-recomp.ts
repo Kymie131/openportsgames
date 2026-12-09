@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const teenageMutantNinjaTurtlesTmntRecomp: Port = {
+  schema: "port",
+  id: "teenage-mutant-ninja-turtles-tmnt-recomp",
+  title: "Teenage Mutant Ninja Turtles (TMNT Recomp)",
+  game: "Teenage Mutant Ninja Turtles",
+  developers: ["naparuba-retro"],
+  publisher: "Konami",
+  originalYear: 1989,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.8.0", date: "2026-11-25" },
+  sources: ["https://github.com/naparuba-retro/tmnt-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Teenage Mutant Ninja Turtles is a 1989 fighting video game published by Konami for Nintendo Entertainment System.",
+  summaryEs: "Teenage Mutant Ninja Turtles es un videojuego de lucha de 1989 publicado por Konami para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Teenage Mutant Ninja Turtles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Teenage Mutant Ninja Turtles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/teenage-mutant-ninja-turtles.svg",
+    alt: "Teenage Mutant Ninja Turtles (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

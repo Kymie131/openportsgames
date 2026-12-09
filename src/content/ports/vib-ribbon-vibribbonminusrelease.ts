@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vibRibbonVibribbonminusrelease: Port = {
+  schema: "port",
+  id: "vib-ribbon-vibribbonminusrelease",
+  title: "Vib Ribbon (VibRibbonMinusRelease)",
+  game: "Vib Ribbon",
+  developers: ["PlayNowKnux"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2022-08-03" },
+  sources: ["https://github.com/PlayNowKnux/VibRibbonMinusRelease"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Vib Ribbon is a 1999 music video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Vib Ribbon es un videojuego de música de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Vib Ribbon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Vib Ribbon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/vib-ribbon.svg",
+    alt: "Vib Ribbon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

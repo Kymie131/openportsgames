@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaHarmonyOfDespairPs3Recomp: Port = {
+  schema: "port",
+  id: "castlevania-harmony-of-despair-ps3-recomp",
+  title: "Castlevania: Harmony of Despair PS3 Recomp",
+  game: "Castlevania: Harmony of Despair",
+  developers: ["mpolizel"],
+  publisher: "Konami",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-07" },
+  sources: ["https://github.com/mpolizel/CHDPS3Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Castlevania: Harmony of Despair is a 2010 action-adventure video game published by Konami for PlayStation 3.",
+  summaryEs: "Castlevania: Harmony of Despair es un videojuego de acción y aventura de 2010 publicado por Konami para PlayStation 3.",
+  notes: "Fan-made source port of Castlevania: Harmony of Despair. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania: Harmony of Despair. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-harmony-of-despair.svg",
+    alt: "Castlevania: Harmony of Despair (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const forzaMotorsport3Forza3Recomp: Port = {
+  schema: "port",
+  id: "forza-motorsport-3-forza3-recomp",
+  title: "Forza Motorsport 3 (Forza3 Recomp)",
+  game: "Forza Motorsport 3",
+  developers: ["twilightysparkle"],
+  publisher: "Xbox Game Studios",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-16" },
+  sources: ["https://github.com/twilightysparkle/forza3-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Forza Motorsport 3 is a 2009 racing video game published by Xbox Game Studios for Xbox 360.",
+  summaryEs: "Forza Motorsport 3 es un videojuego de carreras de 2009 publicado por Xbox Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Forza Motorsport 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Forza Motorsport 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/forza-motorsport-3.svg",
+    alt: "Forza Motorsport 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

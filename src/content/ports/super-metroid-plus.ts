@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMetroidPlus: Port = {
+  schema: "port",
+  id: "super-metroid-plus",
+  title: "Super Metroid Plus",
+  game: "Super Metroid",
+  developers: ["peanutsofdoom"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "253.254", date: "2026-10-17" },
+  sources: ["https://github.com/peanutsofdoom/supermetroidplus"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Metroid is a 1994 action-adventure video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Metroid es un videojuego de acción y aventura de 1994 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Super Metroid. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Metroid. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-metroid.svg",
+    alt: "Super Metroid (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

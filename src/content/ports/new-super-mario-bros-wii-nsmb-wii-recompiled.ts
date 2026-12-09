@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const newSuperMarioBrosWiiNsmbWiiRecompiled: Port = {
+  schema: "port",
+  id: "new-super-mario-bros-wii-nsmb-wii-recompiled",
+  title: "New Super Mario Bros. Wii (NSMB Wii Recompiled)",
+  game: "New Super Mario Bros. Wii",
+  developers: ["WitherBlitz"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-11-08" },
+  sources: ["https://github.com/WitherBlitz/NSMB-Wii-Recompilation"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "New Super Mario Bros. Wii is a 2009 platformer video game published by Nintendo for Wii.",
+  summaryEs: "New Super Mario Bros. Wii es un videojuego de plataformas de 2009 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of New Super Mario Bros. Wii. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de New Super Mario Bros. Wii. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/new-super-mario-bros-wii.svg",
+    alt: "New Super Mario Bros. Wii (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

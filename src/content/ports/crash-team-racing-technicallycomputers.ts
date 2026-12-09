@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashTeamRacingTechnicallycomputers: Port = {
+  schema: "port",
+  id: "crash-team-racing-technicallycomputers",
+  title: "Crash Team Racing (TechnicallyComputers)",
+  game: "Crash Team Racing",
+  developers: ["TechnicallyComputers"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.6", date: "2026-10-01" },
+  sources: ["https://github.com/TechnicallyComputers/Crash-Team-Racing-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Crash Team Racing is a 1999 racing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Crash Team Racing es un videojuego de carreras de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made recompilation of Crash Team Racing. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Crash Team Racing. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-team-racing.svg",
+    alt: "Crash Team Racing (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

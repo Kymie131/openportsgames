@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarAscensionGowaCmcOmniport: Port = {
+  schema: "port",
+  id: "god-of-war-ascension-gowa-cmc-omniport",
+  title: "God of War: Ascension (GOWA cMc OmniPort)",
+  game: "God of War: Ascension",
+  developers: ["cMc292"],
+  publisher: "SCE Santa Monica Studio",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-12-05" },
+  sources: ["https://github.com/cMc292/GOWA_cMc_OmniPort"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "God of War: Ascension is a 2013 action-adventure video game published by SCE Santa Monica Studio for PlayStation 3.",
+  summaryEs: "God of War: Ascension es un videojuego de acción y aventura de 2013 publicado por SCE Santa Monica Studio para PlayStation 3.",
+  notes: "Fan-made source port of God of War: Ascension. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de God of War: Ascension. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-ascension.svg",
+    alt: "God of War: Ascension (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

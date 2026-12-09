@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xMenDestinyPcPort: Port = {
+  schema: "port",
+  id: "x-men-destiny-pc-port",
+  title: "X-Men: Destiny PC Port",
+  game: "X-Men: Destiny",
+  developers: ["KaikoClanworth1"],
+  publisher: "Activision",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-22" },
+  sources: ["https://github.com/KaikoClanworth1/x-men-destiny-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "X-Men: Destiny is a 2011 action-adventure video game published by Activision for Xbox 360.",
+  summaryEs: "X-Men: Destiny es un videojuego de acción y aventura de 2011 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of X-Men: Destiny. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de X-Men: Destiny. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/x-men-destiny.svg",
+    alt: "X-Men: Destiny (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

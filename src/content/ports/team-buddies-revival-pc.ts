@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const teamBuddiesRevivalPc: Port = {
+  schema: "port",
+  id: "team-buddies-revival-pc",
+  title: "Team Buddies Revival Pc",
+  game: "Team Buddies",
+  developers: ["LostTheCodeInside"],
+  publisher: "Psygnosis",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.11.0", date: "2026-12-08" },
+  sources: ["https://github.com/LostTheCodeInside/team-buddies-revival-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Team Buddies is a 2000 strategy video game published by Psygnosis for PlayStation.",
+  summaryEs: "Team Buddies es un videojuego de estrategia de 2000 publicado por Psygnosis para PlayStation.",
+  notes: "Fan-made source port of Team Buddies. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Team Buddies. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/team-buddies.svg",
+    alt: "Team Buddies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingSFieldRecompiled: Port = {
+  schema: "port",
+  id: "king-s-field-recompiled",
+  title: "King's Field Recompiled",
+  game: "King's Field",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "FromSoftware",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.8", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/kings-field-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "King's Field is a 1994 role-playing video game published by FromSoftware for PlayStation.",
+  summaryEs: "King's Field es un videojuego de rol de 1994 publicado por FromSoftware para PlayStation.",
+  notes: "Fan-made source port of King's Field. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de King's Field. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
+    alt: "King's Field (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

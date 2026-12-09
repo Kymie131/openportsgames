@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blackZetacean: Port = {
+  schema: "port",
+  id: "black-zetacean",
+  title: "BLACK (zetacean)",
+  game: "BLACK",
+  developers: ["zetacean"],
+  publisher: "Electronic Arts",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-11-13" },
+  sources: ["https://github.com/zetacean/BLACK-PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "BLACK is a 2006 shooter video game published by Electronic Arts for Xbox.",
+  summaryEs: "BLACK es un videojuego de disparos de 2006 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of BLACK. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de BLACK. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/black.svg",
+    alt: "BLACK (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const persona5RoyalSwitchRecompForPc: Port = {
+  schema: "port",
+  id: "persona-5-royal-switch-recomp-for-pc",
+  title: "Persona 5 Royal Switch Recomp For Pc",
+  game: "Persona 5 Royal",
+  developers: ["frost662"],
+  publisher: "Sega",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-12-02" },
+  sources: ["https://github.com/frost662/Persona-5-Royal-switch-recomp-for-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Persona 5 Royal is a 2019 role-playing video game published by Sega for Nintendo Switch.",
+  summaryEs: "Persona 5 Royal es un videojuego de rol de 2019 publicado por Sega para Nintendo Switch.",
+  notes: "Fan-made source port of Persona 5 Royal. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Persona 5 Royal. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/persona-5-royal.svg",
+    alt: "Persona 5 Royal (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

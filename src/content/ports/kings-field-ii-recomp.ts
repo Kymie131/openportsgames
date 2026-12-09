@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingsFieldIiRecomp: Port = {
+  schema: "port",
+  id: "kings-field-ii-recomp",
+  title: "Kings Field Ii Recomp",
+  game: "King's Field II",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/kings-field-ii-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "King's Field II is a 1995 action-adventure video game published by Sony Interactive Entertainment for PlayStation.",
+  summaryEs: "King's Field II es un videojuego de acción y aventura de 1995 publicado por Sony Interactive Entertainment para PlayStation.",
+  notes: "Fan-made source port of King's Field II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de King's Field II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/king-s-field-ii.svg",
+    alt: "King's Field II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

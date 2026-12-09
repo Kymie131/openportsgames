@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spongebobTheMovieRehydrated: Port = {
+  schema: "port",
+  id: "spongebob-the-movie-rehydrated",
+  title: "SpongeBob: The Movie Rehydrated",
+  game: "The SpongeBob SquarePants Movie",
+  developers: ["lilsy372"],
+  publisher: "THQ",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-11-30" },
+  sources: ["https://github.com/lilsy372/SpongeBob-The-Movie-Rehydrated"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "The SpongeBob SquarePants Movie is a 2004 platformer video game published by THQ for Xbox.",
+  summaryEs: "The SpongeBob SquarePants Movie es un videojuego de plataformas de 2004 publicado por THQ para Xbox.",
+  notes: "Fan-made source port of The SpongeBob SquarePants Movie. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The SpongeBob SquarePants Movie. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-spongebob-squarepants-movie.svg",
+    alt: "The SpongeBob SquarePants Movie (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

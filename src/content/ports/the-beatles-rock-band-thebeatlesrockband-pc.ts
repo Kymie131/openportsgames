@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theBeatlesRockBandThebeatlesrockbandPc: Port = {
+  schema: "port",
+  id: "the-beatles-rock-band-thebeatlesrockband-pc",
+  title: "The Beatles: Rock Band (TheBeatlesRockBand PC)",
+  game: "The Beatles: Rock Band",
+  developers: ["Juanmaisbored"],
+  publisher: "MTV Games",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3", date: "2026-12-08" },
+  sources: ["https://github.com/Juanmaisbored/TheBeatlesRockBand-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "The Beatles: Rock Band is a 2009 music video game published by MTV Games for Xbox 360.",
+  summaryEs: "The Beatles: Rock Band es un videojuego de música de 2009 publicado por MTV Games para Xbox 360.",
+  notes: "Fan-made source port of The Beatles: Rock Band. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Beatles: Rock Band. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-beatles-rock-band.svg",
+    alt: "The Beatles: Rock Band (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

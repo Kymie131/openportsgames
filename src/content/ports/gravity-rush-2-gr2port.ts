@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gravityRush2Gr2port: Port = {
+  schema: "port",
+  id: "gravity-rush-2-gr2port",
+  title: "Gravity Rush 2 (GR2port)",
+  game: "Gravity Rush 2",
+  developers: ["junminlee2004"],
+  publisher: "SIE Japan Studio",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.21", date: "2026-12-07" },
+  sources: ["https://github.com/junminlee2004/GR2port"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Gravity Rush 2 is a 2017 action-adventure video game published by SIE Japan Studio for PlayStation 4.",
+  summaryEs: "Gravity Rush 2 es un videojuego de acción y aventura de 2017 publicado por SIE Japan Studio para PlayStation 4.",
+  notes: "Fan-made source port of Gravity Rush 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gravity Rush 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gravity-rush-2.svg",
+    alt: "Gravity Rush 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

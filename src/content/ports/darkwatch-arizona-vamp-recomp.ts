@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const darkwatchArizonaVampRecomp: Port = {
+  schema: "port",
+  id: "darkwatch-arizona-vamp-recomp",
+  title: "Darkwatch (Arizona Vamp Recomp)",
+  game: "Darkwatch",
+  developers: ["Clergyman0013"],
+  publisher: "Capcom",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.5", date: "2026-10-25" },
+  sources: ["https://github.com/Clergyman0013/arizona-vamp-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Darkwatch is a 2005 shooter video game published by Capcom for Xbox.",
+  summaryEs: "Darkwatch es un videojuego de disparos de 2005 publicado por Capcom para Xbox.",
+  notes: "Fan-made recompilation of Darkwatch. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Darkwatch. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/darkwatch.svg",
+    alt: "Darkwatch (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

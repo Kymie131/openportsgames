@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const brokenBondRecomp: Port = {
+  schema: "port",
+  id: "broken-bond-recomp",
+  title: "Broken Bond Recomp",
+  game: "Naruto: The Broken Bond",
+  developers: ["jorjbarbosa"],
+  publisher: "Ubisoft",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-beta", date: "2026-11-02" },
+  sources: ["https://github.com/jorjbarbosa/broken-bond-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Naruto: The Broken Bond is a 2008 fighting video game published by Ubisoft for Xbox 360.",
+  summaryEs: "Naruto: The Broken Bond es un videojuego de lucha de 2008 publicado por Ubisoft para Xbox 360.",
+  notes: "Fan-made recompilation of Naruto: The Broken Bond. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Naruto: The Broken Bond. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/naruto-the-broken-bond.svg",
+    alt: "Naruto: The Broken Bond (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

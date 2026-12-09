@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ninetyFour: Port = {
+  schema: "port",
+  id: "ninety-four",
+  title: "Ninety Four",
+  game: "NHL '94",
+  developers: ["1nputs"],
+  publisher: "Electronic Arts",
+  originalYear: 1993,
+  portType: "decompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.6", date: "2026-10-22" },
+  sources: ["https://github.com/1nputs/ninety-four"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "NHL '94 is a 1993 sports video game published by Electronic Arts for Sega Mega Drive / Genesis.",
+  summaryEs: "NHL '94 es un videojuego de deportes de 1993 publicado por Electronic Arts para Sega Mega Drive / Genesis.",
+  notes: "Fan-made decompilation of NHL '94. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de NHL '94. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/nhl-94.svg",
+    alt: "NHL '94 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

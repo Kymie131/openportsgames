@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const maniacMansionManiacmansionNesPc: Port = {
+  schema: "port",
+  id: "maniac-mansion-maniacmansion-nes-pc",
+  title: "Maniac Mansion (ManiacMansion NES PC)",
+  game: "Maniac Mansion",
+  developers: ["MeteorMessGames"],
+  publisher: "Lucasfilm Games",
+  originalYear: 1987,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.3", date: "2026-11-18" },
+  sources: ["https://github.com/MeteorMessGames/ManiacMansion_NES_PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Maniac Mansion is a 1987 action-adventure video game published by Lucasfilm Games for Nintendo Entertainment System.",
+  summaryEs: "Maniac Mansion es un videojuego de acción y aventura de 1987 publicado por Lucasfilm Games para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Maniac Mansion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Maniac Mansion. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/maniac-mansion.svg",
+    alt: "Maniac Mansion (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const frightworksNightOf100Frights: Port = {
+  schema: "port",
+  id: "frightworks-night-of-100-frights",
+  title: "FrightWorks: Night of 100 Frights",
+  game: "Scooby-Doo! Night of 100 Frights",
+  developers: ["FrightWorks"],
+  publisher: "THQ",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.0", date: "2026-12-07" },
+  sources: ["https://github.com/FrightWorks/FrightWorks-no100f"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Scooby-Doo! Night of 100 Frights is a 2002 platformer video game published by THQ for GameCube.",
+  summaryEs: "Scooby-Doo! Night of 100 Frights es un videojuego de plataformas de 2002 publicado por THQ para GameCube.",
+  notes: "Fan-made source port of Scooby-Doo! Night of 100 Frights. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Scooby-Doo! Night of 100 Frights. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/scooby-doo-night-of-100-frights.svg",
+    alt: "Scooby-Doo! Night of 100 Frights (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGothamRacing2Pgr2recomp: Port = {
+  schema: "port",
+  id: "project-gotham-racing-2-pgr2recomp",
+  title: "Project Gotham Racing 2 (pgr2recomp)",
+  game: "Project Gotham Racing 2",
+  developers: ["xbox-games-recomp"],
+  publisher: "Xbox Game Studios",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.5", date: "2026-11-20" },
+  sources: ["https://github.com/xbox-games-recomp/pgr2recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Project Gotham Racing 2 is a 2003 racing video game published by Xbox Game Studios for Xbox.",
+  summaryEs: "Project Gotham Racing 2 es un videojuego de carreras de 2003 publicado por Xbox Game Studios para Xbox.",
+  notes: "Fan-made source port of Project Gotham Racing 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Project Gotham Racing 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/project-gotham-racing-2.svg",
+    alt: "Project Gotham Racing 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

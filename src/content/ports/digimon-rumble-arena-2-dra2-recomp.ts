@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonRumbleArena2Dra2Recomp: Port = {
+  schema: "port",
+  id: "digimon-rumble-arena-2-dra2-recomp",
+  title: "Digimon Rumble Arena 2 (Dra2 Recomp)",
+  game: "Digimon Rumble Arena 2",
+  developers: ["BlueCode10"],
+  publisher: "Bandai",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.1", date: "2026-11-06" },
+  sources: ["https://github.com/BlueCode10/dra2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Digimon Rumble Arena 2 is a 2004 fighting video game published by Bandai for Xbox.",
+  summaryEs: "Digimon Rumble Arena 2 es un videojuego de lucha de 2004 publicado por Bandai para Xbox.",
+  notes: "Fan-made source port of Digimon Rumble Arena 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon Rumble Arena 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-rumble-arena-2.svg",
+    alt: "Digimon Rumble Arena 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

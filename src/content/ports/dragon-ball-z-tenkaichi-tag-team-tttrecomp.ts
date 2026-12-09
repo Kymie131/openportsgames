@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZTenkaichiTagTeamTttrecomp: Port = {
+  schema: "port",
+  id: "dragon-ball-z-tenkaichi-tag-team-tttrecomp",
+  title: "Dragon Ball Z: Tenkaichi Tag Team (TTTRecomp)",
+  game: "Dragon Ball Z: Tenkaichi Tag Team",
+  developers: ["MarquitoK"],
+  publisher: "Bandai Namco",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2-alpha", date: "2026-11-18" },
+  sources: ["https://github.com/MarquitoK/TTTRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Dragon Ball Z: Tenkaichi Tag Team is a 2010 fighting video game published by Bandai Namco for PlayStation Portable.",
+  summaryEs: "Dragon Ball Z: Tenkaichi Tag Team es un videojuego de lucha de 2010 publicado por Bandai Namco para PlayStation Portable.",
+  notes: "Fan-made source port of Dragon Ball Z: Tenkaichi Tag Team. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Tenkaichi Tag Team. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-tenkaichi-tag-team.svg",
+    alt: "Dragon Ball Z: Tenkaichi Tag Team (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

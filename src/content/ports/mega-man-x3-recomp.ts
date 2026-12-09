@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const megaManX3Recomp: Port = {
+  schema: "port",
+  id: "mega-man-x3-recomp",
+  title: "Mega Man X3 Recomp",
+  game: "Mega Man X3",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Unknown",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/mega-man-x3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man X3 is a 1995 platformer video game published by Unknown for PlayStation.",
+  summaryEs: "Mega Man X3 es un videojuego de plataformas de 1995 publicado por Unknown para PlayStation.",
+  notes: "Fan-made source port of Mega Man X3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mega Man X3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mega-man-x3.svg",
+    alt: "Mega Man X3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

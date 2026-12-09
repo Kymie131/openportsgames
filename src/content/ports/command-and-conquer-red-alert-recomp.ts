@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const commandAndConquerRedAlertRecomp: Port = {
+  schema: "port",
+  id: "command-and-conquer-red-alert-recomp",
+  title: "Command And Conquer Red Alert Recomp",
+  game: "Command & Conquer: Red Alert",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Electronic Arts",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/command-and-conquer-red-alert-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Command & Conquer: Red Alert is a 1996 strategy video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Command & Conquer: Red Alert es un videojuego de estrategia de 1996 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Command & Conquer: Red Alert. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Command & Conquer: Red Alert. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/command-conquer-red-alert.svg",
+    alt: "Command & Conquer: Red Alert (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

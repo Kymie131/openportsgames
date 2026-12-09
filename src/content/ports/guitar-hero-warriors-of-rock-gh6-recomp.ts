@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guitarHeroWarriorsOfRockGh6Recomp: Port = {
+  schema: "port",
+  id: "guitar-hero-warriors-of-rock-gh6-recomp",
+  title: "Guitar Hero: Warriors of Rock (gh6 recomp)",
+  game: "Guitar Hero: Warriors of Rock",
+  developers: ["sameneetGuy"],
+  publisher: "Activision",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-04-19" },
+  sources: ["https://github.com/sameneetGuy/gh6_recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Guitar Hero: Warriors of Rock is a 2010 music video game published by Activision for Xbox 360.",
+  summaryEs: "Guitar Hero: Warriors of Rock es un videojuego de música de 2010 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Guitar Hero: Warriors of Rock. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Guitar Hero: Warriors of Rock. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/guitar-hero-warriors-of-rock.svg",
+    alt: "Guitar Hero: Warriors of Rock (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

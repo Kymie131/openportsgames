@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tombRaiderRecomp: Port = {
+  schema: "port",
+  id: "tomb-raider-recomp",
+  title: "Tomb Raider Recomp",
+  game: "Tomb Raider",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Eidos Interactive",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/tomb-raider-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Tomb Raider is a 1996 action-adventure video game published by Eidos Interactive for PlayStation.",
+  summaryEs: "Tomb Raider es un videojuego de acción y aventura de 1996 publicado por Eidos Interactive para PlayStation.",
+  notes: "Fan-made source port of Tomb Raider. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tomb Raider. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tomb-raider.svg",
+    alt: "Tomb Raider (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

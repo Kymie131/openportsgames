@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const warioLand4Warioland4recomp: Port = {
+  schema: "port",
+  id: "wario-land-4-warioland4recomp",
+  title: "Wario Land 4 (WarioLand4Recomp)",
+  game: "Wario Land 4",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-15" },
+  sources: ["https://github.com/Zaxaerith/WarioLand4Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Wario Land 4 is a 2001 platformer video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Wario Land 4 es un videojuego de plataformas de 2001 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Wario Land 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wario Land 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wario-land-4.svg",
+    alt: "Wario Land 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

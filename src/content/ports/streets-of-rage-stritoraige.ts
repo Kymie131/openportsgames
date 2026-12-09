@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetsOfRageStritoraige: Port = {
+  schema: "port",
+  id: "streets-of-rage-stritoraige",
+  title: "Streets of Rage (Stritoraige)",
+  game: "Streets of Rage",
+  developers: ["slex2jf"],
+  publisher: "Sega",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-experimental", date: "2026-10-21" },
+  sources: ["https://github.com/slex2jf/STRITORAIGE"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Streets of Rage is a 1991 fighting video game published by Sega for Sega Mega Drive / Genesis.",
+  summaryEs: "Streets of Rage es un videojuego de lucha de 1991 publicado por Sega para Sega Mega Drive / Genesis.",
+  notes: "Fan-made source port of Streets of Rage. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Streets of Rage. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/streets-of-rage.svg",
+    alt: "Streets of Rage (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

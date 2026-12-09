@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoViceCityStoriesVcspc: Port = {
+  schema: "port",
+  id: "grand-theft-auto-vice-city-stories-vcspc",
+  title: "Grand Theft Auto: Vice City Stories (VCSPC)",
+  game: "Grand Theft Auto: Vice City Stories",
+  developers: ["vancevcs"],
+  publisher: "Rockstar Games",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.10.15", date: "2026-10-15" },
+  sources: ["https://github.com/vancevcs/VCSPC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Grand Theft Auto: Vice City Stories is a 2006 open-world video game published by Rockstar Games for PlayStation Portable.",
+  summaryEs: "Grand Theft Auto: Vice City Stories es un videojuego de mundo abierto de 2006 publicado por Rockstar Games para PlayStation Portable.",
+  notes: "Fan-made source port of Grand Theft Auto: Vice City Stories. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto: Vice City Stories. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-vice-city-stories.svg",
+    alt: "Grand Theft Auto: Vice City Stories (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

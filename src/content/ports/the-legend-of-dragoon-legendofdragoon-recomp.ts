@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfDragoonLegendofdragoonRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-dragoon-legendofdragoon-recomp",
+  title: "The Legend of Dragoon (LegendOfDragoon Recomp)",
+  game: "The Legend of Dragoon",
+  developers: ["Benexdrake"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-24" },
+  sources: ["https://github.com/Benexdrake/LegendOfDragoon-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "The Legend of Dragoon is a 1999 role-playing video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "The Legend of Dragoon es un videojuego de rol de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of The Legend of Dragoon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Dragoon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-dragoon.svg",
+    alt: "The Legend of Dragoon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

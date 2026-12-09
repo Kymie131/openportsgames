@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemFortuneSWeaveCrest: Port = {
+  schema: "port",
+  id: "fire-emblem-fortune-s-weave-crest",
+  title: "Fire Emblem: Fortune's Weave (Crest)",
+  game: "Fire Emblem: Fortune's Weave",
+  developers: ["Dittobyte"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-08" },
+  sources: ["https://github.com/Dittobyte/Crest"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Fire Emblem: Fortune's Weave is a 2026 strategy video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Fire Emblem: Fortune's Weave es un videojuego de estrategia de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of Fire Emblem: Fortune's Weave. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: Fortune's Weave. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-fortune-s-weave.svg",
+    alt: "Fire Emblem: Fortune's Weave (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

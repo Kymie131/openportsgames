@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const twilightPrincessHdRecompWindows: Port = {
+  schema: "port",
+  id: "twilight-princess-hd-recomp-windows",
+  title: "Twilight Princess Hd Recomp Windows",
+  game: "The Legend of Zelda: Twilight Princess HD",
+  developers: ["buasfe"],
+  publisher: "Nintendo",
+  originalYear: 2016,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-windows-setup.1", date: "2026-11-25" },
+  sources: ["https://github.com/buasfe/twilight-princess-hd-recomp-windows"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii U"],
+  summary: "The Legend of Zelda: Twilight Princess HD is a 2016 action-adventure video game published by Nintendo for Wii U.",
+  summaryEs: "The Legend of Zelda: Twilight Princess HD es un videojuego de acción y aventura de 2016 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of The Legend of Zelda: Twilight Princess HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Twilight Princess HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-twilight-princess-hd.svg",
+    alt: "The Legend of Zelda: Twilight Princess HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

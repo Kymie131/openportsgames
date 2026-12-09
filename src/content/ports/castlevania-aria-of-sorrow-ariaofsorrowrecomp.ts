@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaAriaOfSorrowAriaofsorrowrecomp: Port = {
+  schema: "port",
+  id: "castlevania-aria-of-sorrow-ariaofsorrowrecomp",
+  title: "Castlevania: Aria of Sorrow (AriaOfSorrowRecomp)",
+  game: "Castlevania: Aria of Sorrow",
+  developers: ["ZNRiver"],
+  publisher: "Konami",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-07" },
+  sources: ["https://github.com/ZNRiver/AriaOfSorrowRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Castlevania: Aria of Sorrow is a 2003 action-adventure video game published by Konami for Game Boy Advance.",
+  summaryEs: "Castlevania: Aria of Sorrow es un videojuego de acción y aventura de 2003 publicado por Konami para Game Boy Advance.",
+  notes: "Fan-made source port of Castlevania: Aria of Sorrow. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania: Aria of Sorrow. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-aria-of-sorrow.svg",
+    alt: "Castlevania: Aria of Sorrow (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

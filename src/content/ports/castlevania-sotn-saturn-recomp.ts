@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaSotnSaturnRecomp: Port = {
+  schema: "port",
+  id: "castlevania-sotn-saturn-recomp",
+  title: "Castlevania SOTN Saturn Recomp",
+  game: "Castlevania: Symphony of the Night",
+  developers: ["Neguchads"],
+  publisher: "Konami",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-11-22" },
+  sources: ["https://github.com/Neguchads/csotn-saturn-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Saturn"],
+  summary: "Castlevania: Symphony of the Night is a 1997 action-adventure video game published by Konami for Sega Saturn.",
+  summaryEs: "Castlevania: Symphony of the Night es un videojuego de acción y aventura de 1997 publicado por Konami para Sega Saturn.",
+  notes: "Fan-made source port of Castlevania: Symphony of the Night. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania: Symphony of the Night. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-symphony-of-the-night.svg",
+    alt: "Castlevania: Symphony of the Night (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

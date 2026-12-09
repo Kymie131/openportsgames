@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowTowerRecomp: Port = {
+  schema: "port",
+  id: "shadow-tower-recomp",
+  title: "Shadow Tower Recomp",
+  game: "Shadow Tower",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Agetec",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/shadow-tower-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Shadow Tower is a 1998 role-playing video game published by Agetec for PlayStation.",
+  summaryEs: "Shadow Tower es un videojuego de rol de 1998 publicado por Agetec para PlayStation.",
+  notes: "Fan-made source port of Shadow Tower. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Shadow Tower. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/shadow-tower.svg",
+    alt: "Shadow Tower (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicTheHedgehogMasterSystem: Port = {
+  schema: "port",
+  id: "sonic-the-hedgehog-master-system",
+  title: "Sonic the Hedgehog (Master System)",
+  game: "Sonic the Hedgehog",
+  developers: ["mstan"],
+  publisher: "Sega",
+  originalYear: 1991,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.5", date: "2026-12-07" },
+  sources: ["https://github.com/mstan/SonicTheHedgehogSMSRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Master System"],
+  summary: "Sonic the Hedgehog is a 1991 platformer video game published by Sega for Sega Master System.",
+  summaryEs: "Sonic the Hedgehog es un videojuego de plataformas de 1991 publicado por Sega para Sega Master System.",
+  notes: "Fan-made recompilation of Sonic the Hedgehog. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Sonic the Hedgehog. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/sonic-the-hedgehog.svg",
+    alt: "Sonic the Hedgehog (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

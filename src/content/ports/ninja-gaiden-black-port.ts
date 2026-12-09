@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ninjaGaidenBlackPort: Port = {
+  schema: "port",
+  id: "ninja-gaiden-black-port",
+  title: "Ninja Gaiden Black Port",
+  game: "Ninja Gaiden Black",
+  developers: ["angeldev07"],
+  publisher: "Tecmo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.0", date: "2026-10-31" },
+  sources: ["https://github.com/angeldev07/ninja-gaiden-black-port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Ninja Gaiden Black is a 2005 action-adventure video game published by Tecmo for Xbox.",
+  summaryEs: "Ninja Gaiden Black es un videojuego de acción y aventura de 2005 publicado por Tecmo para Xbox.",
+  notes: "Fan-made source port of Ninja Gaiden Black. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ninja Gaiden Black. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ninja-gaiden-black.svg",
+    alt: "Ninja Gaiden Black (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

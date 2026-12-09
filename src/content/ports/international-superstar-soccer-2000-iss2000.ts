@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const internationalSuperstarSoccer2000Iss2000: Port = {
+  schema: "port",
+  id: "international-superstar-soccer-2000-iss2000",
+  title: "International Superstar Soccer 2000 (ISS2000)",
+  game: "International Superstar Soccer 2000",
+  developers: ["djultra64"],
+  publisher: "Konami",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.1", date: "2026-10-22" },
+  sources: ["https://github.com/djultra64/ISS2000"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "International Superstar Soccer 2000 is a 2000 sports video game published by Konami for Nintendo 64.",
+  summaryEs: "International Superstar Soccer 2000 es un videojuego de deportes de 2000 publicado por Konami para Nintendo 64.",
+  notes: "Fan-made recompilation of International Superstar Soccer 2000. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de International Superstar Soccer 2000. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/international-superstar-soccer-2000.svg",
+    alt: "International Superstar Soccer 2000 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

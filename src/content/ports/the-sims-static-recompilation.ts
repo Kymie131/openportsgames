@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSimsStaticRecompilation: Port = {
+  schema: "port",
+  id: "the-sims-static-recompilation",
+  title: "The Sims - Static Recompilation",
+  game: "The Sims",
+  developers: ["abilliontokens"],
+  publisher: "Electronic Arts",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-21" },
+  sources: ["https://github.com/abilliontokens/sims1-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "The Sims is a 2000 simulation video game published by Electronic Arts for Xbox.",
+  summaryEs: "The Sims es un videojuego de simulación de 2000 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made recompilation of The Sims. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Sims. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims.svg",
+    alt: "The Sims (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

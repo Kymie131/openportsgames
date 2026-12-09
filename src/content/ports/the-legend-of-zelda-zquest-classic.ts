@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaZquestClassic: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-zquest-classic",
+  title: "The Legend of Zelda (ZQuest Classic)",
+  game: "The Legend of Zelda",
+  developers: ["ZQuestClassic"],
+  publisher: "Nintendo",
+  originalYear: 1986,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.55.19", date: "2026-12-01" },
+  sources: ["https://github.com/ZQuestClassic/ZQuestClassic"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "The Legend of Zelda is a 1986 action-adventure video game published by Nintendo for Nintendo Entertainment System.",
+  summaryEs: "The Legend of Zelda es un videojuego de acción y aventura de 1986 publicado por Nintendo para Nintendo Entertainment System.",
+  notes: "Fan-made source port of The Legend of Zelda. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda.svg",
+    alt: "The Legend of Zelda (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

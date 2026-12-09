@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spiderMan2PcPort: Port = {
+  schema: "port",
+  id: "spider-man-2-pc-port",
+  title: "Spider-Man 2 - PC Port",
+  game: "Spider-Man 2",
+  developers: ["SickSartori"],
+  publisher: "Unknown",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-11-17" },
+  sources: ["https://github.com/SickSartori/sm2port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Spider-Man 2 is a 2004 open-world video game published by Unknown for Xbox.",
+  summaryEs: "Spider-Man 2 es un videojuego de mundo abierto de 2004 publicado por Unknown para Xbox.",
+  notes: "Fan-made source port of Spider-Man 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Spider-Man 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/spider-man-2.svg",
+    alt: "Spider-Man 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnout3TakedownBurnout3Recomp: Port = {
+  schema: "port",
+  id: "burnout-3-takedown-burnout3-recomp",
+  title: "Burnout 3: Takedown (Burnout3 Recomp)",
+  game: "Burnout 3: Takedown",
+  developers: ["apexJCL"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.1", date: "2026-12-04" },
+  sources: ["https://github.com/apexJCL/burnout3-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Burnout 3: Takedown is a 2004 racing video game published by Electronic Arts for Xbox.",
+  summaryEs: "Burnout 3: Takedown es un videojuego de carreras de 2004 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of Burnout 3: Takedown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Burnout 3: Takedown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/burnout-3-takedown.svg",
+    alt: "Burnout 3: Takedown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

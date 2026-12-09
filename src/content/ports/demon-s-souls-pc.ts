@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const demonSSoulsPc: Port = {
+  schema: "port",
+  id: "demon-s-souls-pc",
+  title: "Demon's Souls PC",
+  game: "Demon's Souls",
+  developers: ["Razoc"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.7", date: "2026-11-27" },
+  sources: ["https://github.com/Razoc/DemonsSoulsPC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 5"],
+  summary: "Demon's Souls is a 2009 role-playing video game published by Sony Computer Entertainment for PlayStation 5.",
+  summaryEs: "Demon's Souls es un videojuego de rol de 2009 publicado por Sony Computer Entertainment para PlayStation 5.",
+  notes: "Fan-made source port of Demon's Souls. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Demon's Souls. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/demon-s-souls.svg",
+    alt: "Demon's Souls (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

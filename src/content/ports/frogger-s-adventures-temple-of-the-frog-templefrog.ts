@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const froggerSAdventuresTempleOfTheFrogTemplefrog: Port = {
+  schema: "port",
+  id: "frogger-s-adventures-temple-of-the-frog-templefrog",
+  title: "Frogger's Adventures: Temple of the Frog (TempleFrog)",
+  game: "Frogger's Adventures: Temple of the Frog",
+  developers: ["devall96"],
+  publisher: "Konami",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-11-28" },
+  sources: ["https://github.com/devall96/TempleFrog"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Frogger's Adventures: Temple of the Frog is a 2001 action-adventure video game published by Konami for Game Boy Advance.",
+  summaryEs: "Frogger's Adventures: Temple of the Frog es un videojuego de acción y aventura de 2001 publicado por Konami para Game Boy Advance.",
+  notes: "Fan-made source port of Frogger's Adventures: Temple of the Frog. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Frogger's Adventures: Temple of the Frog. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/frogger-s-adventures-temple-of-the-frog.svg",
+    alt: "Frogger's Adventures: Temple of the Frog (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

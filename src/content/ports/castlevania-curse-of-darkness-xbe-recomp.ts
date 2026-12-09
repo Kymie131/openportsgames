@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaCurseOfDarknessXbeRecomp: Port = {
+  schema: "port",
+  id: "castlevania-curse-of-darkness-xbe-recomp",
+  title: "Castlevania: Curse of Darkness - XBE Recomp",
+  game: "Castlevania: Curse of Darkness",
+  developers: ["jmafort"],
+  publisher: "Konami",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.15.0", date: "2026-11-30" },
+  sources: ["https://github.com/jmafort/CastlevaniaCOD-PC"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Castlevania: Curse of Darkness is a 2005 action-adventure video game published by Konami for Xbox.",
+  summaryEs: "Castlevania: Curse of Darkness es un videojuego de acción y aventura de 2005 publicado por Konami para Xbox.",
+  notes: "Fan-made recompilation of Castlevania: Curse of Darkness. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Castlevania: Curse of Darkness. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-curse-of-darkness.svg",
+    alt: "Castlevania: Curse of Darkness (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

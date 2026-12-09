@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const farCryInstinctsRecomp: Port = {
+  schema: "port",
+  id: "far-cry-instincts-recomp",
+  title: "Far Cry Instincts Recomp",
+  game: "Far Cry Instincts",
+  developers: ["bassobr"],
+  publisher: "Unknown",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.1", date: "2026-11-13" },
+  sources: ["https://github.com/bassobr/Far-Cry-Instincts-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Far Cry Instincts is a 2005 open-world video game published by Unknown for Xbox.",
+  summaryEs: "Far Cry Instincts es un videojuego de mundo abierto de 2005 publicado por Unknown para Xbox.",
+  notes: "Fan-made source port of Far Cry Instincts. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Far Cry Instincts. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/far-cry-instincts.svg",
+    alt: "Far Cry Instincts (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

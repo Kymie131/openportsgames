@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dbzInfiniteWorldRecomp: Port = {
+  schema: "port",
+  id: "dbz-infinite-world-recomp",
+  title: "DBZ: Infinite World Recomp",
+  game: "Dragon Ball Z: Infinite World",
+  developers: ["TheSlackbringer"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.2", date: "2026-11-08" },
+  sources: ["https://github.com/TheSlackbringer/dbziw-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Infinite World is a 2008 fighting video game published by Bandai Namco Games for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Infinite World es un videojuego de lucha de 2008 publicado por Bandai Namco Games para PlayStation 2.",
+  notes: "Fan-made source port of Dragon Ball Z: Infinite World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Infinite World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-infinite-world.svg",
+    alt: "Dragon Ball Z: Infinite World (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

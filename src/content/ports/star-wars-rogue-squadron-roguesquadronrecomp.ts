@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starWarsRogueSquadronRoguesquadronrecomp: Port = {
+  schema: "port",
+  id: "star-wars-rogue-squadron-roguesquadronrecomp",
+  title: "Star Wars: Rogue Squadron (RogueSquadronRecomp)",
+  game: "Star Wars: Rogue Squadron",
+  developers: ["AndrewDiess"],
+  publisher: "LucasArts",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-11-27" },
+  sources: ["https://github.com/Imadynamo/RogueSquadronRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Star Wars: Rogue Squadron is a 1998 action-adventure video game published by LucasArts for Nintendo 64.",
+  summaryEs: "Star Wars: Rogue Squadron es un videojuego de acción y aventura de 1998 publicado por LucasArts para Nintendo 64.",
+  notes: "Fan-made source port of Star Wars: Rogue Squadron. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Star Wars: Rogue Squadron. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/star-wars-rogue-squadron.svg",
+    alt: "Star Wars: Rogue Squadron (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

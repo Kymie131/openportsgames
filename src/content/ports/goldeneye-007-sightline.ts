@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const goldeneye007Sightline: Port = {
+  schema: "port",
+  id: "goldeneye-007-sightline",
+  title: "GoldenEye 007 (Sightline)",
+  game: "GoldenEye 007",
+  developers: ["mscrnt"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-11-29" },
+  sources: ["https://github.com/mscrnt/Sightline"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "GoldenEye 007 is a 1997 shooter video game published by Nintendo for Nintendo 64.",
+  summaryEs: "GoldenEye 007 es un videojuego de disparos de 1997 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of GoldenEye 007. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de GoldenEye 007. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/goldeneye-007.svg",
+    alt: "GoldenEye 007 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

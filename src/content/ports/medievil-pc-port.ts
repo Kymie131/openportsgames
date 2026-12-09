@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const medievilPcPort: Port = {
+  schema: "port",
+  id: "medievil-pc-port",
+  title: "MediEvil PC Port",
+  game: "MediEvil",
+  developers: ["BevelTipDrip"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.5.1", date: "2026-11-25" },
+  sources: ["https://github.com/BevelTipDrip/medievil-dans-revival"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "MediEvil is a 2019 action-adventure video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "MediEvil es un videojuego de acción y aventura de 2019 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of MediEvil. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de MediEvil. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/medievil.svg",
+    alt: "MediEvil (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

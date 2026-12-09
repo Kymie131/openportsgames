@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sawIiFleshBloodMattCodeD: Port = {
+  schema: "port",
+  id: "saw-ii-flesh-blood-matt-code-d",
+  title: "Saw II: Flesh & Blood (Matt-code-d)",
+  game: "Saw II: Flesh & Blood",
+  developers: ["Matt-code-d"],
+  publisher: "Konami",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.10", date: "2026-11-04" },
+  sources: ["https://github.com/Matt-code-d/Saw2Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Saw II: Flesh & Blood is a 2010 action-adventure video game published by Konami for Xbox 360.",
+  summaryEs: "Saw II: Flesh & Blood es un videojuego de acción y aventura de 2010 publicado por Konami para Xbox 360.",
+  notes: "Fan-made recompilation of Saw II: Flesh & Blood. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Saw II: Flesh & Blood. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/saw-ii-flesh-blood.svg",
+    alt: "Saw II: Flesh & Blood (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

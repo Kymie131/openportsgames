@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidFusionZaxaerith: Port = {
+  schema: "port",
+  id: "metroid-fusion-zaxaerith",
+  title: "Metroid Fusion (Zaxaerith)",
+  game: "Metroid Fusion",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-02" },
+  sources: ["https://github.com/Zaxaerith/MetroidFusionRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Metroid Fusion is a 2002 shooter video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Metroid Fusion es un videojuego de disparos de 2002 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made recompilation of Metroid Fusion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metroid Fusion. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metroid-fusion.svg",
+    alt: "Metroid Fusion (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

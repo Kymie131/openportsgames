@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const defJamVendettaRemixPublic: Port = {
+  schema: "port",
+  id: "def-jam-vendetta-remix-public",
+  title: "Def Jam Vendetta Remix Public",
+  game: "Def Jam Vendetta",
+  developers: ["mechplaysgames"],
+  publisher: "EA Sports BIG",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.5-test", date: "2026-12-05" },
+  sources: ["https://github.com/mechplaysgames/Def-Jam-Vendetta-Remix-Public"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Def Jam Vendetta is a 2003 fighting video game published by EA Sports BIG for PlayStation 2.",
+  summaryEs: "Def Jam Vendetta es un videojuego de lucha de 2003 publicado por EA Sports BIG para PlayStation 2.",
+  notes: "Fan-made source port of Def Jam Vendetta. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Def Jam Vendetta. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/def-jam-vendetta.svg",
+    alt: "Def Jam Vendetta (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

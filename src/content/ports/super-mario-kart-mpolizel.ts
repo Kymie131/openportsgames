@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioKartMpolizel: Port = {
+  schema: "port",
+  id: "super-mario-kart-mpolizel",
+  title: "Super Mario Kart (mpolizel)",
+  game: "Super Mario Kart",
+  developers: ["mpolizel"],
+  publisher: "Nintendo",
+  originalYear: 1992,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-04" },
+  sources: ["https://github.com/mpolizel/SMKSNESRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Mario Kart is a 1992 racing video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario Kart es un videojuego de carreras de 1992 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made recompilation of Super Mario Kart. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Mario Kart. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-kart.svg",
+    alt: "Super Mario Kart (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

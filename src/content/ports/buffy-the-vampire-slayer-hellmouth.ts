@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const buffyTheVampireSlayerHellmouth: Port = {
+  schema: "port",
+  id: "buffy-the-vampire-slayer-hellmouth",
+  title: "Buffy the Vampire Slayer (Hellmouth)",
+  game: "Buffy the Vampire Slayer",
+  developers: ["djrobson5"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-12-02" },
+  sources: ["https://github.com/djrobson5/Hellmouth-buffy-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Buffy the Vampire Slayer is a 2002 action-adventure video game published by Electronic Arts for Xbox.",
+  summaryEs: "Buffy the Vampire Slayer es un videojuego de acción y aventura de 2002 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of Buffy the Vampire Slayer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Buffy the Vampire Slayer. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/buffy-the-vampire-slayer.svg",
+    alt: "Buffy the Vampire Slayer (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

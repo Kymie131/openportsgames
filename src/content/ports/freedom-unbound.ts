@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const freedomUnbound: Port = {
+  schema: "port",
+  id: "freedom-unbound",
+  title: "Freedom Unbound",
+  game: "Monster Hunter Freedom Unite",
+  developers: ["Dudux42"],
+  publisher: "Capcom",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6-alpha", date: "2026-10-31" },
+  sources: ["https://github.com/Dudux42/FreedomUnbound"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Monster Hunter Freedom Unite is a 2008 role-playing video game published by Capcom for PlayStation Portable.",
+  summaryEs: "Monster Hunter Freedom Unite es un videojuego de rol de 2008 publicado por Capcom para PlayStation Portable.",
+  notes: "Fan-made recompilation of Monster Hunter Freedom Unite. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Monster Hunter Freedom Unite. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-freedom-unite.svg",
+    alt: "Monster Hunter Freedom Unite (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

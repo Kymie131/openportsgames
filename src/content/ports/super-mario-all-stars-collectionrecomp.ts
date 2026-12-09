@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioAllStarsCollectionrecomp: Port = {
+  schema: "port",
+  id: "super-mario-all-stars-collectionrecomp",
+  title: "Super Mario All-Stars (CollectionRecomp)",
+  game: "Super Mario All-Stars",
+  developers: ["SatellaGuyAlt"],
+  publisher: "Nintendo",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2", date: "2026-10-04" },
+  sources: ["https://github.com/SatellaGuyAlt/CollectionRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Mario All-Stars is a 1993 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario All-Stars es un videojuego de plataformas de 1993 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Super Mario All-Stars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario All-Stars. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-all-stars.svg",
+    alt: "Super Mario All-Stars (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaChroniclesRecomp: Port = {
+  schema: "port",
+  id: "castlevania-chronicles-recomp",
+  title: "Castlevania Chronicles Recomp",
+  game: "Castlevania Chronicles",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Konami",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/castlevania-chronicles-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Castlevania Chronicles is a 1993 platformer video game published by Konami for PlayStation.",
+  summaryEs: "Castlevania Chronicles es un videojuego de plataformas de 1993 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Castlevania Chronicles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania Chronicles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-chronicles.svg",
+    alt: "Castlevania Chronicles (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const midtownMadness3MidtownMadness3StaticRecompilationTaxidriverhk: Port = {
+  schema: "port",
+  id: "midtown-madness-3-midtown-madness-3-static-recompilation-taxidriverhk",
+  title: "Midtown Madness 3 — Midtown Madness 3 — Static Recompilation (taxidriverhk)",
+  game: "Midtown Madness 3",
+  developers: ["xbox-games-recomp"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.5", date: "2026-11-20" },
+  sources: ["https://github.com/xbox-games-recomp/mm3recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Midtown Madness 3 is a 2003 racing video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Midtown Madness 3 es un videojuego de carreras de 2003 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Midtown Madness 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Midtown Madness 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/midtown-madness-3.svg",
+    alt: "Midtown Madness 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

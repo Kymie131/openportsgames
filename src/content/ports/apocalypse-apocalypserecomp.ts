@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const apocalypseApocalypserecomp: Port = {
+  schema: "port",
+  id: "apocalypse-apocalypserecomp",
+  title: "Apocalypse (ApocalypseRecomp)",
+  game: "Apocalypse",
+  developers: ["RFarrow9"],
+  publisher: "Activision",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-09-26" },
+  sources: ["https://github.com/RFarrow9/ApocalypseRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Apocalypse is a 1998 shooter video game published by Activision for PlayStation.",
+  summaryEs: "Apocalypse es un videojuego de disparos de 1998 publicado por Activision para PlayStation.",
+  notes: "Fan-made source port of Apocalypse. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Apocalypse. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/apocalypse.svg",
+    alt: "Apocalypse (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

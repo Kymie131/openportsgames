@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioGolfN64N64hub: Port = {
+  schema: "port",
+  id: "mario-golf-n64-n64hub",
+  title: "Mario Golf (N64) / n64hub",
+  game: "Mario Golf",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.81", date: "2026-12-07" },
+  sources: ["https://github.com/n64hub/mario-golf-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Mario Golf is a 1999 sports video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Mario Golf es un videojuego de deportes de 1999 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Mario Golf. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Golf. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-golf.svg",
+    alt: "Mario Golf (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

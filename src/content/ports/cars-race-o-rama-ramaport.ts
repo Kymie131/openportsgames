@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const carsRaceORamaRamaport: Port = {
+  schema: "port",
+  id: "cars-race-o-rama-ramaport",
+  title: "Cars: Race-O-Rama (RamaPort)",
+  game: "Cars: Race-O-Rama",
+  developers: ["afkarxyz"],
+  publisher: "THQ",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-08" },
+  sources: ["https://github.com/afkarxyz/RamaPort"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 3"],
+  summary: "Cars: Race-O-Rama is a 2009 racing video game published by THQ for PlayStation 3.",
+  summaryEs: "Cars: Race-O-Rama es un videojuego de carreras de 2009 publicado por THQ para PlayStation 3.",
+  notes: "Fan-made source port of Cars: Race-O-Rama. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Cars: Race-O-Rama. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cars-race-o-rama.svg",
+    alt: "Cars: Race-O-Rama (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

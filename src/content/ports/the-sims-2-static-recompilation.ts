@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSims2StaticRecompilation: Port = {
+  schema: "port",
+  id: "the-sims-2-static-recompilation",
+  title: "The Sims 2 - Static Recompilation",
+  game: "The Sims 2",
+  developers: ["abilliontokens"],
+  publisher: "Electronic Arts",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-20" },
+  sources: ["https://github.com/abilliontokens/sims2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "The Sims 2 is a 2004 simulation video game published by Electronic Arts for Xbox.",
+  summaryEs: "The Sims 2 es un videojuego de simulación de 2004 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made recompilation of The Sims 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Sims 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-sims-2.svg",
+    alt: "The Sims 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

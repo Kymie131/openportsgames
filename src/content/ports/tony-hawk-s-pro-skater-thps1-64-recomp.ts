@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tonyHawkSProSkaterThps164Recomp: Port = {
+  schema: "port",
+  id: "tony-hawk-s-pro-skater-thps1-64-recomp",
+  title: "Tony Hawk's Pro Skater (THPS1 64 Recomp)",
+  game: "Tony Hawk's Pro Skater",
+  developers: ["THPS64Recomp"],
+  publisher: "Activision",
+  originalYear: 1999,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-08" },
+  sources: ["https://github.com/THPS64Recomp/THPS1-64Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Tony Hawk's Pro Skater is a 1999 sports video game published by Activision for Nintendo 64.",
+  summaryEs: "Tony Hawk's Pro Skater es un videojuego de deportes de 1999 publicado por Activision para Nintendo 64.",
+  notes: "Fan-made recompilation of Tony Hawk's Pro Skater. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tony Hawk's Pro Skater. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater.svg",
+    alt: "Tony Hawk's Pro Skater (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

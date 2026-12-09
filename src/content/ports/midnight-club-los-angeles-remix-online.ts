@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const midnightClubLosAngelesRemixOnline: Port = {
+  schema: "port",
+  id: "midnight-club-los-angeles-remix-online",
+  title: "Midnight Club: Los Angeles (Remix Online)",
+  game: "Midnight Club: Los Angeles",
+  developers: ["Razgriz1232"],
+  publisher: "Rockstar Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.15", date: "2026-12-08" },
+  sources: ["https://github.com/Razgriz1232/mcla-online-releases"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Midnight Club: Los Angeles is a 2008 racing video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Midnight Club: Los Angeles es un videojuego de carreras de 2008 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made source port of Midnight Club: Los Angeles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Midnight Club: Los Angeles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/midnight-club-los-angeles.svg",
+    alt: "Midnight Club: Los Angeles (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

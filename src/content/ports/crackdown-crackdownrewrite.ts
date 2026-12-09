@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crackdownCrackdownrewrite: Port = {
+  schema: "port",
+  id: "crackdown-crackdownrewrite",
+  title: "Crackdown (CrackdownRewrite)",
+  game: "Crackdown",
+  developers: ["GaetanVigner"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.11.26", date: "2026-11-27" },
+  sources: ["https://github.com/GaetanVigner/CrackdownRewrite"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Crackdown is a 2007 open-world video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Crackdown es un videojuego de mundo abierto de 2007 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Crackdown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crackdown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crackdown.svg",
+    alt: "Crackdown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

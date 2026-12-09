@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const justiceLeagueHeroesJusticeleagueheroesXboxrecomp: Port = {
+  schema: "port",
+  id: "justice-league-heroes-justiceleagueheroes-xboxrecomp",
+  title: "Justice League Heroes (JusticeLeagueHeroes XboxRecomp)",
+  game: "Justice League Heroes",
+  developers: ["xDevilRob"],
+  publisher: "Warner Bros. Games",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-rc1", date: "2026-10-22" },
+  sources: ["https://github.com/xDevilRob/JusticeLeagueHeroes-XboxRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Justice League Heroes is a 2006 action-adventure video game published by Warner Bros. Games for Xbox.",
+  summaryEs: "Justice League Heroes es un videojuego de acción y aventura de 2006 publicado por Warner Bros. Games para Xbox.",
+  notes: "Fan-made source port of Justice League Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Justice League Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/justice-league-heroes.svg",
+    alt: "Justice League Heroes (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

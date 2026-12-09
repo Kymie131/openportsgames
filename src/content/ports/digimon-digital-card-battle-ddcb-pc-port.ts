@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonDigitalCardBattleDdcbPcPort: Port = {
+  schema: "port",
+  id: "digimon-digital-card-battle-ddcb-pc-port",
+  title: "Digimon Digital Card Battle (DDCB PC Port)",
+  game: "Digimon Digital Card Battle",
+  developers: ["gascarcella"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-28" },
+  sources: ["https://github.com/gascarcella/ddcb-pc_port"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Digimon Digital Card Battle is a 2000 action-adventure video game published by Unknown for PlayStation.",
+  summaryEs: "Digimon Digital Card Battle es un videojuego de acción y aventura de 2000 publicado por Unknown para PlayStation.",
+  notes: "Fan-made source port of Digimon Digital Card Battle. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon Digital Card Battle. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/digimon-digital-card-battle.svg",
+    alt: "Digimon Digital Card Battle (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

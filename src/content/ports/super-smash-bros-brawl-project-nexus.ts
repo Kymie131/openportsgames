@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superSmashBrosBrawlProjectNexus: Port = {
+  schema: "port",
+  id: "super-smash-bros-brawl-project-nexus",
+  title: "Super Smash Bros. Brawl (Project Nexus)",
+  game: "Super Smash Bros. Brawl",
+  developers: ["760hdz-creator"],
+  publisher: "Nintendo",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.22", date: "2026-12-02" },
+  sources: ["https://github.com/760hdz-creator/Project-Nexus"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Super Smash Bros. Brawl is a 2008 fighting video game published by Nintendo for Wii.",
+  summaryEs: "Super Smash Bros. Brawl es un videojuego de lucha de 2008 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Super Smash Bros. Brawl. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. Brawl. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros-brawl.svg",
+    alt: "Super Smash Bros. Brawl (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

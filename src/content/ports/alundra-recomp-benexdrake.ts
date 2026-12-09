@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const alundraRecompBenexdrake: Port = {
+  schema: "port",
+  id: "alundra-recomp-benexdrake",
+  title: "Alundra Recomp",
+  game: "Alundra",
+  developers: ["Benexdrake"],
+  publisher: "Psygnosis",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-24" },
+  sources: ["https://github.com/Benexdrake/Alundra-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Alundra is a 1997 action-adventure video game published by Psygnosis for PlayStation.",
+  summaryEs: "Alundra es un videojuego de acción y aventura de 1997 publicado por Psygnosis para PlayStation.",
+  notes: "Fan-made source port of Alundra. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Alundra. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/alundra.svg",
+    alt: "Alundra (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

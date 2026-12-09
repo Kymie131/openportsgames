@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ssxRecompiled: Port = {
+  schema: "port",
+  id: "ssx-recompiled",
+  title: "SSX Recompiled",
+  game: "SSX",
+  developers: ["VirtuaQuest"],
+  publisher: "EA Sports",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-11-11" },
+  sources: ["https://github.com/VirtuaQuest/SSX-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "SSX is a 2012 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "SSX es un videojuego de deportes de 2012 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made source port of SSX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de SSX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ssx.svg",
+    alt: "SSX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

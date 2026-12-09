@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crash3WarpedRecompiled: Port = {
+  schema: "port",
+  id: "crash-3-warped-recompiled",
+  title: "Crash 3 Warped Recompiled",
+  game: "Crash Bandicoot 3: Warped",
+  developers: ["Westseax"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-16" },
+  sources: ["https://github.com/Westseax/Crash3-Warped-Recompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Crash Bandicoot 3: Warped is a 1998 platformer video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Crash Bandicoot 3: Warped es un videojuego de plataformas de 1998 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Crash Bandicoot 3: Warped. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot 3: Warped. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crash-bandicoot-3-warped.svg",
+    alt: "Crash Bandicoot 3: Warped (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

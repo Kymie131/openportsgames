@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectBlueMoon: Port = {
+  schema: "port",
+  id: "project-blue-moon",
+  title: "Project Blue Moon",
+  game: "TSUKIHIME -A piece of blue glass moon-",
+  developers: ["Waffle631"],
+  publisher: "Type-Moon",
+  originalYear: 2021,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha", date: "2026-11-01" },
+  sources: ["https://github.com/Waffle631/Project-Blue-Moon"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "TSUKIHIME -A piece of blue glass moon- is a 2021 role-playing video game published by Type-Moon for PlayStation 4.",
+  summaryEs: "TSUKIHIME -A piece of blue glass moon- es un videojuego de rol de 2021 publicado por Type-Moon para PlayStation 4.",
+  notes: "Fan-made source port of TSUKIHIME -A piece of blue glass moon-. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de TSUKIHIME -A piece of blue glass moon-. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tsukihime-a-piece-of-blue-glass-moon.svg",
+    alt: "TSUKIHIME -A piece of blue glass moon- (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

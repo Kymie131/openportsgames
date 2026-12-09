@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const americaSArmyRiseOfASoldierRecomp: Port = {
+  schema: "port",
+  id: "america-s-army-rise-of-a-soldier-recomp",
+  title: "America's Army: Rise of a Soldier Recomp",
+  game: "America's Army: Rise of a Soldier",
+  developers: ["possessed1911"],
+  publisher: "Ubisoft",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0.3", date: "2026-11-13" },
+  sources: ["https://github.com/possessed1911/AAROAS-XBERecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "America's Army: Rise of a Soldier is a 2005 shooter video game published by Ubisoft for Xbox.",
+  summaryEs: "America's Army: Rise of a Soldier es un videojuego de disparos de 2005 publicado por Ubisoft para Xbox.",
+  notes: "Fan-made source port of America's Army: Rise of a Soldier. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de America's Army: Rise of a Soldier. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/america-s-army-rise-of-a-soldier.svg",
+    alt: "America's Army: Rise of a Soldier (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAuto2Recomp: Port = {
+  schema: "port",
+  id: "grand-theft-auto-2-recomp",
+  title: "Grand Theft Auto 2 Recomp",
+  game: "Grand Theft Auto 2",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Rockstar Games",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/grand-theft-auto-2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Grand Theft Auto 2 is a 2000 open-world video game published by Rockstar Games for PlayStation.",
+  summaryEs: "Grand Theft Auto 2 es un videojuego de mundo abierto de 2000 publicado por Rockstar Games para PlayStation.",
+  notes: "Fan-made source port of Grand Theft Auto 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto-2.svg",
+    alt: "Grand Theft Auto 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

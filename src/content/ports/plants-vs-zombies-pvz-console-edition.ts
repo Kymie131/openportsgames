@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const plantsVsZombiesPvzConsoleEdition: Port = {
+  schema: "port",
+  id: "plants-vs-zombies-pvz-console-edition",
+  title: "Plants vs. Zombies (PvZ Console Edition)",
+  game: "Plants vs. Zombies",
+  developers: ["ITSeniy"],
+  publisher: "PopCap Games",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.0", date: "2026-10-15" },
+  sources: ["https://github.com/ITSeniy/pvz-console-edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Plants vs. Zombies is a 2009 puzzle video game published by PopCap Games for Xbox 360.",
+  summaryEs: "Plants vs. Zombies es un videojuego de puzles de 2009 publicado por PopCap Games para Xbox 360.",
+  notes: "Fan-made recompilation of Plants vs. Zombies. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Plants vs. Zombies. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/plants-vs-zombies.svg",
+    alt: "Plants vs. Zombies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tableTennisPc: Port = {
+  schema: "port",
+  id: "table-tennis-pc",
+  title: "Table Tennis PC",
+  game: "Rockstar Games presents Table Tennis",
+  developers: ["davidptrssvea"],
+  publisher: "Unknown",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.0", date: "2026-11-16" },
+  sources: ["https://github.com/davidptrssvea/Table-Tennis-Rockstar-PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Rockstar Games presents Table Tennis is a 2006 action-adventure video game published by Unknown for Xbox 360.",
+  summaryEs: "Rockstar Games presents Table Tennis es un videojuego de acción y aventura de 2006 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made recompilation of Rockstar Games presents Table Tennis. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Rockstar Games presents Table Tennis. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rockstar-games-presents-table-tennis.svg",
+    alt: "Rockstar Games presents Table Tennis (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theBigs2Recompiled: Port = {
+  schema: "port",
+  id: "the-bigs-2-recompiled",
+  title: "The Bigs 2 Recompiled",
+  game: "The Bigs 2",
+  developers: ["mdomangue26"],
+  publisher: "2K Sports",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6", date: "2026-12-03" },
+  sources: ["https://github.com/mdomangue26/The-Bigs-2-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "The Bigs 2 is a 2009 sports video game published by 2K Sports for Xbox 360.",
+  summaryEs: "The Bigs 2 es un videojuego de deportes de 2009 publicado por 2K Sports para Xbox 360.",
+  notes: "Fan-made recompilation of The Bigs 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Bigs 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-bigs-2.svg",
+    alt: "The Bigs 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

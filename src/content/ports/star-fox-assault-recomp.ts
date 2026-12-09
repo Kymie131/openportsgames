@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starFoxAssaultRecomp: Port = {
+  schema: "port",
+  id: "star-fox-assault-recomp",
+  title: "Star Fox Assault Recomp",
+  game: "Star Fox Assault",
+  developers: ["xSNAIRZx"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-rc.9", date: "2026-11-29" },
+  sources: ["https://github.com/xSNAIRZx/star-fox-assault-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Star Fox Assault is a 2005 shooter video game published by Nintendo for GameCube.",
+  summaryEs: "Star Fox Assault es un videojuego de disparos de 2005 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Star Fox Assault. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Star Fox Assault. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/star-fox-assault.svg",
+    alt: "Star Fox Assault (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

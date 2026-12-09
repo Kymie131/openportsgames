@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const boomBoomRocketRevolution: Port = {
+  schema: "port",
+  id: "boom-boom-rocket-revolution",
+  title: "Boom Boom Rocket Revolution",
+  game: "Boom Boom Rocket",
+  developers: ["CorrieDivitt"],
+  publisher: "Electronic Arts",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-12-03" },
+  sources: ["https://github.com/CorrieDivitt/BoomBoomRocketRevolution"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Boom Boom Rocket is a 2007 music video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Boom Boom Rocket es un videojuego de música de 2007 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Boom Boom Rocket. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Boom Boom Rocket. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/boom-boom-rocket.svg",
+    alt: "Boom Boom Rocket (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

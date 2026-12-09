@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const maxPayne3Mp3Pc: Port = {
+  schema: "port",
+  id: "max-payne-3-mp3-pc",
+  title: "Max Payne 3 (MP3 PC)",
+  game: "Max Payne 3",
+  developers: ["iHaiDeeZ"],
+  publisher: "Rockstar Games",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.00", date: "2026-11-06" },
+  sources: ["https://github.com/iHaiDeeZ/MP3-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Max Payne 3 is a 2012 shooter video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Max Payne 3 es un videojuego de disparos de 2012 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made source port of Max Payne 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Max Payne 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/max-payne-3.svg",
+    alt: "Max Payne 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

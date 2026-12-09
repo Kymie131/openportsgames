@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metalSlugXRecompAlmazproud: Port = {
+  schema: "port",
+  id: "metal-slug-x-recomp-almazproud",
+  title: "Metal Slug X Recomp",
+  game: "Metal Slug X",
+  developers: ["AlmazProud"],
+  publisher: "SNK",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.0", date: "2026-10-27" },
+  sources: ["https://github.com/AlmazProud/metal-slug-x-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Metal Slug X is a 1999 shooter video game published by SNK for Arcade.",
+  summaryEs: "Metal Slug X es un videojuego de disparos de 1999 publicado por SNK para Arcade.",
+  notes: "Fan-made source port of Metal Slug X. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Metal Slug X. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/metal-slug-x.svg",
+    alt: "Metal Slug X (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

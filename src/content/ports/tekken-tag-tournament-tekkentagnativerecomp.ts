@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tekkenTagTournamentTekkentagnativerecomp: Port = {
+  schema: "port",
+  id: "tekken-tag-tournament-tekkentagnativerecomp",
+  title: "Tekken Tag Tournament (TekkenTagNativeRecomp)",
+  game: "Tekken Tag Tournament",
+  developers: ["Isaaki87"],
+  publisher: "Namco",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-05" },
+  sources: ["https://github.com/Isaaki87/TekkenTagNativeRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Tekken Tag Tournament is a 1999 fighting video game published by Namco for PlayStation 2.",
+  summaryEs: "Tekken Tag Tournament es un videojuego de lucha de 1999 publicado por Namco para PlayStation 2.",
+  notes: "Fan-made source port of Tekken Tag Tournament. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tekken Tag Tournament. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tekken-tag-tournament.svg",
+    alt: "Tekken Tag Tournament (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

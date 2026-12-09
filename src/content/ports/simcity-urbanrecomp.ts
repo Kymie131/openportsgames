@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const simcityUrbanrecomp: Port = {
+  schema: "port",
+  id: "simcity-urbanrecomp",
+  title: "SimCity (UrbanRecomp)",
+  game: "SimCity",
+  developers: ["blackerking"],
+  publisher: "Nintendo",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-09-23" },
+  sources: ["https://github.com/blackerking/UrbanRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "SimCity is a 1991 simulation video game published by Nintendo for Super Nintendo.",
+  summaryEs: "SimCity es un videojuego de simulación de 1991 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of SimCity. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de SimCity. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/simcity.svg",
+    alt: "SimCity (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

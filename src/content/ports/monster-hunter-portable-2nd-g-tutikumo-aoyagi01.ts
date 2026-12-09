@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunterPortable2ndGTutikumoAoyagi01: Port = {
+  schema: "port",
+  id: "monster-hunter-portable-2nd-g-tutikumo-aoyagi01",
+  title: "Monster Hunter Portable 2nd G — Tutikumo (Aoyagi01)",
+  game: "Monster Hunter Freedom Unite",
+  developers: ["Aoyagi01"],
+  publisher: "Capcom",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-10-07" },
+  sources: ["https://github.com/Aoyagi01/Tutikumo"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Monster Hunter Freedom Unite is a 2008 role-playing video game published by Capcom for PlayStation Portable.",
+  summaryEs: "Monster Hunter Freedom Unite es un videojuego de rol de 2008 publicado por Capcom para PlayStation Portable.",
+  notes: "Fan-made source port of Monster Hunter Freedom Unite. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Monster Hunter Freedom Unite. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-freedom-unite.svg",
+    alt: "Monster Hunter Freedom Unite (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const psxTekken3: Port = {
+  schema: "port",
+  id: "psx-tekken-3",
+  title: "Psx Tekken 3",
+  game: "Tekken 3",
+  developers: ["SomeoneIsWorking"],
+  publisher: "Namco",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-15" },
+  sources: ["https://github.com/SomeoneIsWorking/psx-tekken-3"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Tekken 3 is a 1998 fighting video game published by Namco for PlayStation.",
+  summaryEs: "Tekken 3 es un videojuego de lucha de 1998 publicado por Namco para PlayStation.",
+  notes: "Fan-made source port of Tekken 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tekken 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/tekken-3.svg",
+    alt: "Tekken 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bravelyEmerald: Port = {
+  schema: "port",
+  id: "bravely-emerald",
+  title: "Bravely Emerald",
+  game: "Pokémon Emerald",
+  developers: ["marcoscodas"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-11-29" },
+  sources: ["https://github.com/marcoscodas/bravely-emerald"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Pokémon Emerald is a 2004 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Pokémon Emerald es un videojuego de rol de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Pokémon Emerald. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Emerald. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-emerald.svg",
+    alt: "Pokémon Emerald (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

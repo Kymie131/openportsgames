@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const psxMegaManX4: Port = {
+  schema: "port",
+  id: "psx-mega-man-x4",
+  title: "Psx Mega Man X4",
+  game: "Mega Man X4",
+  developers: ["SomeoneIsWorking"],
+  publisher: "Capcom",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-15" },
+  sources: ["https://github.com/SomeoneIsWorking/psx-mega-man-x4"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man X4 is a 1997 platformer video game published by Capcom for PlayStation.",
+  summaryEs: "Mega Man X4 es un videojuego de plataformas de 1997 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Mega Man X4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mega Man X4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mega-man-x4.svg",
+    alt: "Mega Man X4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

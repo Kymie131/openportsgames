@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gearsOfWar2Gow2Recomp: Port = {
+  schema: "port",
+  id: "gears-of-war-2-gow2-recomp",
+  title: "Gears of War 2 (Gow2 Recomp)",
+  game: "Gears of War 2",
+  developers: ["cischi"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-01" },
+  sources: ["https://github.com/cischi/gow2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Gears of War 2 is a 2008 shooter video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Gears of War 2 es un videojuego de disparos de 2008 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Gears of War 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gears of War 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/gears-of-war-2.svg",
+    alt: "Gears of War 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilUmbrellaChroniclesRecomp: Port = {
+  schema: "port",
+  id: "resident-evil-umbrella-chronicles-recomp",
+  title: "Resident Evil Umbrella Chronicles Recomp",
+  game: "Resident Evil: The Umbrella Chronicles",
+  developers: ["darkuni"],
+  publisher: "Capcom",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-12" },
+  sources: ["https://github.com/darkuni/resident-evil-umbrella-chronicles-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Resident Evil: The Umbrella Chronicles is a 2007 shooter video game published by Capcom for Wii.",
+  summaryEs: "Resident Evil: The Umbrella Chronicles es un videojuego de disparos de 2007 publicado por Capcom para Wii.",
+  notes: "Fan-made source port of Resident Evil: The Umbrella Chronicles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resident Evil: The Umbrella Chronicles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resident-evil-the-umbrella-chronicles.svg",
+    alt: "Resident Evil: The Umbrella Chronicles (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

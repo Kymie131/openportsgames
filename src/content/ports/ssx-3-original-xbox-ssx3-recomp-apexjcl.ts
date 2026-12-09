@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ssx3OriginalXboxSsx3RecompApexjcl: Port = {
+  schema: "port",
+  id: "ssx-3-original-xbox-ssx3-recomp-apexjcl",
+  title: "SSX 3 (original Xbox) / ssx3-recomp (apexJCL)",
+  game: "SSX 3",
+  developers: ["apexJCL"],
+  publisher: "EA Sports Big",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.1", date: "2026-12-04" },
+  sources: ["https://github.com/apexJCL/ssx3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "SSX 3 is a 2003 action-adventure video game published by EA Sports Big for Xbox.",
+  summaryEs: "SSX 3 es un videojuego de acción y aventura de 2003 publicado por EA Sports Big para Xbox.",
+  notes: "Fan-made source port of SSX 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de SSX 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ssx-3.svg",
+    alt: "SSX 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yoKaiWatch4Ykw4recomp: Port = {
+  schema: "port",
+  id: "yo-kai-watch-4-ykw4recomp",
+  title: "Yo-kai Watch 4 (ykw4recomp)",
+  game: "Yo-kai Watch 4",
+  developers: ["hxgohxrr"],
+  publisher: "Level-5",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-30" },
+  sources: ["https://github.com/hxgohxrr/ykw4recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Yo-kai Watch 4 is a 2019 role-playing video game published by Level-5 for Nintendo Switch.",
+  summaryEs: "Yo-kai Watch 4 es un videojuego de rol de 2019 publicado por Level-5 para Nintendo Switch.",
+  notes: "Fan-made source port of Yo-kai Watch 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yo-kai Watch 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/yo-kai-watch-4.svg",
+    alt: "Yo-kai Watch 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

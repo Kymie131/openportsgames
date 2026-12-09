@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyViFfViRecomp: Port = {
+  schema: "port",
+  id: "final-fantasy-vi-ff-vi-recomp",
+  title: "Final Fantasy VI (FF VI Recomp)",
+  game: "Final Fantasy VI",
+  developers: ["aitorcachero"],
+  publisher: "Square",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-VI-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy VI is a 1994 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy VI es un videojuego de rol de 1994 publicado por Square para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy VI. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VI. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-vi.svg",
+    alt: "Final Fantasy VI (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

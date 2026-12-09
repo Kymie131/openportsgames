@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioLuigiSuperstarSagaMarioluigisuperstarsagarecomp: Port = {
+  schema: "port",
+  id: "mario-luigi-superstar-saga-marioluigisuperstarsagarecomp",
+  title: "Mario & Luigi: Superstar Saga (MarioLuigiSuperstarSagaRecomp)",
+  game: "Mario & Luigi: Superstar Saga",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1-preview", date: "2026-10-14" },
+  sources: ["https://github.com/Zaxaerith/MarioLuigiSuperstarSagaRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Mario & Luigi: Superstar Saga is a 2003 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Mario & Luigi: Superstar Saga es un videojuego de rol de 2003 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Mario & Luigi: Superstar Saga. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario & Luigi: Superstar Saga. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mario-luigi-superstar-saga.svg",
+    alt: "Mario & Luigi: Superstar Saga (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

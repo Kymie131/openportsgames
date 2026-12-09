@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mortalKombatShaolinMonksMksm: Port = {
+  schema: "port",
+  id: "mortal-kombat-shaolin-monks-mksm",
+  title: "Mortal Kombat: Shaolin Monks (MKSM)",
+  game: "Mortal Kombat: Shaolin Monks",
+  developers: ["lagando"],
+  publisher: "Midway Games",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6", date: "2026-12-06" },
+  sources: ["https://github.com/lagando/MKSM"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Mortal Kombat: Shaolin Monks is a 2005 fighting video game published by Midway Games for PlayStation 2.",
+  summaryEs: "Mortal Kombat: Shaolin Monks es un videojuego de lucha de 2005 publicado por Midway Games para PlayStation 2.",
+  notes: "Fan-made source port of Mortal Kombat: Shaolin Monks. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mortal Kombat: Shaolin Monks. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mortal-kombat-shaolin-monks.svg",
+    alt: "Mortal Kombat: Shaolin Monks (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

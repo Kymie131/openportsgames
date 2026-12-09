@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetFighterAlpha3RecompOmegakatana92: Port = {
+  schema: "port",
+  id: "street-fighter-alpha-3-recomp-omegakatana92",
+  title: "Street Fighter Alpha 3 Recomp",
+  game: "Street Fighter Alpha 3",
+  developers: ["omegakatana92"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.2", date: "2026-10-19" },
+  sources: ["https://github.com/omegakatana92/Street-Fighter-Alpha-3-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Street Fighter Alpha 3 is a 1998 fighting video game published by Capcom for Arcade.",
+  summaryEs: "Street Fighter Alpha 3 es un videojuego de lucha de 1998 publicado por Capcom para Arcade.",
+  notes: "Fan-made source port of Street Fighter Alpha 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Street Fighter Alpha 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3.svg",
+    alt: "Street Fighter Alpha 3 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

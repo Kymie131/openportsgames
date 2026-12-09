@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castleOfIllusionPort: Port = {
+  schema: "port",
+  id: "castle-of-illusion-port",
+  title: "Castle of Illusion Port",
+  game: "Castle of Illusion Starring Mickey Mouse",
+  developers: ["saphiron86"],
+  publisher: "Sega",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.0-beta", date: "2026-12-03" },
+  sources: ["https://github.com/saphiron86/castle-of-illusion-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Castle of Illusion Starring Mickey Mouse is a 2013 platformer video game published by Sega for Sega Mega Drive / Genesis.",
+  summaryEs: "Castle of Illusion Starring Mickey Mouse es un videojuego de plataformas de 2013 publicado por Sega para Sega Mega Drive / Genesis.",
+  notes: "Fan-made source port of Castle of Illusion Starring Mickey Mouse. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castle of Illusion Starring Mickey Mouse. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castle-of-illusion-starring-mickey-mouse.svg",
+    alt: "Castle of Illusion Starring Mickey Mouse (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

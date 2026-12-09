@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const puzzleLeagueRecomp: Port = {
+  schema: "port",
+  id: "puzzle-league-recomp",
+  title: "Puzzle League Recomp",
+  game: "Pokemon Puzzle League",
+  developers: ["brandongillespie17-jpg"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1-preview.20261124", date: "2026-11-24" },
+  sources: ["https://github.com/brandongillespie17-jpg/puzzle-league-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Pokemon Puzzle League is a 2000 role-playing video game published by Unknown for Nintendo 64.",
+  summaryEs: "Pokemon Puzzle League es un videojuego de rol de 2000 publicado por Unknown para Nintendo 64.",
+  notes: "Fan-made source port of Pokemon Puzzle League. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Puzzle League. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-puzzle-league.svg",
+    alt: "Pokemon Puzzle League (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

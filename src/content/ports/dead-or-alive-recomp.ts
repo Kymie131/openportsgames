@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAliveRecomp: Port = {
+  schema: "port",
+  id: "dead-or-alive-recomp",
+  title: "Dead Or Alive Recomp",
+  game: "Dead or Alive",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Tecmo",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/dead-or-alive-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Dead or Alive is a 1998 fighting video game published by Tecmo for PlayStation.",
+  summaryEs: "Dead or Alive es un videojuego de lucha de 1998 publicado por Tecmo para PlayStation.",
+  notes: "Fan-made source port of Dead or Alive. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dead or Alive. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive.svg",
+    alt: "Dead or Alive (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

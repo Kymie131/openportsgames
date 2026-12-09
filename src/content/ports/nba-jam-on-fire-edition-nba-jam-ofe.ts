@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nbaJamOnFireEditionNbaJamOfe: Port = {
+  schema: "port",
+  id: "nba-jam-on-fire-edition-nba-jam-ofe",
+  title: "NBA Jam: On Fire Edition (NBA Jam OFE+)",
+  game: "NBA Jam: On Fire Edition",
+  developers: ["DockingOnly"],
+  publisher: "EA Sports",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-08" },
+  sources: ["https://github.com/DockingOnly/nbajam-ofe-plus"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "NBA Jam: On Fire Edition is a 2011 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "NBA Jam: On Fire Edition es un videojuego de deportes de 2011 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made source port of NBA Jam: On Fire Edition. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de NBA Jam: On Fire Edition. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/nba-jam-on-fire-edition.svg",
+    alt: "NBA Jam: On Fire Edition (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

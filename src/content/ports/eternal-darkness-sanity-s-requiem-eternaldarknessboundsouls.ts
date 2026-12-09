@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const eternalDarknessSanitySRequiemEternaldarknessboundsouls: Port = {
+  schema: "port",
+  id: "eternal-darkness-sanity-s-requiem-eternaldarknessboundsouls",
+  title: "Eternal Darkness: Sanity's Requiem (EternalDarknessBoundSouls)",
+  game: "Eternal Darkness: Sanity's Requiem",
+  developers: ["The-Stone-and-Rock"],
+  publisher: "Nintendo",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-11-19" },
+  sources: ["https://github.com/The-Stone-and-Rock/EternalDarknessBoundSouls"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "Eternal Darkness: Sanity's Requiem is a 2002 action-adventure video game published by Nintendo for GameCube.",
+  summaryEs: "Eternal Darkness: Sanity's Requiem es un videojuego de acción y aventura de 2002 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Eternal Darkness: Sanity's Requiem. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Eternal Darkness: Sanity's Requiem. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/eternal-darkness-sanity-s-requiem.svg",
+    alt: "Eternal Darkness: Sanity's Requiem (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

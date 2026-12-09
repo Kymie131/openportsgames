@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const infamousSecondSonInfamousSecondSonPcEditionKam0n4ik: Port = {
+  schema: "port",
+  id: "infamous-second-son-infamous-second-son-pc-edition-kam0n4ik",
+  title: "inFAMOUS Second Son — inFAMOUS-Second-Son-PC-Edition (kam0n4ik)",
+  game: "inFAMOUS Second Son",
+  developers: ["kam0n4ik"],
+  publisher: "Sucker Punch Productions",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.10.28.3", date: "2026-10-28" },
+  sources: ["https://github.com/kam0n4ik/inFAMOUS-Second-Son-PC-Edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "inFAMOUS Second Son is a 2014 action-adventure video game published by Sucker Punch Productions for PlayStation 4.",
+  summaryEs: "inFAMOUS Second Son es un videojuego de acción y aventura de 2014 publicado por Sucker Punch Productions para PlayStation 4.",
+  notes: "Fan-made source port of inFAMOUS Second Son. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de inFAMOUS Second Son. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/infamous-second-son.svg",
+    alt: "inFAMOUS Second Son (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

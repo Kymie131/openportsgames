@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedIiiHotPursuitRecomp: Port = {
+  schema: "port",
+  id: "need-for-speed-iii-hot-pursuit-recomp",
+  title: "Need For Speed Iii Hot Pursuit Recomp",
+  game: "Need for Speed III: Hot Pursuit",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Electronic Arts",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/need-for-speed-iii-hot-pursuit-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Need for Speed III: Hot Pursuit is a 1998 racing video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Need for Speed III: Hot Pursuit es un videojuego de carreras de 1998 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Need for Speed III: Hot Pursuit. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Need for Speed III: Hot Pursuit. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-iii-hot-pursuit.svg",
+    alt: "Need for Speed III: Hot Pursuit (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

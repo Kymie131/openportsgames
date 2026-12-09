@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaTearsOfTheKingdomTotkPcRecompNext: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-tears-of-the-kingdom-totk-pc-recomp-next",
+  title: "The Legend of Zelda: Tears of the Kingdom (Totk Pc Recomp Next)",
+  game: "The Legend of Zelda: Tears of the Kingdom",
+  developers: ["naufalalamsyah453"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.10-1", date: "2026-11-06" },
+  sources: ["https://github.com/naufalalamsyah453/Totk-pc-recomp-next"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Tears of the Kingdom is a 2023 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of The Legend of Zelda: Tears of the Kingdom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Tears of the Kingdom. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-tears-of-the-kingdom.svg",
+    alt: "The Legend of Zelda: Tears of the Kingdom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

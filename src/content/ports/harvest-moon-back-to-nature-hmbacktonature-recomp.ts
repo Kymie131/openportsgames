@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harvestMoonBackToNatureHmbacktonatureRecomp: Port = {
+  schema: "port",
+  id: "harvest-moon-back-to-nature-hmbacktonature-recomp",
+  title: "Harvest Moon: Back to Nature (HMBackToNature Recomp)",
+  game: "Harvest Moon: Back to Nature",
+  developers: ["StreamItAllGit"],
+  publisher: "Winning Entertainment Group",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-11-29" },
+  sources: ["https://github.com/StreamItAllGit/HMBackToNature-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Harvest Moon: Back to Nature is a 1999 simulation video game published by Winning Entertainment Group for PlayStation.",
+  summaryEs: "Harvest Moon: Back to Nature es un videojuego de simulación de 1999 publicado por Winning Entertainment Group para PlayStation.",
+  notes: "Fan-made source port of Harvest Moon: Back to Nature. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Harvest Moon: Back to Nature. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/harvest-moon-back-to-nature.svg",
+    alt: "Harvest Moon: Back to Nature (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

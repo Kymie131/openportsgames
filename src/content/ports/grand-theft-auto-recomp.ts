@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoRecomp: Port = {
+  schema: "port",
+  id: "grand-theft-auto-recomp",
+  title: "Grand Theft Auto Recomp",
+  game: "Grand Theft Auto",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "BMG Interactive",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/grand-theft-auto-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Grand Theft Auto is a 1997 open-world video game published by BMG Interactive for PlayStation.",
+  summaryEs: "Grand Theft Auto es un videojuego de mundo abierto de 1997 publicado por BMG Interactive para PlayStation.",
+  notes: "Fan-made source port of Grand Theft Auto. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grand-theft-auto.svg",
+    alt: "Grand Theft Auto (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
