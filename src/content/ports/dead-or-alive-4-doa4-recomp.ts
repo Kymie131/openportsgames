@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAlive4Doa4Recomp: Port = {
+  schema: "port",
+  id: "dead-or-alive-4-doa4-recomp",
+  title: "Dead or Alive 4 (DOA4 Recomp)",
+  game: "Dead or Alive 4",
+  developers: ["lmaogoodcodenotreally"],
+  publisher: "Tecmo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-11-14" },
+  sources: ["https://github.com/lmaogoodcodenotreally/DOA4-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Dead or Alive 4 is a 2005 fighting video game published by Tecmo for Xbox 360.",
+  summaryEs: "Dead or Alive 4 es un videojuego de lucha de 2005 publicado por Tecmo para Xbox 360.",
+  notes: "Fan-made source port of Dead or Alive 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dead or Alive 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive-4.svg",
+    alt: "Dead or Alive 4 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

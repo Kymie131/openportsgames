@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bushidoBladeDojo: Port = {
+  schema: "port",
+  id: "bushido-blade-dojo",
+  title: "Bushido Blade (Dojo)",
+  game: "Bushido Blade",
+  developers: ["tisquantum"],
+  publisher: "Unknown",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.15", date: "2026-11-30" },
+  sources: ["https://github.com/tisquantum/dojo"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Bushido Blade is a 1997 fighting video game published by Unknown for PlayStation.",
+  summaryEs: "Bushido Blade es un videojuego de lucha de 1997 publicado por Unknown para PlayStation.",
+  notes: "Fan-made source port of Bushido Blade. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bushido Blade. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/bushido-blade.svg",
+    alt: "Bushido Blade (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

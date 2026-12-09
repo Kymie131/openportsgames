@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const suikodenVFalenaReborn: Port = {
+  schema: "port",
+  id: "suikoden-v-falena-reborn",
+  title: "Suikoden V (Falena Reborn)",
+  game: "Suikoden V",
+  developers: ["Fructose0517"],
+  publisher: "Konami",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-05" },
+  sources: ["https://github.com/Fructose0517/falena-reborn"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Suikoden V is a 2006 role-playing video game published by Konami for PlayStation 2.",
+  summaryEs: "Suikoden V es un videojuego de rol de 2006 publicado por Konami para PlayStation 2.",
+  notes: "Fan-made source port of Suikoden V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Suikoden V. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/suikoden-v.svg",
+    alt: "Suikoden V (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

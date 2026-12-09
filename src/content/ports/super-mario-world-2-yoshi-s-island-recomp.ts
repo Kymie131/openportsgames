@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioWorld2YoshiSIslandRecomp: Port = {
+  schema: "port",
+  id: "super-mario-world-2-yoshi-s-island-recomp",
+  title: "Super Mario World 2: Yoshi's Island Recomp",
+  game: "Super Mario World 2: Yoshi's Island",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-18" },
+  sources: ["https://github.com/Zaxaerith/SuperMarioWorld2YoshisIslandRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Super Mario World 2: Yoshi's Island is a 1995 platformer video game published by Nintendo for Super Nintendo.",
+  summaryEs: "Super Mario World 2: Yoshi's Island es un videojuego de plataformas de 1995 publicado por Nintendo para Super Nintendo.",
+  notes: "Fan-made source port of Super Mario World 2: Yoshi's Island. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario World 2: Yoshi's Island. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-mario-world-2-yoshi-s-island.svg",
+    alt: "Super Mario World 2: Yoshi's Island (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

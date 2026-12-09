@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dukeNukemAdvanceDukeadvanceOnlinerecomp: Port = {
+  schema: "port",
+  id: "duke-nukem-advance-dukeadvance-onlinerecomp",
+  title: "Duke Nukem Advance (DukeAdvance OnlineRecomp)",
+  game: "Duke Nukem Advance",
+  developers: ["SlickAmogus"],
+  publisher: "Unknown",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-30" },
+  sources: ["https://github.com/SlickAmogus/DukeAdvance-OnlineRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Duke Nukem Advance is a 2002 shooter video game published by Unknown for Game Boy Advance.",
+  summaryEs: "Duke Nukem Advance es un videojuego de disparos de 2002 publicado por Unknown para Game Boy Advance.",
+  notes: "Fan-made source port of Duke Nukem Advance. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Duke Nukem Advance. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/duke-nukem-advance.svg",
+    alt: "Duke Nukem Advance (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

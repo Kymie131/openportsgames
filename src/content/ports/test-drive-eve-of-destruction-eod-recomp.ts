@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const testDriveEveOfDestructionEodRecomp: Port = {
+  schema: "port",
+  id: "test-drive-eve-of-destruction-eod-recomp",
+  title: "Test Drive: Eve of Destruction (Eod Recomp)",
+  game: "Test Drive: Eve of Destruction",
+  developers: ["pareidolico"],
+  publisher: "Atari",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-10-17" },
+  sources: ["https://github.com/pareidolico/eod-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Test Drive: Eve of Destruction is a 2004 racing video game published by Atari for PlayStation 2.",
+  summaryEs: "Test Drive: Eve of Destruction es un videojuego de carreras de 2004 publicado por Atari para PlayStation 2.",
+  notes: "Fan-made source port of Test Drive: Eve of Destruction. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Test Drive: Eve of Destruction. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/test-drive-eve-of-destruction.svg",
+    alt: "Test Drive: Eve of Destruction (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

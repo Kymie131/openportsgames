@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dungeonsAndDragonsTowerOfDoomRecomp: Port = {
+  schema: "port",
+  id: "dungeons-and-dragons-tower-of-doom-recomp",
+  title: "Dungeons And Dragons Tower Of Doom Recomp",
+  game: "Dungeons & Dragons: Tower of Doom",
+  developers: ["omegakatana92"],
+  publisher: "Unknown",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.1", date: "2026-10-23" },
+  sources: ["https://github.com/omegakatana92/Dungeons-and-Dragons-Tower-of-Doom-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Dungeons & Dragons: Tower of Doom is a 1994 role-playing video game published by Unknown for Arcade.",
+  summaryEs: "Dungeons & Dragons: Tower of Doom es un videojuego de rol de 1994 publicado por Unknown para Arcade.",
+  notes: "Fan-made source port of Dungeons & Dragons: Tower of Doom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dungeons & Dragons: Tower of Doom. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dungeons-dragons-tower-of-doom.svg",
+    alt: "Dungeons & Dragons: Tower of Doom (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

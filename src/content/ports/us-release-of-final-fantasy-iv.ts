@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const usReleaseOfFinalFantasyIv: Port = {
+  schema: "port",
+  id: "us-release-of-final-fantasy-iv",
+  title: "US release of Final Fantasy IV",
+  game: "Final Fantasy II",
+  developers: ["aitorcachero"],
+  publisher: "Square",
+  originalYear: 1988,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-II-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy II is a 1988 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy II es un videojuego de rol de 1988 publicado por Square para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-ii.svg",
+    alt: "Final Fantasy II (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

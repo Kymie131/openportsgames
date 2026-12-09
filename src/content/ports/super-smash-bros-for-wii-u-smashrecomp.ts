@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superSmashBrosForWiiUSmashrecomp: Port = {
+  schema: "port",
+  id: "super-smash-bros-for-wii-u-smashrecomp",
+  title: "Super Smash Bros. for Wii U (SmashRecomp)",
+  game: "Super Smash Bros. for Wii U",
+  developers: ["ShadowHedgehog76"],
+  publisher: "Nintendo",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-12" },
+  sources: ["https://github.com/ShadowHedgehog76/SmashRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii U"],
+  summary: "Super Smash Bros. for Wii U is a 2014 fighting video game published by Nintendo for Wii U.",
+  summaryEs: "Super Smash Bros. for Wii U es un videojuego de lucha de 2014 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of Super Smash Bros. for Wii U. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. for Wii U. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-smash-bros-for-wii-u.svg",
+    alt: "Super Smash Bros. for Wii U (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

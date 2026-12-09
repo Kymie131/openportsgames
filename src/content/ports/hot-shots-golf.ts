@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hotShotsGolf: Port = {
+  schema: "port",
+  id: "hot-shots-golf",
+  title: "Hot Shots Golf",
+  game: "Everybody's Golf",
+  developers: ["finalpantasy"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.13", date: "2026-12-01" },
+  sources: ["https://github.com/finalpantasy/everybodys-golf-ps4-pc-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Everybody's Golf is a 1997 sports video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "Everybody's Golf es un videojuego de deportes de 1997 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of Everybody's Golf. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Everybody's Golf. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/everybody-s-golf.svg",
+    alt: "Everybody's Golf (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const destructionDecomp64: Port = {
+  schema: "port",
+  id: "destruction-decomp-64",
+  title: "Destruction Decomp 64",
+  game: "Destruction Derby 64",
+  developers: ["murkantor"],
+  publisher: "THQ",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.2", date: "2026-10-21" },
+  sources: ["https://github.com/murkantor/Destruction-Decomp-64"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Destruction Derby 64 is a 1999 racing video game published by THQ for Nintendo 64.",
+  summaryEs: "Destruction Derby 64 es un videojuego de carreras de 1999 publicado por THQ para Nintendo 64.",
+  notes: "Fan-made source port of Destruction Derby 64. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Destruction Derby 64. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/destruction-derby-64.svg",
+    alt: "Destruction Derby 64 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

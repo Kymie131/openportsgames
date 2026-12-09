@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const resogunDarkuni: Port = {
+  schema: "port",
+  id: "resogun-darkuni",
+  title: "Resogun (darkuni)",
+  game: "Resogun",
+  developers: ["darkuni"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-09" },
+  sources: ["https://github.com/darkuni/resogun-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "Resogun is a 2013 shooter video game published by Sony Computer Entertainment for PlayStation 4.",
+  summaryEs: "Resogun es un videojuego de disparos de 2013 publicado por Sony Computer Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of Resogun. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resogun. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resogun.svg",
+    alt: "Resogun (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

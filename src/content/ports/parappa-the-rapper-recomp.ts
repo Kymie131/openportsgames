@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const parappaTheRapperRecomp: Port = {
+  schema: "port",
+  id: "parappa-the-rapper-recomp",
+  title: "Parappa The Rapper Recomp",
+  game: "PaRappa the Rapper",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/parappa-the-rapper-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "PaRappa the Rapper is a 1996 music video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "PaRappa the Rapper es un videojuego de música de 1996 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of PaRappa the Rapper. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de PaRappa the Rapper. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/parappa-the-rapper.svg",
+    alt: "PaRappa the Rapper (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

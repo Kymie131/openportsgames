@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyOriginsRecomp: Port = {
+  schema: "port",
+  id: "final-fantasy-origins-recomp",
+  title: "Final Fantasy Origins Recomp",
+  game: "Final Fantasy Origins",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Square",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/final-fantasy-origins-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy Origins is a 2002 action-adventure video game published by Square for PlayStation.",
+  summaryEs: "Final Fantasy Origins es un videojuego de acción y aventura de 2002 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Final Fantasy Origins. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy Origins. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-origins.svg",
+    alt: "Final Fantasy Origins (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

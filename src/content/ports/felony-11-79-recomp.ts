@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const felony1179Recomp: Port = {
+  schema: "port",
+  id: "felony-11-79-recomp",
+  title: "Felony 11 79 Recomp",
+  game: "Felony 11-79",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Yanoman and ASCII",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/felony-11-79-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Felony 11-79 is a 1997 racing video game published by Yanoman and ASCII for PlayStation.",
+  summaryEs: "Felony 11-79 es un videojuego de carreras de 1997 publicado por Yanoman and ASCII para PlayStation.",
+  notes: "Fan-made source port of Felony 11-79. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Felony 11-79. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/felony-11-79.svg",
+    alt: "Felony 11-79 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

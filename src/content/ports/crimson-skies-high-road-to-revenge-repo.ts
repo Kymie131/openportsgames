@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crimsonSkiesHighRoadToRevengeRepo: Port = {
+  schema: "port",
+  id: "crimson-skies-high-road-to-revenge-repo",
+  title: "Crimson Skies High Road To Revenge Repo",
+  game: "Crimson Skies: High Road to Revenge",
+  developers: ["nacholuver1"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.18.1", date: "2026-11-27" },
+  sources: ["https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Crimson Skies: High Road to Revenge is a 2003 shooter video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Crimson Skies: High Road to Revenge es un videojuego de disparos de 2003 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Crimson Skies: High Road to Revenge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crimson Skies: High Road to Revenge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crimson-skies-high-road-to-revenge.svg",
+    alt: "Crimson Skies: High Road to Revenge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

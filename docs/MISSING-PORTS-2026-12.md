@@ -22,12 +22,11 @@ Catálogo de [unbrokensoftware/recompbox-catalog](https://github.com/unbrokensof
 
 | Estado | Entradas |
 | --- | ---: |
-| Ya estaban en el catálogo (mismo repo) | 1.471 |
-| Añadidas el 2026-12-09 | **589** |
-| Pendientes: juego sin metadatos en el catálogo | 1.337 |
-| Descartadas por plataforma no canónica | ~6 |
+| Ya estaban en el catálogo (mismo repo) | 1.845 |
+| Añadidas el 2026-12-09 | **675** (589 con metadatos reutilizados + 86 resueltos con Wikipedia) |
+| Pendientes | **967** |
 
-Los 1.337 pendientes necesitan año, editorial y género de un juego que aún no existe en el catálogo; se resolverán con Wikipedia en el siguiente lote.
+Los 967 pendientes son juegos que aún no existen en el catálogo y necesitan año, editorial y género. Wikipedia limitó las peticiones (HTTP 429) en el último intento, así que se resolverán por lotes con pausas.
 
 ## Cómo seguir
 

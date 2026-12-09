@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const outrunOnlineArcadeXblaPcRecomp: Port = {
+  schema: "port",
+  id: "outrun-online-arcade-xbla-pc-recomp",
+  title: "OutRun Online Arcade XBLA PC Recomp",
+  game: "OutRun Online Arcade",
+  developers: ["CaiusCodes"],
+  publisher: "Sega",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-12-08" },
+  sources: ["https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "OutRun Online Arcade is a 2009 racing video game published by Sega for Xbox 360.",
+  summaryEs: "OutRun Online Arcade es un videojuego de carreras de 2009 publicado por Sega para Xbox 360.",
+  notes: "Fan-made source port of OutRun Online Arcade. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de OutRun Online Arcade. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/outrun-online-arcade.svg",
+    alt: "OutRun Online Arcade (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

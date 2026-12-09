@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fZeroGpLegendFzerogplegendrecomp: Port = {
+  schema: "port",
+  id: "f-zero-gp-legend-fzerogplegendrecomp",
+  title: "F-Zero: GP Legend (FZeroGPLegendRecomp)",
+  game: "F-Zero: GP Legend",
+  developers: ["Zaxaerith"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-preview", date: "2026-10-14" },
+  sources: ["https://github.com/Zaxaerith/FZeroGPLegendRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Game Boy Advance"],
+  summary: "F-Zero: GP Legend is a 2003 racing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "F-Zero: GP Legend es un videojuego de carreras de 2003 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of F-Zero: GP Legend. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de F-Zero: GP Legend. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/f-zero-gp-legend.svg",
+    alt: "F-Zero: GP Legend (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

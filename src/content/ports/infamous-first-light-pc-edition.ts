@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const infamousFirstLightPcEdition: Port = {
+  schema: "port",
+  id: "infamous-first-light-pc-edition",
+  title: "InFAMOUS First Light PC Edition",
+  game: "inFAMOUS: First Light",
+  developers: ["kam0n4ik"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.10.28.2", date: "2026-10-28" },
+  sources: ["https://github.com/kam0n4ik/inFAMOUS-First-Light-PC-Edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "inFAMOUS: First Light is a 2014 action-adventure video game published by Sony Computer Entertainment for PlayStation 4.",
+  summaryEs: "inFAMOUS: First Light es un videojuego de acción y aventura de 2014 publicado por Sony Computer Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of inFAMOUS: First Light. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de inFAMOUS: First Light. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/infamous-first-light.svg",
+    alt: "inFAMOUS: First Light (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

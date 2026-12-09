@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kirbySReturnToDreamLandDeluxeKrtdlrecomp: Port = {
+  schema: "port",
+  id: "kirby-s-return-to-dream-land-deluxe-krtdlrecomp",
+  title: "Kirby's Return to Dream Land Deluxe (KRTDLRecomp)",
+  game: "Kirby's Return to Dream Land Deluxe",
+  developers: ["star-recomp-switch"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-30" },
+  sources: ["https://github.com/star-recomp-switch/KRTDLRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Kirby's Return to Dream Land Deluxe is a 2023 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Kirby's Return to Dream Land Deluxe es un videojuego de plataformas de 2023 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Kirby's Return to Dream Land Deluxe. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kirby's Return to Dream Land Deluxe. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/kirby-s-return-to-dream-land-deluxe.svg",
+    alt: "Kirby's Return to Dream Land Deluxe (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

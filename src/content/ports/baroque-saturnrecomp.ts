@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const baroqueSaturnrecomp: Port = {
+  schema: "port",
+  id: "baroque-saturnrecomp",
+  title: "Baroque (SaturnRecomp)",
+  game: "Baroque",
+  developers: ["goodshepherd23"],
+  publisher: "Sting",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.11", date: "2026-11-28" },
+  sources: ["https://github.com/goodshepherd23/Baroque-SaturnRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Saturn"],
+  summary: "Baroque is a 1998 role-playing video game published by Sting for Sega Saturn.",
+  summaryEs: "Baroque es un videojuego de rol de 1998 publicado por Sting para Sega Saturn.",
+  notes: "Fan-made source port of Baroque. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Baroque. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/baroque.svg",
+    alt: "Baroque (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

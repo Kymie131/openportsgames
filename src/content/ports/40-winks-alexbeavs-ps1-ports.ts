@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port40WinksAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "40-winks-alexbeavs-ps1-ports",
+  title: "40 Winks (alexbeavs-ps1-ports)",
+  game: "40 Winks",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "GT Interactive",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/40-winks-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "40 Winks is a 1999 platformer video game published by GT Interactive for PlayStation.",
+  summaryEs: "40 Winks es un videojuego de plataformas de 1999 publicado por GT Interactive para PlayStation.",
+  notes: "Fan-made source port of 40 Winks. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de 40 Winks. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/40-winks.svg",
+    alt: "40 Winks (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

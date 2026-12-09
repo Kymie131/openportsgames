@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallFusionsFuseport: Port = {
+  schema: "port",
+  id: "dragon-ball-fusions-fuseport",
+  title: "Dragon Ball Fusions (fuseport)",
+  game: "Dragon Ball Fusions",
+  developers: ["RichardJames571"],
+  publisher: "Unknown",
+  originalYear: 2016,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-06" },
+  sources: ["https://github.com/RichardJames571/fuseport"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Dragon Ball Fusions is a 2016 role-playing video game published by Unknown for Nintendo 3DS.",
+  summaryEs: "Dragon Ball Fusions es un videojuego de rol de 2016 publicado por Unknown para Nintendo 3DS.",
+  notes: "Fan-made source port of Dragon Ball Fusions. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Fusions. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-ball-fusions.svg",
+    alt: "Dragon Ball Fusions (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

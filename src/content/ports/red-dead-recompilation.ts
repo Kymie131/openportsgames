@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const redDeadRecompilation: Port = {
+  schema: "port",
+  id: "red-dead-recompilation",
+  title: "Red Dead Recompilation",
+  game: "Red Dead Revolver",
+  developers: ["DallasXC"],
+  publisher: "Rockstar Games",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.1", date: "2026-11-14" },
+  sources: ["https://github.com/DallasXC/red-dead-recompilation"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Red Dead Revolver is a 2004 shooter video game published by Rockstar Games for Xbox.",
+  summaryEs: "Red Dead Revolver es un videojuego de disparos de 2004 publicado por Rockstar Games para Xbox.",
+  notes: "Fan-made source port of Red Dead Revolver. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Red Dead Revolver. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/red-dead-revolver.svg",
+    alt: "Red Dead Revolver (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

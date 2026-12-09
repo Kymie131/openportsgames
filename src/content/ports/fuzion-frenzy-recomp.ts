@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fuzionFrenzyRecomp: Port = {
+  schema: "port",
+  id: "fuzion-frenzy-recomp",
+  title: "Fuzion Frenzy Recomp",
+  game: "Fuzion Frenzy",
+  developers: ["abilliontokens"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-20" },
+  sources: ["https://github.com/abilliontokens/fuzionfrenzy-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Fuzion Frenzy is a 2001 strategy video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Fuzion Frenzy es un videojuego de estrategia de 2001 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Fuzion Frenzy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fuzion Frenzy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fuzion-frenzy.svg",
+    alt: "Fuzion Frenzy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

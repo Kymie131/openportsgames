@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyFf1Recomp: Port = {
+  schema: "port",
+  id: "final-fantasy-ff1-recomp",
+  title: "Final Fantasy (FF1 Recomp)",
+  game: "Final Fantasy",
+  developers: ["dr-pepper-408"],
+  publisher: "Nintendo",
+  originalYear: 1987,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-11-06" },
+  sources: ["https://github.com/dr-pepper-408/ff1-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Final Fantasy is a 1987 role-playing video game published by Nintendo for Nintendo Entertainment System.",
+  summaryEs: "Final Fantasy es un videojuego de rol de 1987 publicado por Nintendo para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Final Fantasy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy.svg",
+    alt: "Final Fantasy (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

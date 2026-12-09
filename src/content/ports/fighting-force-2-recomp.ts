@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fightingForce2Recomp: Port = {
+  schema: "port",
+  id: "fighting-force-2-recomp",
+  title: "Fighting Force 2 Recomp",
+  game: "Fighting Force 2",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Eidos Interactive",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/fighting-force-2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Fighting Force 2 is a 1999 fighting video game published by Eidos Interactive for PlayStation.",
+  summaryEs: "Fighting Force 2 es un videojuego de lucha de 1999 publicado por Eidos Interactive para PlayStation.",
+  notes: "Fan-made source port of Fighting Force 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fighting Force 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fighting-force-2.svg",
+    alt: "Fighting Force 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const arcadeKongRecomp: Port = {
+  schema: "port",
+  id: "arcade-kong-recomp",
+  title: "Arcade Kong Recomp",
+  game: "Donkey Kong",
+  developers: ["JojitaGamerHD"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-04" },
+  sources: ["https://github.com/JojitaGamerHD/ArcadeKong-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Donkey Kong is a 1994 platformer video game published by Nintendo for Nintendo Entertainment System.",
+  summaryEs: "Donkey Kong es un videojuego de plataformas de 1994 publicado por Nintendo para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Donkey Kong. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong.svg",
+    alt: "Donkey Kong (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

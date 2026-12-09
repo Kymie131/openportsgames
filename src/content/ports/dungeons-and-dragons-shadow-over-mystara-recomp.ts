@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dungeonsAndDragonsShadowOverMystaraRecomp: Port = {
+  schema: "port",
+  id: "dungeons-and-dragons-shadow-over-mystara-recomp",
+  title: "Dungeons And Dragons Shadow Over Mystara Recomp",
+  game: "Dungeons & Dragons: Shadow over Mystara",
+  developers: ["omegakatana92"],
+  publisher: "Capcom",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-beta.1", date: "2026-10-23" },
+  sources: ["https://github.com/omegakatana92/Dungeons-and-Dragons-Shadow-over-Mystara-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Dungeons & Dragons: Shadow over Mystara is a 1996 role-playing video game published by Capcom for Arcade.",
+  summaryEs: "Dungeons & Dragons: Shadow over Mystara es un videojuego de rol de 1996 publicado por Capcom para Arcade.",
+  notes: "Fan-made source port of Dungeons & Dragons: Shadow over Mystara. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dungeons & Dragons: Shadow over Mystara. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dungeons-dragons-shadow-over-mystara.svg",
+    alt: "Dungeons & Dragons: Shadow over Mystara (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

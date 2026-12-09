@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hellnightRecomp: Port = {
+  schema: "port",
+  id: "hellnight-recomp",
+  title: "Hellnight Recomp",
+  game: "Hellnight",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Konami",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/hellnight-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Hellnight is a 1998 action-adventure video game published by Konami for PlayStation.",
+  summaryEs: "Hellnight es un videojuego de acción y aventura de 1998 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Hellnight. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Hellnight. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hellnight.svg",
+    alt: "Hellnight (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

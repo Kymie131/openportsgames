@@ -4437,6 +4437,92 @@ import { zombiesAteMyNeighborsUltrawide } from "./zombies-ate-my-neighbors-ultra
 import { zoneOfTheEndersRecompiled } from "./zone-of-the-enders-recompiled";
 import { theLegendOfZeldaTearsOfTheKingdomZonith } from "./the-legend-of-zelda-tears-of-the-kingdom-zonith";
 import { theLegendOfZeldaZquestClassic } from "./the-legend-of-zelda-zquest-classic";
+import { port13SentinelsAegisRim13sentinelsRecomp } from "./13-sentinels-aegis-rim-13sentinels-recomp";
+import { port40WinksAlexbeavsPs1Ports } from "./40-winks-alexbeavs-ps1-ports";
+import { streetFighterAlpha3MaxA3mx } from "./street-fighter-alpha-3-max-a3mx";
+import { akujiTheHeartlessAlexbeavsPs1Ports } from "./akuji-the-heartless-alexbeavs-ps1-ports";
+import { amped2Amped2Recomp } from "./amped-2-amped2-recomp";
+import { arcadeKongRecomp } from "./arcade-kong-recomp";
+import { baroquePs1Recompiled } from "./baroque-ps1-recompiled";
+import { baroqueSaturnrecomp } from "./baroque-saturnrecomp";
+import { crimsonSkiesHighRoadToRevengeRepo } from "./crimson-skies-high-road-to-revenge-repo";
+import { dodonpachiDaioujouDdpdojDecomp } from "./dodonpachi-daioujou-ddpdoj-decomp";
+import { phantomDustPc } from "./phantom-dust-pc";
+import { destructionDecomp64 } from "./destruction-decomp-64";
+import { destructionDerbyRecomp } from "./destruction-derby-recomp";
+import { detanaTwinbeeYahhoDeluxePackDetanatwinbeerecomp } from "./detana-twinbee-yahho-deluxe-pack-detanatwinbeerecomp";
+import { dieHardTrilogy2Recomp } from "./die-hard-trilogy-2-recomp";
+import { tetrisAttackDinoBlockStacker } from "./tetris-attack-dino-block-stacker";
+import { deadOrAliveXtreme3Scarlet } from "./dead-or-alive-xtreme-3-scarlet";
+import { deadOrAlive4Doa4Recomp } from "./dead-or-alive-4-doa4-recomp";
+import { doax3ScarletPc } from "./doax3-scarlet-pc";
+import { bushidoBladeDojo } from "./bushido-blade-dojo";
+import { noOneCanStopMrDomino } from "./no-one-can-stop-mr-domino";
+import { wweDayOfReckoning2Dor2StaticRecomp } from "./wwe-day-of-reckoning-2-dor2-static-recomp";
+import { doubleDragonIiiRecomp } from "./double-dragon-iii-recomp";
+import { dragonQuestIxSentinelsOfTheStarrySkiesDq9Decomp } from "./dragon-quest-ix-sentinels-of-the-starry-skies-dq9-decomp";
+import { dragonQuestIxSentinelsOfTheStarrySkiesDq9recompiled } from "./dragon-quest-ix-sentinels-of-the-starry-skies-dq9recompiled";
+import { dragonBlazeRecomp } from "./dragon-blaze-recomp";
+import { dragonQuestIxModern } from "./dragon-quest-ix-modern";
+import { dsIgnitionRecomp } from "./ds-ignition-recomp";
+import { desertStrikeRecomp } from "./desert-strike-recomp";
+import { dukeNukemAdvanceDukeadvanceOnlinerecomp } from "./duke-nukem-advance-dukeadvance-onlinerecomp";
+import { dungeonsAndDragonsShadowOverMystaraRecomp } from "./dungeons-and-dragons-shadow-over-mystara-recomp";
+import { dungeonsAndDragonsTowerOfDoomRecomp } from "./dungeons-and-dragons-tower-of-doom-recomp";
+import { elementalGearboltRecomp } from "./elemental-gearbolt-recomp";
+import { jojoSBizarreAdventureEyesOfHeavenEohPcReleases } from "./jojo-s-bizarre-adventure-eyes-of-heaven-eoh-pc-releases";
+import { espradeRecomp } from "./esprade-recomp";
+import { hotShotsGolf } from "./hot-shots-golf";
+import { evilDeadHailToTheKingRecomp } from "./evil-dead-hail-to-the-king-recomp";
+import { excitebike64Recomp } from "./excitebike-64-recomp";
+import { formulaOne05F105Pc } from "./formula-one-05-f1-05-pc";
+import { formulaOne06F106Pc } from "./formula-one-06-f1-06-pc";
+import { fableIiPubGamesMgraydRecomp } from "./fable-ii-pub-games-mgrayd-recomp";
+import { fable3 } from "./fable-3";
+import { suikodenVFalenaReborn } from "./suikoden-v-falena-reborn";
+import { fireEmblemThreeHousesFe3hPcRecomp } from "./fire-emblem-three-houses-fe3h-pc-recomp";
+import { felony1179Recomp } from "./felony-11-79-recomp";
+import { usReleaseOfFinalFantasyIv } from "./us-release-of-final-fantasy-iv";
+import { ffMysticQuestRecomp } from "./ff-mystic-quest-recomp";
+import { finalFantasyFf1Recomp } from "./final-fantasy-ff1-recomp";
+import { fightingForce2Recomp } from "./fighting-force-2-recomp";
+import { fightingVipersRecomp } from "./fighting-vipers-recomp";
+import { finalFantasyOriginsRecomp } from "./final-fantasy-origins-recomp";
+import { dragonBallFusionsFuseport } from "./dragon-ball-fusions-fuseport";
+import { fuzionFrenzyRecomp } from "./fuzion-frenzy-recomp";
+import { fZeroGpLegendFzerogplegendrecomp } from "./f-zero-gp-legend-fzerogplegendrecomp";
+import { galagaLegionsDxGalagaLegionsDxNativePcPortJedeyesnivArt } from "./galaga-legions-dx-galaga-legions-dx-native-pc-port-jedeyesniv-art";
+import { grabbedByTheGhouliesGbtghouliesQilinrecomp } from "./grabbed-by-the-ghoulies-gbtghoulies-qilinrecomp";
+import { geometryWarsWiiRecomp } from "./geometry-wars-wii-recomp";
+import { grabbedByTheGhouliesWindowsPreview } from "./grabbed-by-the-ghoulies-windows-preview";
+import { grandiaIiiGrandia3Pc } from "./grandia-iii-grandia3-pc";
+import { hailToTheKingPc } from "./hail-to-the-king-pc";
+import { hellnightRecomp } from "./hellnight-recomp";
+import { infamousFirstLightPcEdition } from "./infamous-first-light-pc-edition";
+import { jojoEohPcPoc } from "./jojo-eoh-pc-poc";
+import { jojoEohPcPort } from "./jojo-eoh-pc-port";
+import { peterJacksonSKingKongTekrantgaming } from "./peter-jackson-s-king-kong-tekrantgaming";
+import { kirbySReturnToDreamLandDeluxeKrtdlrecomp } from "./kirby-s-return-to-dream-land-deluxe-krtdlrecomp";
+import { lostParadiseNative } from "./lost-paradise-native";
+import { midnightClub3Redub } from "./midnight-club-3-redub";
+import { theLegendOfZeldaMajoraSMask3dDekui } from "./the-legend-of-zelda-majora-s-mask-3d-dekui";
+import { theLegendOfZeldaMajoraSMask3d } from "./the-legend-of-zelda-majora-s-mask-3d";
+import { magicalTetrisChallengeN64MtcRecompDepressobbq } from "./magical-tetris-challenge-n64-mtc-recomp-depressobbq";
+import { ortaRecomp } from "./orta-recomp";
+import { outrunOnlineArcadeXblaPcRecomp } from "./outrun-online-arcade-xbla-pc-recomp";
+import { parappaTheRapperRecomp } from "./parappa-the-rapper-recomp";
+import { testDriveEveOfDestructionEodRecomp } from "./test-drive-eve-of-destruction-eod-recomp";
+import { aceCombat04ShatteredSkiesProjectStonehenge } from "./ace-combat-04-shattered-skies-project-stonehenge";
+import { redDeadRecompilation } from "./red-dead-recompilation";
+import { redDeadRevolverPc } from "./red-dead-revolver-pc";
+import { resogunDarkuni } from "./resogun-darkuni";
+import { crimsonSkiesHighRoadToRevengeSkyroad } from "./crimson-skies-high-road-to-revenge-skyroad";
+import { superSmashBrosForWiiUSmashrecomp } from "./super-smash-bros-for-wii-u-smashrecomp";
+import { superHangOn } from "./super-hang-on";
+import { superMarioWorld2YoshiSIslandRecomp } from "./super-mario-world-2-yoshi-s-island-recomp";
+import { theKingOfFighters98Kof98Recomp } from "./the-king-of-fighters-98-kof98-recomp";
+import { sonicRidersTurbulence } from "./sonic-riders-turbulence";
+import { yoIslandSnesRecomp } from "./yo-island-snes-recomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -8873,4 +8959,90 @@ export const portCases: Port[] = [
   zoneOfTheEndersRecompiled,
   theLegendOfZeldaTearsOfTheKingdomZonith,
   theLegendOfZeldaZquestClassic,
+  port13SentinelsAegisRim13sentinelsRecomp,
+  port40WinksAlexbeavsPs1Ports,
+  streetFighterAlpha3MaxA3mx,
+  akujiTheHeartlessAlexbeavsPs1Ports,
+  amped2Amped2Recomp,
+  arcadeKongRecomp,
+  baroquePs1Recompiled,
+  baroqueSaturnrecomp,
+  crimsonSkiesHighRoadToRevengeRepo,
+  dodonpachiDaioujouDdpdojDecomp,
+  phantomDustPc,
+  destructionDecomp64,
+  destructionDerbyRecomp,
+  detanaTwinbeeYahhoDeluxePackDetanatwinbeerecomp,
+  dieHardTrilogy2Recomp,
+  tetrisAttackDinoBlockStacker,
+  deadOrAliveXtreme3Scarlet,
+  deadOrAlive4Doa4Recomp,
+  doax3ScarletPc,
+  bushidoBladeDojo,
+  noOneCanStopMrDomino,
+  wweDayOfReckoning2Dor2StaticRecomp,
+  doubleDragonIiiRecomp,
+  dragonQuestIxSentinelsOfTheStarrySkiesDq9Decomp,
+  dragonQuestIxSentinelsOfTheStarrySkiesDq9recompiled,
+  dragonBlazeRecomp,
+  dragonQuestIxModern,
+  dsIgnitionRecomp,
+  desertStrikeRecomp,
+  dukeNukemAdvanceDukeadvanceOnlinerecomp,
+  dungeonsAndDragonsShadowOverMystaraRecomp,
+  dungeonsAndDragonsTowerOfDoomRecomp,
+  elementalGearboltRecomp,
+  jojoSBizarreAdventureEyesOfHeavenEohPcReleases,
+  espradeRecomp,
+  hotShotsGolf,
+  evilDeadHailToTheKingRecomp,
+  excitebike64Recomp,
+  formulaOne05F105Pc,
+  formulaOne06F106Pc,
+  fableIiPubGamesMgraydRecomp,
+  fable3,
+  suikodenVFalenaReborn,
+  fireEmblemThreeHousesFe3hPcRecomp,
+  felony1179Recomp,
+  usReleaseOfFinalFantasyIv,
+  ffMysticQuestRecomp,
+  finalFantasyFf1Recomp,
+  fightingForce2Recomp,
+  fightingVipersRecomp,
+  finalFantasyOriginsRecomp,
+  dragonBallFusionsFuseport,
+  fuzionFrenzyRecomp,
+  fZeroGpLegendFzerogplegendrecomp,
+  galagaLegionsDxGalagaLegionsDxNativePcPortJedeyesnivArt,
+  grabbedByTheGhouliesGbtghouliesQilinrecomp,
+  geometryWarsWiiRecomp,
+  grabbedByTheGhouliesWindowsPreview,
+  grandiaIiiGrandia3Pc,
+  hailToTheKingPc,
+  hellnightRecomp,
+  infamousFirstLightPcEdition,
+  jojoEohPcPoc,
+  jojoEohPcPort,
+  peterJacksonSKingKongTekrantgaming,
+  kirbySReturnToDreamLandDeluxeKrtdlrecomp,
+  lostParadiseNative,
+  midnightClub3Redub,
+  theLegendOfZeldaMajoraSMask3dDekui,
+  theLegendOfZeldaMajoraSMask3d,
+  magicalTetrisChallengeN64MtcRecompDepressobbq,
+  ortaRecomp,
+  outrunOnlineArcadeXblaPcRecomp,
+  parappaTheRapperRecomp,
+  testDriveEveOfDestructionEodRecomp,
+  aceCombat04ShatteredSkiesProjectStonehenge,
+  redDeadRecompilation,
+  redDeadRevolverPc,
+  resogunDarkuni,
+  crimsonSkiesHighRoadToRevengeSkyroad,
+  superSmashBrosForWiiUSmashrecomp,
+  superHangOn,
+  superMarioWorld2YoshiSIslandRecomp,
+  theKingOfFighters98Kof98Recomp,
+  sonicRidersTurbulence,
+  yoIslandSnesRecomp,
 ];

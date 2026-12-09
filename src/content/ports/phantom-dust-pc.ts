@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const phantomDustPc: Port = {
+  schema: "port",
+  id: "phantom-dust-pc",
+  title: "Phantom Dust PC",
+  game: "Phantom Dust",
+  developers: ["ZacheerKour"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-10-25" },
+  sources: ["https://github.com/ZacheerKour/desert-breeze-dust"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Phantom Dust is a 2004 strategy video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Phantom Dust es un videojuego de estrategia de 2004 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Phantom Dust. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Phantom Dust. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/phantom-dust.svg",
+    alt: "Phantom Dust (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

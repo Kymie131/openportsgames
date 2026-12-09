@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const evilDeadHailToTheKingRecomp: Port = {
+  schema: "port",
+  id: "evil-dead-hail-to-the-king-recomp",
+  title: "Evil Dead Hail To The King Recomp",
+  game: "Evil Dead: Hail to the King",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "THQ",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/evil-dead-hail-to-the-king-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Evil Dead: Hail to the King is a 2000 action-adventure video game published by THQ for PlayStation.",
+  summaryEs: "Evil Dead: Hail to the King es un videojuego de acción y aventura de 2000 publicado por THQ para PlayStation.",
+  notes: "Fan-made source port of Evil Dead: Hail to the King. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Evil Dead: Hail to the King. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/evil-dead-hail-to-the-king.svg",
+    alt: "Evil Dead: Hail to the King (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

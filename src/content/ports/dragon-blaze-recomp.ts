@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBlazeRecomp: Port = {
+  schema: "port",
+  id: "dragon-blaze-recomp",
+  title: "Dragon Blaze Recomp",
+  game: "Dragon Blaze",
+  developers: ["omegakatana92"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-14" },
+  sources: ["https://github.com/omegakatana92/Dragon-Blaze-Recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "Dragon Blaze is a 2000 shooter video game published by Unknown for Arcade.",
+  summaryEs: "Dragon Blaze es un videojuego de disparos de 2000 publicado por Unknown para Arcade.",
+  notes: "Fan-made source port of Dragon Blaze. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Blaze. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-blaze.svg",
+    alt: "Dragon Blaze (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

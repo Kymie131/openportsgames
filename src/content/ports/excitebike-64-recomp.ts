@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const excitebike64Recomp: Port = {
+  schema: "port",
+  id: "excitebike-64-recomp",
+  title: "Excitebike 64 Recomp",
+  game: "Excitebike 64",
+  developers: ["n64hub"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.34", date: "2026-12-09" },
+  sources: ["https://github.com/n64hub/excitebike-64-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Excitebike 64 is a 2000 racing video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Excitebike 64 es un videojuego de carreras de 2000 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Excitebike 64. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Excitebike 64. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/excitebike-64.svg",
+    alt: "Excitebike 64 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

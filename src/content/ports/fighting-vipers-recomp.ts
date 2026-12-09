@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fightingVipersRecomp: Port = {
+  schema: "port",
+  id: "fighting-vipers-recomp",
+  title: "Fighting Vipers Recomp",
+  game: "Fighting Vipers",
+  developers: ["tmcleroy"],
+  publisher: "Sega",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-12-02" },
+  sources: ["https://github.com/tmcleroy/fighting-vipers-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Saturn"],
+  summary: "Fighting Vipers is a 1995 fighting video game published by Sega for Sega Saturn.",
+  summaryEs: "Fighting Vipers es un videojuego de lucha de 1995 publicado por Sega para Sega Saturn.",
+  notes: "Fan-made source port of Fighting Vipers. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fighting Vipers. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fighting-vipers.svg",
+    alt: "Fighting Vipers (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

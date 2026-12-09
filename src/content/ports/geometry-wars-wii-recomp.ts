@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const geometryWarsWiiRecomp: Port = {
+  schema: "port",
+  id: "geometry-wars-wii-recomp",
+  title: "Geometry Wars Wii Recomp",
+  game: "Geometry Wars: Galaxies",
+  developers: ["darkuni"],
+  publisher: "Vivendi Games",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-11-04" },
+  sources: ["https://github.com/darkuni/geometry-wars-wii-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Wii"],
+  summary: "Geometry Wars: Galaxies is a 2007 racing video game published by Vivendi Games for Wii.",
+  summaryEs: "Geometry Wars: Galaxies es un videojuego de carreras de 2007 publicado por Vivendi Games para Wii.",
+  notes: "Fan-made source port of Geometry Wars: Galaxies. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Geometry Wars: Galaxies. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/geometry-wars-galaxies.svg",
+    alt: "Geometry Wars: Galaxies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

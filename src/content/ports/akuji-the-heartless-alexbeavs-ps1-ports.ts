@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const akujiTheHeartlessAlexbeavsPs1Ports: Port = {
+  schema: "port",
+  id: "akuji-the-heartless-alexbeavs-ps1-ports",
+  title: "Akuji the Heartless (alexbeavs-ps1-ports)",
+  game: "Akuji the Heartless",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Eidos Interactive",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/akuji-the-heartless-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Akuji the Heartless is a 1999 action-adventure video game published by Eidos Interactive for PlayStation.",
+  summaryEs: "Akuji the Heartless es un videojuego de acción y aventura de 1999 publicado por Eidos Interactive para PlayStation.",
+  notes: "Fan-made source port of Akuji the Heartless. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Akuji the Heartless. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/akuji-the-heartless.svg",
+    alt: "Akuji the Heartless (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

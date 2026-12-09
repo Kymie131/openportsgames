@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jojoEohPcPoc: Port = {
+  schema: "port",
+  id: "jojo-eoh-pc-poc",
+  title: "Jojo Eoh Pc Poc",
+  game: "JoJo's Bizarre Adventure: Eyes of Heaven",
+  developers: ["Mevlock"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.1", date: "2026-11-20" },
+  sources: ["https://github.com/Mevlock/jojo-eoh-pc-poc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 4"],
+  summary: "JoJo's Bizarre Adventure: Eyes of Heaven is a 2013 action-adventure video game published by Bandai Namco Entertainment for PlayStation 4.",
+  summaryEs: "JoJo's Bizarre Adventure: Eyes of Heaven es un videojuego de acción y aventura de 2013 publicado por Bandai Namco Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of JoJo's Bizarre Adventure: Eyes of Heaven. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de JoJo's Bizarre Adventure: Eyes of Heaven. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/jojo-s-bizarre-adventure-eyes-of-heaven.svg",
+    alt: "JoJo's Bizarre Adventure: Eyes of Heaven (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

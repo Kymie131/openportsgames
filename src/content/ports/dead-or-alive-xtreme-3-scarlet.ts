@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAliveXtreme3Scarlet: Port = {
+  schema: "port",
+  id: "dead-or-alive-xtreme-3-scarlet",
+  title: "Dead or Alive Xtreme 3 Scarlet",
+  game: "Dead or Alive Xtreme 3 Scarlet",
+  developers: ["VirtuaQuest"],
+  publisher: "Koei Tecmo",
+  originalYear: 2016,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-12-06" },
+  sources: ["https://github.com/VirtuaQuest/DOA-Xtreme-3rd"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Dead or Alive Xtreme 3 Scarlet is a 2016 sports video game published by Koei Tecmo for Nintendo Switch.",
+  summaryEs: "Dead or Alive Xtreme 3 Scarlet es un videojuego de deportes de 2016 publicado por Koei Tecmo para Nintendo Switch.",
+  notes: "Fan-made source port of Dead or Alive Xtreme 3 Scarlet. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dead or Alive Xtreme 3 Scarlet. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive-xtreme-3-scarlet.svg",
+    alt: "Dead or Alive Xtreme 3 Scarlet (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

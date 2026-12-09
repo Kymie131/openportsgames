@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandiaIiiGrandia3Pc: Port = {
+  schema: "port",
+  id: "grandia-iii-grandia3-pc",
+  title: "Grandia III (Grandia3 PC)",
+  game: "Grandia III",
+  developers: ["GranasSabre"],
+  publisher: "Square Enix",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.11", date: "2026-12-07" },
+  sources: ["https://github.com/GranasSabre/Grandia3-OpenSkies"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Grandia III is a 2005 role-playing video game published by Square Enix for PlayStation 2.",
+  summaryEs: "Grandia III es un videojuego de rol de 2005 publicado por Square Enix para PlayStation 2.",
+  notes: "Fan-made source port of Grandia III. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grandia III. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grandia-iii.svg",
+    alt: "Grandia III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

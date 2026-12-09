@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grabbedByTheGhouliesGbtghouliesQilinrecomp: Port = {
+  schema: "port",
+  id: "grabbed-by-the-ghoulies-gbtghoulies-qilinrecomp",
+  title: "Grabbed by the Ghoulies (GBTGhoulies QilinRecomp)",
+  game: "Grabbed by the Ghoulies",
+  developers: ["Qilin1066"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.40.2", date: "2026-11-21" },
+  sources: ["https://github.com/Qilin1066/GBTGhoulies--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Grabbed by the Ghoulies is a 2003 action-adventure video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Grabbed by the Ghoulies es un videojuego de acción y aventura de 2003 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Grabbed by the Ghoulies. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grabbed by the Ghoulies. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/grabbed-by-the-ghoulies.svg",
+    alt: "Grabbed by the Ghoulies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

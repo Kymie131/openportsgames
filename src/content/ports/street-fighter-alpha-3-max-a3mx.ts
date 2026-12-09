@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const streetFighterAlpha3MaxA3mx: Port = {
+  schema: "port",
+  id: "street-fighter-alpha-3-max-a3mx",
+  title: "Street Fighter Alpha 3 MAX (a3mx)",
+  game: "Street Fighter Alpha 3 MAX",
+  developers: ["theweathervane"],
+  publisher: "Capcom",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.102.5", date: "2026-11-20" },
+  sources: ["https://github.com/theweathervane/a3mx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Street Fighter Alpha 3 MAX is a 2006 fighting video game published by Capcom for PlayStation Portable.",
+  summaryEs: "Street Fighter Alpha 3 MAX es un videojuego de lucha de 2006 publicado por Capcom para PlayStation Portable.",
+  notes: "Fan-made source port of Street Fighter Alpha 3 MAX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Street Fighter Alpha 3 MAX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3-max.svg",
+    alt: "Street Fighter Alpha 3 MAX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

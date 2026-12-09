@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fable3: Port = {
+  schema: "port",
+  id: "fable-3",
+  title: "Fable 3",
+  game: "Fable III",
+  developers: ["Damprelli"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.3", date: "2026-12-08" },
+  sources: ["https://github.com/Damprelli/Fabula-III"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Fable III is a 2010 role-playing video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Fable III es un videojuego de rol de 2010 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Fable III. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fable III. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fable-iii.svg",
+    alt: "Fable III (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

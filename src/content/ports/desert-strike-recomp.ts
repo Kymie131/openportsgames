@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const desertStrikeRecomp: Port = {
+  schema: "port",
+  id: "desert-strike-recomp",
+  title: "Desert Strike Recomp",
+  game: "Desert Strike: Return to the Gulf",
+  developers: ["mpolizel"],
+  publisher: "Unknown",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-04" },
+  sources: ["https://github.com/mpolizel/DSSNESRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Desert Strike: Return to the Gulf is a 1992 strategy video game published by Unknown for Super Nintendo.",
+  summaryEs: "Desert Strike: Return to the Gulf es un videojuego de estrategia de 1992 publicado por Unknown para Super Nintendo.",
+  notes: "Fan-made source port of Desert Strike: Return to the Gulf. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Desert Strike: Return to the Gulf. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/desert-strike-return-to-the-gulf.svg",
+    alt: "Desert Strike: Return to the Gulf (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

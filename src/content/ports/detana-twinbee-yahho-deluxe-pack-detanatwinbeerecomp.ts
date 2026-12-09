@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const detanaTwinbeeYahhoDeluxePackDetanatwinbeerecomp: Port = {
+  schema: "port",
+  id: "detana-twinbee-yahho-deluxe-pack-detanatwinbeerecomp",
+  title: "Detana TwinBee Yahho! Deluxe Pack (DetanaTwinBeeRecomp)",
+  game: "Detana TwinBee Yahho! Deluxe Pack",
+  developers: ["switchmaxfx"],
+  publisher: "Konami",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-07" },
+  sources: ["https://github.com/switchmaxfx/DetanaTwinBeeRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Detana TwinBee Yahho! Deluxe Pack is a 1995 action-adventure video game published by Konami for PlayStation.",
+  summaryEs: "Detana TwinBee Yahho! Deluxe Pack es un videojuego de acción y aventura de 1995 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of Detana TwinBee Yahho! Deluxe Pack. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Detana TwinBee Yahho! Deluxe Pack. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/detana-twinbee-yahho-deluxe-pack.svg",
+    alt: "Detana TwinBee Yahho! Deluxe Pack (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

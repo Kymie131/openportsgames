@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaMajoraSMask3dDekui: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-majora-s-mask-3d-dekui",
+  title: "The Legend of Zelda: Majora's Mask 3D (DekUI)",
+  game: "The Legend of Zelda: Majora's Mask 3D",
+  developers: ["tgacquin"],
+  publisher: "Nintendo",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-10-25" },
+  sources: ["https://github.com/tgacquin/mm3d-dekui"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "The Legend of Zelda: Majora's Mask 3D is a 2015 action-adventure video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "The Legend of Zelda: Majora's Mask 3D es un videojuego de acción y aventura de 2015 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of The Legend of Zelda: Majora's Mask 3D. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Majora's Mask 3D. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-majora-s-mask-3d.svg",
+    alt: "The Legend of Zelda: Majora's Mask 3D (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

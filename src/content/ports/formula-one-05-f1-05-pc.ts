@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const formulaOne05F105Pc: Port = {
+  schema: "port",
+  id: "formula-one-05-f1-05-pc",
+  title: "Formula One 05 (F1 05 PC)",
+  game: "Formula One 05",
+  developers: ["KevinL50-sysadmin"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-12-06" },
+  sources: ["https://github.com/KevinL50-sysadmin/F1-05-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "Formula One 05 is a 2005 racing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Formula One 05 es un videojuego de carreras de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Formula One 05. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Formula One 05. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/formula-one-05.svg",
+    alt: "Formula One 05 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

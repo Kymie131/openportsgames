@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port13SentinelsAegisRim13sentinelsRecomp: Port = {
+  schema: "port",
+  id: "13-sentinels-aegis-rim-13sentinels-recomp",
+  title: "13 Sentinels: Aegis Rim (13Sentinels Recomp)",
+  game: "13 Sentinels: Aegis Rim",
+  developers: ["WenVil"],
+  publisher: "Atlus",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0.beta.02", date: "2026-11-28" },
+  sources: ["https://github.com/WenVil/13SentinelsRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "13 Sentinels: Aegis Rim is a 2019 strategy video game published by Atlus for Nintendo Switch.",
+  summaryEs: "13 Sentinels: Aegis Rim es un videojuego de estrategia de 2019 publicado por Atlus para Nintendo Switch.",
+  notes: "Fan-made source port of 13 Sentinels: Aegis Rim. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de 13 Sentinels: Aegis Rim. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/13-sentinels-aegis-rim.svg",
+    alt: "13 Sentinels: Aegis Rim (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

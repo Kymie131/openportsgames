@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const magicalTetrisChallengeN64MtcRecompDepressobbq: Port = {
+  schema: "port",
+  id: "magical-tetris-challenge-n64-mtc-recomp-depressobbq",
+  title: "Magical Tetris Challenge (N64) / mtc-recomp (depressobbq)",
+  game: "Magical Tetris Challenge",
+  developers: ["depressobbq"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-24" },
+  sources: ["https://github.com/depressobbq/mtc-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo 64"],
+  summary: "Magical Tetris Challenge is a 1998 puzzle video game published by Capcom for Nintendo 64.",
+  summaryEs: "Magical Tetris Challenge es un videojuego de puzles de 1998 publicado por Capcom para Nintendo 64.",
+  notes: "Fan-made source port of Magical Tetris Challenge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Magical Tetris Challenge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/magical-tetris-challenge.svg",
+    alt: "Magical Tetris Challenge (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

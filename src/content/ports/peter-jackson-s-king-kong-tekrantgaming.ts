@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const peterJacksonSKingKongTekrantgaming: Port = {
+  schema: "port",
+  id: "peter-jackson-s-king-kong-tekrantgaming",
+  title: "Peter Jackson's King Kong (TekRantGaming)",
+  game: "Peter Jackson's King Kong",
+  developers: ["TekRantGaming"],
+  publisher: "Ubisoft",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.0-beta.17", date: "2026-10-23" },
+  sources: ["https://github.com/TekRantGaming/king-kong-recompiled-beta"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Peter Jackson's King Kong is a 2005 action-adventure video game published by Ubisoft for Xbox 360.",
+  summaryEs: "Peter Jackson's King Kong es un videojuego de acción y aventura de 2005 publicado por Ubisoft para Xbox 360.",
+  notes: "Fan-made source port of Peter Jackson's King Kong. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Peter Jackson's King Kong. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/peter-jackson-s-king-kong.svg",
+    alt: "Peter Jackson's King Kong (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

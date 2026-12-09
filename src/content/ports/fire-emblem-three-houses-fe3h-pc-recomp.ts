@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemThreeHousesFe3hPcRecomp: Port = {
+  schema: "port",
+  id: "fire-emblem-three-houses-fe3h-pc-recomp",
+  title: "Fire Emblem: Three Houses (FE3H PC Recomp)",
+  game: "Fire Emblem: Three Houses",
+  developers: ["jaigner-hub"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-01" },
+  sources: ["https://github.com/jaigner-hub/fe3h-pc-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Fire Emblem: Three Houses is a 2019 strategy video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Fire Emblem: Three Houses es un videojuego de estrategia de 2019 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Fire Emblem: Three Houses. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: Three Houses. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fire-emblem-three-houses.svg",
+    alt: "Fire Emblem: Three Houses (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

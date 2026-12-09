@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const midnightClub3Redub: Port = {
+  schema: "port",
+  id: "midnight-club-3-redub",
+  title: "Midnight Club 3: ReDUB",
+  game: "Midnight Club 3: DUB Edition Remix",
+  developers: ["dea7hsmiless"],
+  publisher: "Rockstar Games",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4a", date: "2026-11-20" },
+  sources: ["https://github.com/dea7hsmiless/Midnight-Club-3-ReDUB"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Midnight Club 3: DUB Edition Remix is a 2006 racing video game published by Rockstar Games for Xbox.",
+  summaryEs: "Midnight Club 3: DUB Edition Remix es un videojuego de carreras de 2006 publicado por Rockstar Games para Xbox.",
+  notes: "Fan-made source port of Midnight Club 3: DUB Edition Remix. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Midnight Club 3: DUB Edition Remix. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/midnight-club-3-dub-edition-remix.svg",
+    alt: "Midnight Club 3: DUB Edition Remix (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ffMysticQuestRecomp: Port = {
+  schema: "port",
+  id: "ff-mystic-quest-recomp",
+  title: "FF Mystic Quest Recomp",
+  game: "Final Fantasy: Mystic Quest",
+  developers: ["aitorcachero"],
+  publisher: "Square",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/FF-Mystic-Quest-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy: Mystic Quest is a 1992 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy: Mystic Quest es un videojuego de rol de 1992 publicado por Square para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy: Mystic Quest. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy: Mystic Quest. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/final-fantasy-mystic-quest.svg",
+    alt: "Final Fantasy: Mystic Quest (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

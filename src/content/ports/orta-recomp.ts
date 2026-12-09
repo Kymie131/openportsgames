@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ortaRecomp: Port = {
+  schema: "port",
+  id: "orta-recomp",
+  title: "Orta Recomp",
+  game: "Panzer Dragoon Orta",
+  developers: ["wootbeer"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.17", date: "2026-12-03" },
+  sources: ["https://github.com/wootbeer/ortarecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Panzer Dragoon Orta is a 2002 shooter video game published by Sega for Xbox.",
+  summaryEs: "Panzer Dragoon Orta es un videojuego de disparos de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made recompilation of Panzer Dragoon Orta. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Panzer Dragoon Orta. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/panzer-dragoon-orta.svg",
+    alt: "Panzer Dragoon Orta (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

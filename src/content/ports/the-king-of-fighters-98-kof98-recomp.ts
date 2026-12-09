@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theKingOfFighters98Kof98Recomp: Port = {
+  schema: "port",
+  id: "the-king-of-fighters-98-kof98-recomp",
+  title: "The King of Fighters '98 (KOF98 Recomp)",
+  game: "The King of Fighters '98",
+  developers: ["omegakatana92"],
+  publisher: "SNK",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-02" },
+  sources: ["https://github.com/omegakatana92/The-King-of-Fighters-98-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "The King of Fighters '98 is a 1997 fighting video game published by SNK for Arcade.",
+  summaryEs: "The King of Fighters '98 es un videojuego de lucha de 1997 publicado por SNK para Arcade.",
+  notes: "Fan-made source port of The King of Fighters '98. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The King of Fighters '98. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-king-of-fighters-98.svg",
+    alt: "The King of Fighters '98 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

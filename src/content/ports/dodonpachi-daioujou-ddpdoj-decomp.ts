@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dodonpachiDaioujouDdpdojDecomp: Port = {
+  schema: "port",
+  id: "dodonpachi-daioujou-ddpdoj-decomp",
+  title: "DoDonPachi DaiOuJou (Ddpdoj Decomp)",
+  game: "DoDonPachi DaiOuJou",
+  developers: ["retro-meister"],
+  publisher: "Unknown",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-29" },
+  sources: ["https://github.com/retro-meister/ddpdoj-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation 2"],
+  summary: "DoDonPachi DaiOuJou is a 2002 action-adventure video game published by Unknown for PlayStation 2.",
+  summaryEs: "DoDonPachi DaiOuJou es un videojuego de acción y aventura de 2002 publicado por Unknown para PlayStation 2.",
+  notes: "Fan-made source port of DoDonPachi DaiOuJou. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de DoDonPachi DaiOuJou. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dodonpachi-daioujou.svg",
+    alt: "DoDonPachi DaiOuJou (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

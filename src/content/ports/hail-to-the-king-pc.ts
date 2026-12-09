@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hailToTheKingPc: Port = {
+  schema: "port",
+  id: "hail-to-the-king-pc",
+  title: "Hail to the King PC",
+  game: "Evil Dead: Hail to the King",
+  developers: ["killersheaven"],
+  publisher: "THQ",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.14.0", date: "2026-11-07" },
+  sources: ["https://github.com/killersheaven/hail-to-the-king-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Dreamcast"],
+  summary: "Evil Dead: Hail to the King is a 2000 action-adventure video game published by THQ for Dreamcast.",
+  summaryEs: "Evil Dead: Hail to the King es un videojuego de acción y aventura de 2000 publicado por THQ para Dreamcast.",
+  notes: "Fan-made source port of Evil Dead: Hail to the King. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Evil Dead: Hail to the King. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/evil-dead-hail-to-the-king.svg",
+    alt: "Evil Dead: Hail to the King (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

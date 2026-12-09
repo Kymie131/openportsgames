@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const doubleDragonIiiRecomp: Port = {
+  schema: "port",
+  id: "double-dragon-iii-recomp",
+  title: "Double Dragon III Recomp",
+  game: "Double Dragon III: The Sacred Stones",
+  developers: ["Junior-Jones"],
+  publisher: "Unknown",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-19" },
+  sources: ["https://github.com/Junior-Jones/Double-Dragon-III-NES-Static-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Double Dragon III: The Sacred Stones is a 1991 action-adventure video game published by Unknown for Nintendo Entertainment System.",
+  summaryEs: "Double Dragon III: The Sacred Stones es un videojuego de acción y aventura de 1991 publicado por Unknown para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Double Dragon III: The Sacred Stones. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Double Dragon III: The Sacred Stones. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/double-dragon-iii-the-sacred-stones.svg",
+    alt: "Double Dragon III: The Sacred Stones (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

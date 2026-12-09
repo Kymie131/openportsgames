@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweDayOfReckoning2Dor2StaticRecomp: Port = {
+  schema: "port",
+  id: "wwe-day-of-reckoning-2-dor2-static-recomp",
+  title: "WWE Day of Reckoning 2 (DOR2 Static Recomp)",
+  game: "WWE Day of Reckoning 2",
+  developers: ["Spaced1127"],
+  publisher: "Unknown",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-11-17" },
+  sources: ["https://github.com/Spaced1127/DOR2-Static-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["GameCube"],
+  summary: "WWE Day of Reckoning 2 is a 2005 strategy video game published by Unknown for GameCube.",
+  summaryEs: "WWE Day of Reckoning 2 es un videojuego de estrategia de 2005 publicado por Unknown para GameCube.",
+  notes: "Fan-made source port of WWE Day of Reckoning 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de WWE Day of Reckoning 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wwe-day-of-reckoning-2.svg",
+    alt: "WWE Day of Reckoning 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

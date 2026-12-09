@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superHangOn: Port = {
+  schema: "port",
+  id: "super-hang-on",
+  title: "Super Hang-On",
+  game: "Super Hang-On",
+  developers: ["ElFDA"],
+  publisher: "Sega",
+  originalYear: 1987,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-09-17" },
+  sources: ["https://github.com/ElFDA/SuperHangOn-MD-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Sega Mega Drive / Genesis"],
+  summary: "Super Hang-On is a 1987 racing video game published by Sega for Sega Mega Drive / Genesis.",
+  summaryEs: "Super Hang-On es un videojuego de carreras de 1987 publicado por Sega para Sega Mega Drive / Genesis.",
+  notes: "Fan-made recompilation of Super Hang-On. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Super Hang-On. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/super-hang-on.svg",
+    alt: "Super Hang-On (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

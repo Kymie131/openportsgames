@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonQuestIxModern: Port = {
+  schema: "port",
+  id: "dragon-quest-ix-modern",
+  title: "Dragon Quest IX Modern",
+  game: "Dragon Quest IX: Sentinels of the Starry Skies",
+  developers: ["romusan495"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "4.9", date: "2026-12-05" },
+  sources: ["https://github.com/recompsmith/Dragon-Quest-IX-Modern"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Nintendo DS"],
+  summary: "Dragon Quest IX: Sentinels of the Starry Skies is a 2009 role-playing video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Dragon Quest IX: Sentinels of the Starry Skies es un videojuego de rol de 2009 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Dragon Quest IX: Sentinels of the Starry Skies. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Quest IX: Sentinels of the Starry Skies. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dragon-quest-ix-sentinels-of-the-starry-skies.svg",
+    alt: "Dragon Quest IX: Sentinels of the Starry Skies (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

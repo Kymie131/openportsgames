@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dieHardTrilogy2Recomp: Port = {
+  schema: "port",
+  id: "die-hard-trilogy-2-recomp",
+  title: "Die Hard Trilogy 2 Recomp",
+  game: "Die Hard Trilogy 2: Viva Las Vegas",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Fox Interactive",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-15" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/die-hard-trilogy-2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Die Hard Trilogy 2: Viva Las Vegas is a 2000 shooter video game published by Fox Interactive for PlayStation.",
+  summaryEs: "Die Hard Trilogy 2: Viva Las Vegas es un videojuego de disparos de 2000 publicado por Fox Interactive para PlayStation.",
+  notes: "Fan-made source port of Die Hard Trilogy 2: Viva Las Vegas. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Die Hard Trilogy 2: Viva Las Vegas. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/die-hard-trilogy-2-viva-las-vegas.svg",
+    alt: "Die Hard Trilogy 2: Viva Las Vegas (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

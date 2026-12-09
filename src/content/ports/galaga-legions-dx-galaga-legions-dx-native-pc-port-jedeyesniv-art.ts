@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const galagaLegionsDxGalagaLegionsDxNativePcPortJedeyesnivArt: Port = {
+  schema: "port",
+  id: "galaga-legions-dx-galaga-legions-dx-native-pc-port-jedeyesniv-art",
+  title: "Galaga Legions DX — Galaga Legions DX: native PC port (jedeyesniv-art)",
+  game: "Galaga Legions DX",
+  developers: ["jedeyesniv-art"],
+  publisher: "Namco Bandai Games",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-22" },
+  sources: ["https://github.com/jedeyesniv-art/Galaga-Legions-DX-PC-Recomp"],
+  license: { spdx: "MIT-0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox 360"],
+  summary: "Galaga Legions DX is a 2011 shooter video game published by Namco Bandai Games for Xbox 360.",
+  summaryEs: "Galaga Legions DX es un videojuego de disparos de 2011 publicado por Namco Bandai Games para Xbox 360.",
+  notes: "Fan-made source port of Galaga Legions DX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Galaga Legions DX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/galaga-legions-dx.svg",
+    alt: "Galaga Legions DX (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

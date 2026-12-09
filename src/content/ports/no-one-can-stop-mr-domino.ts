@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const noOneCanStopMrDomino: Port = {
+  schema: "port",
+  id: "no-one-can-stop-mr-domino",
+  title: "No One Can Stop Mr. Domino",
+  game: "No One Can Stop Mr. Domino",
+  developers: ["nikeymikey"],
+  publisher: "Unknown",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-08-26" },
+  sources: ["https://github.com/nikeymikey/DominoRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "No One Can Stop Mr. Domino is a 1998 puzzle video game published by Unknown for PlayStation.",
+  summaryEs: "No One Can Stop Mr. Domino es un videojuego de puzles de 1998 publicado por Unknown para PlayStation.",
+  notes: "Fan-made recompilation of No One Can Stop Mr. Domino. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de No One Can Stop Mr. Domino. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/no-one-can-stop-mr-domino.svg",
+    alt: "No One Can Stop Mr. Domino (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const espradeRecomp: Port = {
+  schema: "port",
+  id: "esprade-recomp",
+  title: "Esprade Recomp",
+  game: "ESP Ra.De.",
+  developers: ["omegakatana92"],
+  publisher: "Atlus and Nihon System",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "7.0.0", date: "2026-11-07" },
+  sources: ["https://github.com/omegakatana92/Esprade-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Arcade"],
+  summary: "ESP Ra.De. is a 1998 shooter video game published by Atlus and Nihon System for Arcade.",
+  summaryEs: "ESP Ra.De. es un videojuego de disparos de 1998 publicado por Atlus and Nihon System para Arcade.",
+  notes: "Fan-made source port of ESP Ra.De.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de ESP Ra.De.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/esp-ra-de.svg",
+    alt: "ESP Ra.De. (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

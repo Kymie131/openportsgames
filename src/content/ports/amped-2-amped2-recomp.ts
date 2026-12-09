@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const amped2Amped2Recomp: Port = {
+  schema: "port",
+  id: "amped-2-amped2-recomp",
+  title: "Amped 2 (Amped2 Recomp)",
+  game: "Amped 2",
+  developers: ["bertibertig"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-10-21" },
+  sources: ["https://github.com/bertibertig/Amped2-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["Xbox"],
+  summary: "Amped 2 is a 2003 sports video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Amped 2 es un videojuego de deportes de 2003 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made recompilation of Amped 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Amped 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/amped-2.svg",
+    alt: "Amped 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

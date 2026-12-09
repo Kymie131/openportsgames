@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const destructionDerbyRecomp: Port = {
+  schema: "port",
+  id: "destruction-derby-recomp",
+  title: "Destruction Derby Recomp",
+  game: "Destruction Derby",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Psygnosis",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/destruction-derby-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-09",
+  originalSystems: ["PlayStation"],
+  summary: "Destruction Derby is a 1995 racing video game published by Psygnosis for PlayStation.",
+  summaryEs: "Destruction Derby es un videojuego de carreras de 1995 publicado por Psygnosis para PlayStation.",
+  notes: "Fan-made source port of Destruction Derby. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Destruction Derby. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/destruction-derby.svg",
+    alt: "Destruction Derby (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};
