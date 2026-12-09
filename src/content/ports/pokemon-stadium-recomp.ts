@@ -50,8 +50,8 @@ export const pokemonStadiumRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Pokemon%20Stadium%20(Europe)%20(Rev%201).png",
-    alt: "Pokémon Stadium (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/pokemon-stadium.svg",
+    alt: "Pokémon Stadium (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

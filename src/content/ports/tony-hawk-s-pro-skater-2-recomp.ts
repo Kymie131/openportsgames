@@ -48,9 +48,9 @@ export const tonyHawkSProSkater2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%202%20(Europe,%20Australia).png",
-    alt: "Tony Hawk's Pro Skater 2 (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-2.svg",
+    alt: "Tony Hawk's Pro Skater 2 (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

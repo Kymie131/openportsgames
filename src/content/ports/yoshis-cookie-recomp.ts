@@ -33,9 +33,9 @@ export const yoshisCookieRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Yoshi's%20Cookie%20(USA).png",
-    alt: "Yoshi's Cookie (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/yoshi-s-cookie.svg",
+    alt: "Yoshi's Cookie (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

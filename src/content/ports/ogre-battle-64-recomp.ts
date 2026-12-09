@@ -50,9 +50,9 @@ export const ogreBattle64Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Ogre%20Battle%2064%20-%20Person%20of%20Lordly%20Caliber%20(USA)%20(Rev%201).png",
-    alt: "Ogre Battle 64: Person of Lordly Might (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/ogre-battle-64-person-of-lordly-might.svg",
+    alt: "Ogre Battle 64: Person of Lordly Might (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

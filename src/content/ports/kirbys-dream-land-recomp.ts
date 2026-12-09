@@ -38,9 +38,9 @@ export const kirbysDreamLandRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Kirby's%20Dream%20Land%20(USA,%20Europe).png",
-    alt: "Kirby's Dream Land (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/kirby-s-dream-land.svg",
+    alt: "Kirby's Dream Land (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

@@ -33,8 +33,8 @@ export const teamBeefStudiosQuakequest: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Quake%20(1996).png",
-    alt: "Quake (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/quake.svg",
+    alt: "Quake (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

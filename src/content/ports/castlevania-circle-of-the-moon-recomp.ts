@@ -26,9 +26,9 @@ export const castlevaniaCircleOfTheMoonRecomp: Port = {
   notesEs:
     "Recompilación estática de Castlevania: Circle of the Moon (GBA) con el framework gbarecomp. Requiere tus propios datos del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Castlevania%20-%20Circle%20of%20the%20Moon%20(USA)%20(Virtual%20Console).png",
-    alt: "Castlevania: Circle of the Moon (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/castlevania-circle-of-the-moon.svg",
+    alt: "Castlevania: Circle of the Moon (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

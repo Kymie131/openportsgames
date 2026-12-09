@@ -74,6 +74,11 @@ const PROJECT_HOSTS = new Set([
 const LIBRETRO_HOST = "thumbnails.libretro.com";
 const WIKIMEDIA_HOSTS = new Set(["upload.wikimedia.org", "thumb.wikimedia.org"]);
 
+/** True when the cover is a generated placeholder (a 16:9 SVG, not real box art). */
+export function isPlaceholderCover(src: string | undefined | null): boolean {
+  return typeof src === "string" && src.includes("/covers/generated/");
+}
+
 export function imageHost(url: string): string | null {
   try {
     return new URL(url).host;

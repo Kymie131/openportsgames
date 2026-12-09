@@ -65,8 +65,8 @@ export const dkrR: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Diddy%20Kong%20Racing%20(Europe)%20(En,Fr,De)%20(Rev%201).png",
-    alt: "Diddy Kong Racing (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/diddy-kong-racing.svg",
+    alt: "Diddy Kong Racing (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

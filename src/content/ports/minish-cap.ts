@@ -30,9 +30,9 @@ export const minishCap: Port = {
   notesEs:
     "Decompilación de The Legend of Zelda: The Minish Cap (Game Boy Advance) por el proyecto Zelda Recompilation. Código de investigación activo sin releases etiquetadas; aún no se distribuye una build nativa jugable. Requiere archivos del juego de una copia que poseas.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Minish%20Cap%20(USA)%20(Demo)%20(Kiosk).png",
-    alt: "The Legend of Zelda: The Minish Cap (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-minish-cap.svg",
+    alt: "The Legend of Zelda: The Minish Cap (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

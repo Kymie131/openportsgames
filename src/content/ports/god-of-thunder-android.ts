@@ -33,8 +33,8 @@ export const godOfThunderAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/God%20of%20Thunder%20(1993).png",
-    alt: "God of Thunder (cover)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/god-of-thunder.svg",
+    alt: "God of Thunder (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

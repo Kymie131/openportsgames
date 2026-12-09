@@ -26,9 +26,9 @@ export const wwfNoMercyRecomp: Port = {
   notesEs:
     "Recompilación estática de WWF No Mercy (N64) con N64Recomp y el renderizador RT64. Requiere el juego original.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/WWF%20No%20Mercy%20(Europe)%20(Rev%201).png",
-    alt: "WWF No Mercy (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/wwf-no-mercy.svg",
+    alt: "WWF No Mercy (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

@@ -53,9 +53,9 @@ export const starfoxEnhanced: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Star%20Fox%20(Japan)%20(Rev%201).png",
-    alt: "Star Fox (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/star-fox.svg",
+    alt: "Star Fox (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

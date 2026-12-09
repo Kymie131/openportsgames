@@ -33,9 +33,9 @@ export const dragonBallZBuusFuryRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Dragon%20Ball%20Z%20-%20Buu's%20Fury%20(USA).png",
-    alt: "Dragon Ball Z: Buu's Fury (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/dragon-ball-z-buu-s-fury.svg",
+    alt: "Dragon Ball Z: Buu's Fury (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

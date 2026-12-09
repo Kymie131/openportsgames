@@ -6,7 +6,7 @@ import type { Port } from "@/lib/ports/schema";
 import { GithubMark } from "@/components/platforms/github-mark";
 import { PlatformMark } from "@/components/platforms/platform-mark";
 import { TestBadge, type TestStatus } from "./test-badge";
-import { imageAlt, isPixelArtSystem, primaryImage } from "@/lib/ports/images";
+import { imageAlt, isPixelArtSystem, isPlaceholderCover, primaryImage } from "@/lib/ports/images";
 import { ScreenshotFrame } from "@/components/ports/screenshot-frame";
 import { PortImageFallback } from "@/components/ports/port-image-fallback";
 import { SystemBadge } from "@/components/platforms/system-badge";
@@ -67,7 +67,9 @@ export function PortTile({
             pixelated={isPixelArtSystem(system)}
             className={cn(
               "w-full transition-transform duration-500 group-hover/image:scale-[1.02]",
-              primary.kind === "cover" ? "aspect-[4/5]" : "aspect-video",
+              primary.kind === "cover" && !isPlaceholderCover(primary.src)
+                ? "aspect-[4/5]"
+                : "aspect-video",
             )}
             eager={eager}
             fallback={fallback}

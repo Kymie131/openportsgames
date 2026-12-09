@@ -31,9 +31,9 @@ export const geno55Wg3dRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Wayne%20Gretzky's%203D%20Hockey%20(USA).png",
-    alt: "Wayne Gretzky's 3D Hockey (box art)",
-    credit: "libretro",
+    src: "https://openportsgames.com/covers/generated/wayne-gretzky-s-3d-hockey.svg",
+    alt: "Wayne Gretzky's 3D Hockey (generated cover)",
+    credit: "OpenPortsGames",
   },
   notes: "Wayne Gretzky's 3D Hockey: static recompilation by geno55 for Windows. Bring your own copy of the game.",
   notesEs: "Wayne Gretzky's 3D Hockey: recompilación estática de geno55 para Windows. Aporta tu propia copia del juego.",

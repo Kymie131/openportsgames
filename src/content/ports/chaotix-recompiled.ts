@@ -55,9 +55,9 @@ export const chaotixRecompiled: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%2032X/Named_Boxarts/Knuckles'%20Chaotix%20(Europe).png",
-    alt: "Knuckles' Chaotix (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/knuckles-chaotix.svg",
+    alt: "Knuckles' Chaotix (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

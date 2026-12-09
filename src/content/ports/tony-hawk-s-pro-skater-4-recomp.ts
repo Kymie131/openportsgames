@@ -48,9 +48,9 @@ export const tonyHawkSProSkater4Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%204%20(Europe).png",
-    alt: "Tony Hawk's Pro Skater 4 (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-4.svg",
+    alt: "Tony Hawk's Pro Skater 4 (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

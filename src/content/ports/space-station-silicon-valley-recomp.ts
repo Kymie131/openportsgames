@@ -47,9 +47,9 @@ export const spaceStationSiliconValleyRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/SpaceStation%20Silicon%20Valley%20(USA)%20(Rev%201).png",
-    alt: "Space Station Silicon Valley (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/space-station-silicon-valley.svg",
+    alt: "Space Station Silicon Valley (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

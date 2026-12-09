@@ -33,9 +33,9 @@ export const zeldaNesRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20(USA)%20(Collector's%20Edition).png",
-    alt: "The Legend of Zelda (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda.svg",
+    alt: "The Legend of Zelda (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

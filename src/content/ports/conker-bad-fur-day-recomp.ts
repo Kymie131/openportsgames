@@ -62,8 +62,8 @@ export const conkerBadFurDayRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Conker's%20Bad%20Fur%20Day%20(Europe).png",
-    alt: "Conker's Bad Fur Day (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/conker-s-bad-fur-day.svg",
+    alt: "Conker's Bad Fur Day (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

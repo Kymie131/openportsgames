@@ -38,9 +38,9 @@ export const dkc3Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(USA)%20(En%2CFr).png",
-    alt: "Donkey Kong Country 3: Dixie Kong's Double Trouble (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country-3-dixie-kong-s-double-trouble.svg",
+    alt: "Donkey Kong Country 3: Dixie Kong's Double Trouble (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

@@ -21,9 +21,9 @@ export const Klonoa2LunateasVeil: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Klonoa%202%20-%20Lunatea's%20Veil%20(Europe)%20(En,Fr,De,Es,It).png",
-    alt: "Klonoa 2: Lunatea's Veil (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/klonoa-2-lunatea-s-veil.svg",
+    alt: "Klonoa 2: Lunatea's Veil (generated cover)",
+    credit: "OpenPortsGames",
   },
   summary: "Klonoa 2: Lunatea's Veil is a 2001 platform game developed and published by Namco for the PlayStation 2. It is the third installment in the Klonoa series and a sequel to Klonoa: Moonlight Museum (1999). The game puts players in the role of Klonoa, who, along with a new cast of friends, has stumbled into another adventure, this time to save the world of Lunatea and help unveil the mysteries of the enchanted world. The game features gameplay inspired by the original Klonoa with 2D side-scrolling in a 3D-rendered environment.",
   summaryEs: "Klonoa 2: Lunatea's Veil es un videojuego lanzado por Namco en el 2001 exclusivamente para PlayStation 2. Es secuela del juego de 1997, Klonoa: Door to Phantomile. Estaba previsto que este juego también estuviese para Nintendo GameCube, pero fue cancelado por razones desconocidas.",

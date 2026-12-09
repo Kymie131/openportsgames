@@ -33,9 +33,9 @@ export const marioTennisVirtualBoyRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Virtual%20Boy/Named_Boxarts/Mario's%20Tennis%20(Japan,%20USA)%20(En).png",
-    alt: "Mario's Tennis (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/mario-s-tennis.svg",
+    alt: "Mario's Tennis (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {

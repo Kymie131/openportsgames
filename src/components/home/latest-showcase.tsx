@@ -8,7 +8,7 @@ import { PortImageFallback } from "@/components/ports/port-image-fallback";
 import { ScreenshotFrame } from "@/components/ports/screenshot-frame";
 import { SystemBadge } from "@/components/platforms/system-badge";
 import { TestBadge, type TestStatus } from "@/components/catalog/test-badge";
-import { imageAlt, primaryImage } from "@/lib/ports/images";
+import { imageAlt, isPlaceholderCover, primaryImage } from "@/lib/ports/images";
 import type { Port } from "@/lib/ports/schema";
 import { useLocale, useT } from "@/lib/i18n/use-i18n";
 
@@ -139,7 +139,7 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface">
       <Link href={`/ports/${port.id}`} className="block" aria-label={port.game}>
-        <div className="relative aspect-[4/5]">
+        <div className={`relative ${image && isPlaceholderCover(image.src) ? "aspect-video" : "aspect-[4/5]"}`}>
           {image ? (
             <ScreenshotFrame
               src={image.src}

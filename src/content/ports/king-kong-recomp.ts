@@ -34,8 +34,8 @@ export const kingKongRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Peter%20Jackson's%20King%20Kong%20-%20The%20Official%20Game%20of%20the%20Movie%20(Europe,%20Australia)%20(En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).png",
-    alt: "Peter Jackson's King Kong (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/peter-jackson-s-king-kong.svg",
+    alt: "Peter Jackson's King Kong (generated cover)",
+    credit: "OpenPortsGames",
   },
 };

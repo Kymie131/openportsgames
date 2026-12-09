@@ -33,9 +33,9 @@ export const linksAwakeningRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Link's%20Awakening%20DX%20-%20Redux%20(USA).png",
-    alt: "The Legend of Zelda: Link's Awakening DX (box art)",
-    credit: "Box art",
+    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-link-s-awakening-dx.svg",
+    alt: "The Legend of Zelda: Link's Awakening DX (generated cover)",
+    credit: "OpenPortsGames",
   },
   screenshots: [
     {
