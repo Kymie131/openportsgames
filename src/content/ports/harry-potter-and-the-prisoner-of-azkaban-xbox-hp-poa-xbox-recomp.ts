@@ -26,8 +26,8 @@ export const harryPotterAndThePrisonerOfAzkabanXboxHpPoaXboxRecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-prisoner-of-azkaban.svg",
-    alt: "Harry Potter and the Prisoner of Azkaban (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20(USA,%20Europe)%20(En,Fr,De,Es,It,Nl,Da).png",
+    alt: "Harry Potter and the Prisoner of Azkaban (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const infamous2Bhuiyah: Port = {
   summaryEs: "Infamous 2 es un videojuego de acción y aventura de 2011 publicado por Sucker Punch Productions para PlayStation 3.",
   notes: "Fan-made source port of Infamous 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Infamous 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/infamous-2.svg",
-    alt: "Infamous 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/db/Infamous_2.png",
+    alt: "Infamous 2 (box art)",
+    credit: "Wikipedia",
   },
 };

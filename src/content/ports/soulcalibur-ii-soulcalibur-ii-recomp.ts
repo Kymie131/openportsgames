@@ -25,9 +25,9 @@ export const soulcaliburIiSoulcaliburIiRecomp: Port = {
   summaryEs: "Soulcalibur II es un videojuego de lucha lanzado originalmente en el 2002 para sistemas arcade Namco System 246, luego desarrollado para consolas en el año 2003. Es el segundo juego de la saga Soulcalibur realizada por Namco.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/soulcalibur-ii.svg",
-    alt: "SoulCalibur II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/37/Soulcalibur_II_flyer.png",
+    alt: "SoulCalibur II (box art)",
+    credit: "Wikipedia",
   },
 };

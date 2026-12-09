@@ -25,9 +25,9 @@ export const doubleDragonIiiRecomp: Port = {
   summaryEs: "Double Dragon III: The Sacred Stones es un videojuego de acción y aventura de 1991 publicado por Unknown para Nintendo Entertainment System.",
   notes: "Fan-made source port of Double Dragon III: The Sacred Stones. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Double Dragon III: The Sacred Stones. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/double-dragon-iii-the-sacred-stones.svg",
-    alt: "Double Dragon III: The Sacred Stones (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2e/NES_Double_Dragon_III_cover.jpg",
+    alt: "Double Dragon III: The Sacred Stones (box art)",
+    credit: "Wikipedia",
   },
 };

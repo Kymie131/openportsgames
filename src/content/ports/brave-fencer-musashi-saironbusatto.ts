@@ -25,9 +25,9 @@ export const braveFencerMusashiSaironbusatto: Port = {
   summaryEs: "Brave Fencer Musashi es un videojuego de acción y aventura de 1998 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Brave Fencer Musashi. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Brave Fencer Musashi. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/brave-fencer-musashi.svg",
-    alt: "Brave Fencer Musashi (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/83/Brave_Fencer_Musashi.jpg",
+    alt: "Brave Fencer Musashi (box art)",
+    credit: "Wikipedia",
   },
 };

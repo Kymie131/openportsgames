@@ -27,8 +27,8 @@ export const fireEmblemTheSacredStonesFe8ExtendedFrontend: Port = {
   notes: "Fan-made source port of Fire Emblem: The Sacred Stones. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: The Sacred Stones. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-the-sacred-stones.svg",
-    alt: "Fire Emblem: The Sacred Stones (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Fire%20Emblem%20-%20The%20Sacred%20Stones%20(Europe)%20(En,Fr,De,Es,It)%20(Virtual%20Console).png",
+    alt: "Fire Emblem: The Sacred Stones (box art)",
+    credit: "libretro",
   },
 };

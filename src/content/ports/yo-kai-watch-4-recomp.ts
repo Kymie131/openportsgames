@@ -29,9 +29,9 @@ export const yoKaiWatch4Recomp: Port = {
     "Static recompilation of the Switch release (update 2.2.0) for Windows and Linux. It adds 4K, ultrawide, DLSS/FSR/XeSS, frame generation, keyboard and mouse, online play and mod support. Requires your own game dump.",
   notesEs:
     "Recompilación estática de la versión de Switch (actualización 2.2.0) para Windows y Linux. Añade 4K, ultrapanorámico, DLSS/FSR/XeSS, generación de frames, teclado y ratón, juego online y soporte de mods. Requiere tu propio dump del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/yo-kai-watch-4.svg",
-    alt: "Yo-kai Watch 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/87/Yokai_Watch_4.jpg",
+    alt: "Yo-kai Watch 4 (box art)",
+    credit: "Wikipedia",
   },
 };

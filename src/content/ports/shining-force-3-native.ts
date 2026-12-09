@@ -29,9 +29,9 @@ export const shiningForce3Native: Port = {
     "Experimental native port of Saturn Scenarios 1–3 with widescreen, controller and save support for Windows, Linux and Apple Silicon. Requires your own disc.",
   notesEs:
     "Port nativo experimental de los escenarios 1–3 de Saturn con pantalla ancha, mando y guardado para Windows, Linux y Apple Silicon. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shining-force-iii.svg",
-    alt: "Shining Force III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Shining_Force_III_cover.jpg",
+    alt: "Shining Force III (box art)",
+    credit: "Wikipedia",
   },
 };

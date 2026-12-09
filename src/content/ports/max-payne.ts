@@ -26,8 +26,8 @@ export const maxPayne: Port = {
   notes: "Fan-made recompilation of Max Payne. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Max Payne. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/max-payne.svg",
-    alt: "Max Payne (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Max%20Payne%20(USA).png",
+    alt: "Max Payne (box art)",
+    credit: "libretro",
   },
 };

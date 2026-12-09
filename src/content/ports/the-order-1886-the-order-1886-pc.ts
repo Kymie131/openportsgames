@@ -25,9 +25,9 @@ export const theOrder1886TheOrder1886Pc: Port = {
   summaryEs: "The Order: 1886 es un videojuego de disparos en tercera persona para un solo jugador desarrollado por Ready at Dawn y SCE Santa Monica Studio, y publicado por Sony Computer Entertainment, que fue anunciado en el evento E3 2013 y fue lanzado exclusivamente para la PlayStation 4 el 20 de febrero de 2015.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-order-1886.svg",
-    alt: "The Order: 1886 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/The_Order_1886_Cover_Art.png",
+    alt: "The Order: 1886 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -34,7 +34,7 @@ export const goldenSunAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Golden%20Sun%20(USA,%20Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Golden%20Sun%20(USA,%20Europe).png",
     alt: "Golden Sun (box art)",
     credit: "Box art",
   },

@@ -25,9 +25,9 @@ export const tekkenTagTournament2PcPort: Port = {
   summaryEs: "Tekken Tag Tournament 2 es un videojuego de lucha de 2012 publicado por Bandai Namco para Xbox 360.",
   notes: "Fan-made source port of Tekken Tag Tournament 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tekken Tag Tournament 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tekken-tag-tournament-2.svg",
-    alt: "Tekken Tag Tournament 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5c/Tekken_TT2_console.png",
+    alt: "Tekken Tag Tournament 2 (box art)",
+    credit: "Wikipedia",
   },
 };

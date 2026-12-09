@@ -29,7 +29,7 @@ export const openphantomOpenphantom: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Star%20Wars%20-%20Episode%20I%20-%20The%20Phantom%20Menace%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Star%20Wars%20-%20Episode%20I%20-%20The%20Phantom%20Menace%20(Europe).png",
     alt: "Star Wars Episode I: The Phantom Menace (box art)",
     credit: "Box art",
   },

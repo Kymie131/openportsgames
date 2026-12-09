@@ -26,8 +26,8 @@ export const residentEvilCodeVeronicaVita: Port = {
   notes: "PS Vita port of the Android version. No game data is included.",
   notesEs: "Port para PS Vita de la versión de Android. No incluye datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-code-veronica-x.svg",
-    alt: "Resident Evil: Code Veronica X (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Resident Evil: Code Veronica X (box art)",
+    credit: "libretro",
   },
 };

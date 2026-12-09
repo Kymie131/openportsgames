@@ -25,9 +25,9 @@ export const callOfDuty3Cod3Reborn: Port = {
   summaryEs: "Call of Duty 3 es la tercera entrega de la serie de videojuegos Call of Duty. El título fue publicado al mercado tanto en las consolas de séptima generación como en Xbox y PlayStation 2. Anteriormente, se tuvo planeado lanzar una versión para Nintendo Gamecube, pero fue cancelada.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-3.svg",
-    alt: "Call of Duty 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/51/Call_of_Duty_3_Game_Cover.jpg",
+    alt: "Call of Duty 3 (box art)",
+    credit: "Wikipedia",
   },
 };

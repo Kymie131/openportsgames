@@ -31,7 +31,7 @@ export const yunophiliaBlackknightrecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Sonic%20and%20the%20Black%20Knight%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20and%20the%20Black%20Knight%20(USA).png",
     alt: "Sonic and the Black Knight (box art)",
     credit: "libretro",
   },

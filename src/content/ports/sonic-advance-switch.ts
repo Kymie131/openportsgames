@@ -26,8 +26,8 @@ export const sonicAdvanceSwitch: Port = {
   notes: "Native static recompilation port for the Nintendo Switch. Bring your own copy of the game.",
   notesEs: "Port nativo por recompilación estática para Nintendo Switch. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-advance.svg",
-    alt: "Sonic Advance (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%20(Europe)%20(En,Ja,Fr,De,Es).png",
+    alt: "Sonic Advance (box art)",
+    credit: "libretro",
   },
 };

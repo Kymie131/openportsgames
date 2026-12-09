@@ -26,9 +26,9 @@ export const motorstormApocalypseRecomp: Port = {
   summaryEs: "MotorStorm: Apocalypse es un videojuego de carreras de 2011 publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "Fan-made recompilation of MotorStorm: Apocalypse. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de MotorStorm: Apocalypse. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/motorstorm-apocalypse.svg",
-    alt: "MotorStorm: Apocalypse (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e2/MotorStorm_Apocalypse.png",
+    alt: "MotorStorm: Apocalypse (box art)",
+    credit: "Wikipedia",
   },
 };

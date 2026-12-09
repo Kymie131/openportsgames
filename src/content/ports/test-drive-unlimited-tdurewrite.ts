@@ -25,9 +25,9 @@ export const testDriveUnlimitedTdurewrite: Port = {
   summaryEs: "Test Drive Unlimited es un videojuego de carreras de 2006 publicado por Atari para Xbox 360.",
   notes: "Fan-made source port of Test Drive Unlimited. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Test Drive Unlimited. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/test-drive-unlimited.svg",
-    alt: "Test Drive Unlimited (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/Test_Drive_Unlimited_boxart.jpg",
+    alt: "Test Drive Unlimited (box art)",
+    credit: "Wikipedia",
   },
 };

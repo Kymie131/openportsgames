@@ -25,9 +25,9 @@ export const streetFighterIii3rdStrike3sxw: Port = {
   summaryEs: "Street Fighter III: 3rd Strike es un videojuego de lucha de 1999 publicado por Capcom para PlayStation 2.",
   notes: "Fan-made decompilation of Street Fighter III: 3rd Strike. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Street Fighter III: 3rd Strike. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-iii-3rd-strike.svg",
-    alt: "Street Fighter III: 3rd Strike (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e6/Street_Fighter_III_3rd_Strike_%28flyer%29.png",
+    alt: "Street Fighter III: 3rd Strike (box art)",
+    credit: "Wikipedia",
   },
 };

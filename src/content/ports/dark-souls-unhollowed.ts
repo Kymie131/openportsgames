@@ -27,8 +27,8 @@ export const darkSoulsUnhollowed: Port = {
   notes: "Fan-made recompilation of Dark Souls. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Dark Souls. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dark-souls.svg",
-    alt: "Dark Souls (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Dark%20Souls%20(Japan).png",
+    alt: "Dark Souls (box art)",
+    credit: "libretro",
   },
 };

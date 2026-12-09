@@ -26,13 +26,13 @@ export const extremeGRecomp: Port = {
   notesEs:
     "Recompilación estática de Extreme-G (Nintendo 64) a un ejecutable nativo para PC. Necesita el juego original y no incluye recursos.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Extreme-G%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Extreme-G%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Extreme-G (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Extreme-G%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Extreme-G%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Extreme-G (screenshot)",
       credit: "Libretro",
     },

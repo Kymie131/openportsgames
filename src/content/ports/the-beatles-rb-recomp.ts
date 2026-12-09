@@ -25,9 +25,9 @@ export const theBeatlesRbRecomp: Port = {
   summaryEs: "The Beatles: Rock Band es un videojuego de música de 2009 publicado por MTV Games para Xbox 360.",
   notes: "Fan-made source port of The Beatles: Rock Band. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Beatles: Rock Band. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-beatles-rock-band.svg",
-    alt: "The Beatles: Rock Band (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0f/The_Beatles_Rock_Band_box_art.jpg",
+    alt: "The Beatles: Rock Band (box art)",
+    credit: "Wikipedia",
   },
 };

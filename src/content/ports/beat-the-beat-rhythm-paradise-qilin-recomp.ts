@@ -27,8 +27,8 @@ export const beatTheBeatRhythmParadiseQilinRecomp: Port = {
   notes: "Fan-made recompilation of Beat the Beat: Rhythm Paradise. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Beat the Beat: Rhythm Paradise. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/beat-the-beat-rhythm-paradise.svg",
-    alt: "Beat the Beat: Rhythm Paradise (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Beat%20the%20Beat%20-%20Rhythm%20Paradise%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Beat the Beat: Rhythm Paradise (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const formulaOne06F106Pc: Port = {
   summaryEs: "Formula One 06 es un videojuego de carreras de 2006 publicado por Sony Computer Entertainment para PlayStation 2.",
   notes: "Fan-made source port of Formula One 06. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Formula One 06. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/formula-one-06.svg",
-    alt: "Formula One 06 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/03/F1_06.jpg",
+    alt: "Formula One 06 (box art)",
+    credit: "Wikipedia",
   },
 };

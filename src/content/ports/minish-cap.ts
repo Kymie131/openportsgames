@@ -36,7 +36,7 @@ export const minishCap: Port = {
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20The%20Minish%20Cap%20(USA)%20(Demo)%20(Kiosk).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20The%20Minish%20Cap%20(USA)%20(Demo)%20(Kiosk).png",
       alt: "The Legend of Zelda: The Minish Cap (screenshot)",
       credit: "Libretro",
     },

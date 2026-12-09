@@ -27,8 +27,8 @@ export const guitarHeroGh1Recomp: Port = {
   notes: "Fan-made source port of Guitar Hero. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Guitar Hero. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/guitar-hero.svg",
-    alt: "Guitar Hero (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20(Europe).png",
+    alt: "Guitar Hero (box art)",
+    credit: "libretro",
   },
 };

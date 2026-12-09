@@ -25,9 +25,9 @@ export const commandAndConquerRedAlertRecomp: Port = {
   summaryEs: "Command & Conquer: Red Alert es un videojuego de estrategia de 1996 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Command & Conquer: Red Alert. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Command & Conquer: Red Alert. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/command-conquer-red-alert.svg",
-    alt: "Command & Conquer: Red Alert (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/71/Cncra-win-cover.jpg",
+    alt: "Command & Conquer: Red Alert (box art)",
+    credit: "Wikipedia",
   },
 };

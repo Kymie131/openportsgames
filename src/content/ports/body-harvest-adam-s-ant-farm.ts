@@ -25,9 +25,9 @@ export const bodyHarvestAdamSAntFarm: Port = {
   summaryEs: "Body Harvest es un videojuego de acción y aventura de 1998 publicado por Gremlin Interactive para Nintendo 64.",
   notes: "Fan-made recompilation of Body Harvest. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Body Harvest. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/body-harvest.svg",
-    alt: "Body Harvest (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg",
+    alt: "Body Harvest (box art)",
+    credit: "Wikipedia",
   },
 };

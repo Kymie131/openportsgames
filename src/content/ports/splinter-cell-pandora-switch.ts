@@ -25,9 +25,9 @@ export const splinterCellPandoraSwitch: Port = {
   summaryEs: "Splinter Cell: Pandora Tomorrow es la secuela de sigilo de 2004 con el multijugador asimétrico Spies vs Mercs.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-pandora-tomorrow.svg",
-    alt: "Tom Clancy's Splinter Cell: Pandora Tomorrow (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Pandora_Tomorrow_box_art.jpg",
+    alt: "Tom Clancy's Splinter Cell: Pandora Tomorrow (box art)",
+    credit: "Wikipedia",
   },
 };

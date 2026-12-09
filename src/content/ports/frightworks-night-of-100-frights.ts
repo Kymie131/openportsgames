@@ -25,9 +25,9 @@ export const frightworksNightOf100Frights: Port = {
   summaryEs: "Scooby-Doo! Night of 100 Frights es un videojuego de plataformas de 2002 publicado por THQ para GameCube.",
   notes: "Fan-made source port of Scooby-Doo! Night of 100 Frights. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Scooby-Doo! Night of 100 Frights. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/scooby-doo-night-of-100-frights.svg",
-    alt: "Scooby-Doo! Night of 100 Frights (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Scooby-Doo%21_Night_of_100_Frights_Coverart.png",
+    alt: "Scooby-Doo! Night of 100 Frights (box art)",
+    credit: "Wikipedia",
   },
 };

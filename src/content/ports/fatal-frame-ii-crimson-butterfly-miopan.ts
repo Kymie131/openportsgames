@@ -26,9 +26,9 @@ export const fatalFrameIiCrimsonButterflyMiopan: Port = {
   summaryEs: "Fatal Frame II: Crimson Butterfly es un videojuego de acción y aventura de 2003 publicado por Tecmo para PlayStation 2.",
   notes: "Fan-made decompilation of Fatal Frame II: Crimson Butterfly. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Fatal Frame II: Crimson Butterfly. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fatal-frame-ii-crimson-butterfly.svg",
-    alt: "Fatal Frame II: Crimson Butterfly (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Fatal_Frame_II_-_Crimson_Butterfly.jpg",
+    alt: "Fatal Frame II: Crimson Butterfly (box art)",
+    credit: "Wikipedia",
   },
 };

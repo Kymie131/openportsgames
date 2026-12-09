@@ -25,9 +25,9 @@ export const fZeroGxFZeroGlinux: Port = {
   summaryEs: "F-Zero GX es un videojuego de carreras de 2003 desarrollado por Amusement Vision y publicado por Nintendo para GameCube. Destaca por sus carreras antigravedad a alta velocidad y su modo historia.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/f-zero-gx.svg",
-    alt: "F-Zero GX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/66/F-Zero_GX_box_artwork.png",
+    alt: "F-Zero GX (box art)",
+    credit: "Wikipedia",
   },
 };

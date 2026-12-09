@@ -25,9 +25,9 @@ export const demonSSoulsPc: Port = {
   summaryEs: "Demon's Souls es un videojuego de rol de 2009 publicado por Sony Computer Entertainment para PlayStation 5.",
   notes: "Fan-made source port of Demon's Souls. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Demon's Souls. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/demon-s-souls.svg",
-    alt: "Demon's Souls (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/91/Demon%27s_Souls_Cover.jpg",
+    alt: "Demon's Souls (box art)",
+    credit: "Wikipedia",
   },
 };

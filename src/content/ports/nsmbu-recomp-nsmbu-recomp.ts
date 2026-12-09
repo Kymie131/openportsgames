@@ -56,7 +56,7 @@ export const nsmbuRecompNsmbuRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii%20U/Named_Boxarts/New%20Super%20Mario%20Bros.%20U%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/New%20Super%20Mario%20Bros.%20U%20(Japan).png",
     alt: "New Super Mario Bros. U (box art)",
     credit: "libretro",
   },

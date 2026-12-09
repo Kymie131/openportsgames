@@ -25,9 +25,9 @@ export const callOfDutyAdvancedWarfareAwNx: Port = {
   summaryEs: "Call of Duty: Advanced Warfare es un shooter en primera persona de 2014 desarrollado por Sledgehammer Games y publicado por Activision. Se ambienta en una guerra futurista con la corporación militar Atlas.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-advanced-warfare.svg",
-    alt: "Call of Duty: Advanced Warfare (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3b/Advanced_Warfare.jpg",
+    alt: "Call of Duty: Advanced Warfare (box art)",
+    credit: "Wikipedia",
   },
 };

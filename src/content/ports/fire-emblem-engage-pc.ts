@@ -29,9 +29,9 @@ export const fireEmblemEngagePc: Port = {
     "Native Windows recompilation of Fire Emblem Engage 2.0.0 built on TotK Recomp, with DLSS, 4K and a Chinese UI option. Early alpha; requires your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Fire Emblem Engage 2.0.0 basada en TotK Recomp, con DLSS, 4K y opción de interfaz en chino. Alfa temprana; requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-engage.svg",
-    alt: "Fire Emblem Engage (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Fire_Emblem_Engage.jpg",
+    alt: "Fire Emblem Engage (box art)",
+    credit: "Wikipedia",
   },
 };

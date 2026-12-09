@@ -25,9 +25,9 @@ export const stardewValley3ds: Port = {
   summaryEs: "Stardew Valley es un juego de simulación de granja de 2016 desarrollado por ConcernedApe. El jugador hereda una granja, cultiva, cría animales y construye relaciones en Pelican Town.",
   notes: "Unofficial Stardew Valley port for the Nintendo 3DS. No game files are included.",
   notesEs: "Port no oficial de Stardew Valley para Nintendo 3DS. No incluye archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/stardew-valley.svg",
-    alt: "Stardew Valley (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+    alt: "Stardew Valley (box art)",
+    credit: "Steam",
   },
 };

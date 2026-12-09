@@ -25,9 +25,9 @@ export const noOneCanStopMrDomino: Port = {
   summaryEs: "No One Can Stop Mr. Domino es un videojuego de puzles de 1998 publicado por Unknown para PlayStation.",
   notes: "Fan-made recompilation of No One Can Stop Mr. Domino. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de No One Can Stop Mr. Domino. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/no-one-can-stop-mr-domino.svg",
-    alt: "No One Can Stop Mr. Domino (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ce/Mrdomino.jpg",
+    alt: "No One Can Stop Mr. Domino (box art)",
+    credit: "Wikipedia",
   },
 };

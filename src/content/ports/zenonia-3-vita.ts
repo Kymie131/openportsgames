@@ -25,9 +25,9 @@ export const zenonia3Vita: Port = {
   summaryEs: "Zenonia 3 es un videojuego de rol de acción de 2011 desarrollado y publicado por Gamevil para dispositivos móviles. Sigue a un héroe por un mundo de fantasía con combates en tiempo real.",
   notes: "Android to PS Vita port with remappable controls. No game data is included.",
   notesEs: "Port de Android a PS Vita con controles reasignables. No incluye datos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/zenonia-3.svg",
-    alt: "Zenonia 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fa/Zenonia_3_cover.jpeg",
+    alt: "Zenonia 3 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -21,7 +21,7 @@ export const WiiPlay: Port = {
   sourceVerified: true,
   originalSystems: ["Wii"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Wii%20Play%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Play%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
     alt: "Wii Play (box art)",
     credit: "Box art",
   },

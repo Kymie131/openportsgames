@@ -26,9 +26,9 @@ export const shinobidoWayOfTheNinjaShinobidoWotnRecomp: Port = {
   summaryEs: "Shinobido: Way of the Ninja es un videojuego de acción y aventura de 2005 publicado por Spike para PlayStation 2.",
   notes: "Fan-made recompilation of Shinobido: Way of the Ninja. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Shinobido: Way of the Ninja. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shinobido-way-of-the-ninja.svg",
-    alt: "Shinobido: Way of the Ninja (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/33/Shinobido_Way_of_the_Ninja.jpg",
+    alt: "Shinobido: Way of the Ninja (box art)",
+    credit: "Wikipedia",
   },
 };

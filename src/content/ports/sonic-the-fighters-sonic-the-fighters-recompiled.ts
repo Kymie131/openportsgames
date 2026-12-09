@@ -25,9 +25,9 @@ export const sonicTheFightersSonicTheFightersRecompiled: Port = {
   summaryEs: "Sonic the Fighters es un videojuego de lucha desarrollado por Sega-AM2 para máquinas arcade. Emplea gráficos en 3D y cuenta con personajes y escenarios de la saga Sonic como luchadores.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-the-fighters.svg",
-    alt: "Sonic The Fighters (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png",
+    alt: "Sonic The Fighters (box art)",
+    credit: "Wikipedia",
   },
 };

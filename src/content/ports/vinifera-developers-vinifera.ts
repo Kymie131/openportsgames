@@ -30,10 +30,10 @@ export const viniferaDevelopersVinifera: Port = {
       size: "24.2 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/command-conquer-tiberian-sun.svg",
-    alt: "Command & Conquer: Tiberian Sun (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/be/Cncts-win-cover.jpg",
+    alt: "Command & Conquer: Tiberian Sun (box art)",
+    credit: "Wikipedia",
   },
   notes: "Command & Conquer: Tiberian Sun: decompilation by Vinifera-Developers for Windows. Bring your own copy of the game.",
   notesEs: "Command & Conquer: Tiberian Sun: decompilación de Vinifera-Developers para Windows. Aporta tu propia copia del juego.",

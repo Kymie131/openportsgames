@@ -25,9 +25,9 @@ export const ratchetClankUpYourArsenalPcRemaster: Port = {
   summaryEs: "Ratchet & Clank: Up Your Arsenal es un videojuego de acción y aventura de 2004 publicado por Sony Interactive Entertainment para PlayStation 2.",
   notes: "Fan-made recompilation of Ratchet & Clank: Up Your Arsenal. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Ratchet & Clank: Up Your Arsenal. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ratchet-clank-up-your-arsenal.svg",
-    alt: "Ratchet & Clank: Up Your Arsenal (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/73/Ratchetandclank3box.jpg",
+    alt: "Ratchet & Clank: Up Your Arsenal (box art)",
+    credit: "Wikipedia",
   },
 };

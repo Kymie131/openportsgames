@@ -25,9 +25,9 @@ export const wweSmackdownHereComesThePainHereComesThePainRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-smackdown-here-comes-the-pain.svg",
-    alt: "WWE SmackDown! Here Comes the Pain (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fb/WWESmackDownHereComesThePain.jpg",
+    alt: "WWE SmackDown! Here Comes the Pain (box art)",
+    credit: "Wikipedia",
   },
 };

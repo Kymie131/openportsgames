@@ -48,13 +48,13 @@ export const rTypeDeltaRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/R-Type%20Delta%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/R-Type%20Delta%20(Europe).png",
     alt: "R-Type Delta (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/R-Type%20Delta%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/R-Type%20Delta%20(Europe).png",
       alt: "R-Type Delta (screenshot)",
       credit: "Libretro",
     },

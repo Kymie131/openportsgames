@@ -25,13 +25,13 @@ export const buckBumbleRecomp: Port = {
   notes: "Tracked by PortsDR. No public repo is linked yet, and you supply the game files.",
   notesEs: "Seguido por PortsDR. Todavía no hay repo público, y tú aportas los archivos del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Buck%20Bumble%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Buck%20Bumble%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Buck Bumble (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Buck%20Bumble%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Buck%20Bumble%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Buck Bumble (screenshot)",
       credit: "Libretro",
     },

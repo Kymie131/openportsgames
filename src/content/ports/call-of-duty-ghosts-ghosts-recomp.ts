@@ -26,9 +26,9 @@ export const callOfDutyGhostsGhostsRecomp: Port = {
   summaryEs: "Call of Duty: Ghosts es un videojuego de disparos de 2013 publicado por Activision para Xbox 360.",
   notes: "Fan-made recompilation of Call of Duty: Ghosts. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Call of Duty: Ghosts. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-ghosts.svg",
-    alt: "Call of Duty: Ghosts (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg",
+    alt: "Call of Duty: Ghosts (box art)",
+    credit: "Wikipedia",
   },
 };

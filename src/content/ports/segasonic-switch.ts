@@ -26,8 +26,8 @@ export const segasonicSwitch: Port = {
   notes: "Arcade game running natively on the Nintendo Switch. Bring your own game data.",
   notesEs: "Juego arcade ejecutándose de forma nativa en Nintendo Switch. Aporta tus propios datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/segasonic-the-hedgehog.svg",
-    alt: "SegaSonic the Hedgehog (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/SegaSonic%20The%20Hedgehog%20(Japan,%20prototype).png",
+    alt: "SegaSonic the Hedgehog (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const dieHardTrilogy2Recomp: Port = {
   summaryEs: "Die Hard Trilogy 2: Viva Las Vegas es un videojuego de disparos de 2000 publicado por Fox Interactive para PlayStation.",
   notes: "Fan-made source port of Die Hard Trilogy 2: Viva Las Vegas. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Die Hard Trilogy 2: Viva Las Vegas. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/die-hard-trilogy-2-viva-las-vegas.svg",
-    alt: "Die Hard Trilogy 2: Viva Las Vegas (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/68/Die_Hard_Trilogy_2_-_Viva_Las_Vegas_Coverart.png",
+    alt: "Die Hard Trilogy 2: Viva Las Vegas (box art)",
+    credit: "Wikipedia",
   },
 };

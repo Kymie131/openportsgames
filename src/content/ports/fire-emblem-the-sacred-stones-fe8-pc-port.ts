@@ -25,9 +25,9 @@ export const fireEmblemTheSacredStonesFe8PcPort: Port = {
   summaryEs: "Fire Emblem: The Sacred Stones es un videojuego de rol de 2004 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Fire Emblem: The Sacred Stones. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: The Sacred Stones. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-the-sacred-stones.svg",
-    alt: "Fire Emblem: The Sacred Stones (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Fire_Emblem_The_Sacred_Stones.JPG",
+    alt: "Fire Emblem: The Sacred Stones (box art)",
+    credit: "Wikipedia",
   },
 };

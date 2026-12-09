@@ -25,9 +25,9 @@ export const port40WinksAlexbeavsPs1Ports: Port = {
   summaryEs: "40 Winks es un videojuego de plataformas de 1999 publicado por GT Interactive para PlayStation.",
   notes: "Fan-made source port of 40 Winks. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de 40 Winks. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/40-winks.svg",
-    alt: "40 Winks (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/778080/header.jpg",
+    alt: "40 Winks (box art)",
+    credit: "Steam",
   },
 };

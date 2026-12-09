@@ -25,9 +25,9 @@ export const ben10ProtectorOfEarthBen10Recomp: Port = {
   summaryEs: "Ben 10: Protector of Earth es un videojuego de acción y aventura de 2007 publicado por D3 Publisher para PlayStation 2.",
   notes: "Fan-made source port of Ben 10: Protector of Earth. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Ben 10: Protector of Earth. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ben-10-protector-of-earth.svg",
-    alt: "Ben 10: Protector of Earth (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c7/Ben_10-videogame.jpg",
+    alt: "Ben 10: Protector of Earth (box art)",
+    credit: "Wikipedia",
   },
 };

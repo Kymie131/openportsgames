@@ -25,9 +25,9 @@ export const callOfDuty4ModernWarfare: Port = {
   summaryEs: "Call of Duty 4: Modern Warfare es un videojuego de disparos en primera persona bélica desarrollado por Infinity Ward y distribuido por Activision. Es la cuarta entrega principal de la serie Call of Duty. El juego se aleja de la ambientación de la Segunda Guerra Mundial de las entregas anteriores y se ambienta en la época actual. Desarrollado durante dos años, Modern Warfare se lanzó en noviembre de 2007 para PlayStation 3, Xbox 360 y Microsoft Windows. Una versión para Wii, desarrollada por Treyarch y subtitulada Reflex Edition, se lanzó en 2009.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-4-modern-warfare.svg",
-    alt: "Call of Duty 4: Modern Warfare (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5f/Call_of_Duty_4_Modern_Warfare.jpg",
+    alt: "Call of Duty 4: Modern Warfare (box art)",
+    credit: "Wikipedia",
   },
 };

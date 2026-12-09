@@ -41,7 +41,7 @@ export const tetrisMdMegaDrive: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy/Named_Boxarts/Tetris%20(Japan)%20(En).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Tetris%20(Japan)%20(En).png",
     alt: "Tetris (box art)",
     credit: "Box art",
   },

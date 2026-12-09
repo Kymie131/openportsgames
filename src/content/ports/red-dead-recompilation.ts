@@ -25,9 +25,9 @@ export const redDeadRecompilation: Port = {
   summaryEs: "Red Dead Revolver es un videojuego de disparos de 2004 publicado por Rockstar Games para Xbox.",
   notes: "Fan-made source port of Red Dead Revolver. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Red Dead Revolver. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/red-dead-revolver.svg",
-    alt: "Red Dead Revolver (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c1/Red_Dead_Revolver_Coverart.jpg",
+    alt: "Red Dead Revolver (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const finalFantasyIvFfIvRecomp: Port = {
   summaryEs: "Final Fantasy IV es un videojuego de rol de 2007 publicado por Square Enix para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy IV. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy IV. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-iv.svg",
-    alt: "Final Fantasy IV (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/90/Final_Fantasy_IV.jpg",
+    alt: "Final Fantasy IV (box art)",
+    credit: "Wikipedia",
   },
 };

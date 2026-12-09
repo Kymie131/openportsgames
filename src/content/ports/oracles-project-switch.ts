@@ -31,7 +31,7 @@ export const oraclesProjectSwitch: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda,%20The%20-%20Oracle%20of%20Ages%20(USA,%20Australia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda,%20The%20-%20Oracle%20of%20Ages%20(USA,%20Australia).png",
     alt: "The Legend of Zelda: Oracle of Ages (box art)",
     credit: "libretro",
   },

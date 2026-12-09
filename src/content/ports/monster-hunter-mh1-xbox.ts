@@ -27,8 +27,8 @@ export const monsterHunterMh1Xbox: Port = {
   notes: "Fan-made source port of Monster Hunter. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Monster Hunter. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter.svg",
-    alt: "Monster Hunter (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Monster%20Hunter%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Monster Hunter (box art)",
+    credit: "libretro",
   },
 };

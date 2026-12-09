@@ -29,13 +29,13 @@ export const metroidPrimePort: Port = {
   notesEs:
     "Port nativo basado en decompilación de Metroid Prime (GameCube). El jugador aporta su propio material obtenido legalmente (disc image); el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Metroid%20Prime%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Metroid%20Prime%20(USA).png",
     alt: "Metroid Prime (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Metroid%20Prime%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Metroid%20Prime%20(USA).png",
       alt: "Metroid Prime (screenshot)",
       credit: "Libretro",
     },

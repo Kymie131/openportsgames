@@ -26,8 +26,8 @@ export const monsterHunter4Ultimate4uNative: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-4-ultimate.svg",
-    alt: "Monster Hunter 4 Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Monster%20Hunter%204%20Ultimate%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Monster Hunter 4 Ultimate (box art)",
+    credit: "libretro",
   },
 };

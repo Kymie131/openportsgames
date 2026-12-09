@@ -25,9 +25,9 @@ export const galagaLegionsDxGalagaLegionsDxNativePcPortJedeyesnivArt: Port = {
   summaryEs: "Galaga Legions DX es un videojuego de disparos de 2011 publicado por Namco Bandai Games para Xbox 360.",
   notes: "Fan-made source port of Galaga Legions DX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Galaga Legions DX. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/galaga-legions-dx.svg",
-    alt: "Galaga Legions DX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7f/Galaga_Legions_DX_Coverart.png",
+    alt: "Galaga Legions DX (box art)",
+    credit: "Wikipedia",
   },
 };

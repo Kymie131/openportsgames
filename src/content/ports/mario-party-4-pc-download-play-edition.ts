@@ -26,9 +26,9 @@ export const marioParty4PcDownloadPlayEdition: Port = {
   summaryEs: "Mario Party 4 es un videojuego de puzles de 2002 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Mario Party 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Party 4. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-party-4.svg",
-    alt: "Mario Party 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/58/Mario_Party_4.jpg",
+    alt: "Mario Party 4 (box art)",
+    credit: "Wikipedia",
   },
 };

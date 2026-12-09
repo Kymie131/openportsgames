@@ -26,13 +26,13 @@ export const xenogearsRecomp: Port = {
   notesEs:
     "Recompilación nativa de Xenogears (PlayStation). El jugador aporta su propio material obtenido legalmente (disc image); el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Xenogears%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Xenogears%20(USA).png",
     alt: "Xenogears (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Xenogears%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Xenogears%20(USA).png",
       alt: "Xenogears (screenshot)",
       credit: "Libretro",
     },

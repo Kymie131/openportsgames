@@ -25,9 +25,9 @@ export const stevenUniverseAttackLightSwitch: Port = {
   summaryEs: "Steven Universe: Attack the Light es un RPG por turnos de 2015 en el que las Crystal Gems exploran mazmorras y suben de nivel.",
   notes: "Nintendo Switch port of the Android game. Bring your own game files.",
   notesEs: "Port para Nintendo Switch del juego de Android. Aporta tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/steven-universe-attack-the-light.svg",
-    alt: "Steven Universe: Attack the Light (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Steven_Universe_Attack_the_Light%21_Art.jpg",
+    alt: "Steven Universe: Attack the Light (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -33,13 +33,13 @@ export const chameleonTwistRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Chameleon%20Twist%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Chameleon%20Twist%20(Europe).png",
     alt: "Chameleon Twist (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Chameleon%20Twist%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Chameleon%20Twist%20(Europe).png",
       alt: "Chameleon Twist (screenshot)",
       credit: "Libretro",
     },

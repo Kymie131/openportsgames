@@ -26,8 +26,8 @@ export const paperpad: Port = {
   notes: "Native iPhone, iPad and Apple silicon Mac app for Paper Mario, built on Harbour Masters' PaperBoat. Requires your own unmodified US 1.0 ROM.",
   notesEs: "App nativa para iPhone, iPad y Mac con Apple silicon de Paper Mario, basada en PaperBoat de Harbour Masters. Requiere tu propia ROM USA 1.0 sin modificar.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/paper-mario.svg",
-    alt: "Paper Mario (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Paper%20Mario%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Paper Mario (box art)",
+    credit: "libretro",
   },
 };

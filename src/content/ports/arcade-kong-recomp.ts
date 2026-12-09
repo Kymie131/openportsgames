@@ -26,8 +26,8 @@ export const arcadeKongRecomp: Port = {
   notes: "Fan-made source port of Donkey Kong. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong.svg",
-    alt: "Donkey Kong (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20(2002)(Nintendo)(JP)%5Bh%5D%5Bripped%20from%20Animal%20Crossing%20Jap%20for%20Gamecube%5D.png",
+    alt: "Donkey Kong (box art)",
+    credit: "libretro",
   },
 };

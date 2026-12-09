@@ -25,9 +25,9 @@ export const hellnightRecomp: Port = {
   summaryEs: "Hellnight es un videojuego de acción y aventura de 1998 publicado por Konami para PlayStation.",
   notes: "Fan-made source port of Hellnight. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Hellnight. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/hellnight.svg",
-    alt: "Hellnight (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6e/Hellnight.jpg",
+    alt: "Hellnight (box art)",
+    credit: "Wikipedia",
   },
 };

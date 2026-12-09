@@ -22,7 +22,7 @@ export const PokemonSnap: Port = {
   sourceDead: true,
   originalSystems: ["Nintendo 64"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Pokemon%20Snap%20(Australia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Pokemon%20Snap%20(Australia).png",
     alt: "Pokemon Snap (box art)",
     credit: "Box art",
   },

@@ -48,13 +48,13 @@ export const monsterRancher2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
     alt: "Monster Rancher 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Monster%20Rancher%202%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Monster%20Rancher%202%20(USA).png",
       alt: "Monster Rancher 2 (screenshot)",
       credit: "Libretro",
     },

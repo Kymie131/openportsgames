@@ -26,8 +26,8 @@ export const grandTheftAutoRecomp: Port = {
   notes: "Fan-made source port of Grand Theft Auto. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/grand-theft-auto.svg",
-    alt: "Grand Theft Auto (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Grand%20Theft%20Auto%20(Europe)%20(En,Fr,De,It)%20(EDC).png",
+    alt: "Grand Theft Auto (box art)",
+    credit: "libretro",
   },
 };

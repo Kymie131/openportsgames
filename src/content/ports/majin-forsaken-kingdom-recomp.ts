@@ -28,9 +28,9 @@ export const majinForsakenKingdomRecomp: Port = {
   notes: "Native Windows recompilation with Vulkan, 60 FPS and 4K support. Requires your own copy.",
   notesEs:
     "Recompilación nativa para Windows con Vulkan, 60 FPS y soporte 4K. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/majin-and-the-forsaken-kingdom.svg",
-    alt: "Majin and the Forsaken Kingdom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5a/Majin_and_the_Forsaken_Kingdom.jpg",
+    alt: "Majin and the Forsaken Kingdom (box art)",
+    credit: "Wikipedia",
   },
 };

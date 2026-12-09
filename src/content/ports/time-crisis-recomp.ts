@@ -26,8 +26,8 @@ export const timeCrisisRecomp: Port = {
   notes: "Fan-made source port of Time Crisis. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Time Crisis. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/time-crisis.svg",
-    alt: "Time Crisis (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Time%20Crisis%20(Europe)%20(En,Fr,De).png",
+    alt: "Time Crisis (box art)",
+    credit: "libretro",
   },
 };

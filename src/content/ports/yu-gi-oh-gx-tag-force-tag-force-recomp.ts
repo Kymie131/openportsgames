@@ -26,9 +26,9 @@ export const yuGiOhGxTagForceTagForceRecomp: Port = {
   summaryEs: "Yu-Gi-Oh! GX Tag Force es un videojuego de estrategia de 2006 publicado por Konami para PlayStation Portable.",
   notes: "Fan-made recompilation of Yu-Gi-Oh! GX Tag Force. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Yu-Gi-Oh! GX Tag Force. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/yu-gi-oh-gx-tag-force.svg",
-    alt: "Yu-Gi-Oh! GX Tag Force (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/31/Yu-Gi-Oh%21_GX_Tag_Force_2_cover_art.webp",
+    alt: "Yu-Gi-Oh! GX Tag Force (box art)",
+    credit: "Wikipedia",
   },
 };

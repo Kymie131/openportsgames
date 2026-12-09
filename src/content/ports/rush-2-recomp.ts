@@ -33,13 +33,13 @@ export const rush2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Rush%202%20-%20Extreme%20Racing%20USA%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Rush%202%20-%20Extreme%20Racing%20USA%20(USA).png",
     alt: "San Francisco Rush 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Rush%202%20-%20Extreme%20Racing%20USA%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Rush%202%20-%20Extreme%20Racing%20USA%20(USA).png",
       alt: "San Francisco Rush 2 (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const streetFighterAlpha3Sfa3Native: Port = {
   summaryEs: "Street Fighter Alpha 3, conocido como Street Fighter Zero 3 en Japón, Asia, América del Sur y Oceanía, es un videojuego de lucha en 2D, uno contra uno, lanzado para Arcade por Capcom en 1998, para el hardware CP System II. Es parte de la serie de juegos Street Fighter, es el tercero de la serie Alpha, siendo la continuación directa de Street Fighter Alpha 2.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3.svg",
-    alt: "Street Fighter Alpha 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/aa/Street_Fighter_Alpha_3_flyer.png",
+    alt: "Street Fighter Alpha 3 (box art)",
+    credit: "Wikipedia",
   },
 };

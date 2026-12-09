@@ -29,9 +29,9 @@ export const rogueLeaderPc: Port = {
     "Red Two is a native Windows port with widescreen and RetroAchievements support. Requires your own copy.",
   notesEs:
     "Red Two es un port nativo para Windows con pantalla ancha y soporte de RetroAchievements. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/star-wars-rogue-squadron-ii-rogue-leader.svg",
-    alt: "Star Wars: Rogue Squadron II – Rogue Leader (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/26/Rogue_squadron_2_Box.jpg",
+    alt: "Star Wars: Rogue Squadron II – Rogue Leader (box art)",
+    credit: "Wikipedia",
   },
 };

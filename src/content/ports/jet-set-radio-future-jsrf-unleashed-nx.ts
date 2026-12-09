@@ -33,8 +33,8 @@ export const jetSetRadioFutureJsrfUnleashedNx: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/jet-set-radio-future.svg",
-    alt: "Jet Set Radio Future (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Jet%20Set%20Radio%20Future%20(USA).png",
+    alt: "Jet Set Radio Future (box art)",
+    credit: "libretro",
   },
 };

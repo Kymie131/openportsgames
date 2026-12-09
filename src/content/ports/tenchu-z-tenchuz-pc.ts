@@ -25,9 +25,9 @@ export const tenchuZTenchuzPc: Port = {
   summaryEs: "Tenchu Z es un videojuego de acción y aventura publicado por FromSoftware en 2006.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tenchu-z.svg",
-    alt: "Tenchu Z (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ce/Tenchu_Z.jpg",
+    alt: "Tenchu Z (box art)",
+    credit: "Wikipedia",
   },
 };

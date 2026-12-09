@@ -26,9 +26,9 @@ export const wweSmackdownVsRaw2007RecompRexglue: Port = {
   summaryEs: "WWE SmackDown vs. Raw 2007 es un videojuego de lucha de 2006 publicado por THQ para Xbox 360.",
   notes: "Fan-made source port of WWE SmackDown vs. Raw 2007. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de WWE SmackDown vs. Raw 2007. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-smackdown-vs-raw-2007.svg",
-    alt: "WWE SmackDown vs. Raw 2007 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/WWE_SmackDown_vs._Raw_2007.jpg",
+    alt: "WWE SmackDown vs. Raw 2007 (box art)",
+    credit: "Wikipedia",
   },
 };

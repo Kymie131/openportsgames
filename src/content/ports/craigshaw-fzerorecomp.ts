@@ -43,9 +43,9 @@ export const craigshawFzerorecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/f-zero.svg",
-    alt: "F-Zero (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/F-Zero%20(Europe).png",
+    alt: "F-Zero (box art)",
+    credit: "libretro",
   },
   notes: "F-Zero: static recompilation by craigshaw for Windows. Bring your own copy of the game.",
   notesEs: "F-Zero: recompilación estática de craigshaw para Windows. Aporta tu propia copia del juego.",

@@ -25,9 +25,9 @@ export const r4RidgeRacerType4Ridgeracertype4recomp: Port = {
   summaryEs: "R4: Ridge Racer Type 4 , lanzado sin el prefijo «R4» en territorios PAL, es un videojuego de carreras de 1998 desarrollado y publicado por Namco para la PlayStation. Es la cuarta entrega para consolas domésticas de la serie Ridge Racer. Se lanzó inicialmente el 3 de diciembre de 1998 en Japón, seguido de lanzamientos globales en 1999.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/r4-ridge-racer-type-4.svg",
-    alt: "R4: Ridge Racer Type 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/50/Ridge_Racer_Type_4.jpg",
+    alt: "R4: Ridge Racer Type 4 (box art)",
+    credit: "Wikipedia",
   },
 };

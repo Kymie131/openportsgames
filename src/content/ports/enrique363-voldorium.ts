@@ -31,9 +31,9 @@ export const enrique363Voldorium: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/soulcalibur.svg",
-    alt: "SoulCalibur (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Soulcalibur%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "SoulCalibur (box art)",
+    credit: "libretro",
   },
   notes: "SoulCalibur: static recompilation by enrique363 for Windows. Bring your own copy of the game.",
   notesEs: "SoulCalibur: recompilación estática de enrique363 para Windows. Aporta tu propia copia del juego.",

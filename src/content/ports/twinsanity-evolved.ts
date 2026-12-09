@@ -26,8 +26,8 @@ export const twinsanityEvolved: Port = {
   notes: "Fan-made decompilation of Crash Twinsanity. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Crash Twinsanity. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/crash-twinsanity.svg",
-    alt: "Crash Twinsanity (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Twinsanity%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Crash Twinsanity (box art)",
+    credit: "libretro",
   },
 };

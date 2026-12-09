@@ -26,8 +26,8 @@ export const whiplashUnchained: Port = {
   notes: "Fan-made recompilation of Whiplash. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Whiplash. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/whiplash.svg",
-    alt: "Whiplash (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Whiplash%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Whiplash (box art)",
+    credit: "libretro",
   },
 };

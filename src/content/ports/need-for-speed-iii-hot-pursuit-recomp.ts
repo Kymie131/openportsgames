@@ -25,9 +25,9 @@ export const needForSpeedIiiHotPursuitRecomp: Port = {
   summaryEs: "Need for Speed III: Hot Pursuit es un videojuego de carreras de 1998 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Need for Speed III: Hot Pursuit. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Need for Speed III: Hot Pursuit. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/need-for-speed-iii-hot-pursuit.svg",
-    alt: "Need for Speed III: Hot Pursuit (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a6/NFS_III_Hot_Pursuit_%28PC%2C_US%29_cover_art.jpg",
+    alt: "Need for Speed III: Hot Pursuit (box art)",
+    credit: "Wikipedia",
   },
 };

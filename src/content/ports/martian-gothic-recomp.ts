@@ -48,13 +48,13 @@ export const martianGothicRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Martian%20Gothic%20-%20Unification%20(Europe)%20(En,Fr,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Martian%20Gothic%20-%20Unification%20(Europe)%20(En,Fr,Es,It).png",
     alt: "Martian Gothic: Unification (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Martian%20Gothic%20-%20Unification%20(Europe)%20(En,Fr,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Martian%20Gothic%20-%20Unification%20(Europe)%20(En,Fr,Es,It).png",
       alt: "Martian Gothic: Unification (screenshot)",
       credit: "Libretro",
     },

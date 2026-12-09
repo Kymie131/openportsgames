@@ -25,9 +25,9 @@ export const donkeyKongBananzaRecompLowSpec: Port = {
   summaryEs: "Donkey Kong Bananza es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Donkey Kong Bananza. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Bananza. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-bananza.svg",
-    alt: "Donkey Kong Bananza (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png",
+    alt: "Donkey Kong Bananza (box art)",
+    credit: "Wikipedia",
   },
 };

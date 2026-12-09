@@ -26,8 +26,8 @@ export const superDodgeBallRecomp: Port = {
   notes: "Fan-made source port of Super Dodge Ball. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Dodge Ball. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-dodge-ball.svg",
-    alt: "Super Dodge Ball (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Dodge%20Ball%20(1989-06)(Sony%20Imagesoft)(US).png",
+    alt: "Super Dodge Ball (box art)",
+    credit: "libretro",
   },
 };

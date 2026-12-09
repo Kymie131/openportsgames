@@ -25,9 +25,9 @@ export const superMarioOdysseyPowerMoonRecomp: Port = {
   summaryEs: "Super Mario Odyssey es un videojuego de plataformas de 2017 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Super Mario Odyssey. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario Odyssey. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-odyssey.svg",
-    alt: "Super Mario Odyssey (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg",
+    alt: "Super Mario Odyssey (box art)",
+    credit: "Wikipedia",
   },
 };

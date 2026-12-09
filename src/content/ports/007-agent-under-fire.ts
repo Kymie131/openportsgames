@@ -26,8 +26,8 @@ export const port007AgentUnderFire: Port = {
   notes: "Fan-made source port of 007: Agent Under Fire. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de 007: Agent Under Fire. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/007-agent-under-fire.svg",
-    alt: "007: Agent Under Fire (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/007%20-%20Agent%20Under%20Fire%20(Europe)%20(En,Fr,De).png",
+    alt: "007: Agent Under Fire (box art)",
+    credit: "libretro",
   },
 };

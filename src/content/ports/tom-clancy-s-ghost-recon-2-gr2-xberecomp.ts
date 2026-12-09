@@ -24,9 +24,9 @@ export const tomClancySGhostRecon2Gr2Xberecomp: Port = {
   summary: "Tom Clancy's Ghost Recon 2 is a tactical shooter video game developed by Red Storm Entertainment and published by Ubisoft for Xbox, PlayStation 2 and GameCube in 2004. It is a direct sequel to the 2001 video game Tom Clancy's Ghost Recon. The game takes place on the Korean Peninsula, with slight variations between platforms. The GameCube and PS2 campaign occurs in 2007, while the Xbox campaign is set in 2011. Ghost Recon 2 sports an updated graphics engine, the Havok 2 physics engine, new multiplayer options, and voice command ability via microphone.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-ghost-recon-2.svg",
-    alt: "Tom Clancy's Ghost Recon 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Tom_Clancy%27s_Ghost_Recon_2.jpg",
+    alt: "Tom Clancy's Ghost Recon 2 (box art)",
+    credit: "Wikipedia",
   },
 };

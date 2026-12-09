@@ -26,9 +26,9 @@ export const stuntRaceFxWiiu: Port = {
   summaryEs: "Stunt Race FX es un juego de carreras de 1994 desarrollado y publicado por Nintendo para Super Nintendo. Usa el chip Super FX para vehículos y circuitos poligonales en 3D.",
   notes: "Work-in-progress native Wii U port built on a decompilation. No ROM or assets are included.",
   notesEs: "Port nativo para Wii U en desarrollo, basado en una decompilación. No incluye ROM ni recursos.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/stunt-race-fx.svg",
-    alt: "Stunt Race FX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/StuntraceSNES_boxart.jpg",
+    alt: "Stunt Race FX (box art)",
+    credit: "Wikipedia",
   },
 };

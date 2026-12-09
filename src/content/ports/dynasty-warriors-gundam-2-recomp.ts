@@ -27,9 +27,9 @@ export const dynastyWarriorsGundam2Recomp: Port = {
     "Dynasty Warriors: Gundam 2 es un juego de acción de 2008 desarrollado por Omega Force y publicado por Bandai Namco Games. Combina la fórmula Dynasty Warriors con los mechas de Mobile Suit Gundam.",
   notes: "Native Windows recompilation of the Xbox 360 game. Requires your own copy.",
   notesEs: "Recompilación nativa para Windows del juego de Xbox 360. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dynasty-warriors-gundam-2.svg",
-    alt: "Dynasty Warriors: Gundam 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Dynasty_Warriors_Gundam_2_Cover.jpg",
+    alt: "Dynasty Warriors: Gundam 2 (box art)",
+    credit: "Wikipedia",
   },
 };

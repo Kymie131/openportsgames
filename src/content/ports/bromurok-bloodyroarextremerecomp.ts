@@ -31,7 +31,7 @@ export const bromurokBloodyroarextremerecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Bloody%20Roar%20Extreme%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Bloody%20Roar%20Extreme%20(USA).png",
     alt: "Bloody Roar Extreme (box art)",
     credit: "libretro",
   },

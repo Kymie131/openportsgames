@@ -30,8 +30,8 @@ export const ridgeRacerPspRecomp: Port = {
   notesEs:
     "Recompilación estática hecha por fans del juego de PSP para Windows. Última build: beta1.4. Requiere tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ridge-racer.svg",
-    alt: "Ridge Racer (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Ridge%20Racer%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Ridge Racer (box art)",
+    credit: "libretro",
   },
 };

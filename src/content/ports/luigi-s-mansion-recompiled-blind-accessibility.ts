@@ -25,9 +25,9 @@ export const luigiSMansionRecompiledBlindAccessibility: Port = {
   summaryEs: "Luigi's Mansion es un videojuego de acción y aventura de 2001 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Luigi's Mansion. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Luigi's Mansion. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/luigi-s-mansion.svg",
-    alt: "Luigi's Mansion (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Lmbox.jpg",
+    alt: "Luigi's Mansion (box art)",
+    credit: "Wikipedia",
   },
 };

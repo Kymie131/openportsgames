@@ -25,9 +25,9 @@ export const godOfWarGowNativePc: Port = {
   summaryEs: "God of War y God of War II son juegos de acción y aventura de 2005 y 2007 creados por Santa Monica Studio. Kratos atraviesa la mitología griega en su búsqueda de venganza.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-war.svg",
-    alt: "God of War (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg",
+    alt: "God of War (box art)",
+    credit: "Steam",
   },
 };

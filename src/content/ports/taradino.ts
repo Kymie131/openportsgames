@@ -31,10 +31,10 @@ export const taradino: Port = {
       size: "2.7 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/taradino.svg",
-    alt: "Rise of the Triad (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/80/Rise_of_the_Triad_cover.jpg",
+    alt: "Rise of the Triad (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Taradino is an SDL2 source port of Rise of the Triad for modern operating systems. It requires the original game data.",

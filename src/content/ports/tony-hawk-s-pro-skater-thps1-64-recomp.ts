@@ -25,9 +25,9 @@ export const tonyHawkSProSkaterThps164Recomp: Port = {
   summaryEs: "Tony Hawk's Pro Skater es un videojuego de deportes de 1999 publicado por Activision para Nintendo 64.",
   notes: "Fan-made recompilation of Tony Hawk's Pro Skater. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tony Hawk's Pro Skater. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater.svg",
-    alt: "Tony Hawk's Pro Skater (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/58/TonyHawksProSkaterPlayStation1.jpg",
+    alt: "Tony Hawk's Pro Skater (box art)",
+    credit: "Wikipedia",
   },
 };

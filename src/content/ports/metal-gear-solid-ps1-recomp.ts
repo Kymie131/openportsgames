@@ -23,7 +23,7 @@ export const metalGearSolidPs1Recomp: Port = {
   related: ["metal-gear-solid-recomp"],
   aiDisclosure: {"source":"https://github.com/coccofresco/mgsone-recomp","quote":"AI-MADE PROJECT."},
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Metal%20Gear%20Solid%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Metal%20Gear%20Solid%20(Europe).png",
     alt: "Metal Gear Solid (box art)",
     credit: "Box art",
   },

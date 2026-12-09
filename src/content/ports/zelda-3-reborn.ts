@@ -25,9 +25,9 @@ export const zelda3Reborn: Port = {
   summaryEs: "The Legend of Zelda: A Link to the Past es un videojuego de acción y aventura de 1991 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made decompilation of The Legend of Zelda: A Link to the Past. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de The Legend of Zelda: A Link to the Past. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-to-the-past.svg",
-    alt: "The Legend of Zelda: A Link to the Past (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/21/The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg",
+    alt: "The Legend of Zelda: A Link to the Past (box art)",
+    credit: "Wikipedia",
   },
 };

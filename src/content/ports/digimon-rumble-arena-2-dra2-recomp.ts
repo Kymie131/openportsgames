@@ -25,9 +25,9 @@ export const digimonRumbleArena2Dra2Recomp: Port = {
   summaryEs: "Digimon Rumble Arena 2 es un videojuego de lucha de 2004 publicado por Bandai para Xbox.",
   notes: "Fan-made source port of Digimon Rumble Arena 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon Rumble Arena 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/digimon-rumble-arena-2.svg",
-    alt: "Digimon Rumble Arena 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Digimon_Rumble_Arena_2.jpg",
+    alt: "Digimon Rumble Arena 2 (box art)",
+    credit: "Wikipedia",
   },
 };

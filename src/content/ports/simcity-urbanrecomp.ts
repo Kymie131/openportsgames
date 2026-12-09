@@ -26,8 +26,8 @@ export const simcityUrbanrecomp: Port = {
   notes: "Fan-made source port of SimCity. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de SimCity. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/simcity.svg",
-    alt: "SimCity (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/SimCity%20(Europe).png",
+    alt: "SimCity (box art)",
+    credit: "libretro",
   },
 };

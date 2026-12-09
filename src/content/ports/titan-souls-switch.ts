@@ -25,9 +25,9 @@ export const titanSoulsSwitch: Port = {
   summaryEs: "Titan Souls es un juego de 2015 de jefes en el que una sola flecha puede matar a un titán y un solo golpe mata al jugador.",
   notes: "Unofficial Nintendo Switch port of the Android version. Bring your own copy of the game.",
   notesEs: "Port no oficial para Nintendo Switch de la versión de Android. Aporta tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/titan-souls.svg",
-    alt: "Titan Souls (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/297130/header.jpg",
+    alt: "Titan Souls (box art)",
+    credit: "Steam",
   },
 };

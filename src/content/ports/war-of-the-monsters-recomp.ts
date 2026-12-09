@@ -48,7 +48,7 @@ export const warOfTheMonstersRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/War%20of%20the%20Monsters%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/War%20of%20the%20Monsters%20(USA).png",
     alt: "War of the Monsters (box art)",
     credit: "libretro",
   },

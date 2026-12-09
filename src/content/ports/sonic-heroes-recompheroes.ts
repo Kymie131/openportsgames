@@ -25,9 +25,9 @@ export const sonicHeroesRecompheroes: Port = {
   summaryEs: "Sonic Heroes es un videojuego de plataformas de 2003 publicado por Sega para GameCube.",
   notes: "Fan-made source port of Sonic Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Sonic Heroes. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-heroes.svg",
-    alt: "Sonic Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Sonic_Heroes_Cover.png",
+    alt: "Sonic Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

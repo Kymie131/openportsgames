@@ -25,9 +25,9 @@ export const marioAllStarsWorldSplitRecomp: Port = {
   summaryEs: "Super Mario Bros. es un videojuego de plataformas de 1985 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made source port of Super Mario Bros.. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario Bros.. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-bros.svg",
-    alt: "Super Mario Bros. (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png",
+    alt: "Super Mario Bros. (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -37,13 +37,13 @@ export const shadowsOfTheEmpireRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20(Europe).png",
     alt: "Star Wars: Shadows of the Empire (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20(Europe).png",
       alt: "Star Wars: Shadows of the Empire (screenshot)",
       credit: "Libretro",
     },

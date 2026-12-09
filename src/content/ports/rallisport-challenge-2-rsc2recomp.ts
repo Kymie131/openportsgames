@@ -25,9 +25,9 @@ export const rallisportChallenge2Rsc2recomp: Port = {
   summaryEs: "RalliSport Challenge 2 es un videojuego de acción y aventura de 2004 publicado por Xbox Game Studios para Xbox.",
   notes: "Fan-made source port of RalliSport Challenge 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de RalliSport Challenge 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rallisport-challenge-2.svg",
-    alt: "RalliSport Challenge 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Rallisport_Challenge_2.jpg",
+    alt: "RalliSport Challenge 2 (box art)",
+    credit: "Wikipedia",
   },
 };

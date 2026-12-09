@@ -25,9 +25,9 @@ export const destructionDerbyRecomp: Port = {
   summaryEs: "Destruction Derby es un videojuego de carreras de 1995 publicado por Psygnosis para PlayStation.",
   notes: "Fan-made source port of Destruction Derby. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Destruction Derby. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/destruction-derby.svg",
-    alt: "Destruction Derby (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Destruction_Derby_Coverart.png",
+    alt: "Destruction Derby (box art)",
+    credit: "Wikipedia",
   },
 };

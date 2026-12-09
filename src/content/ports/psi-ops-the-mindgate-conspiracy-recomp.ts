@@ -26,9 +26,9 @@ export const psiOpsTheMindgateConspiracyRecomp: Port = {
   summaryEs: "Psi-Ops: The Mindgate Conspiracy es un videojuego de acción y aventura de 2004 publicado por Midway Games para Xbox.",
   notes: "Fan-made recompilation of Psi-Ops: The Mindgate Conspiracy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Psi-Ops: The Mindgate Conspiracy. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/psi-ops-the-mindgate-conspiracy.svg",
-    alt: "Psi-Ops: The Mindgate Conspiracy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bc/Psi-Ops_-_The_Mindgate_Conspiracy_Coverart.png",
+    alt: "Psi-Ops: The Mindgate Conspiracy (box art)",
+    credit: "Wikipedia",
   },
 };

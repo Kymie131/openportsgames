@@ -26,8 +26,8 @@ export const parasiteEveParasiteEveDecompPort: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/parasite-eve.svg",
-    alt: "Parasite Eve (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Parasite%20Eve%20(Japan)%20(Disc%201).png",
+    alt: "Parasite Eve (box art)",
+    credit: "libretro",
   },
 };

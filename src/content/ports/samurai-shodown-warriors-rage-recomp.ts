@@ -27,7 +27,7 @@ export const samuraiShodownWarriorsRageRecomp: Port = {
   notesEs:
     "Recompilación de Samurai Shodown: Warriors Rage (PlayStation) listada en el índice comunitario PortsDR. No hay repositorio ni release públicos enlazados.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Samurai%20Shodown%20-%20Warriors%20Rage%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Samurai%20Shodown%20-%20Warriors%20Rage%20(USA).png",
     alt: "Samurai Shodown: Warriors Rage (cover)",
     credit: "Box art",
   },

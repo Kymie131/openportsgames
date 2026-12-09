@@ -24,7 +24,7 @@ export const blueStingerRecomp: Port = {
   summary: "Blue Stinger is a 1999 action-adventure game developed by Climax Graphics and published by Sega for the Dreamcast. It follows Eliot Ballade on a monster-infested island after a meteor strike.",
   summaryEs: "Blue Stinger es un videojuego de acción y aventura de 1999 desarrollado por Climax Graphics y publicado por Sega para Dreamcast. Sigue a Eliot Ballade en una isla plagada de monstruos tras el impacto de un meteorito.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Dreamcast/Named_Boxarts/Blue%20Stinger%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Blue%20Stinger%20(USA).png",
     alt: "Blue Stinger (box art)",
     credit: "libretro",
   },

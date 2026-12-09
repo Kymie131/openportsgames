@@ -25,9 +25,9 @@ export const wow3ds: Port = {
   summaryEs: "World of Warcraft es un videojuego de rol multijugador masivo en línea de 2004 desarrollado y publicado por Blizzard Entertainment. Los jugadores exploran Azeroth y completan misiones con otros jugadores.",
   notes: "Experimental World of Warcraft client port for the New Nintendo 3DS. Requires your own game data.",
   notesEs: "Port experimental del cliente de World of Warcraft para New Nintendo 3DS. Requiere tus propios datos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/world-of-warcraft.svg",
-    alt: "World of Warcraft (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/65/World_of_Warcraft.png",
+    alt: "World of Warcraft (box art)",
+    credit: "Wikipedia",
   },
 };

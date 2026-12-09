@@ -29,9 +29,9 @@ export const minicraftGba: Port = {
     "GBA demake that follows the original Minicraft rules. It shrinks the world to 112x112 tiles and caps entities, chests and inventory for the hardware, while adding a pause menu and save/load support.",
   notesEs:
     "Demake para GBA que sigue las reglas del Minicraft original. Reduce el mundo a 112x112 baldosas y limita entidades, cofres e inventario por el hardware, y añade menú de pausa y guardado/carga.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/minicraft.svg",
-    alt: "Minicraft (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/commons/d/db/Minicraft_Title_Screen.png",
+    alt: "Minicraft (box art)",
+    credit: "Wikipedia",
   },
 };

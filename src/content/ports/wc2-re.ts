@@ -46,10 +46,10 @@ export const Wc2Re: Port = {
       size: "7.7 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wc2-re.svg",
-    alt: "wc2-re (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg",
+    alt: "Warcraft II: Tides of Darkness (box art)",
+    credit: "Wikipedia",
   },
   notes: "Wing Commander 2 source reconstruction and SDL2 port.",
   notesEs: "Reconstrucción del código fuente y port a SDL2 de Wing Commander 2.",

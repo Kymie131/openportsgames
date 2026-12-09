@@ -25,9 +25,9 @@ export const ghostbustersTheVideoGameGhostbustersReconnected: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ghostbusters-the-video-game.svg",
-    alt: "Ghostbusters: The Video Game (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/74/Ghostbusters_videogame_front2.jpg",
+    alt: "Ghostbusters: The Video Game (box art)",
+    credit: "Wikipedia",
   },
 };

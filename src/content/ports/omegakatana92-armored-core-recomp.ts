@@ -29,7 +29,7 @@ export const omegakatana92ArmoredCoreRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Armored%20Core%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Armored%20Core%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Armored Core (box art)",
     credit: "Box art",
   },

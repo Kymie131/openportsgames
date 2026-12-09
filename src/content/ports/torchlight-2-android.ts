@@ -25,9 +25,9 @@ export const torchlight2Android: Port = {
   summaryEs: "Torchlight II es un videojuego de rol de acción de 2012 desarrollado y publicado por Runic Games. Ofrece exploración de mazmorras con botín, cuatro clases y cooperativo en línea.",
   notes: "Native Android port of the Switch version, with touch controls and mod support. Bring your own game files.",
   notesEs: "Port nativo para Android de la versión de Switch, con controles táctiles y soporte de mods. Aporta tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/torchlight-ii.svg",
-    alt: "Torchlight II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/55/TorchlightIICoverArt.jpg",
+    alt: "Torchlight II (box art)",
+    credit: "Wikipedia",
   },
 };

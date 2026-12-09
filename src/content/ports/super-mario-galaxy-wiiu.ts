@@ -41,9 +41,9 @@ export const superMarioGalaxyWiiu: Port = {
       size: "36.1 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-galaxy.svg",
-    alt: "Super Mario Galaxy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
+    alt: "Super Mario Galaxy (box art)",
+    credit: "Wikipedia",
   },
 };

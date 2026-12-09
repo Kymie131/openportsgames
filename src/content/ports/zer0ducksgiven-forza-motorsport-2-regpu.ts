@@ -30,10 +30,10 @@ export const zer0ducksgivenForzaMotorsport2Regpu: Port = {
       size: "126.9 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/forza-motorsport-2.svg",
-    alt: "Forza Motorsport 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Forzamotorsport2cover.png",
+    alt: "Forza Motorsport 2 (box art)",
+    credit: "Wikipedia",
   },
   notes: "Forza Motorsport 2: static recompilation by zer0ducksgiven for Windows. Bring your own copy of the game.",
   notesEs: "Forza Motorsport 2: recompilación estática de zer0ducksgiven para Windows. Aporta tu propia copia del juego.",

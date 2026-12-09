@@ -26,8 +26,8 @@ export const ninjaGaidenBlackPort: Port = {
   notes: "Fan-made source port of Ninja Gaiden Black. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Ninja Gaiden Black. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ninja-gaiden-black.svg",
-    alt: "Ninja Gaiden Black (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Ninja%20Gaiden%20Black%20(USA)%20(En,Ja).png",
+    alt: "Ninja Gaiden Black (box art)",
+    credit: "libretro",
   },
 };

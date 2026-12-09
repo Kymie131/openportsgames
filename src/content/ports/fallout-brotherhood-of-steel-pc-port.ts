@@ -26,9 +26,9 @@ export const falloutBrotherhoodOfSteelPcPort: Port = {
   summaryEs: "Fallout: Brotherhood of Steel es un videojuego de acción y aventura de 2004 publicado por Interplay Entertainment para Xbox.",
   notes: "Fan-made recompilation of Fallout: Brotherhood of Steel. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Fallout: Brotherhood of Steel. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fallout-brotherhood-of-steel.svg",
-    alt: "Fallout: Brotherhood of Steel (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/88/Fallout-_Brotherhood_of_Steel_Box.jpg",
+    alt: "Fallout: Brotherhood of Steel (box art)",
+    credit: "Wikipedia",
   },
 };

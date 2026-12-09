@@ -25,9 +25,9 @@ export const fearEffectRe: Port = {
   summaryEs: "Fear Effect es un videojuego de acción y aventura de 2000 publicado por Eidos Interactive para PlayStation.",
   notes: "Fan-made source port of Fear Effect. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fear Effect. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fear-effect.svg",
-    alt: "Fear Effect (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6d/Fear_Effect.jpg",
+    alt: "Fear Effect (box art)",
+    credit: "Wikipedia",
   },
 };

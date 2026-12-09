@@ -29,9 +29,9 @@ export const f1ChampionshipEditionRecomp: Port = {
     "Static recompilation of the PS3 game for modern Windows systems. Requires your own copy of the game.",
   notesEs:
     "Recompilación estática del juego de PS3 para sistemas Windows modernos. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/formula-one-championship-edition.svg",
-    alt: "Formula One Championship Edition (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Formula_One_Championship_Edition.jpg",
+    alt: "Formula One Championship Edition (box art)",
+    credit: "Wikipedia",
   },
 };

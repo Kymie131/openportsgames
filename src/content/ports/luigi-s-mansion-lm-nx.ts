@@ -33,8 +33,8 @@ export const luigiSMansionLmNx: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/luigi-s-mansion.svg",
-    alt: "Luigi's Mansion (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Luigi's%20Mansion%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "Luigi's Mansion (box art)",
+    credit: "libretro",
   },
 };

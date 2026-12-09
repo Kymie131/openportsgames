@@ -30,10 +30,10 @@ export const vinceipFciRecomp: Port = {
       size: "92.3 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/far-cry-instincts.svg",
-    alt: "Far Cry Instincts (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png",
+    alt: "Far Cry Instincts (box art)",
+    credit: "Wikipedia",
   },
   notes: "Far Cry Instincts: static recompilation by VinceIP for Windows. Bring your own copy of the game.",
   notesEs: "Far Cry Instincts: recompilación estática de VinceIP para Windows. Aporta tu propia copia del juego.",

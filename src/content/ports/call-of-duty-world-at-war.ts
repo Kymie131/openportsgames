@@ -25,9 +25,9 @@ export const callOfDutyWorldAtWar: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-world-at-war.svg",
-    alt: "Call of Duty: World at War (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/69/WAW_Cover_Art.jpg",
+    alt: "Call of Duty: World at War (box art)",
+    credit: "Wikipedia",
   },
 };

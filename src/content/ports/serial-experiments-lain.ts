@@ -40,7 +40,7 @@ export const SerialExperimentsLain: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Serial%20Experiments%20Lain%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Serial%20Experiments%20Lain%20(Japan).png",
     alt: "Serial Experiments Lain (box art)",
     credit: "libretro",
   },

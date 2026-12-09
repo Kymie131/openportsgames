@@ -26,13 +26,13 @@ export const mischiefMakersRecomp: Port = {
   notesEs:
     "Recompilación estática de Mischief Makers (N64) con N64Recomp y el renderizador RT64. Requiere una copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mischief%20Makers%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mischief%20Makers%20(Europe).png",
     alt: "Mischief Makers (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Mischief%20Makers%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Mischief%20Makers%20(Europe).png",
       alt: "Mischief Makers (screenshot)",
       credit: "Libretro",
     },

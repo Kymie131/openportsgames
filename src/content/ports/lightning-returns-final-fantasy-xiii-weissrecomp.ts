@@ -25,9 +25,9 @@ export const lightningReturnsFinalFantasyXiiiWeissrecomp: Port = {
   summaryEs: "Lightning Returns: Final Fantasy XIII es un juego de rol de acción de 2013 desarrollado y publicado por Square Enix. Lightning debe salvar el mundo de Nova Chrysalia antes de que termine.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/lightning-returns-final-fantasy-xiii.svg",
-    alt: "Lightning Returns: Final Fantasy XIII (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Lightning_Returns_Final_Fantasy_XIII_Cover_Art.png",
+    alt: "Lightning Returns: Final Fantasy XIII (box art)",
+    credit: "Wikipedia",
   },
 };

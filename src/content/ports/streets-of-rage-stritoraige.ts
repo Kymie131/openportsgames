@@ -26,8 +26,8 @@ export const streetsOfRageStritoraige: Port = {
   notes: "Fan-made source port of Streets of Rage. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Streets of Rage. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/streets-of-rage.svg",
-    alt: "Streets of Rage (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Streets%20of%20Rage%20(USA).png",
+    alt: "Streets of Rage (box art)",
+    credit: "libretro",
   },
 };

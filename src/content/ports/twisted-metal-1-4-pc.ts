@@ -30,9 +30,9 @@ export const twistedMetal14Pc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/twisted-metal.svg",
-    alt: "Twisted Metal (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Twisted%20Metal%20(Europe).png",
+    alt: "Twisted Metal (box art)",
+    credit: "libretro",
   },
   notes: "Twisted Metal (Sony Computer Entertainment, 1995) running on Windows through static recompilation. Latest release: v1.0.1. You need your own copy of the game.",
   notesEs: "Twisted Metal (Sony Computer Entertainment, 1995) en Windows mediante recompilación estática. Última release: v1.0.1. Necesitas tu propia copia del juego.",

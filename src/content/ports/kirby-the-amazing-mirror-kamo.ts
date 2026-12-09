@@ -25,9 +25,9 @@ export const kirbyTheAmazingMirrorKamo: Port = {
   summaryEs: "Kirby & The Amazing Mirror es un videojuego de acción y aventura de 2004 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Kirby & The Amazing Mirror. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Kirby & The Amazing Mirror. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/kirby-the-amazing-mirror.svg",
-    alt: "Kirby & The Amazing Mirror (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0b/Kirby_%26_the_Amazing_Mirror.jpg",
+    alt: "Kirby & The Amazing Mirror (box art)",
+    credit: "Wikipedia",
   },
 };

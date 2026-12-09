@@ -26,8 +26,8 @@ export const superMarioWorld2YoshiSIslandRecomp: Port = {
   notes: "Fan-made source port of Super Mario World 2: Yoshi's Island. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario World 2: Yoshi's Island. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-world-2-yoshi-s-island.svg",
-    alt: "Super Mario World 2: Yoshi's Island (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20World%202%20-%20Yoshi's%20Island%20(Europe)%20(En,Fr,De)%20(Rev%201).png",
+    alt: "Super Mario World 2: Yoshi's Island (box art)",
+    credit: "libretro",
   },
 };

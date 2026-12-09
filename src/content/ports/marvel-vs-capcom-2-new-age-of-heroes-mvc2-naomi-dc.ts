@@ -25,9 +25,9 @@ export const marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/marvel-vs-capcom-2-new-age-of-heroes.svg",
-    alt: "Marvel vs. Capcom 2: New Age of Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/19/MVC2_Arcade_Flyer.jpg",
+    alt: "Marvel vs. Capcom 2: New Age of Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

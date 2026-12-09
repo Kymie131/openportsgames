@@ -25,9 +25,9 @@ export const fiveNightsAtFreddySFnaf1Recomp: Port = {
   summaryEs: "Five Nights at Freddy's es un videojuego de acción y aventura de 2014 publicado por Scott Cawthon para Xbox 360.",
   notes: "Fan-made source port of Five Nights at Freddy's. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Five Nights at Freddy's. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/five-nights-at-freddy-s.svg",
-    alt: "Five Nights at Freddy's (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/319510/header.jpg",
+    alt: "Five Nights at Freddy's (box art)",
+    credit: "Steam",
   },
 };

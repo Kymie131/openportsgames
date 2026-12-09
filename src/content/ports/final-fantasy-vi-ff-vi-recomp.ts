@@ -25,9 +25,9 @@ export const finalFantasyViFfViRecomp: Port = {
   summaryEs: "Final Fantasy VI es un videojuego de rol de 1994 publicado por Square para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy VI. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VI. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-vi.svg",
-    alt: "Final Fantasy VI (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg",
+    alt: "Final Fantasy VI (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const wweDayOfReckoning2Dor2StaticRecomp: Port = {
   summaryEs: "WWE Day of Reckoning 2 es un videojuego de estrategia de 2005 publicado por Unknown para GameCube.",
   notes: "Fan-made source port of WWE Day of Reckoning 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de WWE Day of Reckoning 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-day-of-reckoning-2.svg",
-    alt: "WWE Day of Reckoning 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6d/WWE_Day_of_Reckoning_2_Coverart.png",
+    alt: "WWE Day of Reckoning 2 (box art)",
+    credit: "Wikipedia",
   },
 };

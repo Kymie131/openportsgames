@@ -38,7 +38,7 @@ export const drakengardRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Drakengard%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Drakengard%20(USA).png",
     alt: "Drakengard (box art)",
     credit: "libretro",
   },

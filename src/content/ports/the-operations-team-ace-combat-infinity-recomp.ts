@@ -30,10 +30,10 @@ export const theOperationsTeamAceCombatInfinityRecomp: Port = {
       size: "29.7 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ace-combat-infinity.svg",
-    alt: "Ace Combat Infinity (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f3/Ace_Combat_Infinity_Cover_Art.png",
+    alt: "Ace Combat Infinity (box art)",
+    credit: "Wikipedia",
   },
   notes: "Ace Combat Infinity: static recompilation by The-OPERATIONS-Team for Windows. Bring your own copy of the game.",
   notesEs: "Ace Combat Infinity: recompilación estática de The-OPERATIONS-Team para Windows. Aporta tu propia copia del juego.",

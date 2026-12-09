@@ -25,9 +25,9 @@ export const finalFantasyViiJcoker85: Port = {
   summaryEs: "Final Fantasy VII es un videojuego de rol de 1997 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Final Fantasy VII. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VII. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-vii.svg",
-    alt: "Final Fantasy VII (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg",
+    alt: "Final Fantasy VII (box art)",
+    credit: "Wikipedia",
   },
 };

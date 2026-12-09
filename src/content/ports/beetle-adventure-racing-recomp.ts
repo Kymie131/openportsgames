@@ -44,13 +44,13 @@ export const beetleAdventureRacingRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Beetle%20Adventure%20Racing!%20(USA)%20(En%2CFr%2CDe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Beetle%20Adventure%20Racing!%20(USA)%20(En%2CFr%2CDe).png",
     alt: "Beetle Adventure Racing (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Beetle%20Adventure%20Racing!%20(USA)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Beetle%20Adventure%20Racing!%20(USA)%20(En,Fr,De).png",
       alt: "Beetle Adventure Racing (screenshot)",
       credit: "Libretro",
     },

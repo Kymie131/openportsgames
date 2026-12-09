@@ -25,9 +25,9 @@ export const megaManX3Recomp: Port = {
   summaryEs: "Mega Man X3 es un videojuego de plataformas de 1995 publicado por Unknown para PlayStation.",
   notes: "Fan-made source port of Mega Man X3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mega Man X3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mega-man-x3.svg",
-    alt: "Mega Man X3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/17/Mmx3_box.jpg",
+    alt: "Mega Man X3 (box art)",
+    credit: "Wikipedia",
   },
 };

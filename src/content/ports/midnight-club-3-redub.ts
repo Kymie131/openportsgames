@@ -26,8 +26,8 @@ export const midnightClub3Redub: Port = {
   notes: "Fan-made source port of Midnight Club 3: DUB Edition Remix. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Midnight Club 3: DUB Edition Remix. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/midnight-club-3-dub-edition-remix.svg",
-    alt: "Midnight Club 3: DUB Edition Remix (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Midnight%20Club%203%20-%20DUB%20Edition%20Remix%20(USA).png",
+    alt: "Midnight Club 3: DUB Edition Remix (box art)",
+    credit: "libretro",
   },
 };

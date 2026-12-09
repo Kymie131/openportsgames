@@ -27,8 +27,8 @@ export const customRoboPcCustomrobo: Port = {
   notes: "Fan-made source port of Custom Robo. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Custom Robo. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/custom-robo.svg",
-    alt: "Custom Robo (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Custom%20Robo%20(USA).png",
+    alt: "Custom Robo (box art)",
+    credit: "libretro",
   },
 };

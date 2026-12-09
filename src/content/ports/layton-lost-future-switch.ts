@@ -26,8 +26,8 @@ export const laytonLostFutureSwitch: Port = {
   notes: "Nintendo Switch port of the HD mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil HD. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/professor-layton-and-the-lost-future.svg",
-    alt: "Professor Layton and the Lost Future (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Professor%20Layton%20and%20the%20Lost%20Future%20(Europe).png",
+    alt: "Professor Layton and the Lost Future (box art)",
+    credit: "libretro",
   },
 };

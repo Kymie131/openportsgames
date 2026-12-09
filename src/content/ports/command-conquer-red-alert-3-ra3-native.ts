@@ -25,9 +25,9 @@ export const commandConquerRedAlert3Ra3Native: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/command-conquer-red-alert-3.svg",
-    alt: "Command & Conquer: Red Alert 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Command_%26_Conquer_Red_Alert_3_Game_Cover.jpg",
+    alt: "Command & Conquer: Red Alert 3 (box art)",
+    credit: "Wikipedia",
   },
 };

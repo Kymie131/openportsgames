@@ -38,13 +38,13 @@ export const bodyHarvestRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Body%20Harvest%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Body%20Harvest%20(Europe)%20(En,Fr,De).png",
     alt: "Body Harvest (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Body%20Harvest%20(Europe)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Body%20Harvest%20(Europe)%20(En,Fr,De).png",
       alt: "Body Harvest (screenshot)",
       credit: "Libretro",
     },

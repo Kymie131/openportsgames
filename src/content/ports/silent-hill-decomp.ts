@@ -22,7 +22,7 @@ export const silentHillDecomp: Port = {
   originalSystems: ["PlayStation"],
   related: ["silent-hill-pc"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Silent%20Hill%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20(USA).png",
     alt: "Silent Hill (box art)",
     credit: "Box art",
   },

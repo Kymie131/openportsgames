@@ -26,8 +26,8 @@ export const guitarHeroVita: Port = {
   notes: "Guitar Hero port for the PS Vita, in alpha. Bring your own game files.",
   notesEs: "Port de Guitar Hero para PS Vita, en alfa. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/guitar-hero.svg",
-    alt: "Guitar Hero (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20(Europe).png",
+    alt: "Guitar Hero (box art)",
+    credit: "libretro",
   },
 };

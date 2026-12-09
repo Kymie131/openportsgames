@@ -25,9 +25,9 @@ export const narutoRiseOfANinjaPcPort: Port = {
   summaryEs: "Naruto: Rise of a Ninja es un videojuego de lucha de 2007 publicado por Ubisoft para Xbox 360.",
   notes: "Fan-made source port of Naruto: Rise of a Ninja. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Naruto: Rise of a Ninja. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/naruto-rise-of-a-ninja.svg",
-    alt: "Naruto: Rise of a Ninja (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fa/Naruto_ROANfront.jpg",
+    alt: "Naruto: Rise of a Ninja (box art)",
+    credit: "Wikipedia",
   },
 };

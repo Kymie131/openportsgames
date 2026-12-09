@@ -27,13 +27,13 @@ export const mobileSuitGundamSeedBattleAssaultRecomp: Port = {
   notesEs:
     "Ficha comunitaria de PortsDR; no hay repositorio ni release públicos. Hace falta el juego original.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mobile%20Suit%20Gundam%20Seed%20-%20Battle%20Assault%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mobile%20Suit%20Gundam%20Seed%20-%20Battle%20Assault%20(USA).png",
     alt: "Mobile Suit Gundam SEED: Battle Assault (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mobile%20Suit%20Gundam%20Seed%20-%20Battle%20Assault%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Mobile%20Suit%20Gundam%20Seed%20-%20Battle%20Assault%20(USA).png",
       alt: "Mobile Suit Gundam SEED: Battle Assault (screenshot)",
       credit: "Libretro",
     },

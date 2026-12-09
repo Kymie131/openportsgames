@@ -25,9 +25,9 @@ export const klonoaEmpireOfDreamsDreamAtelier: Port = {
   summaryEs: "Klonoa: Empire of Dreams es un videojuego de acción y aventura publicado por Bandai Namco Entertainment en 2001.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/klonoa-empire-of-dreams.svg",
-    alt: "Klonoa: Empire of Dreams (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Klonoa_Empire_of_Dreams_Packaging02.jpg",
+    alt: "Klonoa: Empire of Dreams (box art)",
+    credit: "Wikipedia",
   },
 };

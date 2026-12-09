@@ -26,9 +26,9 @@ export const nhl24PcPort: Port = {
   summaryEs: "NHL 24 es un videojuego de deportes de 2023 publicado por EA Sports para PlayStation 4.",
   notes: "Fan-made source port of NHL 24. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de NHL 24. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/nhl-24.svg",
-    alt: "NHL 24 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/NHL_24_cover_art.jpg",
+    alt: "NHL 24 (box art)",
+    credit: "Wikipedia",
   },
 };

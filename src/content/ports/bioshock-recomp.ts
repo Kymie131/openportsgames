@@ -25,9 +25,9 @@ export const bioshockRecomp: Port = {
   summaryEs: "BioShock es un videojuego de disparos de 2007 publicado por 2K Games para Xbox 360.",
   notes: "Fan-made source port of BioShock. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de BioShock. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bioshock.svg",
-    alt: "BioShock (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6d/BioShock_cover.jpg",
+    alt: "BioShock (box art)",
+    credit: "Wikipedia",
   },
 };

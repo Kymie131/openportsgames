@@ -26,8 +26,8 @@ export const laytonPandorasBoxSwitch: Port = {
   notes: "Nintendo Switch port of the HD mobile version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión móvil HD. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/professor-layton-and-pandora-s-box.svg",
-    alt: "Professor Layton and Pandora's Box (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Professor%20Layton%20and%20Pandora's%20Box%20(Europe)%20(Demo)%20(Kiosk).png",
+    alt: "Professor Layton and Pandora's Box (box art)",
+    credit: "libretro",
   },
 };

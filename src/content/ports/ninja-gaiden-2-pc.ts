@@ -25,9 +25,9 @@ export const ninjaGaiden2Pc: Port = {
   summaryEs: "Ninja Gaiden II es un videojuego de acción y aventura de 2008 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Ninja Gaiden II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Ninja Gaiden II. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ninja-gaiden-ii.svg",
-    alt: "Ninja Gaiden II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4f/Ninja_Gaiden_II.jpg",
+    alt: "Ninja Gaiden II (box art)",
+    credit: "Wikipedia",
   },
 };

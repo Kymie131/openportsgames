@@ -26,8 +26,8 @@ export const superSmashBrosForWiiUSmashrecomp: Port = {
   notes: "Fan-made source port of Super Smash Bros. for Wii U. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. for Wii U. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-smash-bros-for-wii-u.svg",
-    alt: "Super Smash Bros. for Wii U (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Super%20Smash%20Bros.%20for%20Wii%20U%20(Europe)%20(En,Fr,De,Es,It,Nl,Pt,Ru)%20(Rev%204).png",
+    alt: "Super Smash Bros. for Wii U (box art)",
+    credit: "libretro",
   },
 };

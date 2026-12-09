@@ -22,7 +22,7 @@ export const residentEvilOutbreakBrowser: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation 2"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20(USA)%20(v2.00).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Outbreak%20(USA)%20(v2.00).png",
     alt: "Resident Evil Outbreak (box art)",
     credit: "Box art",
   },

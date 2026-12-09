@@ -25,9 +25,9 @@ export const theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es el clásico de acción y aventura de Nintendo de 1998, recompilado aquí desde la versión de Nintendo Switch 2.",
   notes: "Fan-made native port built from your own Switch 2 copy of the game.",
   notesEs: "Port nativo amateur creado a partir de tu propia copia del juego para Switch 2.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-ocarina-of-time.svg",
-    alt: "The Legend of Zelda: Ocarina of Time (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
+    alt: "The Legend of Zelda: Ocarina of Time (box art)",
+    credit: "Wikipedia",
   },
 };

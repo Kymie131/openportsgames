@@ -26,9 +26,9 @@ export const nightsIntoDreamsNightsNx: Port = {
   summaryEs: "NiGHTS into Dreams es un videojuego de acción y aventura de 1996 publicado por Sega para Sega Saturn.",
   notes: "Fan-made recompilation of NiGHTS into Dreams. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de NiGHTS into Dreams. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/nights-into-dreams.svg",
-    alt: "NiGHTS into Dreams (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/33/NightsIntoDreamsBox.jpg",
+    alt: "NiGHTS into Dreams (box art)",
+    credit: "Wikipedia",
   },
 };

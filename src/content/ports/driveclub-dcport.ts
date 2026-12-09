@@ -26,9 +26,9 @@ export const driveclubDcport: Port = {
   summaryEs: "DriveClub es un videojuego de carreras de 2014 publicado por Sony Interactive Entertainment para PlayStation 4.",
   notes: "Fan-made source port of DriveClub. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de DriveClub. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/driveclub.svg",
-    alt: "DriveClub (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Driveclub_box_art.jpg",
+    alt: "DriveClub (box art)",
+    credit: "Wikipedia",
   },
 };

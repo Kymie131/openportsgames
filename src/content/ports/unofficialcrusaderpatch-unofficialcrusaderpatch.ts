@@ -30,10 +30,10 @@ export const unofficialcrusaderpatchUnofficialcrusaderpatch: Port = {
       size: "3.8 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/stronghold-crusader.svg",
-    alt: "Stronghold Crusader (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Crusadercover.jpg",
+    alt: "Stronghold Crusader (box art)",
+    credit: "Wikipedia",
   },
   notes: "Stronghold Crusader: decompilation by UnofficialCrusaderPatch for Windows. Bring your own copy of the game.",
   notesEs: "Stronghold Crusader: decompilación de UnofficialCrusaderPatch para Windows. Aporta tu propia copia del juego.",

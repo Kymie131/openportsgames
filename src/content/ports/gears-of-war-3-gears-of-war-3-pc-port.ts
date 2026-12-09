@@ -25,9 +25,9 @@ export const gearsOfWar3GearsOfWar3PcPort: Port = {
   summaryEs: "Gears of War 3 es un videojuego de disparos en tercera persona, desarrollado por Epic Games y publicado por Microsoft Game Studios exclusivamente para Xbox 360.Es la tercera entrega de la serie Gears of War y el juego final en la historia del arco. Se publicó el 20 de septiembre de 2011. El 31 de mayo de 2012 se dio a conocer una precuela de este juego llamada Gears of War: Judgment.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gears-of-war-3.svg",
-    alt: "Gears of War 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Gears_of_War_3_box_artwork.png",
+    alt: "Gears of War 3 (box art)",
+    credit: "Wikipedia",
   },
 };

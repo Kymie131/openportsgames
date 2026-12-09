@@ -25,9 +25,9 @@ export const projectGothamRacing4Pgr4recomp: Port = {
   summaryEs: "Project Gotham Racing 4 es un videojuego de carreras de 2007 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Project Gotham Racing 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Project Gotham Racing 4. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/project-gotham-racing-4.svg",
-    alt: "Project Gotham Racing 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/88/PGR4boxart.jpg",
+    alt: "Project Gotham Racing 4 (box art)",
+    credit: "Wikipedia",
   },
 };

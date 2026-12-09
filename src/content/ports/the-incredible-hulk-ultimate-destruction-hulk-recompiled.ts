@@ -26,9 +26,9 @@ export const theIncredibleHulkUltimateDestructionHulkRecompiled: Port = {
   summaryEs: "The Incredible Hulk: Ultimate Destruction es un videojuego de acción y aventura de 2005 publicado por Vivendi Universal Games para Xbox.",
   notes: "Fan-made recompilation of The Incredible Hulk: Ultimate Destruction. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Incredible Hulk: Ultimate Destruction. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-incredible-hulk-ultimate-destruction.svg",
-    alt: "The Incredible Hulk: Ultimate Destruction (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b5/The_Incredible_Hulk_-_Ultimate_Destruction_%28game_box_art%29.jpg",
+    alt: "The Incredible Hulk: Ultimate Destruction (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -35,13 +35,13 @@ export const pspRecomp: Port = {
   notesEs:
     "Marco de recompilación estática para software de PSP con un perfil de Vice City Stories. Aún sin releases etiquetadas, así que las builds salen del repositorio. Necesita los datos de una copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
     alt: "Grand Theft Auto: Vice City Stories (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(USA).png",
       alt: "Grand Theft Auto: Vice City Stories (screenshot)",
       credit: "Libretro",
     },

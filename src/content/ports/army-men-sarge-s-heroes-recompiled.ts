@@ -25,9 +25,9 @@ export const armyMenSargeSHeroesRecompiled: Port = {
   summaryEs: "Army Men: Sarge's Heroes es un videojuego de acción y aventura de 1999 publicado por 3DO para Dreamcast.",
   notes: "Fan-made source port of Army Men: Sarge's Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Army Men: Sarge's Heroes. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/army-men-sarge-s-heroes.svg",
-    alt: "Army Men: Sarge's Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/75/Army_Men_Sarge%E2%80%99s_Heroes_Cover.jpg",
+    alt: "Army Men: Sarge's Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,13 +26,13 @@ export const vpw2Recomp: Port = {
   notesEs:
     "Recompilación estática de Virtual Pro Wrestling 2 (N64) con N64Recomp y el renderizador RT64. Requiere una copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Virtual%20Pro%20Wrestling%202%20-%20Oudou%20Keishou%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Virtual%20Pro%20Wrestling%202%20-%20Oudou%20Keishou%20(Japan).png",
     alt: "Virtual Pro Wrestling 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Virtual%20Pro%20Wrestling%202%20-%20Oudou%20Keishou%20(Japan).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Virtual%20Pro%20Wrestling%202%20-%20Oudou%20Keishou%20(Japan).png",
       alt: "Virtual Pro Wrestling 2 (screenshot)",
       credit: "Libretro",
     },

@@ -26,8 +26,8 @@ export const dragonQuestIxSentinelsOfTheStarrySkiesDq9recompiled: Port = {
   notes: "Fan-made source port of Dragon Quest IX: Sentinels of the Starry Skies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Quest IX: Sentinels of the Starry Skies. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-quest-ix-sentinels-of-the-starry-skies.svg",
-    alt: "Dragon Quest IX: Sentinels of the Starry Skies (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Dragon%20Quest%20IX%20-%20Sentinels%20of%20the%20Starry%20Skies%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Quest IX: Sentinels of the Starry Skies (box art)",
+    credit: "libretro",
   },
 };

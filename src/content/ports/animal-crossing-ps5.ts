@@ -26,8 +26,8 @@ export const animalCrossingPs5: Port = {
   notes: "Native PS5 port of the GameCube game, requiring your own game files. No game data is included.",
   notesEs: "Port nativo para PS5 del juego de GameCube, que requiere tus propios archivos. No incluye datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/animal-crossing.svg",
-    alt: "Animal Crossing (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20(Australia).png",
+    alt: "Animal Crossing (box art)",
+    credit: "libretro",
   },
 };

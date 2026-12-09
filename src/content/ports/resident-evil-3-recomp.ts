@@ -48,13 +48,13 @@ export const residentEvil3Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(Europe).png",
     alt: "Resident Evil 3: Nemesis (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Resident%20Evil%203%20-%20Nemesis%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Resident%20Evil%203%20-%20Nemesis%20(Europe).png",
       alt: "Resident Evil 3: Nemesis (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const theLegendOfDragoonLegendofdragoonRecomp: Port = {
   summaryEs: "The Legend of Dragoon es un videojuego de rol de 1999 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of The Legend of Dragoon. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Dragoon. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-dragoon.svg",
-    alt: "The Legend of Dragoon (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/32/Legend_of_Dragoon.jpg",
+    alt: "The Legend of Dragoon (box art)",
+    credit: "Wikipedia",
   },
 };

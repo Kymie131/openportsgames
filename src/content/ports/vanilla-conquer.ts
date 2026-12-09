@@ -29,7 +29,7 @@ export const vanillaConquer: Port = {
   notesEs:
     "Reimplementación del motor del Command & Conquer original. La única release de GitHub es preliminar.",
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Command%20and%20Conquer%20(1995).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Command%20and%20Conquer%20(1995).png",
     alt: "Command & Conquer (box art)",
     credit: "Box art",
   },

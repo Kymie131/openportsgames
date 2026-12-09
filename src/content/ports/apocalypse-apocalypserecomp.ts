@@ -26,8 +26,8 @@ export const apocalypseApocalypserecomp: Port = {
   notes: "Fan-made source port of Apocalypse. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Apocalypse. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/apocalypse.svg",
-    alt: "Apocalypse (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Apocalypse%20(Europe).png",
+    alt: "Apocalypse (box art)",
+    credit: "libretro",
   },
 };

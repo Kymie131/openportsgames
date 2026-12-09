@@ -21,10 +21,10 @@ export const TinyToonAdventuresBusterBustsLoosePcPort: Port = {
       size: "1.0 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tiny-toon-adventures-buster-busts-loose-pc-port.svg",
-    alt: "Tiny Toon Adventures: Buster Busts Loose! (PC port) (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5d/Buster_Busts_Loose_box_art.jpg",
+    alt: "Tiny Toon Adventures: Buster Busts Loose! (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Windows PC port of Tiny Toon Adventures: Buster Busts Loose! (SNES) with true widescreen, HUD re-anchoring, display options, cheats, level select and music player. Requires your own USA ROM.",

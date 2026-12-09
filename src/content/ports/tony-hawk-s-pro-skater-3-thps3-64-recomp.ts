@@ -25,9 +25,9 @@ export const tonyHawkSProSkater3Thps364Recomp: Port = {
   summaryEs: "Tony Hawk's Pro Skater 3 es un videojuego de deportes de 2001 publicado por Activision para Nintendo 64.",
   notes: "Fan-made recompilation of Tony Hawk's Pro Skater 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tony Hawk's Pro Skater 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-3.svg",
-    alt: "Tony Hawk's Pro Skater 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony_Hawk%27s_Pro_Skater_3_Coverart.jpg",
+    alt: "Tony Hawk's Pro Skater 3 (box art)",
+    credit: "Wikipedia",
   },
 };

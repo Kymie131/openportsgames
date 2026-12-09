@@ -25,9 +25,9 @@ export const metroidPrimeRemasteredDrakolordx7: Port = {
   summaryEs: "Metroid Prime es un videojuego de acción y aventura de 2002 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Metroid Prime. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Metroid Prime. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metroid-prime.svg",
-    alt: "Metroid Prime (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg",
+    alt: "Metroid Prime (box art)",
+    credit: "Wikipedia",
   },
 };

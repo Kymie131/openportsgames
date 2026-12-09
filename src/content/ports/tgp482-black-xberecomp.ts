@@ -32,9 +32,9 @@ export const tgp482BlackXberecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/black.svg",
-    alt: "BLACK (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Black (box art)",
+    credit: "libretro",
   },
   notes: "Black: static recompilation by TGP482 for Windows. Bring your own copy of the game.",
   notesEs: "Black: recompilación estática de TGP482 para Windows. Aporta tu propia copia del juego.",

@@ -27,8 +27,8 @@ export const marioKartWiiServicePackMkwSp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-wii.svg",
-    alt: "Mario Kart Wii (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Kart%20Wii%20(Europe).png",
+    alt: "Mario Kart Wii (box art)",
+    credit: "libretro",
   },
 };

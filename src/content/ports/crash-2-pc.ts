@@ -25,9 +25,9 @@ export const crash2Pc: Port = {
   summaryEs: "Crash Bandicoot 2: Cortex Strikes Back es un videojuego de plataformas de 1997 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Crash Bandicoot 2: Cortex Strikes Back. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot 2: Cortex Strikes Back. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/crash-bandicoot-2-cortex-strikes-back.svg",
-    alt: "Crash Bandicoot 2: Cortex Strikes Back (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e6/Crash_Bandicoot_2_Cortex_Strikes_Back_Game_Cover.jpg",
+    alt: "Crash Bandicoot 2: Cortex Strikes Back (box art)",
+    credit: "Wikipedia",
   },
 };

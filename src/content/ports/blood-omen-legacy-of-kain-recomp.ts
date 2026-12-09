@@ -48,13 +48,13 @@ export const bloodOmenLegacyOfKainRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Blood%20Omen%20-%20Legacy%20of%20Kain%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Blood%20Omen%20-%20Legacy%20of%20Kain%20(Europe).png",
     alt: "Blood Omen: Legacy of Kain (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Blood%20Omen%20-%20Legacy%20of%20Kain%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Blood%20Omen%20-%20Legacy%20of%20Kain%20(Europe).png",
       alt: "Blood Omen: Legacy of Kain (screenshot)",
       credit: "Libretro",
     },

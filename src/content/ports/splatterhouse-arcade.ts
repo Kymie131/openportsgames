@@ -25,9 +25,9 @@ export const splatterhouseArcade: Port = {
   summaryEs: "Splatterhouse es un videojuego de acción y aventura de 1988 publicado por Namco para Arcade.",
   notes: "Fan-made source port of Splatterhouse. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Splatterhouse. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/splatterhouse.svg",
-    alt: "Splatterhouse (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Splatterhouse_arcadeflyer.png",
+    alt: "Splatterhouse (box art)",
+    credit: "Wikipedia",
   },
 };

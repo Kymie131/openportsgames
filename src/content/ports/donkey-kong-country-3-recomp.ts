@@ -26,8 +26,8 @@ export const donkeyKongCountry3Recomp: Port = {
   notes: "Fan-made source port of Donkey Kong Country 3: Dixie Kong's Double Trouble!. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country 3: Dixie Kong's Double Trouble!. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-country-3-dixie-kong-s-double-trouble.svg",
-    alt: "Donkey Kong Country 3: Dixie Kong's Double Trouble! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong's%20Double%20Trouble!%20(Europe)%20(En,Fr,De).png",
+    alt: "Donkey Kong Country 3: Dixie Kong's Double Trouble! (box art)",
+    credit: "libretro",
   },
 };

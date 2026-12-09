@@ -25,9 +25,9 @@ export const ssxTrickySwitch: Port = {
   summaryEs: "SSX Tricky es el juego de snowboard de 2001 famoso por los uber tricks y la banda sonora de Run-DMC.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ssx-tricky.svg",
-    alt: "SSX Tricky (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6a/SSX_Tricky.jpg",
+    alt: "SSX Tricky (box art)",
+    credit: "Wikipedia",
   },
 };

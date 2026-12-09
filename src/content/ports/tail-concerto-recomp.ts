@@ -48,13 +48,13 @@ export const tailConcertoRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tail%20Concerto%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tail%20Concerto%20(Japan).png",
     alt: "Tail Concerto (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Tail%20Concerto%20(Japan).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tail%20Concerto%20(Japan).png",
       alt: "Tail Concerto (screenshot)",
       credit: "Libretro",
     },

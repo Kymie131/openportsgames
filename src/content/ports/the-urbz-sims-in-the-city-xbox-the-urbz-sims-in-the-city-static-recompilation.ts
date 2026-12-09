@@ -25,9 +25,9 @@ export const theUrbzSimsInTheCityXboxTheUrbzSimsInTheCityStaticRecompilation: Po
   summaryEs: "Los Urbz: Sims en la ciudad es un videojuego de simulación social para las consolas de sobremesa GameCube, PlayStation 2, y Xbox, además de para las consolas portátiles Game Boy Advance y Nintendo DS. Es el tercer videojuego de la serie Los Sims lanzado para consolas, y es el segundo videojuego de la serie que no ha sido lanzado para PC. La siguiente versión para consolas fue la adaptación para consola de Los Sims 2.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-urbz-sims-in-the-city.svg",
-    alt: "The Urbz: Sims in the City (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9e/The_Urbz_-_Sims_in_the_City_Coverart.png",
+    alt: "The Urbz: Sims in the City (box art)",
+    credit: "Wikipedia",
   },
 };

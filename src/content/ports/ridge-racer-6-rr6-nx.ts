@@ -25,9 +25,9 @@ export const ridgeRacer6Rr6Nx: Port = {
   summaryEs: "Ridge Racer 6 es el penúltimo videojuego de la serie de videojuegos Ridge Racer, se encuentra disponible solamente para la consola Xbox 360. Cuenta con treinta nuevos circuitos y alrededor de 130 autos. El modo multijugador en línea permite un máximo de 14 jugadores compitiendo simultáneamente. Además se pueden descargar nuevos contenidos mediante el servicio Xbox Live de Microsoft, por ejemplo el replay \\\"fantasma\\\" de otro jugador para intentar batirlo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ridge-racer-6.svg",
-    alt: "Ridge Racer 6 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/57/Ridge_Racer_6.jpg",
+    alt: "Ridge Racer 6 (box art)",
+    credit: "Wikipedia",
   },
 };

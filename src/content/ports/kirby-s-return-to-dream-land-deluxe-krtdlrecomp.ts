@@ -25,9 +25,9 @@ export const kirbySReturnToDreamLandDeluxeKrtdlrecomp: Port = {
   summaryEs: "Kirby's Return to Dream Land Deluxe es un videojuego de plataformas de 2023 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Kirby's Return to Dream Land Deluxe. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Kirby's Return to Dream Land Deluxe. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/kirby-s-return-to-dream-land-deluxe.svg",
-    alt: "Kirby's Return to Dream Land Deluxe (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d4/Kirbys_return_to_dreamland_boxart.jpg",
+    alt: "Kirby's Return to Dream Land Deluxe (box art)",
+    credit: "Wikipedia",
   },
 };

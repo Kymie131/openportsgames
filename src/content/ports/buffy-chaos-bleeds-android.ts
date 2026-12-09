@@ -48,7 +48,7 @@ export const buffyChaosBleedsAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Buffy%20the%20Vampire%20Slayer%20-%20Chaos%20Bleeds%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Buffy%20the%20Vampire%20Slayer%20-%20Chaos%20Bleeds%20(USA).png",
     alt: "Buffy the Vampire Slayer: Chaos Bleeds (box art)",
     credit: "libretro",
   },

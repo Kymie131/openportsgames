@@ -26,8 +26,8 @@ export const defenderFalcon: Port = {
   notes: "Fan-made source port of Defender. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Defender. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/defender.svg",
-    alt: "Defender (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Defender%20(Blue%20label).png",
+    alt: "Defender (box art)",
+    credit: "libretro",
   },
 };

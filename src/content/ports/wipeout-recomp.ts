@@ -48,13 +48,13 @@ export const wipeoutRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/WipEout%20(Europe)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/WipEout%20(Europe)%20(Rev%201).png",
     alt: "WipEout (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/WipEout%20(Europe)%20(Rev%201).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/WipEout%20(Europe)%20(Rev%201).png",
       alt: "WipEout (screenshot)",
       credit: "Libretro",
     },

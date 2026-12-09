@@ -26,8 +26,8 @@ export const port007FromRussiaAndroid: Port = {
   notes: "Unofficial Android port of the Xbox version built with XboxXBE-Recomp. Bring your own copy of the game.",
   notesEs: "Port no oficial para Android de la versión de Xbox creado con XboxXBE-Recomp. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/007-from-russia-with-love.svg",
-    alt: "007: From Russia with Love (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/007%20-%20From%20Russia%20with%20Love%20(Europe)%20(En,Fr,De,Es,It,Nl,Sv).png",
+    alt: "007: From Russia with Love (box art)",
+    credit: "libretro",
   },
 };

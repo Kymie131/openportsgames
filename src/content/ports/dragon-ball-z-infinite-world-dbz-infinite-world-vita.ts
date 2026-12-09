@@ -26,9 +26,9 @@ export const dragonBallZInfiniteWorldDbzInfiniteWorldVita: Port = {
   summaryEs: "Dragon Ball Z: Infinite World es un videojuego de lucha de 2008 publicado por Bandai Namco Games para PlayStation 2.",
   notes: "Fan-made recompilation of Dragon Ball Z: Infinite World. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Dragon Ball Z: Infinite World. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-infinite-world.svg",
-    alt: "Dragon Ball Z: Infinite World (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/39/Dragon_Ball_Z_Infinite_World.jpg",
+    alt: "Dragon Ball Z: Infinite World (box art)",
+    credit: "Wikipedia",
   },
 };

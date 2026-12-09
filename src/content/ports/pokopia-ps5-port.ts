@@ -25,9 +25,9 @@ export const pokopiaPs5Port: Port = {
   summaryEs: "Pokemon Pokopia es un videojuego de simulación de 2026 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Pokemon Pokopia. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Pokopia. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-pokopia.svg",
-    alt: "Pokemon Pokopia (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png",
+    alt: "Pokemon Pokopia (box art)",
+    credit: "Wikipedia",
   },
 };

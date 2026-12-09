@@ -25,9 +25,9 @@ export const counterStrikeXb: Port = {
   summaryEs: "Counter Strike es un videojuego de disparos de 2000 publicado por Valve para Xbox.",
   notes: "Fan-made source port of Counter Strike. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Counter Strike. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/counter-strike.svg",
-    alt: "Counter Strike (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/10/header.jpg",
+    alt: "Counter Strike (box art)",
+    credit: "Steam",
   },
 };

@@ -27,9 +27,9 @@ export const granTurismo6ProjectGrandTourerAdvanced: Port = {
   summaryEs: "Gran Turismo 6 es un videojuego de carreras de 2013 publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "Fan-made recompilation of Gran Turismo 6. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Gran Turismo 6. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-6.svg",
-    alt: "Gran Turismo 6 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fc/GranTurismo6.jpg",
+    alt: "Gran Turismo 6 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -34,7 +34,7 @@ export const jillOfTheJungleAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Jill%20of%20the%20Jungle%20(1992).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Jill%20of%20the%20Jungle%20(1992).png",
     alt: "Jill of the Jungle (box art)",
     credit: "Box art",
   },

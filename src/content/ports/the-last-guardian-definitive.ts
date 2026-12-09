@@ -25,9 +25,9 @@ export const theLastGuardianDefinitive: Port = {
   summaryEs: "The Last Guardian es un videojuego de acción y aventura de 2016 publicado por Sony Interactive Entertainment para PlayStation 4.",
   notes: "Fan-made source port of The Last Guardian. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Last Guardian. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-last-guardian.svg",
-    alt: "The Last Guardian (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/25/The_Last_Guardian_cover_art.jpg",
+    alt: "The Last Guardian (box art)",
+    credit: "Wikipedia",
   },
 };

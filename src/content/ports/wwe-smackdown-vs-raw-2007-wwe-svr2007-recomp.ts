@@ -25,9 +25,9 @@ export const wweSmackdownVsRaw2007WweSvr2007Recomp: Port = {
   summaryEs: "WWE SmackDown vs. Raw 2007 es un videojuego de lucha libre profesional lanzado por THQ y desarrollado por YUKE's Future Media Creators. El juego está basado en la World Wrestling Entertainment. Es el sucesor del juego WWE SmackDown! vs. RAW 2006. Fue lanzado para PlayStation 2 y Xbox 360 en noviembre del 2006 y en diciembre de ese mismo año para PlayStation Portable. Es el primer juego de la serie lanzado para la Xbox 360, haciendo su debut en esta consola.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-smackdown-vs-raw-2007.svg",
-    alt: "WWE SmackDown vs. Raw 2007 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/WWE_SmackDown_vs._Raw_2007.jpg",
+    alt: "WWE SmackDown vs. Raw 2007 (box art)",
+    credit: "Wikipedia",
   },
 };

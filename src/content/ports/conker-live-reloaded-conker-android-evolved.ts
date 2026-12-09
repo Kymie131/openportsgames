@@ -26,8 +26,8 @@ export const conkerLiveReloadedConkerAndroidEvolved: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
-    alt: "Conker: Live & Reloaded (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Conker%20-%20Live%20&%20Reloaded%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Conker: Live & Reloaded (box art)",
+    credit: "libretro",
   },
 };

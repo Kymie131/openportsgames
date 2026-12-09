@@ -39,8 +39,8 @@ export const devilMayCry3Psp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/devil-may-cry-3-special-edition.svg",
-    alt: "Devil May Cry 3: Special Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Devil%20May%20Cry%203%20-%20Special%20Edition%20(Japan)%20(En,Ja).png",
+    alt: "Devil May Cry 3: Special Edition (box art)",
+    credit: "libretro",
   },
 };

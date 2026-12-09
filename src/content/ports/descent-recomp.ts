@@ -26,8 +26,8 @@ export const descentRecomp: Port = {
   notes: "Fan-made source port of Descent. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Descent. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/descent.svg",
-    alt: "Descent (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Descent%20(Europe).png",
+    alt: "Descent (box art)",
+    credit: "libretro",
   },
 };

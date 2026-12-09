@@ -25,9 +25,9 @@ export const skate2Skate2recomp: Port = {
   summaryEs: "Skate 2 es un videojuego de deportes de 2009 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Skate 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Skate 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/skate-2.svg",
-    alt: "Skate 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bb/Skate_2_Cover.jpg",
+    alt: "Skate 2 (box art)",
+    credit: "Wikipedia",
   },
 };

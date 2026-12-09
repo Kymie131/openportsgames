@@ -25,9 +25,9 @@ export const godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-war-sons-of-sparta.svg",
-    alt: "God of War: Sons of Sparta (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fd/God_of_War_Sons_of_Sparta.webp",
+    alt: "God of War: Sons of Sparta (box art)",
+    credit: "Wikipedia",
   },
 };

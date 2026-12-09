@@ -25,9 +25,9 @@ export const pokemonColosseumRecomp: Port = {
   summaryEs: "Pokemon Colosseum es un videojuego de rol de 2003 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Pokemon Colosseum. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Colosseum. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-colosseum.svg",
-    alt: "Pokemon Colosseum (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d5/Pok%C3%A9mon_Colosseum_Coverart.png",
+    alt: "Pokemon Colosseum (box art)",
+    credit: "Wikipedia",
   },
 };

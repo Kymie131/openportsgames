@@ -25,9 +25,9 @@ export const tekken6Tekken6Nx: Port = {
   summaryEs: "Tekken 6 es la sexta entrega de la serie de videojuegos de lucha Tekken. Fue lanzado en las máquinas arcade el 26 de noviembre de 2007 en Japón y para las consolas de séptima generación PlayStation 3 y Xbox 360 el 27, 29 y 30 de octubre de 2009, y para PlayStation Portable el 11 de diciembre de 2009 ; además, el vestuario de algunos de los personajes estuvieron a cargo del famoso grupo mangakas Clamp [cita requerida] y como dato interesante en esta entrega podemos encontrar la reconstrucción y modernización de 3 escenarios de Tekken Tag Tournament: por ejemplo Lightning Storm, Manji Valley y N",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tekken-6.svg",
-    alt: "Tekken 6 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/21/Tekken_6_Box_Art.jpg",
+    alt: "Tekken 6 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -27,8 +27,8 @@ export const ratchetGladiatorPc: Port = {
   notes: "Native, non-emulated PC port of the PAL version by static recompilation with its own GPU renderer; a PS Vita version is planned. No game files are included.",
   notesEs: "Port nativo para PC, sin emulación, de la versión PAL por recompilación estática con su propio renderizador GPU; hay una versión para PS Vita planeada. No incluye archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ratchet-gladiator.svg",
-    alt: "Ratchet: Gladiator (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ratchet%20-%20Gladiator%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Ratchet: Gladiator (box art)",
+    credit: "libretro",
   },
 };

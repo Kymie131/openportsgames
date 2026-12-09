@@ -38,13 +38,13 @@ export const tomba2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tomba!%202%20-%20The%20Evil%20Swine%20Return%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tomba!%202%20-%20The%20Evil%20Swine%20Return%20(USA).png",
     alt: "Tomba! 2: The Evil Swine Return (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Tomba!%202%20-%20The%20Evil%20Swine%20Return%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tomba!%202%20-%20The%20Evil%20Swine%20Return%20(USA).png",
       alt: "Tomba! 2: The Evil Swine Return (screenshot)",
       credit: "Libretro",
     },

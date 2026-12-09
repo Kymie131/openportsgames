@@ -48,13 +48,13 @@ export const finalFantasyTacticsRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Final%20Fantasy%20Tactics%20(Japan)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20Tactics%20(Japan)%20(Rev%201).png",
     alt: "Final Fantasy Tactics (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Final%20Fantasy%20Tactics%20(Japan)%20(Rev%201).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Final%20Fantasy%20Tactics%20(Japan)%20(Rev%201).png",
       alt: "Final Fantasy Tactics (screenshot)",
       credit: "Libretro",
     },

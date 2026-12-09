@@ -26,13 +26,13 @@ export const marioParty4Recomp: Port = {
   notesEs:
     "Recompilación estática de Mario Party 4 (GameCube) con ReXGlue. Requiere una copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Mario%20Party%204%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%202).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mario%20Party%204%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%202).png",
     alt: "Mario Party 4 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Mario%20Party%204%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%202).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Mario%20Party%204%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%202).png",
       alt: "Mario Party 4 (screenshot)",
       credit: "Libretro",
     },

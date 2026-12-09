@@ -48,7 +48,7 @@ export const finalFantasyIxRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Final%20Fantasy%20IX%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20IX%20(Europe).png",
     alt: "Final Fantasy IX (box art)",
     credit: "Box art",
   },

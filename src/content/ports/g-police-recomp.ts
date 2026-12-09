@@ -48,7 +48,7 @@ export const gPoliceRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/G-Police%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/G-Police%20(USA).png",
     alt: "G-Police (box art)",
     credit: "Box art",
   },

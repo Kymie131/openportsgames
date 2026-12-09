@@ -26,8 +26,8 @@ export const blastCorpsSlaveofido: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/blast-corps.svg",
-    alt: "Blast Corps (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Blast%20Corps%20(Europe)%20(En,De).png",
+    alt: "Blast Corps (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const deadSpaceDs1Nx: Port = {
   summaryEs: "Dead Space es un shooter de terror y supervivencia de 2011 para móviles desarrollado por IronMonkey Studios y publicado por Electronic Arts. Es una precuela ambientada antes de los eventos del Dead Space original.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dead-space.svg",
-    alt: "Dead Space (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/header.jpg",
+    alt: "Dead Space (box art)",
+    credit: "Steam",
   },
 };

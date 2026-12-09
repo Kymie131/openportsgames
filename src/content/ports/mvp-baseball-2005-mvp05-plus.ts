@@ -26,9 +26,9 @@ export const mvpBaseball2005Mvp05Plus: Port = {
   summaryEs: "MVP Baseball 2005 es un videojuego de acción y aventura de 2005 publicado por Electronic Arts para Xbox.",
   notes: "Fan-made source port of MVP Baseball 2005. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de MVP Baseball 2005. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mvp-baseball-2005.svg",
-    alt: "MVP Baseball 2005 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/MVP_Baseball_2005_Coverart.png",
+    alt: "MVP Baseball 2005 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,13 +26,13 @@ export const silentEngine: Port = {
   notesEs:
     "Motor nativo escrito a mano para Silent Hill, desarrollado por un contribuidor del proyecto de decompilación como alternativa sin IA al port de PC asistido por IA. Ejecuta el juego de forma nativa en PC y requiere una copia del juego. Es un proyecto independiente del otro port de Silent Hill para PC del catálogo.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Silent%20Hill%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20(USA).png",
     alt: "Silent Hill (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Silent%20Hill%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Silent%20Hill%20(USA).png",
       alt: "Silent Hill (screenshot)",
       credit: "Libretro",
     },

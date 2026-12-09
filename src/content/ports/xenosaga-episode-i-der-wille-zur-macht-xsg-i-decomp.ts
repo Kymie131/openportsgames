@@ -26,8 +26,8 @@ export const xenosagaEpisodeIDerWilleZurMachtXsgIDecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/xenosaga-episode-i-der-wille-zur-macht.svg",
-    alt: "Xenosaga Episode I: Der Wille zur Macht (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20(Japan)%20(Premium%20Box).png",
+    alt: "Xenosaga Episode I: Der Wille zur Macht (box art)",
+    credit: "libretro",
   },
 };

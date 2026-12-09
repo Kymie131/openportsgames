@@ -29,9 +29,9 @@ export const pokepark2WondersBeyondPc: Port = {
     "Static recompilation of the Wii game with up to 240 fps, widescreen, HD textures and native Windows, Linux, macOS and Android builds. Requires your own game files.",
   notesEs:
     "Recompilación estática del juego de Wii con hasta 240 fps, pantalla ancha, texturas HD y builds nativas para Windows, Linux, macOS y Android. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokepark-2-wonders-beyond.svg",
-    alt: "PokéPark 2: Wonders Beyond (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9Park_2_-_Wonders_Beyond_cover.png",
+    alt: "PokéPark 2: Wonders Beyond (box art)",
+    credit: "Wikipedia",
   },
 };

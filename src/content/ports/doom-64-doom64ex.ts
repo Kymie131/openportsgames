@@ -26,9 +26,9 @@ export const doom64Doom64ex: Port = {
   summaryEs: "Doom 64 es un videojuego de disparos de 1997 publicado por Midway Games para Nintendo 64.",
   notes: "Fan-made source port of Doom 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Doom 64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/doom-64.svg",
-    alt: "Doom 64 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Doom_64_box.jpg",
+    alt: "Doom 64 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -48,13 +48,13 @@ export const dieHardTrilogyRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Die%20Hard%20Trilogy%20(Europe)%20(En,Fr,De,Es,It,Sv).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Die%20Hard%20Trilogy%20(Europe)%20(En,Fr,De,Es,It,Sv).png",
     alt: "Die Hard Trilogy (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Die%20Hard%20Trilogy%20(Europe)%20(En,Fr,De,Es,It,Sv).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Die%20Hard%20Trilogy%20(Europe)%20(En,Fr,De,Es,It,Sv).png",
       alt: "Die Hard Trilogy (screenshot)",
       credit: "Libretro",
     },

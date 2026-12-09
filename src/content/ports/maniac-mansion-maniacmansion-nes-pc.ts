@@ -25,9 +25,9 @@ export const maniacMansionManiacmansionNesPc: Port = {
   summaryEs: "Maniac Mansion es un videojuego de acción y aventura de 1987 publicado por Lucasfilm Games para Nintendo Entertainment System.",
   notes: "Fan-made source port of Maniac Mansion. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Maniac Mansion. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/maniac-mansion.svg",
-    alt: "Maniac Mansion (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Maniac_Mansion_artwork.jpg",
+    alt: "Maniac Mansion (box art)",
+    credit: "Wikipedia",
   },
 };

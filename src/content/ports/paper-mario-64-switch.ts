@@ -26,8 +26,8 @@ export const paperMario64Switch: Port = {
   notes: "Native Nintendo Switch port of PaperBoat, running at 60 FPS and building from your own ROM on the console.",
   notesEs: "Port nativo para Nintendo Switch de PaperBoat, a 60 FPS y compilando desde tu propia ROM en la consola.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/paper-mario.svg",
-    alt: "Paper Mario (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Paper%20Mario%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Paper Mario (box art)",
+    credit: "libretro",
   },
 };

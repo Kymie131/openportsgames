@@ -25,9 +25,9 @@ export const grandTheftAuto2Recomp: Port = {
   summaryEs: "Grand Theft Auto 2 es un videojuego de mundo abierto de 2000 publicado por Rockstar Games para PlayStation.",
   notes: "Fan-made source port of Grand Theft Auto 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/grand-theft-auto-2.svg",
-    alt: "Grand Theft Auto 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2e/GTA2_Box_art.jpg",
+    alt: "Grand Theft Auto 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const ssx3Ssx3Recomp: Port = {
   summaryEs: "SSX 3 es un videojuego de snowboarding publicado por Electronic Arts y desarrollado por EA Sports BIG, que fue lanzado a finales del 2003. Es la tercera instalación en la serie de juegos SSX, y está aprobado con THX.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ssx-3.svg",
-    alt: "SSX 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
+    alt: "SSX 3 (box art)",
+    credit: "Wikipedia",
   },
 };

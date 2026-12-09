@@ -25,9 +25,9 @@ export const bayonettaOriginsCerezaAndTheLostDemonStorybook: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bayonetta-origins-cereza-and-the-lost-demon.svg",
-    alt: "Bayonetta Origins: Cereza and the Lost Demon (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Bayonetta_Origins_Cereza_and_the_Lost_Demon_cover_art.jpg",
+    alt: "Bayonetta Origins: Cereza and the Lost Demon (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const burnout3TakedownBurnout3TakedownVita: Port = {
   summaryEs: "Burnout 3: Takedown es un juego de carreras de 2004 desarrollado por Criterion Games y publicado por Electronic Arts. Se centra en las carreras agresivas y los choques espectaculares.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/burnout-3-takedown.svg",
-    alt: "Burnout 3: Takedown (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
+    alt: "Burnout 3: Takedown (box art)",
+    credit: "Wikipedia",
   },
 };

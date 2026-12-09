@@ -27,7 +27,7 @@ export const metalSlugXxRecomp: Port = {
   notesEs:
     "Recompilación estática de Metal Slug XX (PSP) con el SDK ReXGlue, para Windows. Necesita tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Metal%20Slug%20XX%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Metal%20Slug%20XX%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Metal Slug XX (box art)",
     credit: "Box art",
   },

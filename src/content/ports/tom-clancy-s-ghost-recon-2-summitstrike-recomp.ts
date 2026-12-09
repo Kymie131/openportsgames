@@ -25,9 +25,9 @@ export const tomClancySGhostRecon2SummitstrikeRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-ghost-recon-2.svg",
-    alt: "Tom Clancy's Ghost Recon 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Tom_Clancy%27s_Ghost_Recon_2.jpg",
+    alt: "Tom Clancy's Ghost Recon 2 (box art)",
+    credit: "Wikipedia",
   },
 };

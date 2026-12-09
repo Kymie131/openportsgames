@@ -29,9 +29,9 @@ export const fireEmblemFatesHaiku: Port = {
     "Native Windows recompilation of Fire Emblem Fates Special Edition, including the US release and the European release in five languages. Built from your own dump.",
   notesEs:
     "Recompilación nativa para Windows de Fire Emblem Fates Special Edition, incluida la versión estadounidense y la europea en cinco idiomas. Se compila desde tu propio dump.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-fates.svg",
-    alt: "Fire Emblem Fates (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1c/Fire_Emblem_Fates_special_edition_cover_art.jpg",
+    alt: "Fire Emblem Fates (box art)",
+    credit: "Wikipedia",
   },
 };

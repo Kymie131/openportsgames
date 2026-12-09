@@ -26,8 +26,8 @@ export const conkerRecomp: Port = {
   notes: "Fan-made source port of Conker: Live & Reloaded. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Conker: Live & Reloaded. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
-    alt: "Conker: Live & Reloaded (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Conker%20-%20Live%20&%20Reloaded%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Conker: Live & Reloaded (box art)",
+    credit: "libretro",
   },
 };

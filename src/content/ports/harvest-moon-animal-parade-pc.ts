@@ -29,9 +29,9 @@ export const harvestMoonAnimalParadePc: Port = {
     "Native PC port for Windows, Linux, macOS and Android with widescreen and frame interpolation. Requires your own copy.",
   notesEs:
     "Port nativo para PC en Windows, Linux, macOS y Android con pantalla ancha e interpolación de frames. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/harvest-moon-animal-parade.svg",
-    alt: "Harvest Moon: Animal Parade (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c8/Harvest_Moon_-_Animal_Parade_Coverart.png",
+    alt: "Harvest Moon: Animal Parade (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const capcomVsSnk2Cvs2NaomiDc: Port = {
   summaryEs: "Capcom vs. SNK 2 es un videojuego de lucha de 2001 publicado por Capcom para Arcade.",
   notes: "Fan-made decompilation of Capcom vs. SNK 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Capcom vs. SNK 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/capcom-vs-snk-2.svg",
-    alt: "Capcom vs. SNK 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/22/Capcom_vs_SNK_2.png",
+    alt: "Capcom vs. SNK 2 (box art)",
+    credit: "Wikipedia",
   },
 };

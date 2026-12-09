@@ -25,9 +25,9 @@ export const narutoTheBrokenBondAuremana666: Port = {
   summaryEs: "Naruto: The Broken Bond es un videojuego de lucha de 2008 publicado por Ubisoft para Xbox 360.",
   notes: "Fan-made recompilation of Naruto: The Broken Bond. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Naruto: The Broken Bond. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/naruto-the-broken-bond.svg",
-    alt: "Naruto: The Broken Bond (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Naruto_The_Broken_Bond.jpg",
+    alt: "Naruto: The Broken Bond (box art)",
+    credit: "Wikipedia",
   },
 };

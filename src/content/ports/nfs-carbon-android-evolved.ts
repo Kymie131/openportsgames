@@ -29,9 +29,9 @@ export const nfsCarbonAndroidEvolved: Port = {
     "Static recompilation of the PC version for Android, with the NFSCO online mod. Requires your own copy.",
   notesEs:
     "Recompilación estática de la versión de PC para Android, con el mod online NFSCO. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/need-for-speed-carbon.svg",
-    alt: "Need for Speed: Carbon (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Need_for_Speed_Carbon_Game_Cover.jpg",
+    alt: "Need for Speed: Carbon (box art)",
+    credit: "Wikipedia",
   },
 };

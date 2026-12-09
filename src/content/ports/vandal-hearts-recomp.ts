@@ -38,13 +38,13 @@ export const vandalHeartsRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Vandal%20Hearts%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vandal%20Hearts%20(Europe)%20(En,Fr,De).png",
     alt: "Vandal Hearts (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Vandal%20Hearts%20(Europe)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Vandal%20Hearts%20(Europe)%20(En,Fr,De).png",
       alt: "Vandal Hearts (screenshot)",
       credit: "Libretro",
     },

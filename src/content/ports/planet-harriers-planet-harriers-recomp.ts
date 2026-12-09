@@ -25,9 +25,9 @@ export const planetHarriersPlanetHarriersRecomp: Port = {
   summaryEs: "Planet Harriers es un videojuego de disparos de 2000 publicado por Sega para Arcade.",
   notes: "Fan-made recompilation of Planet Harriers. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Planet Harriers. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/planet-harriers.svg",
-    alt: "Planet Harriers (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/79/Planet_Harriers.png",
+    alt: "Planet Harriers (box art)",
+    credit: "Wikipedia",
   },
 };

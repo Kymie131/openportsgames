@@ -49,7 +49,7 @@ export const descent2Android: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Descent%20II%20(1996).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Descent%20II%20(1996).png",
     alt: "Descent II (box art)",
     credit: "Box art",
   },

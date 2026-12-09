@@ -25,9 +25,9 @@ export const felony1179Recomp: Port = {
   summaryEs: "Felony 11-79 es un videojuego de carreras de 1997 publicado por Yanoman and ASCII para PlayStation.",
   notes: "Fan-made source port of Felony 11-79. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Felony 11-79. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/felony-11-79.svg",
-    alt: "Felony 11-79 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/22/Felony_11-79_%28Video_game_cover_art%29.jpg",
+    alt: "Felony 11-79 (box art)",
+    credit: "Wikipedia",
   },
 };

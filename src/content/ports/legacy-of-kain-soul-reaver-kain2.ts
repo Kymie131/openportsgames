@@ -26,9 +26,9 @@ export const legacyOfKainSoulReaverKain2: Port = {
   summaryEs: "Legacy of Kain: Soul Reaver es un videojuego de acción y aventura de 1999 publicado por Eidos Interactive para PlayStation.",
   notes: "Fan-made decompilation of Legacy of Kain: Soul Reaver. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Legacy of Kain: Soul Reaver. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/legacy-of-kain-soul-reaver.svg",
-    alt: "Legacy of Kain: Soul Reaver (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/86/Legacy_Of_Kain-_Soul_Reaver_Cover.jpg",
+    alt: "Legacy of Kain: Soul Reaver (box art)",
+    credit: "Wikipedia",
   },
 };

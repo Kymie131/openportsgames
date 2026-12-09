@@ -34,7 +34,7 @@ export const aloneInTheDarkRehaunted: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Alone%20in%20the%20Dark%20(1992).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Alone%20in%20the%20Dark%20(1992).png",
     alt: "Alone in the Dark (box art)",
     credit: "Box art",
   },

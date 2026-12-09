@@ -56,7 +56,7 @@ export const ecWolf: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Wolfenstein%203D.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Wolfenstein%203D.png",
     alt: "Wolfenstein 3D (box art)",
     credit: "Box art",
   },

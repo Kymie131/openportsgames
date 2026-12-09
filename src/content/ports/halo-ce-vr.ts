@@ -25,9 +25,9 @@ export const haloCeVr: Port = {
   summaryEs: "Halo: Combat Evolved es un videojuego de disparos de 2001 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Halo: Combat Evolved. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Halo: Combat Evolved. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/halo-combat-evolved.svg",
-    alt: "Halo: Combat Evolved (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
+    alt: "Halo: Combat Evolved (box art)",
+    credit: "Wikipedia",
   },
 };

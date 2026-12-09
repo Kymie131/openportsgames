@@ -25,9 +25,9 @@ export const rumbleRosesRex: Port = {
   summaryEs: "Rumble Roses XX es un videojuego de lucha de 2006 publicado por Konami para Xbox 360.",
   notes: "Fan-made source port of Rumble Roses XX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rumble Roses XX. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rumble-roses-xx.svg",
-    alt: "Rumble Roses XX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Rumble_Roses_XX.jpg",
+    alt: "Rumble Roses XX (box art)",
+    credit: "Wikipedia",
   },
 };

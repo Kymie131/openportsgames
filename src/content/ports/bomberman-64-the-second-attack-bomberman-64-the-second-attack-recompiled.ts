@@ -25,9 +25,9 @@ export const bomberman64TheSecondAttackBomberman64TheSecondAttackRecompiled: Por
   summaryEs: "Bomberman 64: The Second Attack, conocido en Japón como Bakú Bomberman 2, es un videojuego desarrollado y publicado para Nintendo 64. Se trata de la secuela de Bomberman 64 y salió a la venta en el mercado japonés en diciembre de 1999, y en el mercado americano en mayo de 2000, no llegando a comercializarse en el mercado europeo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bomberman-64-the-second-attack.svg",
-    alt: "Bomberman 64: The Second Attack! (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Bomberman64sa_box.jpg",
+    alt: "Bomberman 64: The Second Attack! (box art)",
+    credit: "Wikipedia",
   },
 };

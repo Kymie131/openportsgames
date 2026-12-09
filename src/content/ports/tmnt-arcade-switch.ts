@@ -38,8 +38,8 @@ export const tmntArcadeSwitch: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/teenage-mutant-ninja-turtles.svg",
-    alt: "Teenage Mutant Ninja Turtles (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20(Asia%204%20Players,%20version%20_).png",
+    alt: "Teenage Mutant Ninja Turtles (box art)",
+    credit: "libretro",
   },
 };

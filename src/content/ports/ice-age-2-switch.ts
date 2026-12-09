@@ -38,8 +38,8 @@ export const iceAge2Switch: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/ice-age-2-the-meltdown.svg",
-    alt: "Ice Age 2: The Meltdown (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ice%20Age%202%20-%20The%20Meltdown%20(Europe)%20(En,Fr,De,Es,It,Nl).png",
+    alt: "Ice Age 2: The Meltdown (box art)",
+    credit: "libretro",
   },
 };

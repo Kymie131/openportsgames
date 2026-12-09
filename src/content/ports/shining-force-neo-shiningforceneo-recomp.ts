@@ -26,9 +26,9 @@ export const shiningForceNeoShiningforceneoRecomp: Port = {
   summaryEs: "Shining Force Neo es un videojuego de rol de 2005 publicado por Sega para PlayStation 2.",
   notes: "Fan-made recompilation of Shining Force Neo. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Shining Force Neo. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shining-force-neo.svg",
-    alt: "Shining Force Neo (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Shining_Force_Neo_Coverart.png",
+    alt: "Shining Force Neo (box art)",
+    credit: "Wikipedia",
   },
 };

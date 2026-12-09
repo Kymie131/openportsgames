@@ -31,9 +31,9 @@ export const chexQuestGba: Port = {
     "Fork of GBADoom that converts Doom into Chex Quest. It changes the text, sounds, music and HUD, keeps the Doom engine, and disables episode selection. Version 0.9a is a work-in-progress build with a known exit-switch hang on level 2.",
   notesEs:
     "Fork de GBADoom que convierte Doom en Chex Quest. Cambia textos, sonidos, música y HUD, mantiene el motor de Doom y desactiva la selección de episodios. La versión 0.9a es una build en progreso con un cuelgue conocido al activar la salida del nivel 2.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/chex-quest.svg",
-    alt: "Chex Quest (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/12/Chex_Quest-front_cover.png",
+    alt: "Chex Quest (box art)",
+    credit: "Wikipedia",
   },
 };

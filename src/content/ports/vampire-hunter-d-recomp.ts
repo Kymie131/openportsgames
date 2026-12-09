@@ -48,13 +48,13 @@ export const vampireHunterDRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Vampire%20Hunter%20D%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vampire%20Hunter%20D%20(Europe)%20(En,Fr,De).png",
     alt: "Vampire Hunter D (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Vampire%20Hunter%20D%20(Europe)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Vampire%20Hunter%20D%20(Europe)%20(En,Fr,De).png",
       alt: "Vampire Hunter D (screenshot)",
       credit: "Libretro",
     },

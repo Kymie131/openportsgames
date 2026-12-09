@@ -25,9 +25,9 @@ export const burnoutRevenge: Port = {
   summaryEs: "Burnout Revenge es un videojuego de carreras de la serie Burnout. Fue lanzado para PlayStation 2 y Xbox el 13 de septiembre de 2005 junto al juego para PlayStation Portable Burnout Legends. El 7 de marzo de 2006 fue lanzado también para XBOX 360. Desde del éxito de Burnout 3: Takedown, Revenge alardea de varias mejoras de gráfica, la física del juego, al rival, así como la capacidad de utilizar el tráfico como un arma.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/burnout-revenge.svg",
-    alt: "Burnout Revenge (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cb/Revenge_boxart.jpg",
+    alt: "Burnout Revenge (box art)",
+    credit: "Wikipedia",
   },
 };

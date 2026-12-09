@@ -29,9 +29,9 @@ export const arceuszada: Port = {
     "Amateur static recompilation of the Switch game for Windows, built from the player's own files. It is an independent learning project; expect missing polish and bring your own dump.",
   notesEs:
     "Recompilación estática amateur del juego de Switch para Windows, construida desde los archivos del propio jugador. Es un proyecto de aprendizaje independiente; no esperes acabado y aporta tu propio dump.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-legends-arceus.svg",
-    alt: "Pokémon Legends: Arceus (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
+    alt: "Pokémon Legends: Arceus (box art)",
+    credit: "Wikipedia",
   },
 };

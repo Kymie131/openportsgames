@@ -25,9 +25,9 @@ export const mechassault2LoneWolfMechassault2Pc: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mechassault-2-lone-wolf.svg",
-    alt: "MechAssault 2: Lone Wolf (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/27/Mechassaultlonewolfcover.jpg",
+    alt: "MechAssault 2: Lone Wolf (box art)",
+    credit: "Wikipedia",
   },
 };

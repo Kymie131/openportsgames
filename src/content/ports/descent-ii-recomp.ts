@@ -25,9 +25,9 @@ export const descentIiRecomp: Port = {
   summaryEs: "Descent II es un videojuego de disparos de 1996 publicado por Interplay Productions para PlayStation.",
   notes: "Fan-made source port of Descent II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Descent II. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/descent-ii.svg",
-    alt: "Descent II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a9/Descent_II_cover_art.png",
+    alt: "Descent II (box art)",
+    credit: "Wikipedia",
   },
 };

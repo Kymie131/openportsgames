@@ -26,8 +26,8 @@ export const dragonBallZTenkaichiTagTeamTttrecomp: Port = {
   notes: "Fan-made source port of Dragon Ball Z: Tenkaichi Tag Team. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Tenkaichi Tag Team. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-tenkaichi-tag-team.svg",
-    alt: "Dragon Ball Z: Tenkaichi Tag Team (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Tenkaichi%20Tag%20Team%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Tenkaichi Tag Team (box art)",
+    credit: "libretro",
   },
 };

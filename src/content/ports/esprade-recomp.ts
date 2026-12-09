@@ -25,9 +25,9 @@ export const espradeRecomp: Port = {
   summaryEs: "ESP Ra.De. es un videojuego de disparos de 1998 publicado por Atlus and Nihon System para Arcade.",
   notes: "Fan-made source port of ESP Ra.De.. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de ESP Ra.De.. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/esp-ra-de.svg",
-    alt: "ESP Ra.De. (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/33/ESP_Ra.De._arcade_flyer.jpg",
+    alt: "ESP Ra.De. (box art)",
+    credit: "Wikipedia",
   },
 };

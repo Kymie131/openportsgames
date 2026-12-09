@@ -33,13 +33,13 @@ export const megaManZeroRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mega%20Man%20Zero%20(USA)%20(Virtual%20Console).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mega%20Man%20Zero%20(USA)%20(Virtual%20Console).png",
     alt: "Mega Man Zero (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Snaps/Mega%20Man%20Zero%20(USA)%20(Virtual%20Console).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Snaps/Mega%20Man%20Zero%20(USA)%20(Virtual%20Console).png",
       alt: "Mega Man Zero (screenshot)",
       credit: "Libretro",
     },

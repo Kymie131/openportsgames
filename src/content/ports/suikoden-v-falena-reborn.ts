@@ -25,9 +25,9 @@ export const suikodenVFalenaReborn: Port = {
   summaryEs: "Suikoden V es un videojuego de rol de 2006 publicado por Konami para PlayStation 2.",
   notes: "Fan-made source port of Suikoden V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Suikoden V. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/suikoden-v.svg",
-    alt: "Suikoden V (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1b/SuikodenV_cover.jpg",
+    alt: "Suikoden V (box art)",
+    credit: "Wikipedia",
   },
 };

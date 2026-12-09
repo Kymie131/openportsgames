@@ -26,8 +26,8 @@ export const superSmashBrosPs3: Port = {
   notes: "Native PlayStation 3 homebrew port of the Super Smash Bros. decompilation. Bring your own game data.",
   notesEs: "Port homebrew nativo para PlayStation 3 de la descompilación de Super Smash Bros. Aporta tus propios datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-smash-bros.svg",
-    alt: "Super Smash Bros. (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Super%20Smash%20Bros.%20(Australia).png",
+    alt: "Super Smash Bros. (box art)",
+    credit: "libretro",
   },
 };

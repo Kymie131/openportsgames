@@ -26,9 +26,9 @@ export const aidynChroniclesTheFirstMageHbht: Port = {
   summaryEs: "Aidyn Chronicles: The First Mage es un videojuego de acción y aventura de 2001 publicado por THQ para Nintendo 64.",
   notes: "Fan-made source port of Aidyn Chronicles: The First Mage. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Aidyn Chronicles: The First Mage. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/aidyn-chronicles-the-first-mage.svg",
-    alt: "Aidyn Chronicles: The First Mage (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/Aidyn_Chronicles-_The_First_Mage_game_cover.jpg",
+    alt: "Aidyn Chronicles: The First Mage (box art)",
+    credit: "Wikipedia",
   },
 };

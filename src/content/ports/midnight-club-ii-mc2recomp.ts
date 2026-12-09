@@ -25,9 +25,9 @@ export const midnightClubIiMc2recomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/midnight-club-ii.svg",
-    alt: "Midnight Club II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/13/Midnight_Club_II_Coverart.jpg",
+    alt: "Midnight Club II (box art)",
+    credit: "Wikipedia",
   },
 };

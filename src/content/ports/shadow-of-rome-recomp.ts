@@ -29,9 +29,9 @@ export const shadowOfRomeRecomp: Port = {
     "Unofficial Windows recompilation with 60 FPS, up to 8x resolution, 16:9/21:9 and a wider field of view. Requires your own disc.",
   notesEs:
     "Recompilación no oficial para Windows con 60 FPS, hasta 8x resolución, 16:9/21:9 y mayor campo de visión. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shadow-of-rome.svg",
-    alt: "Shadow of Rome (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d5/Shadow_of_Rome_cover.png",
+    alt: "Shadow of Rome (box art)",
+    credit: "Wikipedia",
   },
 };

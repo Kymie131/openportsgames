@@ -26,8 +26,8 @@ export const roadRashTrilogyRecomp: Port = {
   notes: "Fan-made source port of Road Rash. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Road Rash. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/road-rash.svg",
-    alt: "Road Rash (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Road%20Rash%20(Japan).png",
+    alt: "Road Rash (box art)",
+    credit: "libretro",
   },
 };

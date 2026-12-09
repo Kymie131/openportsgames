@@ -25,9 +25,9 @@ export const hyruleWarriorsAgeOfCalamityAgeofcalamityrecomp: Port = {
   summaryEs: "Hyrule Warriors: Age of Calamity es un juego de acción y hack-and-slash de 2020 ambientado 100 años antes de Breath of the Wild, donde los campeones luchan por evitar la Calamidad.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/hyrule-warriors-age-of-calamity.svg",
-    alt: "Hyrule Warriors: Age of Calamity (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Hyrule_Warriors_Age_Of_Calamity.jpg",
+    alt: "Hyrule Warriors: Age of Calamity (box art)",
+    credit: "Wikipedia",
   },
 };

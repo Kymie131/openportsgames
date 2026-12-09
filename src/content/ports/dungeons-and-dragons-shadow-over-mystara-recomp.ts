@@ -25,9 +25,9 @@ export const dungeonsAndDragonsShadowOverMystaraRecomp: Port = {
   summaryEs: "Dungeons & Dragons: Shadow over Mystara es un videojuego de rol de 1996 publicado por Capcom para Arcade.",
   notes: "Fan-made source port of Dungeons & Dragons: Shadow over Mystara. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dungeons & Dragons: Shadow over Mystara. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dungeons-dragons-shadow-over-mystara.svg",
-    alt: "Dungeons & Dragons: Shadow over Mystara (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8c/Shadow_over_Mystara_sales_flyer.png",
+    alt: "Dungeons & Dragons: Shadow over Mystara (box art)",
+    credit: "Wikipedia",
   },
 };

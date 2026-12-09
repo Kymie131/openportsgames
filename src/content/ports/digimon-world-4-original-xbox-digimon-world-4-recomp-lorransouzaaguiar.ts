@@ -25,9 +25,9 @@ export const digimonWorld4OriginalXboxDigimonWorld4RecompLorransouzaaguiar: Port
   summaryEs: "Digimon World 4 es un videojuego de rol de 2005 publicado por Bandai Namco Entertainment para Xbox.",
   notes: "Fan-made source port of Digimon World 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon World 4. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/digimon-world-4.svg",
-    alt: "Digimon World 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9f/Digimonworld4.jpg",
+    alt: "Digimon World 4 (box art)",
+    credit: "Wikipedia",
   },
 };

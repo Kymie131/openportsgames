@@ -42,7 +42,7 @@ export const pointBlankRecompiled: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Point%20Blank%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Point%20Blank%20(USA).png",
     alt: "Point Blank (box art)",
     credit: "libretro",
   },

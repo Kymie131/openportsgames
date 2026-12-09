@@ -25,9 +25,9 @@ export const outrunOnlineArcadeXblaPcRecomp: Port = {
   summaryEs: "OutRun Online Arcade es un videojuego de carreras de 2009 publicado por Sega para Xbox 360.",
   notes: "Fan-made source port of OutRun Online Arcade. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de OutRun Online Arcade. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/outrun-online-arcade.svg",
-    alt: "OutRun Online Arcade (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/08/OutrunOnline.jpg",
+    alt: "OutRun Online Arcade (box art)",
+    credit: "Wikipedia",
   },
 };

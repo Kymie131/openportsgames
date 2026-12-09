@@ -27,7 +27,7 @@ export const mother3Recomp: Port = {
   notesEs:
     "Recompilación estática de Mother 3 (Game Boy Advance) para Windows. Necesita tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Mother%203%20(Japan)%20%5BT-En%20by%20Chewy,%20Jeffman%20and%20Tomato%5D.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mother%203%20(Japan)%20%5BT-En%20by%20Chewy,%20Jeffman%20and%20Tomato%5D.png",
     alt: "Mother 3 (box art)",
     credit: "Box art",
   },

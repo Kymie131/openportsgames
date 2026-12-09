@@ -33,7 +33,7 @@ export const superman64Recomp: Port = {
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Superman%20(USA)%20(Beta)%20(1998-09-06).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Superman%20(USA)%20(Beta)%20(1998-09-06).png",
       alt: "Superman (screenshot)",
       credit: "Libretro",
     },

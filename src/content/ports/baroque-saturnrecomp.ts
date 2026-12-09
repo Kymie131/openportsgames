@@ -26,8 +26,8 @@ export const baroqueSaturnrecomp: Port = {
   notes: "Fan-made source port of Baroque. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Baroque. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/baroque.svg",
-    alt: "Baroque (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Baroque%20(Japan).png",
+    alt: "Baroque (box art)",
+    credit: "libretro",
   },
 };

@@ -31,9 +31,9 @@ export const blackAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/black.svg",
-    alt: "BLACK (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "BLACK (box art)",
+    credit: "libretro",
   },
   notes: "Native Android port of BLACK (Xbox) with touch controls, gyroscope aiming, controller support and extended graphics options. Bring your own disc image.",
   notesEs: "Port nativo para Android de BLACK (Xbox) con controles táctiles, puntería por giroscopio, mando y opciones gráficas ampliadas. Aporta tu propio volcado del disco.",

@@ -34,7 +34,7 @@ export const silentHill3Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Silent%20Hill%203%20(USA)%20(En,Ja,Fr,De,Es,It,Ko).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Silent%20Hill%203%20(USA)%20(En,Ja,Fr,De,Es,It,Ko).png",
     alt: "Silent Hill 3 (box art)",
     credit: "Box art",
   },

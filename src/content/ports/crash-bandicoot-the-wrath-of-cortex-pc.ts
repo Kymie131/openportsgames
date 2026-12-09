@@ -25,9 +25,9 @@ export const crashBandicootTheWrathOfCortexPc: Port = {
   summaryEs: "Crash Bandicoot: The Wrath of Cortex es un videojuego de plataformas de 2001 publicado por Unknown para PlayStation 2.",
   notes: "Fan-made source port of Crash Bandicoot: The Wrath of Cortex. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot: The Wrath of Cortex. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/crash-bandicoot-the-wrath-of-cortex.svg",
-    alt: "Crash Bandicoot: The Wrath of Cortex (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Wrathofcortex_boxart.jpg",
+    alt: "Crash Bandicoot: The Wrath of Cortex (box art)",
+    credit: "Wikipedia",
   },
 };

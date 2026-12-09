@@ -25,9 +25,9 @@ export const pokemonMysteryDungeonExplorersOfSkySkypc: Port = {
   summaryEs: "Pokémon Mystery Dungeon: Explorers of Sky es un videojuego de rol de 2009 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of Pokémon Mystery Dungeon: Explorers of Sky. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Mystery Dungeon: Explorers of Sky. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-explorers-of-sky.svg",
-    alt: "Pokémon Mystery Dungeon: Explorers of Sky (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/Explorers_of_Sky_Cover_art.jpg",
+    alt: "Pokémon Mystery Dungeon: Explorers of Sky (box art)",
+    credit: "Wikipedia",
   },
 };

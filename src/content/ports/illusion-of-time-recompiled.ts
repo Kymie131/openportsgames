@@ -25,9 +25,9 @@ export const illusionOfTimeRecompiled: Port = {
   summaryEs: "Illusion of Gaia es un videojuego de acción y aventura de 1993 publicado por Enix para Super Nintendo.",
   notes: "Fan-made source port of Illusion of Gaia. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Illusion of Gaia. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/illusion-of-gaia.svg",
-    alt: "Illusion of Gaia (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Iogbox.jpg",
+    alt: "Illusion of Gaia (box art)",
+    credit: "Wikipedia",
   },
 };

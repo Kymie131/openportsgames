@@ -36,7 +36,7 @@ export const spicywondaCastlevaniaChroniclesRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Castlevania%20Chronicles%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Castlevania%20Chronicles%20(USA).png",
     alt: "Castlevania Chronicles (box art)",
     credit: "libretro",
   },

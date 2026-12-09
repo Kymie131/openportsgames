@@ -25,9 +25,9 @@ export const timesplitters2XbeRecomp: Port = {
   summaryEs: "TimeSplitters 2 es un videojuego de disparos de 2002 publicado por Eidos Interactive para Xbox.",
   notes: "Fan-made source port of TimeSplitters 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de TimeSplitters 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/timesplitters-2.svg",
-    alt: "TimeSplitters 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6b/Timesplitters2.JPG",
+    alt: "TimeSplitters 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,9 +26,9 @@ export const twistedMetal2Opentm2: Port = {
   summaryEs: "Twisted Metal 2 es un videojuego de acción y aventura de 1996 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made recompilation of Twisted Metal 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Twisted Metal 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/twisted-metal-2.svg",
-    alt: "Twisted Metal 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/dd/Twisted_Metal_2.jpg",
+    alt: "Twisted Metal 2 (box art)",
+    credit: "Wikipedia",
   },
 };

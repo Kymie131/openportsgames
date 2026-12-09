@@ -21,7 +21,7 @@ export const princeOfPersia3ds: Port = {
   sourceVerified: true,
   originalSystems: ["MS-DOS"],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Prince%20of%20Persia.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Prince%20of%20Persia.png",
     alt: "Prince of Persia (box art)",
     credit: "Box art",
   },

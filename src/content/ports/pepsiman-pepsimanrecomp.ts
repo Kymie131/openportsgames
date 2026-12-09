@@ -26,8 +26,8 @@ export const pepsimanPepsimanrecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pepsiman.svg",
-    alt: "Pepsiman (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Pepsiman%20(Japan).png",
+    alt: "Pepsiman (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const theLegendOfZeldaOcarinaOfTimeOnionosPort: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es el remake de 2026 para Switch 2 del clásico de Nintendo 64. Link viaja en el tiempo para detener a Ganondorf y salvar Hyrule.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-ocarina-of-time.svg",
-    alt: "The Legend of Zelda: Ocarina of Time (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
+    alt: "The Legend of Zelda: Ocarina of Time (box art)",
+    credit: "Wikipedia",
   },
 };

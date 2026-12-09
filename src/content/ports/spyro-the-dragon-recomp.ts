@@ -48,13 +48,13 @@ export const spyroTheDragonRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spyro%20the%20Dragon%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spyro%20the%20Dragon%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Spyro the Dragon (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Spyro%20the%20Dragon%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spyro%20the%20Dragon%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Spyro the Dragon (screenshot)",
       credit: "Libretro",
     },

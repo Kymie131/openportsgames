@@ -25,9 +25,9 @@ export const wwfSmackdown2KnowYourRoleRecomp: Port = {
   summaryEs: "WWF SmackDown! 2: Know Your Role es un videojuego de deportes de 2000 publicado por THQ para PlayStation.",
   notes: "Fan-made source port of WWF SmackDown! 2: Know Your Role. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de WWF SmackDown! 2: Know Your Role. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwf-smackdown-2-know-your-role.svg",
-    alt: "WWF SmackDown! 2: Know Your Role (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0a/WWFSmackDown2KnowYourRole.jpg",
+    alt: "WWF SmackDown! 2: Know Your Role (box art)",
+    credit: "Wikipedia",
   },
 };

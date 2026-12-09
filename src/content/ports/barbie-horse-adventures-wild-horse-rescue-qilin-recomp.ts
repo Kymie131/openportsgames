@@ -27,8 +27,8 @@ export const barbieHorseAdventuresWildHorseRescueQilinRecomp: Port = {
   notes: "Fan-made recompilation of Barbie Horse Adventures: Wild Horse Rescue. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Barbie Horse Adventures: Wild Horse Rescue. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/barbie-horse-adventures-wild-horse-rescue.svg",
-    alt: "Barbie Horse Adventures: Wild Horse Rescue (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Barbie%20Horse%20Adventures%20-%20Wild%20Horse%20Rescue%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Barbie Horse Adventures: Wild Horse Rescue (box art)",
+    credit: "libretro",
   },
 };

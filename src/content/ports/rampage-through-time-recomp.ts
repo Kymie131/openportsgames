@@ -34,13 +34,13 @@ export const rampageThroughTimeRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Rampage%20-%20Through%20Time%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Rampage%20-%20Through%20Time%20(Europe)%20(En,Fr,De).png",
     alt: "Rampage: Through Time (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Rampage%20-%20Through%20Time%20(Europe)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Rampage%20-%20Through%20Time%20(Europe)%20(En,Fr,De).png",
       alt: "Rampage: Through Time (screenshot)",
       credit: "Libretro",
     },

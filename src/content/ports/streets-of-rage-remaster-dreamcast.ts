@@ -33,7 +33,7 @@ export const streetsOfRageRemasterDreamcast: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Streets%20of%20Rage%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Streets%20of%20Rage%20(USA).png",
     alt: "Streets of Rage (box art)",
     credit: "Box art",
   },

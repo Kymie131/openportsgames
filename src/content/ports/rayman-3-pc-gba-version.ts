@@ -35,9 +35,9 @@ export const rayman3PcGbaVersion: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/rayman-3.svg",
-    alt: "Rayman 3 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Rayman%203%20(Europe)%20(En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)%20(Beta).png",
+    alt: "Rayman 3 (box art)",
+    credit: "libretro",
   },
   notes: "Rayman 3 (Ubisoft, 2003) running on Windows through source port. You need your own copy of the game.",
   notesEs: "Rayman 3 (Ubisoft, 2003) en Windows mediante port de código. Necesitas tu propia copia del juego.",

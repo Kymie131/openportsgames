@@ -26,13 +26,13 @@ export const ridgeRacerRevolutionRecomp: Port = {
   notesEs:
     "Recompilación nativa de Ridge Racer Revolution (PlayStation). El jugador aporta su propio material obtenido legalmente (imagen de disco); el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ridge%20Racer%20Revolution%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Ridge%20Racer%20Revolution%20(USA).png",
     alt: "Ridge Racer Revolution (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Ridge%20Racer%20Revolution%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Ridge%20Racer%20Revolution%20(USA).png",
       alt: "Ridge Racer Revolution (screenshot)",
       credit: "Libretro",
     },

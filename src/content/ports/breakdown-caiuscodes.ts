@@ -26,8 +26,8 @@ export const breakdownCaiuscodes: Port = {
   notes: "Fan-made source port of Breakdown. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Breakdown. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/breakdown.svg",
-    alt: "Breakdown (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Breakdown%20(USA).png",
+    alt: "Breakdown (box art)",
+    credit: "libretro",
   },
 };

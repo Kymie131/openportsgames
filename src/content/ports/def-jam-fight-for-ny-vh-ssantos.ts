@@ -25,9 +25,9 @@ export const defJamFightForNyVhSsantos: Port = {
   summaryEs: "Def Jam: Fight for NY es un videojuego de lucha de 2004 publicado por EA para Xbox.",
   notes: "Fan-made recompilation of Def Jam: Fight for NY. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Def Jam: Fight for NY. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/def-jam-fight-for-ny.svg",
-    alt: "Def Jam: Fight for NY (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3a/Def_Jam_Fight_for_NY.jpg",
+    alt: "Def Jam: Fight for NY (box art)",
+    credit: "Wikipedia",
   },
 };

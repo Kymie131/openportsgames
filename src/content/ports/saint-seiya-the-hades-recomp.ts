@@ -27,9 +27,9 @@ export const saintSeiyaTheHadesRecomp: Port = {
     "Saint Seiya: The Hades es un juego de lucha de 2005 desarrollado por Dimps y publicado por Bandai para PlayStation 2. Adapta el arco de Hades de Saint Seiya.",
   notes: "Native Linux recompilation with Vulkan, 16:9 and 60 Hz. Requires your own disc.",
   notesEs: "Recompilación nativa para Linux con Vulkan, 16:9 y 60 Hz. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/saint-seiya-the-hades.svg",
-    alt: "Saint Seiya: The Hades (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Saint_Seiya_The_Hades_cover.jpg",
+    alt: "Saint Seiya: The Hades (box art)",
+    credit: "Wikipedia",
   },
 };

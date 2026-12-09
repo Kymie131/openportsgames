@@ -29,9 +29,9 @@ export const bioshockNativeRecomp: Port = {
     "Static recompilation launchers for Windows and Android. Experimental; requires your own copy.",
   notesEs:
     "Launchers de recompilación estática para Windows y Android. Experimental; requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bioshock.svg",
-    alt: "BioShock (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6d/BioShock_cover.jpg",
+    alt: "BioShock (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const rageRacerRrpc: Port = {
   summaryEs: "Rage Racer es un videojuego de carreras de 1996 publicado por Namco para PlayStation.",
   notes: "Fan-made source port of Rage Racer. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rage Racer. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rage-racer.svg",
-    alt: "Rage Racer (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4b/RageRacerBox.jpg",
+    alt: "Rage Racer (box art)",
+    credit: "Wikipedia",
   },
 };

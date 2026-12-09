@@ -48,13 +48,13 @@ export const menInBlackTheGameRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Men%20in%20Black%20-%20The%20Game%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Men%20in%20Black%20-%20The%20Game%20(Europe).png",
     alt: "Men in Black: The Game (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Men%20in%20Black%20-%20The%20Game%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Men%20in%20Black%20-%20The%20Game%20(Europe).png",
       alt: "Men in Black: The Game (screenshot)",
       credit: "Libretro",
     },

@@ -27,7 +27,7 @@ export const ggdrnKhComVita: Port = {
   notes: "Kingdom Hearts: Chain of Memories: native PS Vita port built on the community decompilation. Bring your own copy of the game.",
   notesEs: "Kingdom Hearts: Chain of Memories: decompilación de ggdrn para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20(USA).png",
     alt: "Kingdom Hearts: Chain of Memories (box art)",
     credit: "Box art",
   },

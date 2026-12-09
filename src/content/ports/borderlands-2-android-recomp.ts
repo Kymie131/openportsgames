@@ -25,9 +25,9 @@ export const borderlands2AndroidRecomp: Port = {
   summaryEs: "Borderlands 2 es un videojuego de disparos de 2012 publicado por 2K Games para Xbox 360.",
   notes: "Fan-made recompilation of Borderlands 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Borderlands 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/borderlands-2.svg",
-    alt: "Borderlands 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/51/Borderlands_2_cover_art.png",
+    alt: "Borderlands 2 (box art)",
+    credit: "Wikipedia",
   },
 };

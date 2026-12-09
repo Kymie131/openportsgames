@@ -25,9 +25,9 @@ export const jetSetRadioFutureJsrfrecomp: Port = {
   summaryEs: "Jet Set Radio Future es un videojuego de acción y aventura de 2002 publicado por Sega para Xbox.",
   notes: "Fan-made source port of Jet Set Radio Future. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Jet Set Radio Future. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/jet-set-radio-future.svg",
-    alt: "Jet Set Radio Future (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7a/JetSetRadioFuturebox.jpg",
+    alt: "Jet Set Radio Future (box art)",
+    credit: "Wikipedia",
   },
 };

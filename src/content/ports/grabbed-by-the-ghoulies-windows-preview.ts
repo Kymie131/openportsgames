@@ -25,9 +25,9 @@ export const grabbedByTheGhouliesWindowsPreview: Port = {
   summaryEs: "Grabbed by the Ghoulies es un videojuego de acción y aventura de 2003 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Grabbed by the Ghoulies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grabbed by the Ghoulies. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/grabbed-by-the-ghoulies.svg",
-    alt: "Grabbed by the Ghoulies (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9d/Gbtgntscboxart.jpg",
+    alt: "Grabbed by the Ghoulies (box art)",
+    credit: "Wikipedia",
   },
 };

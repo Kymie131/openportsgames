@@ -25,9 +25,9 @@ export const darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dark-souls-ii-scholar-of-the-first-sin.svg",
-    alt: "Dark Souls II: Scholar of the First Sin (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/335300/header.jpg",
+    alt: "Dark Souls II: Scholar of the First Sin (box art)",
+    credit: "Steam",
   },
 };

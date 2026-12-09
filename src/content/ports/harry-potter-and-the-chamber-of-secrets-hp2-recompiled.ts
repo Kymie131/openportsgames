@@ -26,8 +26,8 @@ export const harryPotterAndTheChamberOfSecretsHp2Recompiled: Port = {
   notes: "Fan-made source port of Harry Potter and the Chamber of Secrets. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Harry Potter and the Chamber of Secrets. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-chamber-of-secrets.svg",
-    alt: "Harry Potter and the Chamber of Secrets (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Harry%20Potter%20and%20the%20Chamber%20of%20Secrets%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Harry Potter and the Chamber of Secrets (box art)",
+    credit: "libretro",
   },
 };

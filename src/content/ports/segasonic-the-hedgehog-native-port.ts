@@ -26,8 +26,8 @@ export const segasonicTheHedgehogNativePort: Port = {
   notes: "Fan-made decompilation of SegaSonic the Hedgehog. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de SegaSonic the Hedgehog. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/segasonic-the-hedgehog.svg",
-    alt: "SegaSonic the Hedgehog (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/SegaSonic%20The%20Hedgehog%20(Japan,%20prototype).png",
+    alt: "SegaSonic the Hedgehog (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const finalFantasyIxFf93ds: Port = {
   summaryEs: "Final Fantasy IX es un videojuego de rol de 2000 de Square, que sigue a Zidane y sus amigos mientras descubren una guerra entre reinos. Este port se basa en la versión de Steam con Memoria y Moguri Mod.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-ix.svg",
-    alt: "Final Fantasy IX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/51/Ffixbox.jpg",
+    alt: "Final Fantasy IX (box art)",
+    credit: "Wikipedia",
   },
 };

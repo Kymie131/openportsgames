@@ -25,9 +25,9 @@ export const jakAndDaxterThePrecursorLegacyJakAndDaxterQuestVr: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/jak-and-daxter-the-precursor-legacy.svg",
-    alt: "Jak and Daxter: The Precursor Legacy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Jak_and_Daxter_-_The_Precursor_Legacy_Coverart.png",
+    alt: "Jak and Daxter: The Precursor Legacy (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const einhanderRecompDarkuni: Port = {
   summaryEs: "Einhänder es un videojuego de disparos de 1997 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Einhänder. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Einhänder. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/einhander.svg",
-    alt: "Einhänder (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0c/Einhander.JPG",
+    alt: "Einhänder (box art)",
+    credit: "Wikipedia",
   },
 };

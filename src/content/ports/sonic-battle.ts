@@ -21,7 +21,7 @@ export const SonicBattle: Port = {
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sonic%20Battle%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Battle%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
     alt: "Sonic Battle (box art)",
     credit: "Box art",
   },

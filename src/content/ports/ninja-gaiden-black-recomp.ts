@@ -35,7 +35,7 @@ export const ninjaGaidenBlackRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Ninja%20Gaiden%20Black%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Ninja%20Gaiden%20Black%20(USA).png",
     alt: "Ninja Gaiden Black (box art)",
     credit: "libretro",
   },

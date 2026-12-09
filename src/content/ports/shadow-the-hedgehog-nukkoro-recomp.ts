@@ -25,9 +25,9 @@ export const shadowTheHedgehogNukkoroRecomp: Port = {
   summaryEs: "Shadow the Hedgehog es un videojuego de plataformas de 2005 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Shadow the Hedgehog. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Shadow the Hedgehog. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shadow-the-hedgehog.svg",
-    alt: "Shadow the Hedgehog (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/41/ShadowTheHedgehogSA2.png",
+    alt: "Shadow the Hedgehog (box art)",
+    credit: "Wikipedia",
   },
 };

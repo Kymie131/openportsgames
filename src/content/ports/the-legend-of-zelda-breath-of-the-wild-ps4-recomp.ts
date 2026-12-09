@@ -25,9 +25,9 @@ export const theLegendOfZeldaBreathOfTheWildPs4Recomp: Port = {
   summaryEs: "The Legend of Zelda: Breath of the Wild es un videojuego de acción y aventura de 2017 publicado por Nintendo para Nintendo Switch, Wii U.",
   notes: "Fan-made recompilation of The Legend of Zelda: Breath of the Wild. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Legend of Zelda: Breath of the Wild. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-breath-of-the-wild.svg",
-    alt: "The Legend of Zelda: Breath of the Wild (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
+    alt: "The Legend of Zelda: Breath of the Wild (box art)",
+    credit: "Wikipedia",
   },
 };

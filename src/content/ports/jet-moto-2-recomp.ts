@@ -30,7 +30,7 @@ export const jetMoto2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Jet%20Moto%202%20-%20Championship%20Edition%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Jet%20Moto%202%20-%20Championship%20Edition%20(USA).png",
     alt: "Jet Moto 2: Championship Edition (box art)",
     credit: "libretro",
   },

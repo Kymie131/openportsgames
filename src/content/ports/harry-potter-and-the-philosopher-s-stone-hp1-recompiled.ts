@@ -26,8 +26,8 @@ export const harryPotterAndThePhilosopherSStoneHp1Recompiled: Port = {
   notes: "Fan-made source port of Harry Potter and the Philosopher's Stone. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Harry Potter and the Philosopher's Stone. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-philosopher-s-stone.svg",
-    alt: "Harry Potter and the Philosopher's Stone (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Harry%20Potter%20and%20the%20Philosopher's%20Stone%20(Europe)%20(En,Fr,De,Es,It,Nl,Sv).png",
+    alt: "Harry Potter and the Philosopher's Stone (box art)",
+    credit: "libretro",
   },
 };

@@ -27,8 +27,8 @@ export const ducktalesDucktalesRecompiled: Port = {
   notes: "Fan-made recompilation of DuckTales. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de DuckTales. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ducktales.svg",
-    alt: "DuckTales (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/DuckTales%20(Europe).png",
+    alt: "DuckTales (box art)",
+    credit: "libretro",
   },
 };

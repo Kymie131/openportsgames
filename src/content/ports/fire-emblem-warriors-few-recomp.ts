@@ -25,9 +25,9 @@ export const fireEmblemWarriorsFewRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-warriors.svg",
-    alt: "Fire Emblem Warriors (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e2/Fire_Emblem_Warriors.jpg",
+    alt: "Fire Emblem Warriors (box art)",
+    credit: "Wikipedia",
   },
 };

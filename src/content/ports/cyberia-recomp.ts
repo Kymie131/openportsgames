@@ -25,9 +25,9 @@ export const cyberiaRecomp: Port = {
   summaryEs: "Cyberia es un videojuego de acción y aventura de 1994 publicado por Interplay para PlayStation.",
   notes: "Fan-made source port of Cyberia. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Cyberia. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/cyberia.svg",
-    alt: "Cyberia (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/624080/header.jpg",
+    alt: "Cyberia (box art)",
+    credit: "Steam",
   },
 };

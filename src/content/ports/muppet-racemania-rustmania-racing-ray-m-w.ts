@@ -25,9 +25,9 @@ export const muppetRacemaniaRustmaniaRacingRayMW: Port = {
   summaryEs: "Muppet RaceMania es un videojuego de carreras de 2000 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Muppet RaceMania. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Muppet RaceMania. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/muppet-racemania.svg",
-    alt: "Muppet RaceMania (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Muppet_RaceMania.jpg",
+    alt: "Muppet RaceMania (box art)",
+    credit: "Wikipedia",
   },
 };

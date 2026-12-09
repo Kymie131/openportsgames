@@ -25,9 +25,9 @@ export const superMario64Recompiled: Port = {
   summaryEs: "Super Mario 64 es un videojuego de plataformas de 1996 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made recompilation of Super Mario 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Super Mario 64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-64.svg",
-    alt: "Super Mario 64 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Super_Mario_64.png",
+    alt: "Super Mario 64 (box art)",
+    credit: "Wikipedia",
   },
 };

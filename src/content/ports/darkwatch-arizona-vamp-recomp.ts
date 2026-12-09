@@ -25,9 +25,9 @@ export const darkwatchArizonaVampRecomp: Port = {
   summaryEs: "Darkwatch es un videojuego de disparos de 2005 publicado por Capcom para Xbox.",
   notes: "Fan-made recompilation of Darkwatch. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Darkwatch. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/darkwatch.svg",
-    alt: "Darkwatch (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/95/Darkwatch.jpg",
+    alt: "Darkwatch (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const mirrorSEdgeMacMacmirror: Port = {
   summaryEs: "Mirror's Edge es un videojuego de acción y aventura de 2008 publicado por Electronic Arts para PlayStation 3, Windows, Xbox 360.",
   notes: "Fan-made recompilation of Mirror's Edge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Mirror's Edge. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mirror-s-edge.svg",
-    alt: "Mirror's Edge (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/Mirror%27s_Edge.jpg",
+    alt: "Mirror's Edge (box art)",
+    credit: "Wikipedia",
   },
 };

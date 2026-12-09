@@ -26,9 +26,9 @@ export const residentEvilBiohazardVita: Port = {
   summaryEs: "Resident Evil es un videojuego de acción y aventura de 1996 publicado por Capcom para PlayStation.",
   notes: "Fan-made decompilation of Resident Evil. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Resident Evil. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil.svg",
-    alt: "Resident Evil (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/header.jpg",
+    alt: "Resident Evil (box art)",
+    credit: "Steam",
   },
 };

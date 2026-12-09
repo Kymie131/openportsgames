@@ -35,10 +35,10 @@ export const wargusWar1gus: Port = {
       size: "41.0 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/warcraft-orcs-humans.svg",
-    alt: "Warcraft: Orcs & Humans (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png",
+    alt: "Warcraft: Orcs & Humans (box art)",
+    credit: "Wikipedia",
   },
   notes: "Warcraft: Orcs & Humans: engine remake by Wargus for Windows. Bring your own copy of the game.",
   notesEs: "Warcraft: Orcs & Humans: recreación de motor de Wargus para Windows. Aporta tu propia copia del juego.",

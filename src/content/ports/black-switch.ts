@@ -26,8 +26,8 @@ export const blackSwitch: Port = {
   notes: "Native Nintendo Switch port of the Xbox version. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch de la versión de Xbox. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/black.svg",
-    alt: "Black (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Black (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const monsterHunterRiseMhriseRecomp: Port = {
   summaryEs: "Monster Hunter Rise es un videojuego de acción y aventura de 2021 publicado por Capcom para Nintendo Switch.",
   notes: "Fan-made recompilation of Monster Hunter Rise. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Monster Hunter Rise. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-rise.svg",
-    alt: "Monster Hunter Rise (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/41/Monster_hunter_rise_cover.jpg",
+    alt: "Monster Hunter Rise (box art)",
+    credit: "Wikipedia",
   },
 };

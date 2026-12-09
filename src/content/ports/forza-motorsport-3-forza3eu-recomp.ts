@@ -25,9 +25,9 @@ export const forzaMotorsport3Forza3euRecomp: Port = {
   summaryEs: "Forza Motorsport 3 es un videojuego de carreras de 2009 publicado por Xbox Game Studios para Xbox 360.",
   notes: "Fan-made source port of Forza Motorsport 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Forza Motorsport 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/forza-motorsport-3.svg",
-    alt: "Forza Motorsport 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/06/Forza3cover.jpg",
+    alt: "Forza Motorsport 3 (box art)",
+    credit: "Wikipedia",
   },
 };

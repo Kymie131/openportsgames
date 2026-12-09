@@ -26,8 +26,8 @@ export const teenageMutantNinjaTurtlesTmntRecomp: Port = {
   notes: "Fan-made source port of Teenage Mutant Ninja Turtles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Teenage Mutant Ninja Turtles. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/teenage-mutant-ninja-turtles.svg",
-    alt: "Teenage Mutant Ninja Turtles (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20(1989)(Konami)(PlayChoice-10).png",
+    alt: "Teenage Mutant Ninja Turtles (box art)",
+    credit: "libretro",
   },
 };

@@ -21,7 +21,7 @@ export const CrashTagTeamRacing: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Crash%20Tag%20Team%20Racing%20(Europe,%20Australia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Crash%20Tag%20Team%20Racing%20(Europe,%20Australia).png",
     alt: "Crash Tag Team Racing (box art)",
     credit: "Box art",
   },

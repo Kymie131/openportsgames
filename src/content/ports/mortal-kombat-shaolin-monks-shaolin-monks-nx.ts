@@ -25,9 +25,9 @@ export const mortalKombatShaolinMonksShaolinMonksNx: Port = {
   summaryEs: "Mortal Kombat: Shaolin Monks es un videojuego beat 'em up de acción y aventuras desarrollado y publicado por Midway para la PlayStation 2 y Xbox en 2005. El tercer spin-off de la franquicia Mortal Kombat, es un recuento de los eventos del segundo juego, comenzando después del final del primero. El juego se centra en los epónimos monjes Shaolin: Liu Kang y Kung Lao, en sus aventuras por los reinos en un intento de detener los planes de Shang Tsung de dominar el reino de la Tierra.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mortal-kombat-shaolin-monks.svg",
-    alt: "Mortal Kombat: Shaolin Monks (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/29/PS2MKSM.JPG",
+    alt: "Mortal Kombat: Shaolin Monks (box art)",
+    credit: "Wikipedia",
   },
 };

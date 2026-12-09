@@ -25,9 +25,9 @@ export const projectUnderground: Port = {
   summaryEs: "Tony Hawk's Underground es un videojuego de deportes de 2003 publicado por Activision para Xbox.",
   notes: "Fan-made source port of Tony Hawk's Underground. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tony Hawk's Underground. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-underground.svg",
-    alt: "Tony Hawk's Underground (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/98/Tony_Hawk%27s_Underground_PlayStation2_box_art_cover.jpg",
+    alt: "Tony Hawk's Underground (box art)",
+    credit: "Wikipedia",
   },
 };

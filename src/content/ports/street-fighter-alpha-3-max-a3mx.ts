@@ -26,8 +26,8 @@ export const streetFighterAlpha3MaxA3mx: Port = {
   notes: "Fan-made source port of Street Fighter Alpha 3 MAX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Street Fighter Alpha 3 MAX. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3-max.svg",
-    alt: "Street Fighter Alpha 3 MAX (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Street%20Fighter%20Alpha%203%20Max%20(Europe)%20(v1.01).png",
+    alt: "Street Fighter Alpha 3 MAX (box art)",
+    credit: "libretro",
   },
 };

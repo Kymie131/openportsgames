@@ -42,7 +42,7 @@ export const sonic3Air: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Sonic%20_%20Knuckles%20%2B%20Sonic%20The%20Hedgehog%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20_%20Knuckles%20%2B%20Sonic%20The%20Hedgehog%20(USA).png",
     alt: "Sonic the Hedgehog 3 & Knuckles (box art)",
     credit: "Box art",
   },

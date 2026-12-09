@@ -25,9 +25,9 @@ export const superMarioBrosWonderSuperwonders: Port = {
   summaryEs: "Super Mario Bros. Wonder es un videojuego de plataformas de 2023 desarrollado y publicado por Nintendo para la Nintendo Switch. Es el primer juego tradicional de Super Mario de desplazamiento lateral desde New Super Mario Bros. U (2012). El jugador controla a Mario, Luigi y sus amigos mientras intentan detener a Bowser, que planea hacerse cargo de una nueva tierra conocida como el Reino de las Flores después de usar la mágica Flor de la Maravilla para fusionarse con el castillo del reino.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-bros-wonder.svg",
-    alt: "Super Mario Bros. Wonder (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Mariowonder.png",
+    alt: "Super Mario Bros. Wonder (box art)",
+    credit: "Wikipedia",
   },
 };

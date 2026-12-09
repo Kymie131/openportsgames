@@ -26,8 +26,8 @@ export const drakengardDrakengardPc: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/drakengard.svg",
-    alt: "Drakengard (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Drakengard%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Drakengard (box art)",
+    credit: "libretro",
   },
 };

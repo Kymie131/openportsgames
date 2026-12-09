@@ -25,9 +25,9 @@ export const medievilRecompEsp: Port = {
   summaryEs: "MediEvil es un videojuego de acción y aventura de 2019 publicado por Sony Interactive Entertainment para PlayStation.",
   notes: "Fan-made recompilation of MediEvil. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de MediEvil. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/medievil.svg",
-    alt: "MediEvil (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Medievil_cover.jpg",
+    alt: "MediEvil (box art)",
+    credit: "Wikipedia",
   },
 };

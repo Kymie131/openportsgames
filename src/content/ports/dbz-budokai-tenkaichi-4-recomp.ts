@@ -42,8 +42,8 @@ export const dbzBudokaiTenkaichi4Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-tenkaichi-3.svg",
-    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%203%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (box art)",
+    credit: "libretro",
   },
 };

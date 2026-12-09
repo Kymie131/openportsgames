@@ -30,9 +30,9 @@ export const blackPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/black.svg",
-    alt: "BLACK (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "BLACK (box art)",
+    credit: "libretro",
   },
   notes: "BLACK (Electronic Arts, 2006) running on Windows through static recompilation. Latest release: v0.2.0. You need your own copy of the game.",
   notesEs: "BLACK (Electronic Arts, 2006) en Windows mediante recompilación estática. Última release: v0.2.0. Necesitas tu propia copia del juego.",

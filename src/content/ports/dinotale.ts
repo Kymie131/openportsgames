@@ -39,7 +39,7 @@ export const dinoTale: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Yoshi%27s%20Story%20(USA)%20(En,Ja).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Yoshi%27s%20Story%20(USA)%20(En,Ja).png",
     alt: "Yoshi's Story (box art)",
     credit: "Box art",
   },

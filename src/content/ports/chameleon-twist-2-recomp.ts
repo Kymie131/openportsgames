@@ -26,13 +26,13 @@ export const chameleonTwist2Recomp: Port = {
   notesEs:
     "Recompilación estática de Chameleon Twist 2 (N64, versión japonesa) con N64Recomp y RT64. Añade widescreen, framerate libre, cámara analógica dual opcional y soporte de Linux y Steam Deck.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Chameleon%20Twist%202%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Chameleon%20Twist%202%20(USA).png",
     alt: "Chameleon Twist 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Chameleon%20Twist%202%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Chameleon%20Twist%202%20(USA).png",
       alt: "Chameleon Twist 2 (screenshot)",
       credit: "Libretro",
     },

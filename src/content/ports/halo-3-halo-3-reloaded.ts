@@ -25,9 +25,9 @@ export const halo3Halo3Reloaded: Port = {
   summaryEs: "Halo 3 es un videojuego de disparos de 2007 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Halo 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Halo 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/halo-3.svg",
-    alt: "Halo 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Halo_3_final_boxshot.JPG",
+    alt: "Halo 3 (box art)",
+    credit: "Wikipedia",
   },
 };

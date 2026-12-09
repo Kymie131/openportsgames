@@ -25,9 +25,9 @@ export const xMenDestinyPcPort: Port = {
   summaryEs: "X-Men: Destiny es un videojuego de acción y aventura de 2011 publicado por Activision para Xbox 360.",
   notes: "Fan-made source port of X-Men: Destiny. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de X-Men: Destiny. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/x-men-destiny.svg",
-    alt: "X-Men: Destiny (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/14/X-men-destiny-cover-890x1024.jpg",
+    alt: "X-Men: Destiny (box art)",
+    credit: "Wikipedia",
   },
 };

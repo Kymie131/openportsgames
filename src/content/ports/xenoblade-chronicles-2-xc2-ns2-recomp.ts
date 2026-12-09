@@ -25,9 +25,9 @@ export const xenobladeChronicles2Xc2Ns2Recomp: Port = {
   summaryEs: "Xenoblade Chronicles 2 es un videojuego de rol de 2017 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Xenoblade Chronicles 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Xenoblade Chronicles 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-2.svg",
-    alt: "Xenoblade Chronicles 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4a/Xenoblade_Chronicles_2.jpg",
+    alt: "Xenoblade Chronicles 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const akujiTheHeartlessAlexbeavsPs1Ports: Port = {
   summaryEs: "Akuji the Heartless es un videojuego de acción y aventura de 1999 publicado por Eidos Interactive para PlayStation.",
   notes: "Fan-made source port of Akuji the Heartless. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Akuji the Heartless. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/akuji-the-heartless.svg",
-    alt: "Akuji the Heartless (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c4/Akuji_the_Heartless_Coverart.png",
+    alt: "Akuji the Heartless (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const crashMindOverMutantWiicompiled: Port = {
   summaryEs: "Crash: Mind over Mutant es un videojuego de plataformas de 2008 publicado por Activision para Wii.",
   notes: "Fan-made source port of Crash: Mind over Mutant. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash: Mind over Mutant. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/crash-mind-over-mutant.svg",
-    alt: "Crash: Mind over Mutant (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b2/Crash_-_Mind_over_Mutant_Coverart.png",
+    alt: "Crash: Mind over Mutant (box art)",
+    credit: "Wikipedia",
   },
 };

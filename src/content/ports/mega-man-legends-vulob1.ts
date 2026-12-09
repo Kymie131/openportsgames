@@ -26,8 +26,8 @@ export const megaManLegendsVulob1: Port = {
   notes: "Fan-made source port of Mega Man Legends. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mega Man Legends. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mega-man-legends.svg",
-    alt: "Mega Man Legends (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%20Legends%20(Europe).png",
+    alt: "Mega Man Legends (box art)",
+    credit: "libretro",
   },
 };

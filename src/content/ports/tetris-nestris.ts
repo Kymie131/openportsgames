@@ -26,8 +26,8 @@ export const tetrisNestris: Port = {
   notes: "Fan-made source port of Tetris. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tetris. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tetris.svg",
-    alt: "Tetris (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Tetris%20(1988-12-22)(BPS)(JP).png",
+    alt: "Tetris (box art)",
+    credit: "libretro",
   },
 };

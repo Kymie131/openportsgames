@@ -25,9 +25,9 @@ export const tonyHawkSAmericanWastelandWastelandRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-american-wasteland.svg",
-    alt: "Tony Hawk's American Wasteland (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/Tony_Hawk%27s_American_Wasteland_coverart.jpg",
+    alt: "Tony Hawk's American Wasteland (box art)",
+    credit: "Wikipedia",
   },
 };

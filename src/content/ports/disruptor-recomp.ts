@@ -30,8 +30,8 @@ export const disruptorRecomp: Port = {
   notesEs:
     "Recompilación nativa para Windows y Linux con pantalla ancha, 60 FPS, hasta 8x resolución, ratón/mando y RetroAchievements. Requiere tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/disruptor.svg",
-    alt: "Disruptor (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Disruptor%20(Europe).png",
+    alt: "Disruptor (box art)",
+    credit: "libretro",
   },
 };

@@ -48,7 +48,7 @@ export const rivalSchoolsRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Rival%20Schools%20-%20United%20by%20Fate%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Rival%20Schools%20-%20United%20by%20Fate%20(Europe).png",
     alt: "Rival Schools: United by Fate (box art)",
     credit: "Box art",
   },

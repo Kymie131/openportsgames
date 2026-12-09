@@ -48,13 +48,13 @@ export const gPoliceWeaponsOfJusticeRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/G-Police%20-%20Weapons%20of%20Justice%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/G-Police%20-%20Weapons%20of%20Justice%20(Europe).png",
     alt: "G-Police: Weapons of Justice (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/G-Police%20-%20Weapons%20of%20Justice%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/G-Police%20-%20Weapons%20of%20Justice%20(Europe).png",
       alt: "G-Police: Weapons of Justice (screenshot)",
       credit: "Libretro",
     },

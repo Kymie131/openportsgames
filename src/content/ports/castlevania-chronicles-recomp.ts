@@ -25,9 +25,9 @@ export const castlevaniaChroniclesRecomp: Port = {
   summaryEs: "Castlevania Chronicles es un videojuego de plataformas de 1993 publicado por Konami para PlayStation.",
   notes: "Fan-made source port of Castlevania Chronicles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Castlevania Chronicles. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-chronicles.svg",
-    alt: "Castlevania Chronicles (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/09/Castlevania_chronicles_na.jpg",
+    alt: "Castlevania Chronicles (box art)",
+    credit: "Wikipedia",
   },
 };

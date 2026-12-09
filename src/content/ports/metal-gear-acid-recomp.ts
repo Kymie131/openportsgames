@@ -26,9 +26,9 @@ export const metalGearAcidRecomp: Port = {
   summaryEs: "Metal Gear Acid es un videojuego de estrategia de 2004 publicado por Konami para PlayStation Portable.",
   notes: "Fan-made recompilation of Metal Gear Acid. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Metal Gear Acid. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metal-gear-acid.svg",
-    alt: "Metal Gear Acid (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f4/Metal_Gear_Acid_Coverart.png",
+    alt: "Metal Gear Acid (box art)",
+    credit: "Wikipedia",
   },
 };

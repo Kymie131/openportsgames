@@ -30,10 +30,10 @@ export const ultima5Android: Port = {
       size: "66.8 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ultima-v-warriors-of-destiny.svg",
-    alt: "Ultima V: Warriors of Destiny (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/89/Ultima5box.jpg",
+    alt: "Ultima V: Warriors of Destiny (box art)",
+    credit: "Wikipedia",
   },
   notes: "Modernized Ultima V engine with an Android build, adding a touch-friendly interface on top of the original DOS role-playing game.",
   notesEs: "Motor modernizado de Ultima V con build para Android, que añade una interfaz táctil sobre el juego de rol original de DOS.",

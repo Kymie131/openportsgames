@@ -29,9 +29,9 @@ export const diablo3SanctuaryPort: Port = {
     "Native PC port of the PS4 Ultimate Evil Edition with local co-op for four players. Requires your own copy of the game.",
   notesEs:
     "Port nativo para PC de la Ultimate Evil Edition de PS4 con cooperativo local para cuatro jugadores. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/diablo-iii-reaper-of-souls.svg",
-    alt: "Diablo III: Reaper of Souls (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a2/Diablo_III_RoS_Cover.jpg",
+    alt: "Diablo III: Reaper of Souls (box art)",
+    credit: "Wikipedia",
   },
 };

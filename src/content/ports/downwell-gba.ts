@@ -29,9 +29,9 @@ export const downwellGba: Port = {
     "GBA demake of Downwell. It rebuilds the vertical descent, gunboots combat and upgrade pickups with GBA sprites and controls, and keeps the run-based structure of the original.",
   notesEs:
     "Demake para GBA de Downwell. Reconstruye el descenso vertical, el combate con botas-arma y las mejoras con sprites y controles de GBA, y mantiene la estructura de partidas del original.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/downwell.svg",
-    alt: "Downwell (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/360740/header.jpg",
+    alt: "Downwell (box art)",
+    credit: "Steam",
   },
 };

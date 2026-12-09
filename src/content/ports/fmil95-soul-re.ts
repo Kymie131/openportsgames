@@ -23,7 +23,7 @@ export const fmil95SoulRe: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Unknown"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Legacy%20of%20Kain%20-%20Soul%20Reaver%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Legacy%20of%20Kain%20-%20Soul%20Reaver%20(Europe).png",
     alt: "Legacy of Kain: Soul Reaver (box art)",
     credit: "Box art",
   },

@@ -27,13 +27,13 @@ export const pikmin: Port = {
   notesEs:
     "Decompilación de Pikmin (GameCube) que busca producir una build nativa jugable a partir del código máquina original. Trabajo en curso sin releases etiquetadas; requiere un volcado del juego original.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Pikmin%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Pikmin%20(USA).png",
     alt: "Pikmin (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Pikmin%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Pikmin%20(USA).png",
       alt: "Pikmin (screenshot)",
       credit: "Libretro",
     },

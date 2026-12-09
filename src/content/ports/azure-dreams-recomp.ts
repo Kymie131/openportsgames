@@ -48,13 +48,13 @@ export const azureDreamsRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Azure%20Dreams%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Azure%20Dreams%20(Europe)%20(En,Fr,De).png",
     alt: "Azure Dreams (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Azure%20Dreams%20(Europe)%20(En,Fr,De).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Azure%20Dreams%20(Europe)%20(En,Fr,De).png",
       alt: "Azure Dreams (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const theSimpsonsGameThesimpsonsgamerewrite: Port = {
   summaryEs: "The Simpsons Game es un videojuego de acción y aventura de 2007 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of The Simpsons Game. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Simpsons Game. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-simpsons-game.svg",
-    alt: "The Simpsons Game (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Simpsons_Game_XBOX_360_Cover.jpg",
+    alt: "The Simpsons Game (box art)",
+    credit: "Wikipedia",
   },
 };

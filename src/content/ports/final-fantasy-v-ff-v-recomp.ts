@@ -25,9 +25,9 @@ export const finalFantasyVFfVRecomp: Port = {
   summaryEs: "Final Fantasy V es un videojuego de rol de 1992 publicado por Square para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy V. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-v.svg",
-    alt: "Final Fantasy V (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/Final_Fantasy_V_Box_JAP.jpg",
+    alt: "Final Fantasy V (box art)",
+    credit: "Wikipedia",
   },
 };

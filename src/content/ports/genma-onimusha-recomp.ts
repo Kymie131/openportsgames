@@ -30,8 +30,8 @@ export const genmaOnimushaRecomp: Port = {
   notesEs:
     "Recompilación estática de la versión de Xbox para Windows. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/genma-onimusha.svg",
-    alt: "Genma Onimusha (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Genma%20Onimusha%20(USA).png",
+    alt: "Genma Onimusha (box art)",
+    credit: "libretro",
   },
 };

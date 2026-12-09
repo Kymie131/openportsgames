@@ -22,7 +22,7 @@ export const spiderMan2000Decomp: Port = {
   originalSystems: ["Windows"],
   related: ["spider-man-recomp"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spider-Man%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spider-Man%20(Europe).png",
     alt: "Spider-Man (box art)",
     credit: "Box art",
   },

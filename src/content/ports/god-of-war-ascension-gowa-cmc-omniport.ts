@@ -25,9 +25,9 @@ export const godOfWarAscensionGowaCmcOmniport: Port = {
   summaryEs: "God of War: Ascension es un videojuego de acción y aventura de 2013 publicado por SCE Santa Monica Studio para PlayStation 3.",
   notes: "Fan-made source port of God of War: Ascension. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de God of War: Ascension. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-war-ascension.svg",
-    alt: "God of War: Ascension (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/God_of_War_Ascension.jpg",
+    alt: "God of War: Ascension (box art)",
+    credit: "Wikipedia",
   },
 };

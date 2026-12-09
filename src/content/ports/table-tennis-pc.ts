@@ -25,9 +25,9 @@ export const tableTennisPc: Port = {
   summaryEs: "Rockstar Games presents Table Tennis es un videojuego de acción y aventura de 2006 publicado por Unknown para Xbox 360.",
   notes: "Fan-made recompilation of Rockstar Games presents Table Tennis. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Rockstar Games presents Table Tennis. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rockstar-games-presents-table-tennis.svg",
-    alt: "Rockstar Games presents Table Tennis (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/33/Rockstar_Table_Tennis_Game_Cover.jpg",
+    alt: "Rockstar Games presents Table Tennis (box art)",
+    credit: "Wikipedia",
   },
 };

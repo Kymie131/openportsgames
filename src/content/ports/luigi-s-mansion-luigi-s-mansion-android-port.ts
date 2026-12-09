@@ -25,9 +25,9 @@ export const luigiSMansionLuigiSMansionAndroidPort: Port = {
   summaryEs: "Luigi's Mansion, conocido como Luigi Mansion en Japón es un videojuego de acción y aventura de 2001 desarrollado y publicado por Nintendo. El juego fue un título de lanzamiento para GameCube y fue el primer juego de la franquicia de Mario en ser lanzado para la consola; fue lanzado en Japón el 14 de septiembre de 2001, en América del Norte el 18 de noviembre de 2001, en Europa el 3 de mayo de 2002 y en Australia el 17 de mayo de 2002. Es el tercer videojuego en el que Luigi es el protagonista en lugar de Mario, tras Mario Is Missing!",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/luigi-s-mansion.svg",
-    alt: "Luigi's Mansion (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Lmbox.jpg",
+    alt: "Luigi's Mansion (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const amped2Amped2Recomp: Port = {
   summaryEs: "Amped 2 es un videojuego de deportes de 2003 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made recompilation of Amped 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Amped 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/amped-2.svg",
-    alt: "Amped 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2c/Amped_2_Coverart.png",
+    alt: "Amped 2 (box art)",
+    credit: "Wikipedia",
   },
 };

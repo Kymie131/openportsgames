@@ -26,8 +26,8 @@ export const contraRecomp: Port = {
   notes: "Fan-made source port of Contra. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Contra. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/contra.svg",
-    alt: "Contra (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Contra%20(1988)(Konami)(PlayChoice-10).png",
+    alt: "Contra (box art)",
+    credit: "libretro",
   },
 };

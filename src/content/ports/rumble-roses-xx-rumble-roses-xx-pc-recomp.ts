@@ -25,9 +25,9 @@ export const rumbleRosesXxRumbleRosesXxPcRecomp: Port = {
   summaryEs: "Rumble Roses XX es un videojuego de lucha lucha libre femenina del 2006, exclusivamente para la Xbox 360. Fue desarrollado por Konami y YUKE's Future Media Creators.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rumble-roses-xx.svg",
-    alt: "Rumble Roses XX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Rumble_Roses_XX.jpg",
+    alt: "Rumble Roses XX (box art)",
+    credit: "Wikipedia",
   },
 };

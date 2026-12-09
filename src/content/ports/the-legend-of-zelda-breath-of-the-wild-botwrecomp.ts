@@ -25,9 +25,9 @@ export const theLegendOfZeldaBreathOfTheWildBotwrecomp: Port = {
   summaryEs: "The Legend of Zelda: Breath of the Wild es un videojuego de acción y aventura de 2017 desarrollado por Nintendo EPD y publicado por Nintendo para Wii U y Nintendo Switch. Sigue a Link mientras explora el mundo abierto de Hyrule e intenta detener a Calamity Ganon.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-breath-of-the-wild.svg",
-    alt: "The Legend of Zelda: Breath of the Wild (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
+    alt: "The Legend of Zelda: Breath of the Wild (box art)",
+    credit: "Wikipedia",
   },
 };

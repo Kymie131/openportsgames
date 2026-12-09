@@ -25,9 +25,9 @@ export const legendsClassic: Port = {
   summaryEs: "X-Men Legends es un videojuego de acción y aventura de 2004 publicado por Activision para Xbox.",
   notes: "Fan-made source port of X-Men Legends. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de X-Men Legends. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/x-men-legends.svg",
-    alt: "X-Men Legends (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c3/X-Men_Legends_Coverart.png",
+    alt: "X-Men Legends (box art)",
+    credit: "Wikipedia",
   },
 };

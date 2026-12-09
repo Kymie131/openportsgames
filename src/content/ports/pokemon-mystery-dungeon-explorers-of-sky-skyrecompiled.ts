@@ -33,8 +33,8 @@ export const pokemonMysteryDungeonExplorersOfSkySkyrecompiled: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-explorers-of-sky.svg",
-    alt: "Pokémon Mystery Dungeon: Explorers of Sky (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Pokemon%20Mystery%20Dungeon%20-%20Explorers%20of%20Sky%20(Europe)%20(En,Fr,De,Es,It)%20(Demo)%20(Kiosk).png",
+    alt: "Pokémon Mystery Dungeon: Explorers of Sky (box art)",
+    credit: "libretro",
   },
 };

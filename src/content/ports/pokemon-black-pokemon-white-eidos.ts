@@ -26,9 +26,9 @@ export const pokemonBlackPokemonWhiteEidos: Port = {
   summaryEs: "Pokémon Black and White es un videojuego de rol de 2010 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made decompilation of Pokémon Black and White. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Pokémon Black and White. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-black-and-white.svg",
-    alt: "Pokémon Black and White (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Pokemon_Black_Box_Artwork.jpg",
+    alt: "Pokémon Black and White (box art)",
+    credit: "Wikipedia",
   },
 };

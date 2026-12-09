@@ -25,9 +25,9 @@ export const dragonBallZBudokai2Openkai2: Port = {
   summaryEs: "Dragon Ball Z: Budokai 2 es un videojuego de acción y aventura de 2003 publicado por Atari para PlayStation 2.",
   notes: "Fan-made source port of Dragon Ball Z: Budokai 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-2.svg",
-    alt: "Dragon Ball Z: Budokai 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/07/Dragon_Ball_Z_Budokai_2_cover.jpg",
+    alt: "Dragon Ball Z: Budokai 2 (box art)",
+    credit: "Wikipedia",
   },
 };

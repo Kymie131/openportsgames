@@ -23,7 +23,7 @@ export const zestydevyDinosaurPlanet: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Dinosaur%20Planet%20(USA)%20(Proto)%20(2000-12-01).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Dinosaur%20Planet%20(USA)%20(Proto)%20(2000-12-01).png",
     alt: "Dinosaur Planet (box art)",
     credit: "Box art",
   },

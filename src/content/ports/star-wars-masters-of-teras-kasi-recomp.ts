@@ -33,13 +33,13 @@ export const starWarsMastersOfTerasKasiRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20(Europe).png",
     alt: "Star Wars: Masters of Teras Kasi (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20(Europe).png",
       alt: "Star Wars: Masters of Teras Kasi (screenshot)",
       credit: "Libretro",
     },

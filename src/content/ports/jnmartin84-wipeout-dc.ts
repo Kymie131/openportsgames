@@ -32,9 +32,9 @@ export const jnmartin84WipeoutDc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/wipeout.svg",
-    alt: "Wipeout (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/WipEout%20(Europe)%20(Rev%201).png",
+    alt: "Wipeout (box art)",
+    credit: "libretro",
   },
   notes: "Wipeout: source port by jnmartin84 for Windows. Bring your own copy of the game.",
   notesEs: "Wipeout: source port de jnmartin84 para Windows. Aporta tu propia copia del juego.",

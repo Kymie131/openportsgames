@@ -26,9 +26,9 @@ export const hyruleWarriorsAgeOfImprisonmentHwaiPs5Recomp: Port = {
   summaryEs: "Hyrule Warriors: Age of Imprisonment es un videojuego de acción y aventura de 2025 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made recompilation of Hyrule Warriors: Age of Imprisonment. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Hyrule Warriors: Age of Imprisonment. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/hyrule-warriors-age-of-imprisonment.svg",
-    alt: "Hyrule Warriors: Age of Imprisonment (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/82/HyruleWarriors-AgeOfImprisonment-KeyArt.png",
+    alt: "Hyrule Warriors: Age of Imprisonment (box art)",
+    credit: "Wikipedia",
   },
 };

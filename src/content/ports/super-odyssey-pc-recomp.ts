@@ -34,9 +34,9 @@ export const superOdysseyPcRecomp: Port = {
     source: "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
     quote: "The code of this port was written by AI: almost all of it by Claude",
   },
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-odyssey.svg",
-    alt: "Super Mario Odyssey (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg",
+    alt: "Super Mario Odyssey (box art)",
+    credit: "Wikipedia",
   },
 };

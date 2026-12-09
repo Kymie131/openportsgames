@@ -25,9 +25,9 @@ export const xenobladeChronicles3Android: Port = {
   summaryEs: "Xenoblade Chronicles 3 es un videojuego de rol de 2022 de Monolith Soft sobre dos naciones en guerra y seis personajes que unen fuerzas.",
   notes: "Early native Android port aimed at the Retroid Pocket Flip 2. Bring your own extracted game files.",
   notesEs: "Port nativo temprano para Android orientado a la Retroid Pocket Flip 2. Aporta tus propios archivos extraídos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-3.svg",
-    alt: "Xenoblade Chronicles 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png",
+    alt: "Xenoblade Chronicles 3 (box art)",
+    credit: "Wikipedia",
   },
 };

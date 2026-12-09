@@ -26,9 +26,9 @@ export const naughtyBearNaughtybearRestuffRexglueOstentation: Port = {
   summaryEs: "Naughty Bear es un videojuego de acción y aventura de 2009 publicado por 505 Games para Xbox 360.",
   notes: "Fan-made source port of Naughty Bear. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Naughty Bear. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/naughty-bear.svg",
-    alt: "Naughty Bear (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0f/Naughty_Bear.jpg",
+    alt: "Naughty Bear (box art)",
+    credit: "Wikipedia",
   },
 };

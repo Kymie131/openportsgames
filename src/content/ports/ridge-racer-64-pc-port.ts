@@ -26,9 +26,9 @@ export const ridgeRacer64PcPort: Port = {
   summaryEs: "Ridge Racer 64 es un videojuego de carreras de 2000 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of Ridge Racer 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Ridge Racer 64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ridge-racer-64.svg",
-    alt: "Ridge Racer 64 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c5/Ridge_Racer_64.jpg",
+    alt: "Ridge Racer 64 (box art)",
+    credit: "Wikipedia",
   },
 };

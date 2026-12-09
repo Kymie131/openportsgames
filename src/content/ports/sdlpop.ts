@@ -31,13 +31,13 @@ export const sdlPoP: Port = {
   notesEs:
     "Port del Prince of Persia original de Apple II. No se publican releases etiquetadas en GitHub.",
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Prince%20of%20Persia.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Prince%20of%20Persia.png",
     alt: "Prince of Persia (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/DOS/Named_Snaps/Prince%20of%20Persia.png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Prince%20of%20Persia.png",
       alt: "Prince of Persia (screenshot)",
       credit: "Libretro",
     },

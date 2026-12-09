@@ -25,9 +25,9 @@ export const superMarioSunshineSmspc: Port = {
   summaryEs: "Super Mario Sunshine es un videojuego de plataformas de 2002 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Super Mario Sunshine. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario Sunshine. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
-    alt: "Super Mario Sunshine (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Super_Mario_Sunshine_Box_Art.png",
+    alt: "Super Mario Sunshine (box art)",
+    credit: "Wikipedia",
   },
 };

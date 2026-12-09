@@ -26,9 +26,9 @@ export const xc2CircerioRecomp: Port = {
   summaryEs: "Xenoblade Chronicles 2 es un videojuego de rol de acción de 2017 desarrollado por Monolith Soft y publicado por Nintendo para Nintendo Switch. Rex y Pyra recorren Alrest para encontrar el Elíseo.",
   notes: "Research repository for a native Windows port of Xenoblade Chronicles 2. It publishes documentation only: no builds, downloads or game files.",
   notesEs: "Repositorio de investigación para un port nativo a Windows de Xenoblade Chronicles 2. Solo publica documentación: sin builds, descargas ni archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-2.svg",
-    alt: "Xenoblade Chronicles 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4a/Xenoblade_Chronicles_2.jpg",
+    alt: "Xenoblade Chronicles 2 (box art)",
+    credit: "Wikipedia",
   },
 };

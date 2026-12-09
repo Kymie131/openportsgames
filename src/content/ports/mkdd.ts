@@ -28,7 +28,7 @@ export const mkdd: Port = {
   notesEs:
     "Decompilación de Mario Kart: Double Dash!! para GameCube. Código de investigación; requiere archivos del juego de una copia que poseas.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Mario%20Kart%20-%20Double%20Dash!!%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mario%20Kart%20-%20Double%20Dash!!%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     alt: "Mario Kart: Double Dash!! (cover)",
     credit: "libretro",
   },

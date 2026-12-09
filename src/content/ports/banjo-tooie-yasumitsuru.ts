@@ -25,9 +25,9 @@ export const banjoTooieYasumitsuru: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/banjo-tooie.svg",
-    alt: "Banjo-Tooie (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/41/Banjo-Tooie_Coverart.png",
+    alt: "Banjo-Tooie (box art)",
+    credit: "Wikipedia",
   },
 };

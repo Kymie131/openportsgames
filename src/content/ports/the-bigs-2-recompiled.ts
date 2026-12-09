@@ -25,9 +25,9 @@ export const theBigs2Recompiled: Port = {
   summaryEs: "The Bigs 2 es un videojuego de deportes de 2009 publicado por 2K Sports para Xbox 360.",
   notes: "Fan-made recompilation of The Bigs 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Bigs 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-bigs-2.svg",
-    alt: "The Bigs 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/ff/TheBigs2.jpg",
+    alt: "The Bigs 2 (box art)",
+    credit: "Wikipedia",
   },
 };

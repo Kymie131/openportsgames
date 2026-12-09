@@ -25,9 +25,9 @@ export const ortaRecomp: Port = {
   summaryEs: "Panzer Dragoon Orta es un videojuego de disparos de 2002 publicado por Sega para Xbox.",
   notes: "Fan-made recompilation of Panzer Dragoon Orta. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Panzer Dragoon Orta. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/panzer-dragoon-orta.svg",
-    alt: "Panzer Dragoon Orta (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/73/Panzercover.jpg",
+    alt: "Panzer Dragoon Orta (box art)",
+    credit: "Wikipedia",
   },
 };

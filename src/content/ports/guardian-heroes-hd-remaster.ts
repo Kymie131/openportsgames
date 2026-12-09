@@ -25,9 +25,9 @@ export const guardianHeroesHdRemaster: Port = {
   summaryEs: "Guardian Heroes es un videojuego de acción y aventura de 2011 publicado por Sega para Sega Saturn.",
   notes: "Fan-made source port of Guardian Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Guardian Heroes. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/guardian-heroes.svg",
-    alt: "Guardian Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/69/GH_front_cover.jpg",
+    alt: "Guardian Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

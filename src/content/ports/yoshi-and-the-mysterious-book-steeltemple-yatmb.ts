@@ -25,9 +25,9 @@ export const yoshiAndTheMysteriousBookSteeltempleYatmb: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/yoshi-and-the-mysterious-book.svg",
-    alt: "Yoshi and the Mysterious Book (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Yoshi_Book.png",
+    alt: "Yoshi and the Mysterious Book (box art)",
+    credit: "Wikipedia",
   },
 };

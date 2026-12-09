@@ -25,9 +25,9 @@ export const superCastlevaniaIvSuperCastlevaniaIvRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-castlevania-iv.svg",
-    alt: "Super Castlevania IV (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Super_Castlevania_IV_North_American_SNES_box_art.png",
+    alt: "Super Castlevania IV (box art)",
+    credit: "Wikipedia",
   },
 };

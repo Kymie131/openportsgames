@@ -25,9 +25,9 @@ export const virtuaCop3Vcop3Recomp: Port = {
   summaryEs: "Virtua Cop 3 es un videojuego de disparos de 2003 publicado por Sega para Xbox.",
   notes: "Fan-made recompilation of Virtua Cop 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Virtua Cop 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/virtua-cop-3.svg",
-    alt: "Virtua Cop 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2a/Virtuacop3.jpg",
+    alt: "Virtua Cop 3 (box art)",
+    credit: "Wikipedia",
   },
 };

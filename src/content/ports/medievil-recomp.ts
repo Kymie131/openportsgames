@@ -48,13 +48,13 @@ export const medievilRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/MediEvil%20(Europe)%20(Beta%2012).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/MediEvil%20(Europe)%20(Beta%2012).png",
     alt: "MediEvil (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/MediEvil%20(Europe)%20(Beta%2012).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/MediEvil%20(Europe)%20(Beta%2012).png",
       alt: "MediEvil (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const gearsOfWarJudgmentPc: Port = {
   summaryEs: "Gears of War: Judgment es un videojuego de disparos de 2013 publicado por Microsoft Studios para Xbox 360.",
   notes: "Fan-made source port of Gears of War: Judgment. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gears of War: Judgment. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gears-of-war-judgment.svg",
-    alt: "Gears of War: Judgment (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/Gears_of_War-_Judgment_cover.jpg",
+    alt: "Gears of War: Judgment (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const splinterCellChaosTheorySwitch: Port = {
   summaryEs: "Splinter Cell: Chaos Theory es el juego de sigilo de 2005 con mecánicas de luz y sombra y misiones cooperativas.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-chaos-theory.svg",
-    alt: "Tom Clancy's Splinter Cell: Chaos Theory (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/17/Tom_Clancy%27s_Splinter_Cell_-_Chaos_Theory_Coverart.png",
+    alt: "Tom Clancy's Splinter Cell: Chaos Theory (box art)",
+    credit: "Wikipedia",
   },
 };

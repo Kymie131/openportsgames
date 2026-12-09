@@ -26,7 +26,7 @@ export const devilMayCryPs2Recomp: Port = {
   summaryEs:
     "Devil May Cry es un videojuego de acción y aventura de 2001 desarrollado y publicado por Capcom. Sigue a Dante, un cazador de demonios, mientras investiga un castillo en la isla de Mallet y se enfrenta al emperador demoníaco Mundus.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Devil%20May%20Cry%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Devil%20May%20Cry%20(USA).png",
     alt: "Devil May Cry (box art)",
     credit: "libretro",
   },

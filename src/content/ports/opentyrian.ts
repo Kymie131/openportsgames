@@ -55,7 +55,7 @@ export const openTyrian: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Tyrian.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Tyrian.png",
     alt: "Tyrian (box art)",
     credit: "Box art",
   },

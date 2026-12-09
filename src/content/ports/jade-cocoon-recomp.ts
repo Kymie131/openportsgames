@@ -48,13 +48,13 @@ export const jadeCocoonRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20(Europe).png",
     alt: "Jade Cocoon: Story of the Tamamayu (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20(Europe).png",
       alt: "Jade Cocoon: Story of the Tamamayu (screenshot)",
       credit: "Libretro",
     },

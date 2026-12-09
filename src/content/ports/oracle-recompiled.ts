@@ -27,13 +27,13 @@ export const oracleRecompiled: Port = {
   notesEs:
     "Recompilación estática en desarrollo de los dos juegos Oracle de Zelda para Game Boy Color a apps nativas. El jugador aporta su propia ROM obtenida legalmente; el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Oracle%20of%20Ages%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
     alt: "The Legend of Zelda: Oracle of Ages / Oracle of Seasons (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20Oracle%20of%20Ages%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20Oracle%20of%20Ages%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "The Legend of Zelda: Oracle of Ages / Oracle of Seasons (screenshot)",
       credit: "Libretro",
     },

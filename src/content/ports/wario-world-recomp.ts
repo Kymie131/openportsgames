@@ -33,9 +33,9 @@ export const warioWorldRecomp: Port = {
     source: "https://github.com/BigSnek9/wario-world-recomp",
     quote: "Made entirely by Claude (Anthropic's AI)",
   },
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wario-world.svg",
-    alt: "Wario World (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4c/Wario_World_game_cover.jpg",
+    alt: "Wario World (box art)",
+    credit: "Wikipedia",
   },
 };

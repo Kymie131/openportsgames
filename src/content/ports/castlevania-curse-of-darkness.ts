@@ -25,9 +25,9 @@ export const castlevaniaCurseOfDarkness: Port = {
   summaryEs: "Castlevania: Curse of Darkness es el juego de acción 3D de 2005 con creación de Devil Forgemaster y un gran castillo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-curse-of-darkness.svg",
-    alt: "Castlevania: Curse of Darkness (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/26/CurseOfDarkness_NA_Cover.webp",
+    alt: "Castlevania: Curse of Darkness (box art)",
+    credit: "Wikipedia",
   },
 };

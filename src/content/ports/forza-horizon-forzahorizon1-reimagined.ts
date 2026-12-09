@@ -26,9 +26,9 @@ export const forzaHorizonForzahorizon1Reimagined: Port = {
   summaryEs: "Forza Horizon es un videojuego de carreras de 2012 publicado por Microsoft Studios para Xbox 360.",
   notes: "Fan-made source port of Forza Horizon. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Forza Horizon. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/forza-horizon.svg",
-    alt: "Forza Horizon (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/77/Forza_Horizon_boxart.jpg",
+    alt: "Forza Horizon (box art)",
+    credit: "Wikipedia",
   },
 };

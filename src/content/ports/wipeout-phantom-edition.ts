@@ -73,7 +73,7 @@ export const wipeoutPhantomEdition: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/WipEout%20(Europe)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/WipEout%20(Europe)%20(Rev%201).png",
     alt: "WipeOut (box art)",
     credit: "Box art",
   },

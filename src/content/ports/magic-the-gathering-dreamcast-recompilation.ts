@@ -26,8 +26,8 @@ export const magicTheGatheringDreamcastRecompilation: Port = {
   notes: "Fan-made source port of Magic: The Gathering. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Magic: The Gathering. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/magic-the-gathering.svg",
-    alt: "Magic: The Gathering (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Magic%20-%20The%20Gathering%20(Japan).png",
+    alt: "Magic: The Gathering (box art)",
+    credit: "libretro",
   },
 };

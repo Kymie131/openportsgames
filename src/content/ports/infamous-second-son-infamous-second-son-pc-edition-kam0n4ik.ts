@@ -25,9 +25,9 @@ export const infamousSecondSonInfamousSecondSonPcEditionKam0n4ik: Port = {
   summaryEs: "inFAMOUS Second Son es un videojuego de acción y aventura de 2014 publicado por Sucker Punch Productions para PlayStation 4.",
   notes: "Fan-made source port of inFAMOUS Second Son. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de inFAMOUS Second Son. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/infamous-second-son.svg",
-    alt: "inFAMOUS Second Son (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_boxart.jpg",
+    alt: "inFAMOUS Second Son (box art)",
+    credit: "Wikipedia",
   },
 };

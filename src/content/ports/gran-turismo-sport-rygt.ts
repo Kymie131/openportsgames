@@ -25,9 +25,9 @@ export const granTurismoSportRygt: Port = {
   summaryEs: "Gran Turismo Sport es un videojuego de carreras desarrollado por Polyphony Digital y publicado por Sony Interactive Entertainment para la consola de videojuegos PlayStation 4.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-sport.svg",
-    alt: "Gran Turismo Sport (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/96/GT_Sport_cover_art.jpg",
+    alt: "Gran Turismo Sport (box art)",
+    credit: "Wikipedia",
   },
 };

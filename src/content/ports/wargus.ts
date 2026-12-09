@@ -39,7 +39,7 @@ export const wargusPort: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Warcraft%20II%20-%20Tides%20of%20Darkness.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Warcraft%20II%20-%20Tides%20of%20Darkness.png",
     alt: "Warcraft II (box art)",
     credit: "Box art",
   },

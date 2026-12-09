@@ -26,8 +26,8 @@ export const dragonBallZBudokaiTenkaichi3TenkaichiR36: Port = {
   notes: "Fan-made source port of Dragon Ball Z: Budokai Tenkaichi 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai Tenkaichi 3. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-budokai-tenkaichi-3.svg",
-    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%203%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (box art)",
+    credit: "libretro",
   },
 };

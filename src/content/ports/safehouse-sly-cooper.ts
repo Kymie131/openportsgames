@@ -29,9 +29,9 @@ export const safehouseSlyCooper: Port = {
     "SafeHouse is a launcher and native port project for the Sly Cooper games. It runs on Windows, Linux, macOS, Android and Switch from your own game files.",
   notesEs:
     "SafeHouse es un launcher y proyecto de ports nativos de los juegos de Sly Cooper. Funciona en Windows, Linux, macOS, Android y Switch desde tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sly-cooper-and-the-thievius-raccoonus.svg",
-    alt: "Sly Cooper and the Thievius Raccoonus (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8e/SlyCooper2002cover.jpg",
+    alt: "Sly Cooper and the Thievius Raccoonus (box art)",
+    credit: "Wikipedia",
   },
 };

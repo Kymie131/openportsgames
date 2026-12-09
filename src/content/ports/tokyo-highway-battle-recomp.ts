@@ -48,13 +48,13 @@ export const tokyoHighwayBattleRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Tokyo%20Highway%20Battle%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tokyo%20Highway%20Battle%20(Europe).png",
     alt: "Tokyo Highway Battle (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Tokyo%20Highway%20Battle%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tokyo%20Highway%20Battle%20(Europe).png",
       alt: "Tokyo Highway Battle (screenshot)",
       credit: "Libretro",
     },

@@ -27,7 +27,7 @@ export const krystalgamerMemoriesDecomp: Port = {
   notes: "Yu-Gi-Oh! Forbidden Memories: decompilation by krystalgamer for Windows. Bring your own copy of the game.",
   notesEs: "Yu-Gi-Oh! Forbidden Memories: decompilación de krystalgamer para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
     alt: "Yu-Gi-Oh! Forbidden Memories (box art)",
     credit: "Box art",
   },

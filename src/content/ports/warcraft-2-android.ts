@@ -40,10 +40,10 @@ export const warcraft2Android: Port = {
       size: "77.2 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/warcraft-ii-tides-of-darkness.svg",
-    alt: "Warcraft II: Tides of Darkness (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg",
+    alt: "Warcraft II: Tides of Darkness (box art)",
+    credit: "Wikipedia",
   },
   notes: "Warcraft II port for Android, Windows and macOS. Bring your own game data.",
   notesEs: "Port de Warcraft II para Android, Windows y macOS. Aporta tus propios datos del juego.",

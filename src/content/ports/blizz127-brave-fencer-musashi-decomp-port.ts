@@ -30,7 +30,7 @@ export const blizz127BraveFencerMusashiDecompPort: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Brave%20Fencer%20Musashi%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Brave%20Fencer%20Musashi%20(USA).png",
     alt: "Brave Fencer Musashi (box art)",
     credit: "Box art",
   },

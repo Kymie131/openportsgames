@@ -26,9 +26,9 @@ export const wolfenstein3dVita: Port = {
   summaryEs: "Wolfenstein 3D es un shooter en primera persona de 1992 desarrollado por id Software. El jugador escapa de un castillo nazi como B.J. Blazkowicz en el juego que popularizó el género.",
   notes: "PS Vita port of Wolfenstein 3D. Bring your own game data.",
   notesEs: "Port para PS Vita de Wolfenstein 3D. Aporta tus propios datos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wolfenstein-3d.svg",
-    alt: "Wolfenstein 3D (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Wolfenstein-3d.jpg",
+    alt: "Wolfenstein 3D (box art)",
+    credit: "Wikipedia",
   },
 };

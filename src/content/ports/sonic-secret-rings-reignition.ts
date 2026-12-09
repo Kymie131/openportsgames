@@ -45,7 +45,7 @@ export const sonicSecretRingsReignition: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Sonic%20and%20the%20Secret%20Rings%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20and%20the%20Secret%20Rings%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
     alt: "Sonic and the Secret Rings (box art)",
     credit: "Box art",
   },

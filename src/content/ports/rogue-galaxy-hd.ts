@@ -25,9 +25,9 @@ export const rogueGalaxyHd: Port = {
   summaryEs: "Rogue Galaxy es un videojuego de rol de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
   notes: "Fan-made source port of Rogue Galaxy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rogue Galaxy. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rogue-galaxy.svg",
-    alt: "Rogue Galaxy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/RG_EU_Cover_300.jpg",
+    alt: "Rogue Galaxy (box art)",
+    credit: "Wikipedia",
   },
 };

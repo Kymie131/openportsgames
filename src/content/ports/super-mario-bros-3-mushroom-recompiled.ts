@@ -26,9 +26,9 @@ export const superMarioBros3MushroomRecompiled: Port = {
   summaryEs: "Super Mario Bros. 3 es un videojuego de plataformas de 1988 publicado por Nintendo para Nintendo Entertainment System.",
   notes: "Fan-made recompilation of Super Mario Bros. 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Super Mario Bros. 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-bros-3.svg",
-    alt: "Super Mario Bros. 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Super_Mario_Bros._3_coverart.png",
+    alt: "Super Mario Bros. 3 (box art)",
+    credit: "Wikipedia",
   },
 };

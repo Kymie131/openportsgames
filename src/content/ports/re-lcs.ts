@@ -41,13 +41,13 @@ export const reLcs: Port = {
   notesEs:
     "Reimplementación nativa para PC de Liberty City Stories, alojada en Gitea en lugar de GitHub. Aún sin releases etiquetadas, así que el ejecutable debe compilarse desde la rama lcs o tomarse de la salida de build del propio proyecto.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt)%20(v1.05).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA)%20(En%2CFr%2CDe%2CEs%2CIt)%20(v1.05).png",
     alt: "Grand Theft Auto: Liberty City Stories (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA)%20(En,Fr,De,Es,It)%20(v1.05).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(USA)%20(En,Fr,De,Es,It)%20(v1.05).png",
       alt: "Grand Theft Auto: Liberty City Stories (screenshot)",
       credit: "Libretro",
     },

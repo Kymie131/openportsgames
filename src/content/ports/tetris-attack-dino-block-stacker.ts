@@ -25,9 +25,9 @@ export const tetrisAttackDinoBlockStacker: Port = {
   summaryEs: "Tetris Attack es un videojuego de plataformas de 1995 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made source port of Tetris Attack. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tetris Attack. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tetris-attack.svg",
-    alt: "Tetris Attack (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Tetris_Attack_box_art.png",
+    alt: "Tetris Attack (box art)",
+    credit: "Wikipedia",
   },
 };

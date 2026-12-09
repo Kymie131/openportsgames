@@ -25,9 +25,9 @@ export const sawIiFleshBloodMattCodeD: Port = {
   summaryEs: "Saw II: Flesh & Blood es un videojuego de acción y aventura de 2010 publicado por Konami para Xbox 360.",
   notes: "Fan-made recompilation of Saw II: Flesh & Blood. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Saw II: Flesh & Blood. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/saw-ii-flesh-blood.svg",
-    alt: "Saw II: Flesh & Blood (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a9/Saw_II_Flesh_%26_Blood.JPG",
+    alt: "Saw II: Flesh & Blood (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,9 +26,9 @@ export const beautifulKatamariRex360Recomp: Port = {
   summaryEs: "Beautiful Katamari es un videojuego de acción y aventura de 2007 publicado por Bandai Namco para Xbox 360.",
   notes: "Fan-made source port of Beautiful Katamari. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Beautiful Katamari. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/beautiful-katamari.svg",
-    alt: "Beautiful Katamari (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Beautiful_katamari_cover.jpg",
+    alt: "Beautiful Katamari (box art)",
+    credit: "Wikipedia",
   },
 };

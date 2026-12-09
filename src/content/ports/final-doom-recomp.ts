@@ -25,9 +25,9 @@ export const finalDoomRecomp: Port = {
   summaryEs: "Final Doom es un videojuego de disparos de 1996 publicado por Atari, Inc. para PlayStation.",
   notes: "Fan-made source port of Final Doom. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Doom. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-doom.svg",
-    alt: "Final Doom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/02/Final_Doom_Coverart.png",
+    alt: "Final Doom (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -40,7 +40,7 @@ export const theForceEngine: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Star%20Wars%20-%20Dark%20Forces.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Star%20Wars%20-%20Dark%20Forces.png",
     alt: "Star Wars: Dark Forces (box art)",
     credit: "Box art",
   },

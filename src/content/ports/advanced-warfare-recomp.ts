@@ -29,9 +29,9 @@ export const advancedWarfareRecomp: Port = {
     "Static recompilation of the Xbox 360 version for Windows, Linux and Android. Requires your own two discs.",
   notesEs:
     "Recompilación estática de la versión de Xbox 360 para Windows, Linux y Android. Requiere tus propios dos discos.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-advanced-warfare.svg",
-    alt: "Call of Duty: Advanced Warfare (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3b/Advanced_Warfare.jpg",
+    alt: "Call of Duty: Advanced Warfare (box art)",
+    credit: "Wikipedia",
   },
 };

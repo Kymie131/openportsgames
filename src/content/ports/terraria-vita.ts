@@ -26,9 +26,9 @@ export const terrariaVita: Port = {
   summaryEs: "Terraria es un juego de aventura y construcción de 2011 en el que el jugador mina, construye y lucha en un mundo generado proceduralmente.",
   notes: "PS Vita port of Terraria. Bring your own game files.",
   notesEs: "Port de Terraria para PS Vita. Aporta tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/terraria.svg",
-    alt: "Terraria (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Terraria_Steam_artwork.jpg",
+    alt: "Terraria (box art)",
+    credit: "Wikipedia",
   },
 };

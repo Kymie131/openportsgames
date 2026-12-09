@@ -26,8 +26,8 @@ export const sonicTheHedgehogMasterSystem: Port = {
   notes: "Fan-made recompilation of Sonic the Hedgehog. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Sonic the Hedgehog. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-the-hedgehog.svg",
-    alt: "Sonic the Hedgehog (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA,%20Europe,%20Brazil)%20(En).png",
+    alt: "Sonic the Hedgehog (box art)",
+    credit: "libretro",
   },
 };

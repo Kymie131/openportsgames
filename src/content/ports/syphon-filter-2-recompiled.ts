@@ -33,7 +33,7 @@ export const syphonFilter2Recompiled: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Syphon%20Filter%202%20(Europe)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Syphon%20Filter%202%20(Europe)%20(Rev%201).png",
     alt: "Syphon Filter 2 (box art)",
     credit: "Box art",
   },

@@ -27,8 +27,8 @@ export const farCryInstinctsEvolutionRecomp: Port = {
   notes: "Fan-made recompilation of Far Cry Instincts Evolution. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Far Cry Instincts Evolution. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/far-cry-instincts-evolution.svg",
-    alt: "Far Cry Instincts Evolution (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Far%20Cry%20Instincts%20-%20Evolution%20(USA).png",
+    alt: "Far Cry Instincts Evolution (box art)",
+    credit: "libretro",
   },
 };

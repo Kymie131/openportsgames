@@ -25,9 +25,9 @@ export const farCryInstinctsRecomp: Port = {
   summaryEs: "Far Cry Instincts es un videojuego de mundo abierto de 2005 publicado por Unknown para Xbox.",
   notes: "Fan-made source port of Far Cry Instincts. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Far Cry Instincts. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/far-cry-instincts.svg",
-    alt: "Far Cry Instincts (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png",
+    alt: "Far Cry Instincts (box art)",
+    credit: "Wikipedia",
   },
 };

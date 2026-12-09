@@ -38,13 +38,13 @@ export const gundamBattleAssault2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Gundam%20Battle%20Assault%202%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gundam%20Battle%20Assault%202%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Gundam: Battle Assault 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Gundam%20Battle%20Assault%202%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Gundam%20Battle%20Assault%202%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Gundam: Battle Assault 2 (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const torchlightRecomp: Port = {
   summaryEs: "Torchlight es un videojuego de rol de 2009 publicado por Unknown para Xbox 360.",
   notes: "Fan-made source port of Torchlight. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Torchlight. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/torchlight.svg",
-    alt: "Torchlight (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/41500/header.jpg",
+    alt: "Torchlight (box art)",
+    credit: "Steam",
   },
 };

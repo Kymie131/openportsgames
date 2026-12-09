@@ -26,8 +26,8 @@ export const bushidoBladeDojo: Port = {
   notes: "Fan-made source port of Bushido Blade. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Bushido Blade. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/bushido-blade.svg",
-    alt: "Bushido Blade (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bushido%20Blade%20(Europe).png",
+    alt: "Bushido Blade (box art)",
+    credit: "libretro",
   },
 };

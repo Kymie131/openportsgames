@@ -25,9 +25,9 @@ export const port1080SnowboardingRecompiled: Port = {
   summaryEs: "1080° Snowboarding es un videojuego de acción y aventura de 1998 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made recompilation of 1080° Snowboarding. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de 1080° Snowboarding. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/1080-snowboarding.svg",
-    alt: "1080° Snowboarding (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/04/1080snowboardingbox.jpg",
+    alt: "1080° Snowboarding (box art)",
+    credit: "Wikipedia",
   },
 };

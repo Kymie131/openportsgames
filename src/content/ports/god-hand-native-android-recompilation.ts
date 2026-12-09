@@ -25,9 +25,9 @@ export const godHandNativeAndroidRecompilation: Port = {
   summaryEs: "God Hand es un videojuego de acción y aventura de 2006 publicado por Capcom para PlayStation 2.",
   notes: "Fan-made recompilation of God Hand. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de God Hand. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/god-hand.svg",
-    alt: "God Hand (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/978970/header.jpg",
+    alt: "God Hand (box art)",
+    credit: "Steam",
   },
 };

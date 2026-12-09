@@ -26,9 +26,9 @@ export const proEvolutionSoccer6Pes6XboxRecomp: Port = {
   summaryEs: "Pro Evolution Soccer 6 es un videojuego de deportes de 2006 publicado por Konami para Xbox 360.",
   notes: "Fan-made source port of Pro Evolution Soccer 6. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pro Evolution Soccer 6. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pro-evolution-soccer-6.svg",
-    alt: "Pro Evolution Soccer 6 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0f/PES6.jpg",
+    alt: "Pro Evolution Soccer 6 (box art)",
+    credit: "Wikipedia",
   },
 };

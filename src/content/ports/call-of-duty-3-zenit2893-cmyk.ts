@@ -25,9 +25,9 @@ export const callOfDuty3Zenit2893Cmyk: Port = {
   summaryEs: "Call of Duty 3 es un videojuego de disparos de 2006 publicado por Activision para Xbox 360.",
   notes: "Fan-made source port of Call of Duty 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Call of Duty 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-3.svg",
-    alt: "Call of Duty 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/51/Call_of_Duty_3_Game_Cover.jpg",
+    alt: "Call of Duty 3 (box art)",
+    credit: "Wikipedia",
   },
 };

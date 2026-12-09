@@ -25,9 +25,9 @@ export const psxTekken3: Port = {
   summaryEs: "Tekken 3 es un videojuego de lucha de 1998 publicado por Namco para PlayStation.",
   notes: "Fan-made source port of Tekken 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tekken 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tekken-3.svg",
-    alt: "Tekken 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Tekken_3_flyer.jpg",
+    alt: "Tekken 3 (box art)",
+    credit: "Wikipedia",
   },
 };

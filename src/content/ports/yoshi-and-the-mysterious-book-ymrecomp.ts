@@ -25,9 +25,9 @@ export const yoshiAndTheMysteriousBookYmrecomp: Port = {
   summaryEs: "Yoshi and the Mysterious Book es un videojuego de plataformas de 2026 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Yoshi and the Mysterious Book. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Yoshi and the Mysterious Book. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/yoshi-and-the-mysterious-book.svg",
-    alt: "Yoshi and the Mysterious Book (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Yoshi_Book.png",
+    alt: "Yoshi and the Mysterious Book (box art)",
+    credit: "Wikipedia",
   },
 };

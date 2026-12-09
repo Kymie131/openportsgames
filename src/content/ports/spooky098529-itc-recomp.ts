@@ -30,10 +30,10 @@ export const spooky098529ItcRecomp: Port = {
       size: "15.0 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/import-tuner-challenge.svg",
-    alt: "Import Tuner Challenge (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/11/Import_Tuner_Challenge_Coverart.png",
+    alt: "Import Tuner Challenge (box art)",
+    credit: "Wikipedia",
   },
   notes: "Import Tuner Challenge: static recompilation by Spooky098529 for Windows. Bring your own copy of the game.",
   notesEs: "Import Tuner Challenge: recompilación estática de Spooky098529 para Windows. Aporta tu propia copia del juego.",

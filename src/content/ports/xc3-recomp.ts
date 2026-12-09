@@ -29,9 +29,9 @@ export const xc3Recomp: Port = {
     "Native Windows recompilation of Xenoblade Chronicles 3 (base game plus 2.2.1 update). Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Xenoblade Chronicles 3 (juego base y actualización 2.2.1). No incluye archivos del juego: debes aportar tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-3.svg",
-    alt: "Xenoblade Chronicles 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png",
+    alt: "Xenoblade Chronicles 3 (box art)",
+    credit: "Wikipedia",
   },
 };

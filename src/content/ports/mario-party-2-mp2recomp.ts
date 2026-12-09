@@ -25,9 +25,9 @@ export const marioParty2Mp2recomp: Port = {
   summaryEs: "Mario Party 2 es un videojuego de puzles de 1999 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of Mario Party 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Party 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-party-2.svg",
-    alt: "Mario Party 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/23/Marioparty2.jpg",
+    alt: "Mario Party 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -16,7 +16,7 @@ export const LooneyTunesCarrotCrazy: Port = {
   verified: false,
   sourceVerified: true,  originalSystems: ["Game Boy Color"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Looney%20Tunes%20-%20Carrot%20Crazy%20(USA)%20(En,Fr,Es)%20(GB%20Compatible).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Looney%20Tunes%20-%20Carrot%20Crazy%20(USA)%20(En,Fr,Es)%20(GB%20Compatible).png",
     alt: "Looney Tunes: Carrot Crazy (box art)",
     credit: "Box art",
   },  summary: "Looney Tunes: Carrot Crazy is a 1998 platform game developed by Bit Managers and published by Infogrames for the Game Boy Color. Bugs Bunny and Daffy Duck race through cartoon levels collecting carrots.",  summaryEs: "Looney Tunes: Carrot Crazy es un juego de plataformas de 1998 desarrollado por Bit Managers y publicado por Infogrames para Game Boy Color. Bugs Bunny y el Pato Lucas recorren niveles de dibujos animados recogiendo zanahorias.",  notes: "disassembly of Looney Tunes: Carrot Crazy (Game Boy Color).",

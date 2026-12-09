@@ -25,9 +25,9 @@ export const fightingVipersRecomp: Port = {
   summaryEs: "Fighting Vipers es un videojuego de lucha de 1995 publicado por Sega para Sega Saturn.",
   notes: "Fan-made source port of Fighting Vipers. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fighting Vipers. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fighting-vipers.svg",
-    alt: "Fighting Vipers (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/45/Fighting_Vipers_flyer.jpg",
+    alt: "Fighting Vipers (box art)",
+    credit: "Wikipedia",
   },
 };

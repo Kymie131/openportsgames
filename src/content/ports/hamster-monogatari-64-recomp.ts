@@ -26,13 +26,13 @@ export const hamsterMonogatari64Recomp: Port = {
   notesEs:
     "Recompilación nativa de Hamster Monogatari 64 (Nintendo 64). El jugador aporta su propio material obtenido legalmente (ROM); el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Hamster%20Monogatari%2064%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Hamster%20Monogatari%2064%20(Japan).png",
     alt: "Hamster Monogatari 64 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Hamster%20Monogatari%2064%20(Japan).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Hamster%20Monogatari%2064%20(Japan).png",
       alt: "Hamster Monogatari 64 (screenshot)",
       credit: "Libretro",
     },

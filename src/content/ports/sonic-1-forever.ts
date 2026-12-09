@@ -32,9 +32,9 @@ export const sonic1Forever: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-1-forever.svg",
-    alt: "Sonic 1 Forever (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(Japan)%20(En)%20(Virtual%20Console).png",
+    alt: "Sonic the Hedgehog (box art)",
+    credit: "libretro",
   },
   notes: "Sonic 1 Forever (Sega, 1991) for Android (decompilation). Latest release: 1.5.1. Needs your own copy of the game (Data.rsdk).",
   notesEs: "Sonic 1 Forever (Sega, 1991) para Android (decompilación). Última release: 1.5.1. Necesita tu propia copia del juego.",

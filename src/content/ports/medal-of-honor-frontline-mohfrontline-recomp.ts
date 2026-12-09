@@ -25,9 +25,9 @@ export const medalOfHonorFrontlineMohfrontlineRecomp: Port = {
   summaryEs: "Medal of Honor: Frontline es un videojuego de disparos de 2002 publicado por EA Games para GameCube.",
   notes: "Fan-made recompilation of Medal of Honor: Frontline. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Medal of Honor: Frontline. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/medal-of-honor-frontline.svg",
-    alt: "Medal of Honor: Frontline (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8c/Medal_of_Honor_Frontline_cover.jpg",
+    alt: "Medal of Honor: Frontline (box art)",
+    credit: "Wikipedia",
   },
 };

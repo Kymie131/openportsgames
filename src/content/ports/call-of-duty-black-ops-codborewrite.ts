@@ -25,9 +25,9 @@ export const callOfDutyBlackOpsCodborewrite: Port = {
   summaryEs: "Call of Duty: Black Ops es un videojuego de disparos de 2010 publicado por Activision para Xbox 360.",
   notes: "Fan-made source port of Call of Duty: Black Ops. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Call of Duty: Black Ops. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops.svg",
-    alt: "Call of Duty: Black Ops (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/02/CoD_Black_Ops_cover.png",
+    alt: "Call of Duty: Black Ops (box art)",
+    credit: "Wikipedia",
   },
 };

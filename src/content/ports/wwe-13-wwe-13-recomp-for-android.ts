@@ -25,9 +25,9 @@ export const wwe13Wwe13RecompForAndroid: Port = {
   summaryEs: "WWE '13 es un videojuego de lucha libre profesional que fue desarrollado por Yuke's y que es distribuido por THQ para la PlayStation 3, Xbox 360 y Wii. Es el segundo juego en la serie WWE y décimo quinto en las series combinadas. Es la secuela de WWE '12 y fue lanzado el 30 de octubre de 2012 en América del Norte, el 1 de noviembre de 2012 en Australia y el 2 de noviembre de 2012 en Europa. Fue el último juego de la franquicia en lanzarse para la consola Wii.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-13.svg",
-    alt: "WWE '13 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/WWE_%2713_box_art.png",
+    alt: "WWE '13 (box art)",
+    credit: "Wikipedia",
   },
 };

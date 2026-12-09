@@ -26,8 +26,8 @@ export const buffyTheVampireSlayer: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/buffy-the-vampire-slayer.svg",
-    alt: "Buffy the Vampire Slayer (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Buffy%20the%20Vampire%20Slayer%20(USA).png",
+    alt: "Buffy the Vampire Slayer (box art)",
+    credit: "libretro",
   },
 };

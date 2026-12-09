@@ -25,9 +25,9 @@ export const superMarioAllStarsCollectionrecomp: Port = {
   summaryEs: "Super Mario All-Stars es un videojuego de plataformas de 1993 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made source port of Super Mario All-Stars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario All-Stars. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-all-stars.svg",
-    alt: "Super Mario All-Stars (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Super_Mario_All_Stars_%28game_box_art%29.jpg",
+    alt: "Super Mario All-Stars (box art)",
+    credit: "Wikipedia",
   },
 };

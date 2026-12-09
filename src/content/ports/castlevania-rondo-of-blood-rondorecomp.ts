@@ -25,9 +25,9 @@ export const castlevaniaRondoOfBloodRondorecomp: Port = {
   summaryEs: "Castlevania: Rondo of Blood es un videojuego de plataformas de 1993 publicado por Konami para TurboGrafx-CD.",
   notes: "Fan-made recompilation of Castlevania: Rondo of Blood. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Castlevania: Rondo of Blood. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-rondo-of-blood.svg",
-    alt: "Castlevania: Rondo of Blood (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2e/Dracula_x_%28j%29_front.jpg",
+    alt: "Castlevania: Rondo of Blood (box art)",
+    credit: "Wikipedia",
   },
 };

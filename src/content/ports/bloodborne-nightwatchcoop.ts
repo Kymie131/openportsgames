@@ -25,9 +25,9 @@ export const bloodborneNightwatchcoop: Port = {
   summaryEs: "Bloodborne es un videojuego de acción y aventura de 2015 publicado por Sony Computer Entertainment para PlayStation 4.",
   notes: "Fan-made source port of Bloodborne. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Bloodborne. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bloodborne.svg",
-    alt: "Bloodborne (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg",
+    alt: "Bloodborne (box art)",
+    credit: "Wikipedia",
   },
 };

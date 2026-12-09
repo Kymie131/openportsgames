@@ -25,9 +25,9 @@ export const residentEvil2ClaireDisc: Port = {
   summaryEs: "Resident Evil 2 es un videojuego de acción y aventura de 1998 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Resident Evil 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Resident Evil 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-2.svg",
-    alt: "Resident Evil 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/40/NTSC_Resident_Evil_2_Cover.png",
+    alt: "Resident Evil 2 (box art)",
+    credit: "Wikipedia",
   },
 };

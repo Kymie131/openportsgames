@@ -48,13 +48,13 @@ export const nightmareCreaturesRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Nightmare%20Creatures%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Nightmare%20Creatures%20(Europe).png",
     alt: "Nightmare Creatures (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Nightmare%20Creatures%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Nightmare%20Creatures%20(Europe).png",
       alt: "Nightmare Creatures (screenshot)",
       credit: "Libretro",
     },

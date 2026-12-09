@@ -28,8 +28,8 @@ export const superMarioAllStarsSmasLauncher: Port = {
   notes: "Fan-made source port of Super Mario All-Stars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario All-Stars. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-all-stars.svg",
-    alt: "Super Mario All-Stars (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20All-Stars%20(Europe)%20(Wii).png",
+    alt: "Super Mario All-Stars (box art)",
+    credit: "libretro",
   },
 };

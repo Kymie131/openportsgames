@@ -29,9 +29,9 @@ export const residentEvil4Nightjar: Port = {
     "Nightjar is an experimental Android arm64 native port built from the game's decompilation. Requires your own disc.",
   notesEs:
     "Nightjar es un port nativo experimental para Android arm64 construido desde la descompilación del juego. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-4.svg",
-    alt: "Resident Evil 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d9/Resi4-gc-cover.jpg",
+    alt: "Resident Evil 4 (box art)",
+    credit: "Wikipedia",
   },
 };

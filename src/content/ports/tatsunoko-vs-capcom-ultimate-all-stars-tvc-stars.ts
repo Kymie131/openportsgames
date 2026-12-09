@@ -26,8 +26,8 @@ export const tatsunokoVsCapcomUltimateAllStarsTvcStars: Port = {
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tatsunoko-vs-capcom-ultimate-all-stars.svg",
-    alt: "Tatsunoko vs. Capcom: Ultimate All-Stars (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Tatsunoko%20vs.%20Capcom%20-%20Ultimate%20All-Stars%20(Europe).png",
+    alt: "Tatsunoko vs. Capcom: Ultimate All-Stars (box art)",
+    credit: "libretro",
   },
 };

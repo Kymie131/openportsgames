@@ -26,9 +26,9 @@ export const fableReturnToAlbion: Port = {
   summaryEs: "Fable II es un videojuego de rol de 2008 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Fable II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fable II. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fable-ii.svg",
-    alt: "Fable II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fable_II_cover_%28cropped%29.png",
+    alt: "Fable II (box art)",
+    credit: "Wikipedia",
   },
 };

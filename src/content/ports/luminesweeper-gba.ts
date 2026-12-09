@@ -30,8 +30,8 @@ export const luminesweeperGba: Port = {
   notesEs:
     "Homebrew para GBA que mezcla Lumines con Buscaminas. El modo izquierdo recrea los bloques y la línea de barrido de Lumines, el derecho es una variante del Buscaminas, y el paquete incluye compilador de skins y código fuente.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/lumines.svg",
-    alt: "Lumines (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Lumines%20(USA)%20(v1.01).png",
+    alt: "Lumines (box art)",
+    credit: "libretro",
   },
 };

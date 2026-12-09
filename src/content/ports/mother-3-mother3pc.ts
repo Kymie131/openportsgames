@@ -38,8 +38,8 @@ export const mother3Mother3pc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/mother-3.svg",
-    alt: "Mother 3 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Mother%203%20(Japan)%20(Virtual%20Console).png",
+    alt: "Mother 3 (box art)",
+    credit: "libretro",
   },
 };

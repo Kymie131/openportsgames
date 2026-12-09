@@ -25,9 +25,9 @@ export const callOfDutyModernWarfare2Kyokoxdev: Port = {
   summaryEs: "Call of Duty: Modern Warfare 2 es un videojuego de acción de disparos en primera persona desarrollado por Infinity Ward y publicado por Activision. Es la sexta entrega de la serie Call of Duty y la secuela directa de Call of Duty 4: Modern Warfare. Fue lanzado en todo el mundo el 10 de noviembre de 2009 para Windows, PlayStation 3 y Xbox 360. Una versión separada para la Nintendo DS, titulada Modern Warfare: Mobilized, también se lanzó el mismo día.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-modern-warfare-2.svg",
-    alt: "Call of Duty: Modern Warfare 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/52/Call_of_Duty_Modern_Warfare_2_%282009%29_cover.png",
+    alt: "Call of Duty: Modern Warfare 2 (box art)",
+    credit: "Wikipedia",
   },
 };

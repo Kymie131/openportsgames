@@ -29,9 +29,9 @@ export const guardianHeroesRecomp: Port = {
     "Static recompilation of the Xbox Live Arcade version for Nintendo Switch and Linux, built with ReXGlue. Requires your own XBLA package.",
   notesEs:
     "Recompilación estática de la versión de Xbox Live Arcade para Nintendo Switch y Linux, hecha con ReXGlue. Requiere tu propio paquete XBLA.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/guardian-heroes.svg",
-    alt: "Guardian Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/69/GH_front_cover.jpg",
+    alt: "Guardian Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

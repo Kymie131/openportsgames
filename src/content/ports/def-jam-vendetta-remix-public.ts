@@ -25,9 +25,9 @@ export const defJamVendettaRemixPublic: Port = {
   summaryEs: "Def Jam Vendetta es un videojuego de lucha de 2003 publicado por EA Sports BIG para PlayStation 2.",
   notes: "Fan-made source port of Def Jam Vendetta. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Def Jam Vendetta. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/def-jam-vendetta.svg",
-    alt: "Def Jam Vendetta (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f7/Def_Jam_Vendetta_-_Front_Cover_-_NTSC_-_Gamecube.jpg",
+    alt: "Def Jam Vendetta (box art)",
+    credit: "Wikipedia",
   },
 };

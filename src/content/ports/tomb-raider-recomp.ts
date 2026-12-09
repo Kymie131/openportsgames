@@ -26,8 +26,8 @@ export const tombRaiderRecomp: Port = {
   notes: "Fan-made source port of Tomb Raider. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tomb Raider. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tomb-raider.svg",
-    alt: "Tomb Raider (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tomb%20Raider%20(Europe)%20(EDC).png",
+    alt: "Tomb Raider (box art)",
+    credit: "libretro",
   },
 };

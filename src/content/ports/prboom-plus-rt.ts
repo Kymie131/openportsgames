@@ -55,7 +55,7 @@ export const prBoomPlusRt: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Doom.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Doom.png",
     alt: "Doom / Doom II (cover)",
     credit: "Box art",
   },

@@ -48,13 +48,13 @@ export const futureCopLapdRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Future%20Cop%20-%20L.A.P.D.%20(Europe)%20(En,Fr).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Future%20Cop%20-%20L.A.P.D.%20(Europe)%20(En,Fr).png",
     alt: "Future Cop: L.A.P.D. (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Future%20Cop%20-%20L.A.P.D.%20(Europe)%20(En,Fr).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Future%20Cop%20-%20L.A.P.D.%20(Europe)%20(En,Fr).png",
       alt: "Future Cop: L.A.P.D. (screenshot)",
       credit: "Libretro",
     },

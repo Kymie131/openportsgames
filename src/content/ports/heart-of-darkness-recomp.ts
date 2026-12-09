@@ -26,8 +26,8 @@ export const heartOfDarknessRecomp: Port = {
   notes: "Fan-made source port of Heart of Darkness. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Heart of Darkness. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/heart-of-darkness.svg",
-    alt: "Heart of Darkness (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Heart%20of%20Darkness%20(Europe)%20(Disc%201)%20(EDC).png",
+    alt: "Heart of Darkness (box art)",
+    credit: "libretro",
   },
 };

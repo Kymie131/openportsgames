@@ -48,13 +48,13 @@ export const kartiaRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Kartia%20-%20The%20Word%20of%20Fate%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Kartia%20-%20The%20Word%20of%20Fate%20(USA).png",
     alt: "Kartia: The Word of Fate (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Kartia%20-%20The%20Word%20of%20Fate%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Kartia%20-%20The%20Word%20of%20Fate%20(USA).png",
       alt: "Kartia: The Word of Fate (screenshot)",
       credit: "Libretro",
     },

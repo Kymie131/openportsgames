@@ -34,13 +34,13 @@ export const klonoaDoorToPhantomileRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Klonoa%20-%20Door%20to%20Phantomile%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Klonoa%20-%20Door%20to%20Phantomile%20(Europe).png",
     alt: "Klonoa: Door to Phantomile (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Klonoa%20-%20Door%20to%20Phantomile%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Klonoa%20-%20Door%20to%20Phantomile%20(Europe).png",
       alt: "Klonoa: Door to Phantomile (screenshot)",
       credit: "Libretro",
     },

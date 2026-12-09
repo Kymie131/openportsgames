@@ -26,8 +26,8 @@ export const topGearThebradshaw: Port = {
   notes: "Fan-made decompilation of Top Gear. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Top Gear. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/top-gear.svg",
-    alt: "Top Gear (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Top%20Gear%20(Europe).png",
+    alt: "Top Gear (box art)",
+    credit: "libretro",
   },
 };

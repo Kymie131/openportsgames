@@ -26,8 +26,8 @@ export const marioGolfN64N64hub: Port = {
   notes: "Fan-made source port of Mario Golf. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Golf. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-golf.svg",
-    alt: "Mario Golf (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Golf%20(Europe).png",
+    alt: "Mario Golf (box art)",
+    credit: "libretro",
   },
 };

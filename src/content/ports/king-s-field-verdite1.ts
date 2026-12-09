@@ -26,8 +26,8 @@ export const kingSFieldVerdite1: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
-    alt: "King's Field (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20(Europe)%20(En,Fr,De).png",
+    alt: "King's Field (box art)",
+    credit: "libretro",
   },
 };

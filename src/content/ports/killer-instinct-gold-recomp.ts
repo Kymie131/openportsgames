@@ -29,9 +29,9 @@ export const killerInstinctGoldRecomp: Port = {
     "Static recompilation for Windows built on N64Recomp, N64ModernRuntime and RT64. Requires your own ROM.",
   notesEs:
     "Recompilación estática para Windows basada en N64Recomp, N64ModernRuntime y RT64. Requiere tu propia ROM.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/killer-instinct-gold.svg",
-    alt: "Killer Instinct Gold (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/da/Killer_Instinct_Gold_cover_art.jpg",
+    alt: "Killer Instinct Gold (box art)",
+    credit: "Wikipedia",
   },
 };

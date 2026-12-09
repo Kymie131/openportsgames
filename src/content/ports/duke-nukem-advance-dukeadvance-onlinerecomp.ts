@@ -25,9 +25,9 @@ export const dukeNukemAdvanceDukeadvanceOnlinerecomp: Port = {
   summaryEs: "Duke Nukem Advance es un videojuego de disparos de 2002 publicado por Unknown para Game Boy Advance.",
   notes: "Fan-made source port of Duke Nukem Advance. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Duke Nukem Advance. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/duke-nukem-advance.svg",
-    alt: "Duke Nukem Advance (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1d/DukeAdvance.jpg",
+    alt: "Duke Nukem Advance (box art)",
+    credit: "Wikipedia",
   },
 };

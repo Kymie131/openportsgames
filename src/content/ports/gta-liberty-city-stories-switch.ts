@@ -25,9 +25,9 @@ export const gtaLibertyCityStoriesSwitch: Port = {
   summaryEs: "Liberty City Stories es la precuela de 2005 protagonizada por Toni Cipriani durante su ascenso en la familia Leone.",
   notes: "Nintendo Switch port of the Android version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión de Android. Aporta tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/grand-theft-auto-liberty-city-stories.svg",
-    alt: "Grand Theft Auto: Liberty City Stories (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/ea/Grand_Theft_Auto_Liberty_City_Stories_box.jpg",
+    alt: "Grand Theft Auto: Liberty City Stories (box art)",
+    credit: "Wikipedia",
   },
 };

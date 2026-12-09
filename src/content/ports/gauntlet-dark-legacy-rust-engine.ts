@@ -25,9 +25,9 @@ export const gauntletDarkLegacyRustEngine: Port = {
   summaryEs: "Gauntlet: Dark Legacy es un videojuego de acción y aventura de 2001 publicado por Midway Games para GameCube.",
   notes: "Fan-made source port of Gauntlet: Dark Legacy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gauntlet: Dark Legacy. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gauntlet-dark-legacy.svg",
-    alt: "Gauntlet: Dark Legacy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Gauntlet_Dark_Legacy_Coverart.png",
+    alt: "Gauntlet: Dark Legacy (box art)",
+    credit: "Wikipedia",
   },
 };

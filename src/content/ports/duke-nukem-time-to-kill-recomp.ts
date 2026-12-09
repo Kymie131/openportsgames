@@ -48,13 +48,13 @@ export const dukeNukemTimeToKillRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Duke%20Nukem%20-%20Time%20to%20Kill%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Duke%20Nukem%20-%20Time%20to%20Kill%20(Europe).png",
     alt: "Duke Nukem: Time to Kill (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Duke%20Nukem%20-%20Time%20to%20Kill%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Duke%20Nukem%20-%20Time%20to%20Kill%20(Europe).png",
       alt: "Duke Nukem: Time to Kill (screenshot)",
       credit: "Libretro",
     },

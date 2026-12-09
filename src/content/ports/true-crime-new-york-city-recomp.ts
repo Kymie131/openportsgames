@@ -28,9 +28,9 @@ export const trueCrimeNewYorkCityRecomp: Port = {
   notes: "Beta Windows and Linux recompilation of the Xbox US/PAL version. Requires your own copy.",
   notesEs:
     "Recompilación beta para Windows y Linux de la versión Xbox US/PAL. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/true-crime-new-york-city.svg",
-    alt: "True Crime: New York City (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5f/True_Crime_-_New_York_City_Coverart.jpg",
+    alt: "True Crime: New York City (box art)",
+    credit: "Wikipedia",
   },
 };

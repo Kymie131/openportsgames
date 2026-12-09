@@ -31,7 +31,7 @@ export const hk21xPgr2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Project%20Gotham%20Racing%202%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Project%20Gotham%20Racing%202%20(USA).png",
     alt: "Project Gotham Racing 2 (box art)",
     credit: "libretro",
   },

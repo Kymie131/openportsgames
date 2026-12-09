@@ -26,8 +26,8 @@ export const yakuzaPcPort: Port = {
   notes: "Fan-made source port of Yakuza. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Yakuza. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/yakuza.svg",
-    alt: "Yakuza (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yakuza%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Yakuza (box art)",
+    credit: "libretro",
   },
 };

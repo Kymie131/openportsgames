@@ -45,10 +45,10 @@ export const Ultima7Decomp: Port = {
       size: "1.1 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ultima-7-decomp.svg",
-    alt: "Ultima 7 Decomp (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Ultima_VII_Black_Gate_box.jpg",
+    alt: "Ultima VII: The Black Gate (box art)",
+    credit: "Wikipedia",
   },
   notes: "This is a decompiled and byte-verified rebuild of Ultima 7.",
   notesEs: "Una reconstrucción decompilada y verificada byte a byte de Ultima 7.",

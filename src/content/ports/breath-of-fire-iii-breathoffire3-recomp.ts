@@ -25,9 +25,9 @@ export const breathOfFireIiiBreathoffire3Recomp: Port = {
   summaryEs: "Breath of Fire III es un videojuego de rol de 1997 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Breath of Fire III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Breath of Fire III. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/breath-of-fire-iii.svg",
-    alt: "Breath of Fire III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Breath_of_Fire_III_cover.png",
+    alt: "Breath of Fire III (box art)",
+    credit: "Wikipedia",
   },
 };

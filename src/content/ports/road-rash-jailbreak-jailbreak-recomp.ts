@@ -25,9 +25,9 @@ export const roadRashJailbreakJailbreakRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/road-rash-jailbreak.svg",
-    alt: "Road Rash: Jailbreak (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5b/Road_Rash_-_Jailbreak_coverart.png",
+    alt: "Road Rash: Jailbreak (box art)",
+    credit: "Wikipedia",
   },
 };

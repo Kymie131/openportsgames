@@ -26,9 +26,9 @@ export const sonicAllStarsRacingTransformedSasrtNx: Port = {
   summaryEs: "Sonic & All-Stars Racing Transformed es un videojuego de carreras de 2012 publicado por Sega para Xbox 360.",
   notes: "Fan-made recompilation of Sonic & All-Stars Racing Transformed. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Sonic & All-Stars Racing Transformed. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-all-stars-racing-transformed.svg",
-    alt: "Sonic & All-Stars Racing Transformed (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/89/Sonic_%26_All-Stars_Racing_Transformed_box_artwork.png",
+    alt: "Sonic & All-Stars Racing Transformed (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -33,8 +33,8 @@ export const parasiteEveParasiteEvePc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/parasite-eve.svg",
-    alt: "Parasite Eve (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Parasite%20Eve%20(Japan)%20(Disc%201).png",
+    alt: "Parasite Eve (box art)",
+    credit: "libretro",
   },
 };

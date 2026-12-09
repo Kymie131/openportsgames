@@ -25,9 +25,9 @@ export const rayman2TheGreatEscapeRecomp: Port = {
   summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para PlayStation.",
   notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/rayman-2-the-great-escape.svg",
-    alt: "Rayman 2: The Great Escape (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/61/Rayman_2.jpg",
+    alt: "Rayman 2: The Great Escape (box art)",
+    credit: "Wikipedia",
   },
 };

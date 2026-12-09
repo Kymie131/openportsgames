@@ -26,9 +26,9 @@ export const jojoEohPcPort: Port = {
   summaryEs: "JoJo's Bizarre Adventure: Eyes of Heaven es un videojuego de acción y aventura de 2013 publicado por Bandai Namco Entertainment para PlayStation 4.",
   notes: "Fan-made source port of JoJo's Bizarre Adventure: Eyes of Heaven. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de JoJo's Bizarre Adventure: Eyes of Heaven. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/jojo-s-bizarre-adventure-eyes-of-heaven.svg",
-    alt: "JoJo's Bizarre Adventure: Eyes of Heaven (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/JoJo_Eyes_of_Heaven.jpg",
+    alt: "JoJo's Bizarre Adventure: Eyes of Heaven (box art)",
+    credit: "Wikipedia",
   },
 };

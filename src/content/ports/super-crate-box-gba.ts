@@ -29,9 +29,9 @@ export const superCrateBoxGba: Port = {
     "Simplified GBA clone built from scratch. It keeps the crate-collecting loop, enemy waves and weapon pickups, with GBA sprites and controls; it is not a port of Vlambeer's engine.",
   notesEs:
     "Clon simplificado para GBA hecho desde cero. Conserva el bucle de recoger cajas, las oleadas de enemigos y las armas, con sprites y controles de GBA; no es un port del motor de Vlambeer.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-crate-box.svg",
-    alt: "Super Crate Box (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/212800/header.jpg",
+    alt: "Super Crate Box (box art)",
+    credit: "Steam",
   },
 };

@@ -16,7 +16,7 @@ export const talesOfLegendiaRecomp: Port = {
   verified: false,
   sourceVerified: true,
   addedAt: "2026-10-25",  originalSystems: ["PlayStation 2"],  summary: "Tales of Legendia is a 2005 role-playing game developed by Project MelFes and published by Namco for the PlayStation 2. Senel Coolidge and his sister Shirley are stranded on the Legacy, a giant ship, and become involved in its conflicts.",  summaryEs: "Tales of Legendia es un juego de rol de 2005 desarrollado por Project MelFes y publicado por Namco para PlayStation 2. Senel Coolidge y su hermana Shirley quedan atrapados en el Legacy, una nave gigante, y se ven envueltos en sus conflictos.",  cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Tales%20of%20Legendia%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tales%20of%20Legendia%20(USA).png",
     alt: "Tales of Legendia (box art)",
     credit: "libretro",
   },

@@ -25,9 +25,9 @@ export const hydroThunderHurricaneHydrothunderport: Port = {
   summaryEs: "Hydro Thunder Hurricane es un videojuego de carreras de botes desarrollado por Vector Unit y publicado por Microsoft Game Studios para Xbox 360 a través de Xbox Live Arcade. El juego fue lanzado el 28 de julio de 2010 como parte de la promoción Xbox Live Summer of Arcade de Microsoft. Es la secuela de Hydro Thunder, originalmente un juego de arcade y parte de la serie Thunder. También se lanzó a la Tienda Windows. El 17 de diciembre de 2015 se agregó a la lista de juegos compatibles con versiones anteriores de Xbox 360 en Xbox One.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/hydro-thunder-hurricane.svg",
-    alt: "Hydro Thunder Hurricane (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Hydro-thunder-hurricane-cover-01.png",
+    alt: "Hydro Thunder Hurricane (box art)",
+    credit: "Wikipedia",
   },
 };

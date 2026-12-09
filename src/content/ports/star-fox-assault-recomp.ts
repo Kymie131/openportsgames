@@ -25,9 +25,9 @@ export const starFoxAssaultRecomp: Port = {
   summaryEs: "Star Fox Assault es un videojuego de disparos de 2005 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Star Fox Assault. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Star Fox Assault. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/star-fox-assault.svg",
-    alt: "Star Fox Assault (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Assaultbox.jpg",
+    alt: "Star Fox Assault (box art)",
+    credit: "Wikipedia",
   },
 };

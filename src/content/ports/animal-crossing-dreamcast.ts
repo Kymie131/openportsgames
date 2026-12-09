@@ -21,7 +21,7 @@ export const animalCrossingDreamcast: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Animal%20Crossing%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Crossing%20(USA).png",
     alt: "Animal Crossing (box art)",
     credit: "Box art",
   },

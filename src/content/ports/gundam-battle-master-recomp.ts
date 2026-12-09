@@ -38,7 +38,7 @@ export const gundamBattleMasterRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Gundam%20the%20Battle%20Master%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gundam%20the%20Battle%20Master%20(Japan).png",
     alt: "Gundam: The Battle Master (box art)",
     credit: "Box art",
   },

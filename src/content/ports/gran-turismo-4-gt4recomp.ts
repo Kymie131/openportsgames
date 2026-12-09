@@ -25,9 +25,9 @@ export const granTurismo4Gt4recomp: Port = {
   summaryEs: "Gran Turismo 4 es un simulador de carreras de 2004 de Polyphony Digital con cientos de coches, pruebas de licencia y eventos de resistencia.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-4.svg",
-    alt: "Gran Turismo 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/06/Gran_Turismo_4.jpg",
+    alt: "Gran Turismo 4 (box art)",
+    credit: "Wikipedia",
   },
 };

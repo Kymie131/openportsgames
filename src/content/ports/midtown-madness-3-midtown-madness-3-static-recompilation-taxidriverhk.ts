@@ -25,9 +25,9 @@ export const midtownMadness3MidtownMadness3StaticRecompilationTaxidriverhk: Port
   summaryEs: "Midtown Madness 3 es un videojuego de carreras de 2003 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Midtown Madness 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Midtown Madness 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/midtown-madness-3.svg",
-    alt: "Midtown Madness 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Midtown_Madness_3_Coverart.png",
+    alt: "Midtown Madness 3 (box art)",
+    credit: "Wikipedia",
   },
 };

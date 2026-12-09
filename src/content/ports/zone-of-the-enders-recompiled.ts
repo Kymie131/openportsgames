@@ -26,8 +26,8 @@ export const zoneOfTheEndersRecompiled: Port = {
   notes: "Fan-made source port of Zone of the Enders. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Zone of the Enders. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/zone-of-the-enders.svg",
-    alt: "Zone of the Enders (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Zone%20of%20the%20Enders%20(Europe)%20(En,Fr,De,It).png",
+    alt: "Zone of the Enders (box art)",
+    credit: "libretro",
   },
 };

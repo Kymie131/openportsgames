@@ -31,7 +31,7 @@ export const apexjclBlinx2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Blinx%202%20-%20Masters%20of%20Time%20and%20Space%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Blinx%202%20-%20Masters%20of%20Time%20and%20Space%20(USA).png",
     alt: "Blinx 2: Masters of Time and Space (box art)",
     credit: "libretro",
   },

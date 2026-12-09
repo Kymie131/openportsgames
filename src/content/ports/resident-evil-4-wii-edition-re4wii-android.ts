@@ -27,8 +27,8 @@ export const residentEvil4WiiEditionRe4wiiAndroid: Port = {
   notes: "Fan-made recompilation of Resident Evil 4 Wii Edition. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Resident Evil 4 Wii Edition. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-4-wii-edition.svg",
-    alt: "Resident Evil 4 Wii Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Resident%20Evil%204%20-%20Wii%20Edition%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Resident Evil 4 Wii Edition (box art)",
+    credit: "libretro",
   },
 };

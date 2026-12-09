@@ -25,9 +25,9 @@ export const psxMegaManX4: Port = {
   summaryEs: "Mega Man X4 es un videojuego de plataformas de 1997 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Mega Man X4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mega Man X4. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mega-man-x4.svg",
-    alt: "Mega Man X4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bf/Mega_Man_X4_PSX.jpg",
+    alt: "Mega Man X4 (box art)",
+    credit: "Wikipedia",
   },
 };

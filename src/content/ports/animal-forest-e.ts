@@ -25,9 +25,9 @@ export const AnimalForestE: Port = {
   summaryEs:
     "Animal Forest e+ es un videojuego de simulación social de 2003 desarrollado y publicado por Nintendo para GameCube. Una versión ampliada de Animal Forest que añade nuevos vecinos, objetos y funciones de conectividad a la vida del pueblo en tiempo real de la serie.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/animal-forest-e.svg",
-    alt: "Animal Forest e+ (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Animal%20Forest%20+%20(Japan).png",
+    alt: "Animal Forest e+ (box art)",
+    credit: "libretro",
   },
   notes: "Decompilation of Animal Forest e+ (JP).",
   notesEs: "Decompilación de Animal Forest e+ (JP).",

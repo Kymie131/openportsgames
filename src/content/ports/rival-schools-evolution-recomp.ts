@@ -40,7 +40,7 @@ export const rivalSchoolsEvolutionRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Rival%20Schools%20-%20United%20by%20Fate%20(USA)%20(Disc%202)%20(Evolution%20Disc).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Rival%20Schools%20-%20United%20by%20Fate%20(USA)%20(Disc%202)%20(Evolution%20Disc).png",
     alt: "Rival Schools: Evolution Disc (cover)",
     credit: "Box art",
   },

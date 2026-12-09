@@ -26,8 +26,8 @@ export const paperMarioRecompiled: Port = {
   notes: "Fan-made source port of Paper Mario. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Paper Mario. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/paper-mario.svg",
-    alt: "Paper Mario (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Paper%20Mario%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Paper Mario (box art)",
+    credit: "libretro",
   },
 };

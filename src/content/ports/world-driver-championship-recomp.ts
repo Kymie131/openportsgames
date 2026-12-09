@@ -23,7 +23,7 @@ export const worldDriverChampionshipRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/World%20Driver%20Championship%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/World%20Driver%20Championship%20(USA).png",
     alt: "World Driver Championship (box art)",
     credit: "libretro",
   },

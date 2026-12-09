@@ -33,8 +33,8 @@ export const projectGothamRacing3ds: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/project-gotham-racing.svg",
-    alt: "Project Gotham Racing (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Project%20Gotham%20Racing%20(USA).png",
+    alt: "Project Gotham Racing (box art)",
+    credit: "libretro",
   },
 };

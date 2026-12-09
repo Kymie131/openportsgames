@@ -25,9 +25,9 @@ export const callOfDutyBlackOps: Port = {
   summaryEs: "Call of Duty: Black Ops es un shooter en primera persona de 2010 con campaña de la Guerra Fría, modo Zombis y multijugador.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops.svg",
-    alt: "Call of Duty: Black Ops (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/02/CoD_Black_Ops_cover.png",
+    alt: "Call of Duty: Black Ops (box art)",
+    credit: "Wikipedia",
   },
 };

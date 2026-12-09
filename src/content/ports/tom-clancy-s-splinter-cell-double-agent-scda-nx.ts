@@ -25,9 +25,9 @@ export const tomClancySSplinterCellDoubleAgentScdaNx: Port = {
   summaryEs: "Tom Clancy´s Splinter Cell: Double Agent es el cuarto episodio de la saga de videojuegos de aventura/acción/infiltración Splinter Cell, a la venta para las consolas GameCube, Wii, PlayStation 2, PlayStation 3, Xbox 360, xbox, PSP y ordenadores personales. Además el título también fue publicado para teléfonos móviles.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-double-agent.svg",
-    alt: "Tom Clancy's Splinter Cell: Double Agent (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Scda_boxart.jpg",
+    alt: "Tom Clancy's Splinter Cell: Double Agent (box art)",
+    credit: "Wikipedia",
   },
 };

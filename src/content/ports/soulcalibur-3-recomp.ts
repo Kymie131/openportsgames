@@ -28,9 +28,9 @@ export const soulcalibur3Recomp: Port = {
   notes: "Static recompilation of the US PS2 version with PS2Recomp. Requires your own disc.",
   notesEs:
     "Recompilación estática de la versión estadounidense de PS2 con PS2Recomp. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/soulcalibur-iii.svg",
-    alt: "Soulcalibur III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/51/ScIIIbox.jpg",
+    alt: "Soulcalibur III (box art)",
+    credit: "Wikipedia",
   },
 };

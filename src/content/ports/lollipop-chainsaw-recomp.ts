@@ -25,9 +25,9 @@ export const lollipopChainsawRecomp: Port = {
   summaryEs: "Lollipop Chainsaw es un videojuego de acción y aventura de 2012 publicado por Warner Bros. Interactive Entertainment para Xbox 360.",
   notes: "Fan-made source port of Lollipop Chainsaw. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Lollipop Chainsaw. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/lollipop-chainsaw.svg",
-    alt: "Lollipop Chainsaw (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/39/Lollipop_Chainsaw_Cover_Art.png",
+    alt: "Lollipop Chainsaw (box art)",
+    credit: "Wikipedia",
   },
 };

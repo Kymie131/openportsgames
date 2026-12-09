@@ -25,9 +25,9 @@ export const perfectDarkRecompiled: Port = {
   summaryEs: "Perfect Dark es un videojuego de disparos de 1993 publicado por Id Software para Nintendo 64.",
   notes: "Fan-made recompilation of Perfect Dark. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Perfect Dark. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/perfect-dark.svg",
-    alt: "Perfect Dark (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/32/Perfect_dark_box.jpg",
+    alt: "Perfect Dark (box art)",
+    credit: "Wikipedia",
   },
 };

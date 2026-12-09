@@ -25,9 +25,9 @@ export const inTheHuntInTheHuntEnhanced: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/in-the-hunt.svg",
-    alt: "In The Hunt (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/In_the_Hunt_arcade_flyer.jpg",
+    alt: "In The Hunt (box art)",
+    credit: "Wikipedia",
   },
 };

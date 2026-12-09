@@ -25,9 +25,9 @@ export const marioPartySuperstarsMpsRecomp: Port = {
   summaryEs: "Mario Party Superstars es un videojuego de puzles de 2021 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Mario Party Superstars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Party Superstars. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-party-superstars.svg",
-    alt: "Mario Party Superstars (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_Superstars_cover_art.jpg",
+    alt: "Mario Party Superstars (box art)",
+    credit: "Wikipedia",
   },
 };

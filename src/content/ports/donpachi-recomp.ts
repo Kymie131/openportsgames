@@ -41,8 +41,8 @@ export const donpachiRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/donpachi.svg",
-    alt: "DonPachi (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/DonPachi%20(Hong%20Kong).png",
+    alt: "DonPachi (box art)",
+    credit: "libretro",
   },
 };

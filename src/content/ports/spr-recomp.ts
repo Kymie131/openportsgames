@@ -29,9 +29,9 @@ export const sprRecomp: Port = {
     "Native Windows recompilation of Splatoon Raiders with a Vulkan renderer. Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Splatoon Raiders con renderizador Vulkan. No incluye archivos del juego: debes aportar tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/splatoon-raiders.svg",
-    alt: "Splatoon Raiders (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/SplatoonRaidersCoverArt.jpg",
+    alt: "Splatoon Raiders (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const theLegendOfZeldaTearsOfTheKingdomZonith: Port = {
   summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of The Legend of Zelda: Tears of the Kingdom. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Tears of the Kingdom. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-tears-of-the-kingdom.svg",
-    alt: "The Legend of Zelda: Tears of the Kingdom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+    alt: "The Legend of Zelda: Tears of the Kingdom (box art)",
+    credit: "Wikipedia",
   },
 };

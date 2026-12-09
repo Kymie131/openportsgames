@@ -25,9 +25,9 @@ export const burnout3TakedownTakedawnEu: Port = {
   summaryEs: "Burnout 3: Takedown es un videojuego de carreras de 2004 publicado por Electronic Arts para Xbox.",
   notes: "Fan-made source port of Burnout 3: Takedown. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Burnout 3: Takedown. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/burnout-3-takedown.svg",
-    alt: "Burnout 3: Takedown (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
+    alt: "Burnout 3: Takedown (box art)",
+    credit: "Wikipedia",
   },
 };

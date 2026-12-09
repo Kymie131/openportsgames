@@ -29,9 +29,9 @@ export const wwe2k15Pc: Port = {
     "Native Windows x64 recompilation of the Xbox 360 version. Requires your own copy of the game.",
   notesEs:
     "Recompilación nativa x64 para Windows de la versión de Xbox 360. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-2k15.svg",
-    alt: "WWE 2K15 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c6/WWE_2K15_Cover.jpg",
+    alt: "WWE 2K15 (box art)",
+    credit: "Wikipedia",
   },
 };

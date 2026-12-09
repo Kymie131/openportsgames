@@ -21,7 +21,7 @@ export const YuGiOhTheEternalDuelistSoul: Port = {
   sourceVerified: true,
   originalSystems: ["Game Boy Advance"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Yu-Gi-Oh!%20-%20The%20Eternal%20Duelist%20Soul%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Yu-Gi-Oh!%20-%20The%20Eternal%20Duelist%20Soul%20(USA).png",
     alt: "Yu-Gi-Oh! The Eternal Duelist Soul (box art)",
     credit: "Box art",
   },

@@ -28,9 +28,9 @@ export const swshRecomp: Port = {
     "Native Windows recompilation of Pokémon Sword and Shield built on Let's Go Recomp. Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Pokémon Espada y Escudo basada en Let's Go Recomp. No incluye archivos del juego: debes aportar tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-sword-and-shield.svg",
-    alt: "Pokémon Sword and Shield (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg",
+    alt: "Pokémon Sword and Shield (box art)",
+    credit: "Wikipedia",
   },
 };

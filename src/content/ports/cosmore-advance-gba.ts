@@ -29,9 +29,9 @@ export const cosmoreAdvanceGba: Port = {
     "GBA fork of Cosmore, the source reconstruction of the DOS game. The port keeps the original game code and adds GBA video, audio, SRAM saves and menus; the ROM embeds the episode data, so only the shareware episode can be shared freely.",
   notesEs:
     "Fork para GBA de Cosmore, la reconstrucción del código fuente del juego de DOS. Mantiene el código original y añade vídeo, audio, guardado SRAM y menús de GBA; la ROM incluye los datos del episodio, así que solo el episodio shareware puede compartirse libremente.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/cosmo-s-cosmic-adventure.svg",
-    alt: "Cosmo's Cosmic Adventure (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Cosmoscosmicadventurecover.jpg",
+    alt: "Cosmo's Cosmic Adventure (box art)",
+    credit: "Wikipedia",
   },
 };

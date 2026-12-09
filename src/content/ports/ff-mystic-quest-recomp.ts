@@ -25,9 +25,9 @@ export const ffMysticQuestRecomp: Port = {
   summaryEs: "Final Fantasy: Mystic Quest es un videojuego de rol de 1992 publicado por Square para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy: Mystic Quest. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy: Mystic Quest. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-mystic-quest.svg",
-    alt: "Final Fantasy: Mystic Quest (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Final_Fantasy_Mystic_US_boxart.jpg",
+    alt: "Final Fantasy: Mystic Quest (box art)",
+    credit: "Wikipedia",
   },
 };

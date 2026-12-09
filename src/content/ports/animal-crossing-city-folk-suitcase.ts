@@ -25,9 +25,9 @@ export const animalCrossingCityFolkSuitcase: Port = {
   summaryEs: "Animal Crossing: City Folk es un videojuego de simulación de 2008 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Animal Crossing: City Folk. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Animal Crossing: City Folk. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/animal-crossing-city-folk.svg",
-    alt: "Animal Crossing: City Folk (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/89/Cityfolkbox.jpg",
+    alt: "Animal Crossing: City Folk (box art)",
+    credit: "Wikipedia",
   },
 };

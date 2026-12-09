@@ -27,7 +27,7 @@ export const marioGolf64Recomp: Port = {
   notesEs:
     "Recompilación estática de Mario Golf (Nintendo 64) para Windows. Necesita tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mario%20Golf%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Golf%20(USA).png",
     alt: "Mario Golf (box art)",
     credit: "Box art",
   },

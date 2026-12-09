@@ -25,9 +25,9 @@ export const theLegendOfZeldaMajoraSMask3d: Port = {
   summaryEs: "The Legend of Zelda: Majora's Mask 3D es un videojuego de acción y aventura de 2015 publicado por Nintendo para Nintendo 3DS.",
   notes: "Fan-made recompilation of The Legend of Zelda: Majora's Mask 3D. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Legend of Zelda: Majora's Mask 3D. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-majora-s-mask-3d.svg",
-    alt: "The Legend of Zelda: Majora's Mask 3D (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d1/Majora%27s_Mask_3D_cover.png",
+    alt: "The Legend of Zelda: Majora's Mask 3D (box art)",
+    credit: "Wikipedia",
   },
 };

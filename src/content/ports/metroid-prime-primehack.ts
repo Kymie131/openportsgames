@@ -38,8 +38,8 @@ export const metroidPrimePrimehack: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/metroid-prime.svg",
-    alt: "Metroid Prime (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Metroid%20Prime%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Metroid Prime (box art)",
+    credit: "libretro",
   },
 };

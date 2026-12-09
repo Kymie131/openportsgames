@@ -25,9 +25,9 @@ export const destructionDerby2Dd2Enhanced: Port = {
   summaryEs: "Destruction Derby 2 es un videojuego de carreras de combate vehicular desarrollado por Reflections Interactive y publicado en 1996 por Psygnosis para Microsoft Windows y PlayStation. La versión para Sega Saturn fue cancelada después de que Perfect Entertainment's y THQ dejasen de dar soporte a la consola por su bajo rendimiento comercial.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/destruction-derby-2.svg",
-    alt: "Destruction Derby 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/03/Destruction_Derby_2_Coverart.png",
+    alt: "Destruction Derby 2 (box art)",
+    credit: "Wikipedia",
   },
 };

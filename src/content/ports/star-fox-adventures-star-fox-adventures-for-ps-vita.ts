@@ -25,9 +25,9 @@ export const starFoxAdventuresStarFoxAdventuresForPsVita: Port = {
   summaryEs: "Star Fox Adventures es un videojuego de acción en tercera persona desarrollado por Rare en el 2002 para la videoconsola GameCube, fue el último juego desarrollado por Rare para esta consola. Es la secuela del juego Star Fox 64 de Nintendo 64, y el predecesor del juego Star Fox: Assault de GameCube, pertenece a la saga de juegos de Star Fox. El nombre completo del juego es Star Fox Adventures: Dinosaur Planet y también es conocido por sus siglas SFA o SFA:DP.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/star-fox-adventures.svg",
-    alt: "Star Fox Adventures (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/31/Star_Fox_Adventures_GCN_Game_Box.jpg",
+    alt: "Star Fox Adventures (box art)",
+    credit: "Wikipedia",
   },
 };

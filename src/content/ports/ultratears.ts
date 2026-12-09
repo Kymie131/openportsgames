@@ -29,9 +29,9 @@ export const ultratears: Port = {
     "Native static recompilation of Tears of the Kingdom 1.4.3 for Windows, Linux and Steam Deck. Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación estática nativa de Tears of the Kingdom 1.4.3 para Windows, Linux y Steam Deck. No incluye archivos del juego: debes aportar tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-tears-of-the-kingdom.svg",
-    alt: "The Legend of Zelda: Tears of the Kingdom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+    alt: "The Legend of Zelda: Tears of the Kingdom (box art)",
+    credit: "Wikipedia",
   },
 };

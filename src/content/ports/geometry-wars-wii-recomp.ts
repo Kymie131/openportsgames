@@ -25,9 +25,9 @@ export const geometryWarsWiiRecomp: Port = {
   summaryEs: "Geometry Wars: Galaxies es un videojuego de carreras de 2007 publicado por Vivendi Games para Wii.",
   notes: "Fan-made source port of Geometry Wars: Galaxies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Geometry Wars: Galaxies. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/geometry-wars-galaxies.svg",
-    alt: "Geometry Wars: Galaxies (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6a/GeometryWarsGalaxies.jpg",
+    alt: "Geometry Wars: Galaxies (box art)",
+    credit: "Wikipedia",
   },
 };

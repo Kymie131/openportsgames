@@ -48,13 +48,13 @@ export const rollcageStageIiRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Rollcage%20Stage%20II%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Rollcage%20Stage%20II%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Rollcage Stage II (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Rollcage%20Stage%20II%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Rollcage%20Stage%20II%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Rollcage Stage II (screenshot)",
       credit: "Libretro",
     },

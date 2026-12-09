@@ -31,7 +31,7 @@ export const rottexpr: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Rise%20of%20the%20Triad%20-%20Dark%20War.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Rise%20of%20the%20Triad%20-%20Dark%20War.png",
     alt: "Rise of the Triad (box art)",
     credit: "Box art",
   },

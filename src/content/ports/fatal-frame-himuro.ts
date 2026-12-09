@@ -28,8 +28,8 @@ export const fatalFrameHimuro: Port = {
   notes: "Fan-made decompilation of Fatal Frame. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Fatal Frame. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/fatal-frame.svg",
-    alt: "Fatal Frame (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Fatal%20Frame%20(Asia)%20(Ja).png",
+    alt: "Fatal Frame (box art)",
+    credit: "libretro",
   },
 };

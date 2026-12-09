@@ -27,7 +27,7 @@ export const versacepapermarioPapermarioPcUpload: Port = {
   notes: "Paper Mario: source port by versacepapermario for Windows. Bring your own copy of the game.",
   notesEs: "Paper Mario: source port de versacepapermario para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Paper%20Mario%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Paper%20Mario%20(USA).png",
     alt: "Paper Mario (box art)",
     credit: "Box art",
   },

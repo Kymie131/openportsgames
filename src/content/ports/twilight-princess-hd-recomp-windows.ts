@@ -25,9 +25,9 @@ export const twilightPrincessHdRecompWindows: Port = {
   summaryEs: "The Legend of Zelda: Twilight Princess HD es un videojuego de acción y aventura de 2016 publicado por Nintendo para Wii U.",
   notes: "Fan-made source port of The Legend of Zelda: Twilight Princess HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Twilight Princess HD. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-twilight-princess-hd.svg",
-    alt: "The Legend of Zelda: Twilight Princess HD (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+    alt: "The Legend of Zelda: Twilight Princess HD (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -27,8 +27,8 @@ export const port007NightfireXbeRecomp: Port = {
   notes: "Fan-made recompilation of 007: Nightfire. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de 007: Nightfire. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/007-nightfire.svg",
-    alt: "007: Nightfire (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/007%20-%20Nightfire%20(Europe)%20(En,Fr,De,Es,It,Nl,Sv).png",
+    alt: "007: Nightfire (box art)",
+    credit: "libretro",
   },
 };

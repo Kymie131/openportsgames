@@ -26,8 +26,8 @@ export const splatpc: Port = {
   notes: "Native PC port of Splatoon (Wii U) for Windows and Linux with a Vulkan renderer. Ships no game files: you must supply your own copy.",
   notesEs: "Port nativo a PC de Splatoon (Wii U) para Windows y Linux con renderizador Vulkan. No incluye archivos del juego: debes aportar tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/splatoon.svg",
-    alt: "Splatoon (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Splatoon%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Splatoon (box art)",
+    credit: "libretro",
   },
 };

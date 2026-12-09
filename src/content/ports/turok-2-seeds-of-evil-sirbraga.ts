@@ -26,9 +26,9 @@ export const turok2SeedsOfEvilSirbraga: Port = {
   summaryEs: "Turok 2: Seeds of Evil es un videojuego de acción y aventura de 1998 publicado por Unknown para Nintendo 64.",
   notes: "Fan-made recompilation of Turok 2: Seeds of Evil. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Turok 2: Seeds of Evil. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/turok-2-seeds-of-evil.svg",
-    alt: "Turok 2: Seeds of Evil (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f0/Turok2box.jpg",
+    alt: "Turok 2: Seeds of Evil (box art)",
+    credit: "Wikipedia",
   },
 };

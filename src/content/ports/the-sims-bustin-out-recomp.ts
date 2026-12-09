@@ -25,9 +25,9 @@ export const theSimsBustinOutRecomp: Port = {
   summaryEs: "The Sims: Bustin' Out es un videojuego de simulación de 2000 publicado por Unknown para Xbox.",
   notes: "Fan-made recompilation of The Sims: Bustin' Out. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Sims: Bustin' Out. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-sims-bustin-out.svg",
-    alt: "The Sims: Bustin' Out (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/37/Bustingoutbox.jpg",
+    alt: "The Sims: Bustin' Out (box art)",
+    credit: "Wikipedia",
   },
 };

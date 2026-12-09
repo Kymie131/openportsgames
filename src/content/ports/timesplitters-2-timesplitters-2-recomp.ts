@@ -38,8 +38,8 @@ export const timesplitters2Timesplitters2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/timesplitters-2.svg",
-    alt: "TimeSplitters 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/TimeSplitters%202%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "TimeSplitters 2 (box art)",
+    credit: "libretro",
   },
 };

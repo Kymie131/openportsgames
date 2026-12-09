@@ -59,7 +59,7 @@ export const starfoxEnhanced: Port = {
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Snaps/Star%20Fox%20(Japan)%20(Rev%201).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Star%20Fox%20(Japan)%20(Rev%201).png",
       alt: "Star Fox (screenshot)",
       credit: "Libretro",
     },

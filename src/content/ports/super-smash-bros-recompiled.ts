@@ -26,8 +26,8 @@ export const superSmashBrosRecompiled: Port = {
   notes: "Fan-made source port of Super Smash Bros.. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros.. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-smash-bros.svg",
-    alt: "Super Smash Bros. (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Super%20Smash%20Bros.%20(Australia).png",
+    alt: "Super Smash Bros. (box art)",
+    credit: "libretro",
   },
 };

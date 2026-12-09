@@ -31,9 +31,9 @@ export const heromachineBreakdownRecompilation: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/breakdown.svg",
-    alt: "Breakdown (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Breakdown%20(USA).png",
+    alt: "Breakdown (box art)",
+    credit: "libretro",
   },
   notes: "Breakdown: static recompilation by Heromachine for Windows. Bring your own copy of the game.",
   notesEs: "Breakdown: recompilación estática de Heromachine para Windows. Aporta tu propia copia del juego.",

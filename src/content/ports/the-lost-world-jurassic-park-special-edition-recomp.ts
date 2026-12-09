@@ -50,7 +50,7 @@ export const theLostWorldJurassicParkSpecialEditionRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Lost%20World,%20The%20-%20Jurassic%20Park%20-%20Special%20Edition%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Lost%20World,%20The%20-%20Jurassic%20Park%20-%20Special%20Edition%20(USA).png",
     alt: "The Lost World: Jurassic Park Special Edition (cover)",
     credit: "Box art",
   },

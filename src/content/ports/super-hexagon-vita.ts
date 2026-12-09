@@ -26,9 +26,9 @@ export const superHexagonVita: Port = {
   summaryEs: "Super Hexagon es un juego de acción minimalista de 2012 desarrollado por Terry Cavanagh. El jugador gira un pequeño triángulo para esquivar muros que se cierran en un laberinto hexagonal giratorio.",
   notes: "Homebrew .so-loader port of the Android game, with a browser-based APK-to-VPK installer. Bring your own APK.",
   notesEs: "Port homebrew con cargador .so del juego de Android, con un instalador APK a VPK basado en el navegador. Aporta tu propio APK.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-hexagon.svg",
-    alt: "Super Hexagon (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/221640/header.jpg",
+    alt: "Super Hexagon (box art)",
+    credit: "Steam",
   },
 };

@@ -52,7 +52,7 @@ export const wiiCompiled: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Mario%20Kart%20Wii%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Kart%20Wii%20(Europe).png",
     alt: "Mario Kart Wii (box art)",
     credit: "Box art",
   },

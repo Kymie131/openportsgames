@@ -38,8 +38,8 @@ export const defJamFightForNyFfnyOnline: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/def-jam-fight-for-ny.svg",
-    alt: "Def Jam: Fight for NY (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Def%20Jam%20-%20Fight%20for%20NY%20(USA).png",
+    alt: "Def Jam: Fight for NY (box art)",
+    credit: "libretro",
   },
 };

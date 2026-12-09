@@ -26,8 +26,8 @@ export const punchOutPunchoutwiiQilinrecomp: Port = {
   notes: "Fan-made source port of Punch Out!!. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Punch Out!!. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/punch-out.svg",
-    alt: "Punch Out!! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Punch-Out!!%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Punch Out!! (box art)",
+    credit: "libretro",
   },
 };

@@ -26,8 +26,8 @@ export const tetrisTetrisgbrecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tetris.svg",
-    alt: "Tetris (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Tetris%20(Japan)%20(En).png",
+    alt: "Tetris (box art)",
+    credit: "libretro",
   },
 };

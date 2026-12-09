@@ -25,9 +25,9 @@ export const americaSArmyRiseOfASoldierRecomp: Port = {
   summaryEs: "America's Army: Rise of a Soldier es un videojuego de disparos de 2005 publicado por Ubisoft para Xbox.",
   notes: "Fan-made source port of America's Army: Rise of a Soldier. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de America's Army: Rise of a Soldier. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/america-s-army-rise-of-a-soldier.svg",
-    alt: "America's Army: Rise of a Soldier (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fd/America%27s_Army_Rise_of_a_Soldier_cover_art.jpg",
+    alt: "America's Army: Rise of a Soldier (box art)",
+    credit: "Wikipedia",
   },
 };

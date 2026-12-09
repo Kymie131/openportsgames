@@ -29,9 +29,9 @@ export const astroBotPc: Port = {
     "Native PC port of the PS5 version (PPSA21567, v01.019.000). It relinks the game's x86-64 code through AnyPS5, translates PS5 graphics to Vulkan, and adds DLSS/FSR, frame generation, Reflex, ultrawide and controller support. No game files included.",
   notesEs:
     "Port nativo para PC de la versión de PS5 (PPSA21567, v01.019.000). Reenlaza el código x86-64 del juego mediante AnyPS5, traduce los gráficos de PS5 a Vulkan y añade DLSS/FSR, generación de frames, Reflex, ultrapanorámico y soporte de mando. No incluye archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/astro-bot.svg",
-    alt: "Astro Bot (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a9/Astro_Bot_cover_art.jpg",
+    alt: "Astro Bot (box art)",
+    credit: "Wikipedia",
   },
 };

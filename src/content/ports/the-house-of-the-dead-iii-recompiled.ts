@@ -25,9 +25,9 @@ export const theHouseOfTheDeadIiiRecompiled: Port = {
   summaryEs: "The House of the Dead III es un videojuego de disparos de 2002 publicado por Sega para Arcade.",
   notes: "Fan-made recompilation of The House of the Dead III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The House of the Dead III. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-house-of-the-dead-iii.svg",
-    alt: "The House of the Dead III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png",
+    alt: "The House of the Dead III (box art)",
+    credit: "Wikipedia",
   },
 };

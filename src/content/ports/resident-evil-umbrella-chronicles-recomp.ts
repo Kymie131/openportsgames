@@ -25,9 +25,9 @@ export const residentEvilUmbrellaChroniclesRecomp: Port = {
   summaryEs: "Resident Evil: The Umbrella Chronicles es un videojuego de disparos de 2007 publicado por Capcom para Wii.",
   notes: "Fan-made source port of Resident Evil: The Umbrella Chronicles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Resident Evil: The Umbrella Chronicles. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-the-umbrella-chronicles.svg",
-    alt: "Resident Evil: The Umbrella Chronicles (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Resident_Evil%2C_The_Umbrella_Chronicles_%282007_video_game%29.jpg",
+    alt: "Resident Evil: The Umbrella Chronicles (box art)",
+    credit: "Wikipedia",
   },
 };

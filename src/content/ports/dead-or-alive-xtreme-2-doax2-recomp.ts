@@ -25,9 +25,9 @@ export const deadOrAliveXtreme2Doax2Recomp: Port = {
   summaryEs: "Dead or Alive Xtreme 2 es un juego deportivo de 2006 desarrollado por Team Ninja y publicado por Tecmo para Xbox 360. Las luchadoras de Dead or Alive compiten en voleibol de playa, motos de agua y minijuegos de casino en la isla de Zack.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dead-or-alive-xtreme-2.svg",
-    alt: "Dead or Alive Xtreme 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f2/Dead_or_Alive_Xtreme_2_Xbox_Game_Cover.jpg",
+    alt: "Dead or Alive Xtreme 2 (box art)",
+    credit: "Wikipedia",
   },
 };

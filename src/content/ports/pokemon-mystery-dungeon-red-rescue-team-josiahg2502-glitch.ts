@@ -26,8 +26,8 @@ export const pokemonMysteryDungeonRedRescueTeamJosiahg2502Glitch: Port = {
   notes: "Fan-made source port of Pokemon Mystery Dungeon: Red Rescue Team. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Mystery Dungeon: Red Rescue Team. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-mystery-dungeon-red-rescue-team.svg",
-    alt: "Pokemon Mystery Dungeon: Red Rescue Team (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Pokemon%20Mystery%20Dungeon%20-%20Red%20Rescue%20Team%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Pokemon Mystery Dungeon: Red Rescue Team (box art)",
+    credit: "libretro",
   },
 };

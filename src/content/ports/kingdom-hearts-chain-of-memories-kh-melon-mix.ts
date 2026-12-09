@@ -33,8 +33,8 @@ export const kingdomHeartsChainOfMemoriesKhMelonMix: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/kingdom-hearts-chain-of-memories.svg",
-    alt: "Kingdom Hearts: Chain of Memories (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Kingdom%20Hearts%20-%20Chain%20of%20Memories%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Kingdom Hearts: Chain of Memories (box art)",
+    credit: "libretro",
   },
 };

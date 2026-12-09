@@ -32,13 +32,13 @@ export const puyoPuyoBoxRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Puyo%20Puyo%20Box%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Puyo%20Puyo%20Box%20(Japan).png",
     alt: "Puyo Puyo Box (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Puyo%20Puyo%20Box%20(Japan).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Puyo%20Puyo%20Box%20(Japan).png",
       alt: "Puyo Puyo Box (screenshot)",
       credit: "Libretro",
     },

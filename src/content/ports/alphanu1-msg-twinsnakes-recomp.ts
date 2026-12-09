@@ -25,7 +25,7 @@ export const alphanu1MsgTwinsnakesRecomp: Port = {
   summary: "Metal Gear Solid: The Twin Snakes is a 2004 action-adventure stealth game developed by Konami and Silicon Knights and published by Konami for the GameCube. It is a remake of 1998's Metal Gear Solid.",
   summaryEs: "Metal Gear Solid: The Twin Snakes es un videojuego de acción y sigilo desarrollado por Silicon Knights y producido por Konami. Fue distribuido en el año 2004 para la consola GameCube de Nintendo.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Metal%20Gear%20Solid%20-%20The%20Twin%20Snakes%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Metal%20Gear%20Solid%20-%20The%20Twin%20Snakes%20(USA).png",
     alt: "Metal Gear Solid: The Twin Snakes (box art)",
     credit: "libretro",
   },

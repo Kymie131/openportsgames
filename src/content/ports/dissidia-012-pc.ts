@@ -27,9 +27,9 @@ export const dissidia012Pc: Port = {
     "Dissidia 012 Final Fantasy es un juego de lucha de 2011 desarrollado y publicado por Square Enix para PlayStation Portable. Es una precuela de Dissidia Final Fantasy con un gran plantel de personajes de Final Fantasy.",
   notes: "Native Windows remaster built in C++. Requires your own copy of the game.",
   notesEs: "Remaster nativo para Windows construido en C++. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dissidia-012-final-fantasy.svg",
-    alt: "Dissidia 012 Final Fantasy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Dissidia_Duodecim_012_Final_Fantasy.png",
+    alt: "Dissidia 012 Final Fantasy (box art)",
+    credit: "Wikipedia",
   },
 };

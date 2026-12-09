@@ -41,9 +41,9 @@ export const superMarioSunshineWiiu: Port = {
       size: "36.1 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-sunshine.svg",
-    alt: "Super Mario Sunshine (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Super_Mario_Sunshine_Box_Art.png",
+    alt: "Super Mario Sunshine (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -29,9 +29,9 @@ export const superMarioWorld3ds: Port = {
     "Native 3DS port built on the snesrev/smw C reimplementation. It adds widescreen, stereoscopic 3D, Luigi play, save states, cheats and a bottom-screen menu, and runs at full speed on Old and New 3DS. Requires your own ROM.",
   notesEs:
     "Port nativo para 3DS basado en la reimplementación en C snesrev/smw. Añade pantalla ancha, 3D estereoscópico, juego con Luigi, save states, trucos y un menú en la pantalla inferior, y va a velocidad completa en Old y New 3DS. Requiere tu propia ROM.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-world.svg",
-    alt: "Super Mario World (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/32/Super_Mario_World_Coverart.png",
+    alt: "Super Mario World (box art)",
+    credit: "Wikipedia",
   },
 };

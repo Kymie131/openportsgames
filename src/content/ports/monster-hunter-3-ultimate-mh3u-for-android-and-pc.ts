@@ -26,8 +26,8 @@ export const monsterHunter3UltimateMh3uForAndroidAndPc: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-3-ultimate.svg",
-    alt: "Monster Hunter 3 Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Monster%20Hunter%203%20Ultimate%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Monster Hunter 3 Ultimate (box art)",
+    credit: "libretro",
   },
 };

@@ -25,9 +25,9 @@ export const sonicCdSoniccdrecomp: Port = {
   summaryEs: "Sonic CD es un videojuego de plataformas de 1993 publicado por Sega para Sega CD / Mega-CD.",
   notes: "Fan-made source port of Sonic CD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Sonic CD. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-cd.svg",
-    alt: "Sonic CD (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Sonic_CD_North_American_cover_art.jpg",
+    alt: "Sonic CD (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -27,9 +27,9 @@ export const battlefield1943Recomp: Port = {
     "Battlefield 1943 es un shooter en primera persona online de 2009 desarrollado por DICE y publicado por Electronic Arts. Vuelve al frente del Pacífico de la Segunda Guerra Mundial.",
   notes: "Native Windows recompilation of the Xbox 360 game. Requires your own copy.",
   notesEs: "Recompilación nativa para Windows del juego de Xbox 360. Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/battlefield-1943.svg",
-    alt: "Battlefield 1943 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Battlefield_1943_Coverart.png",
+    alt: "Battlefield 1943 (box art)",
+    credit: "Wikipedia",
   },
 };

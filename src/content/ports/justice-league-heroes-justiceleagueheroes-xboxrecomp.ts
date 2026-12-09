@@ -25,9 +25,9 @@ export const justiceLeagueHeroesJusticeleagueheroesXboxrecomp: Port = {
   summaryEs: "Justice League Heroes es un videojuego de acción y aventura de 2006 publicado por Warner Bros. Games para Xbox.",
   notes: "Fan-made source port of Justice League Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Justice League Heroes. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/justice-league-heroes.svg",
-    alt: "Justice League Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8c/JLH_game_covers.jpg",
+    alt: "Justice League Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const godOfWarAscensionGowAscensionRecomp: Port = {
   summaryEs: "God of War: Ascension es un videojuego de acción-aventura hack and slash desarrollado por Santa Monica Studio y publicado por Sony Computer Entertainment para la PlayStation 3. Lanzado en marzo de 2013, es la séptima entrega de la serie God of War, la primera cronológicamente y una precuela de toda la serie. Basado libremente en la mitología griega, está ambientado en la antigua Grecia con la venganza como motivo central. El jugador controla al protagonista, Kratos, el ex sirviente del dios de la guerra Ares, que engañó a Kratos para que matara a su esposa e hija.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-war-ascension.svg",
-    alt: "God of War: Ascension (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/God_of_War_Ascension.jpg",
+    alt: "God of War: Ascension (box art)",
+    credit: "Wikipedia",
   },
 };

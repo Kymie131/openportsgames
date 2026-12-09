@@ -25,9 +25,9 @@ export const marioKartDoubleDashMariokartddQilinrecomp: Port = {
   summaryEs: "Mario Kart: Double Dash!! es un videojuego de carreras de 2003 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Mario Kart: Double Dash!!. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Kart: Double Dash!!. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-double-dash.svg",
-    alt: "Mario Kart: Double Dash!! (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/78/Mario_Kart_Double_Dash.jpg",
+    alt: "Mario Kart: Double Dash!! (box art)",
+    credit: "Wikipedia",
   },
 };

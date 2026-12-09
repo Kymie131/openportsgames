@@ -16,7 +16,7 @@ export const wweCrushHourPc: Port = {
   verified: false,
   sourceVerified: true,
   addedAt: "2026-10-25",  originalSystems: ["PlayStation 2"],  summary: "WWE Crush Hour is a 2003 vehicular combat game developed by Pacific Data Power and published by THQ. WWE wrestlers drive armed vehicles and fight in arenas inspired by the shows.",  summaryEs: "WWE Crush Hour es un juego de combate vehicular de 2003 desarrollado por Pacific Data Power y publicado por THQ. Los luchadores de WWE conducen vehículos armados y luchan en arenas inspiradas en los programas.",  cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/WWE%20Crush%20Hour%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/WWE%20Crush%20Hour%20(USA).png",
     alt: "WWE Crush Hour (box art)",
     credit: "libretro",
   },

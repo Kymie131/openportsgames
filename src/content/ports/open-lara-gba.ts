@@ -30,8 +30,8 @@ export const openLaraGba: Port = {
   notesEs:
     "Build para GBA de OpenLara, la reimplementación libre del motor de Tomb Raider. Dibuja los niveles originales con el modo 4 de bitmap y sombreado por paleta de GBA, y la alfa actual incluye tres niveles jugables de Tomb Raider 1. Requiere los datos del juego original.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tomb-raider.svg",
-    alt: "Tomb Raider (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tomb%20Raider%20(Europe)%20(EDC).png",
+    alt: "Tomb Raider (box art)",
+    credit: "libretro",
   },
 };

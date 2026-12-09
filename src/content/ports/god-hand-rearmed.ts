@@ -42,8 +42,8 @@ export const godHandRearmed: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/god-hand.svg",
-    alt: "God Hand (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/God%20Hand%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "God Hand (box art)",
+    credit: "libretro",
   },
 };

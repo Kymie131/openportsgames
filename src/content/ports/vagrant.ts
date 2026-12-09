@@ -25,9 +25,9 @@ export const vagrant: Port = {
   summaryEs: "Vagrant Story es un videojuego de acción y aventura de 2000 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Vagrant Story. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Vagrant Story. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/vagrant-story.svg",
-    alt: "Vagrant Story (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Vagrantstorybox.jpg",
+    alt: "Vagrant Story (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,8 +26,8 @@ export const port007NightfireNightfireNativePcPort: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/007-nightfire.svg",
-    alt: "007: Nightfire (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/007%20-%20Nightfire%20(Europe)%20(De,Es).png",
+    alt: "007: Nightfire (box art)",
+    credit: "libretro",
   },
 };

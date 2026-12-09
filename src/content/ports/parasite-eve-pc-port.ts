@@ -26,8 +26,8 @@ export const parasiteEvePcPort: Port = {
   notes: "Fan-made source port of Parasite Eve. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Parasite Eve. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/parasite-eve.svg",
-    alt: "Parasite Eve (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Parasite%20Eve%20(Japan)%20(Disc%201).png",
+    alt: "Parasite Eve (box art)",
+    credit: "libretro",
   },
 };

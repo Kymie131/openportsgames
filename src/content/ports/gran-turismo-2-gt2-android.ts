@@ -38,8 +38,8 @@ export const granTurismo2Gt2Android: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-2.svg",
-    alt: "Gran Turismo 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Gran%20Turismo%202%20(Europe)%20(En,Fr,De,Es,It)%20(Disc%201)%20(Arcade%20Mode).png",
+    alt: "Gran Turismo 2 (box art)",
+    credit: "libretro",
   },
 };

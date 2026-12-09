@@ -38,13 +38,13 @@ export const sonicAdventureRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Dreamcast/Named_Boxarts/Sonic%20Adventure%20(Europe)%20(En,Ja,Fr,De,Es).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Sonic%20Adventure%20(Europe)%20(En,Ja,Fr,De,Es).png",
     alt: "Sonic Adventure (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sega%20-%20Dreamcast/Named_Snaps/Sonic%20Adventure%20(Europe)%20(En,Ja,Fr,De,Es).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Sonic%20Adventure%20(Europe)%20(En,Ja,Fr,De,Es).png",
       alt: "Sonic Adventure (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const azureDreamsHdRecompilation: Port = {
   summaryEs: "Azure Dreams es un videojuego de rol de 1997 publicado por Konami para PlayStation.",
   notes: "Fan-made recompilation of Azure Dreams. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Azure Dreams. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/azure-dreams.svg",
-    alt: "Azure Dreams (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/78/Azure_Dreams_Coverart.png",
+    alt: "Azure Dreams (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -27,8 +27,8 @@ export const crashBandicootPal: Port = {
   notes: "Fan-made source port of Crash Bandicoot. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/crash-bandicoot.svg",
-    alt: "Crash Bandicoot (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20(Europe)%20(EDC).png",
+    alt: "Crash Bandicoot (box art)",
+    credit: "libretro",
   },
 };

@@ -86,7 +86,7 @@ export const marioStrikersChargedRecomp: Port = {
       "Windows 10/11 x64, Linux x86_64 with Vulkan, or macOS 15+ (Apple Silicon or Intel); plus your own .iso, .rvz or .wbfs disc image",
   },
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Mario%20Strikers%20Charged%20(USA)%20(En,Fr,Es)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Strikers%20Charged%20(USA)%20(En,Fr,Es)%20(Rev%201).png",
     alt: "Mario Strikers Charged (box art)",
     credit: "Box art",
   },

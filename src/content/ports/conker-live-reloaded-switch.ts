@@ -26,8 +26,8 @@ export const conkerLiveReloadedSwitch: Port = {
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/conker-live-reloaded.svg",
-    alt: "Conker: Live & Reloaded (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Conker%20-%20Live%20&%20Reloaded%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Conker: Live & Reloaded (box art)",
+    credit: "libretro",
   },
 };

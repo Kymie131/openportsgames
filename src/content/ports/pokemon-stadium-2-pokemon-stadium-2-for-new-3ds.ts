@@ -25,9 +25,9 @@ export const pokemonStadium2PokemonStadium2ForNew3ds: Port = {
   summaryEs: "Pokémon Stadium 2, conocido en Japón como Pokemon Stadium Kin Gin , es un videojuego editado el 19 de octubre de 2001 para Nintendo 64, siendo la secuela directa de Pokémon Stadium. En esta segunda parte, al igual que en la primera, puedes librar combates Pokémon en 3D, con multitud de modos de juego.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-stadium-2.svg",
-    alt: "Pokemon Stadium 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/Pok%C3%A9mon_Stadium_2_Coverart.png",
+    alt: "Pokemon Stadium 2 (box art)",
+    credit: "Wikipedia",
   },
 };

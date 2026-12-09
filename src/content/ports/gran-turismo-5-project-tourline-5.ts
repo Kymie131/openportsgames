@@ -25,9 +25,9 @@ export const granTurismo5ProjectTourline5: Port = {
   summaryEs: "Gran Turismo 5 es un videojuego de carreras de 2010 publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "Fan-made source port of Gran Turismo 5. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 5. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-5.svg",
-    alt: "Gran Turismo 5 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8b/GT5-boxart-final-EU.jpg",
+    alt: "Gran Turismo 5 (box art)",
+    credit: "Wikipedia",
   },
 };

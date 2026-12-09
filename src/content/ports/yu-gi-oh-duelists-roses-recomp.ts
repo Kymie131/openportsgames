@@ -26,7 +26,7 @@ export const yuGiOhDuelistsRosesRecomp: Port = {
   summary: "Yu-Gi-Oh! The Duelists of the Roses is a 2001 card-battle strategy game developed and published by Konami for the PlayStation 2. It reimagines the Wars of the Roses with Yu-Gi-Oh! monsters on a board.",
   summaryEs: "Yu-Gi-Oh! The Duelists of the Roses es un juego de estrategia y cartas de 2001 desarrollado y publicado por Konami para PlayStation 2. Reimagina la Guerra de las Dos Rosas con monstruos de Yu-Gi-Oh! sobre un tablero.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(USA).png",
     alt: "Yu-Gi-Oh! The Duelists of the Roses (box art)",
     credit: "libretro",
   },

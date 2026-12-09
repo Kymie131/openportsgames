@@ -25,9 +25,9 @@ export const pikmin2Moonsprout: Port = {
   summaryEs: "Pikmin 2 es un videojuego de estrategia de 2004 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Pikmin 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pikmin 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pikmin-2.svg",
-    alt: "Pikmin 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/38/Pikmin_2_Case.jpg",
+    alt: "Pikmin 2 (box art)",
+    credit: "Wikipedia",
   },
 };

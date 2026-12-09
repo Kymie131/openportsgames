@@ -27,7 +27,7 @@ export const marioParty3Recomp: Port = {
   notesEs:
     "Recompilación estática de Mario Party 3 (Nintendo 64) para Windows. Necesita tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mario%20Party%203%20(USA)%20(LodgeNet).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Party%203%20(USA)%20(LodgeNet).png",
     alt: "Mario Party 3 (box art)",
     credit: "Box art",
   },

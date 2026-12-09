@@ -48,13 +48,13 @@ export const jackieChanStuntmasterRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Jackie%20Chan%20Stuntmaster%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Jackie%20Chan%20Stuntmaster%20(Europe).png",
     alt: "Jackie Chan Stuntmaster (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Jackie%20Chan%20Stuntmaster%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Jackie%20Chan%20Stuntmaster%20(Europe).png",
       alt: "Jackie Chan Stuntmaster (screenshot)",
       credit: "Libretro",
     },

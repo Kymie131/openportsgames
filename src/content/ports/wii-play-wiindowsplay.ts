@@ -25,9 +25,9 @@ export const wiiPlayWiindowsplay: Port = {
   summaryEs: "Wii Play es un videojuego de acción y aventura de 2006 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Wii Play. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Wii Play. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wii-play.svg",
-    alt: "Wii Play (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9f/Wii_Play_Europe.jpg",
+    alt: "Wii Play (box art)",
+    credit: "Wikipedia",
   },
 };

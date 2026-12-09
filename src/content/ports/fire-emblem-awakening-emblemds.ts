@@ -24,9 +24,9 @@ export const fireEmblemAwakeningEmblemds: Port = {
   summary: "Fire Emblem Awakening is a tactical role-playing game developed by Intelligent Systems and published by Nintendo for the Nintendo 3DS. The game was released in Japan in April 2012, and North America and PAL regions in early 2013. It is an installment of the Fire Emblem series, and the first to be developed for the 3DS. The gameplay, like previous Fire Emblem games, focuses on the tactical movement of characters across a grid-based battlefield and fighting enemy units. Other features include the ability to build and foster relationships between characters to improve their abilities an",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-awakening.svg",
-    alt: "Fire Emblem Awakening (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/44/Fire_Emblem_Awakening_box_art.png",
+    alt: "Fire Emblem Awakening (box art)",
+    credit: "Wikipedia",
   },
 };

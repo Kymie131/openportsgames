@@ -25,9 +25,9 @@ export const infamousFirstLightPcEdition: Port = {
   summaryEs: "inFAMOUS: First Light es un videojuego de acción y aventura de 2014 publicado por Sony Computer Entertainment para PlayStation 4.",
   notes: "Fan-made source port of inFAMOUS: First Light. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de inFAMOUS: First Light. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/infamous-first-light.svg",
-    alt: "inFAMOUS: First Light (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/15/Infamous_First_Light_cover_art.jpg",
+    alt: "inFAMOUS: First Light (box art)",
+    credit: "Wikipedia",
   },
 };

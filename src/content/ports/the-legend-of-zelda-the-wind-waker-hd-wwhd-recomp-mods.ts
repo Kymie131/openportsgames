@@ -25,9 +25,9 @@ export const theLegendOfZeldaTheWindWakerHdWwhdRecompMods: Port = {
   summaryEs: "The Legend of Zelda: The Wind Waker HD es un videojuego de acción y aventura de 2013 publicado por Nintendo para Wii U.",
   notes: "Fan-made source port of The Legend of Zelda: The Wind Waker HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: The Wind Waker HD. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-the-wind-waker-hd.svg",
-    alt: "The Legend of Zelda: The Wind Waker HD (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
+    alt: "The Legend of Zelda: The Wind Waker HD (box art)",
+    credit: "Wikipedia",
   },
 };

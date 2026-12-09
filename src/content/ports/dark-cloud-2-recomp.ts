@@ -32,7 +32,7 @@ export const darkCloud2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Dark%20Cloud%202%20(USA)%20(v2.00).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dark%20Cloud%202%20(USA)%20(v2.00).png",
     alt: "Dark Cloud 2 (cover)",
     credit: "Box art",
   },

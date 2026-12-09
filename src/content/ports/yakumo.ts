@@ -53,7 +53,7 @@ export const yakumo: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Monster%20Hunter%20Portable%203rd%20(Japan,%20Korea).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Monster%20Hunter%20Portable%203rd%20(Japan,%20Korea).png",
     alt: "Monster Hunter Portable 3rd HD (cover)",
     credit: "Box art",
   },

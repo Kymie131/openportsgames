@@ -38,13 +38,13 @@ export const guiltyGearRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Guilty%20Gear%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Guilty%20Gear%20(Europe).png",
     alt: "Guilty Gear (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Guilty%20Gear%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Guilty%20Gear%20(Europe).png",
       alt: "Guilty Gear (screenshot)",
       credit: "Libretro",
     },

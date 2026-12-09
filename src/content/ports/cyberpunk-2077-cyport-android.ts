@@ -28,9 +28,9 @@ export const cyberpunk2077CyportAndroid: Port = {
   notes: "Fan-made source port of Cyberpunk 2077. Requires your own copy of the game.",
   notesEs:
     "Proyecto amateur: port del código fuente de Cyberpunk 2077. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/cyberpunk-2077.svg",
-    alt: "Cyberpunk 2077 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg",
+    alt: "Cyberpunk 2077 (box art)",
+    credit: "Wikipedia",
   },
 };

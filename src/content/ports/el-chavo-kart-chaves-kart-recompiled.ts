@@ -25,9 +25,9 @@ export const elChavoKartChavesKartRecompiled: Port = {
   summaryEs: "El Chavo Kart es un videojuego de carreras de 2014 publicado por Slang para Xbox 360.",
   notes: "Fan-made recompilation of El Chavo Kart. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de El Chavo Kart. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/el-chavo-kart.svg",
-    alt: "El Chavo Kart (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Elchavokartcover.jpg",
+    alt: "El Chavo Kart (box art)",
+    credit: "Wikipedia",
   },
 };

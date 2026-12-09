@@ -25,9 +25,9 @@ export const dsIgnitionRecomp: Port = {
   summaryEs: "Dead Space Ignition es un videojuego de estrategia de 2010 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Dead Space Ignition. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dead Space Ignition. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dead-space-ignition.svg",
-    alt: "Dead Space Ignition (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cc/Dead_Space_Ignition_Coverart.png",
+    alt: "Dead Space Ignition (box art)",
+    credit: "Wikipedia",
   },
 };

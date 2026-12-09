@@ -25,9 +25,9 @@ export const syndicateWarsRecomp: Port = {
   summaryEs: "Syndicate Wars es un videojuego de acción y aventura de 1996 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Syndicate Wars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Syndicate Wars. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/syndicate-wars.svg",
-    alt: "Syndicate Wars (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/ec/Syndicate_Wars_Coverart.png",
+    alt: "Syndicate Wars (box art)",
+    credit: "Wikipedia",
   },
 };

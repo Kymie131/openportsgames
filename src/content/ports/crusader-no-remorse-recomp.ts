@@ -25,9 +25,9 @@ export const crusaderNoRemorseRecomp: Port = {
   summaryEs: "Crusader: No Remorse es un videojuego de acción y aventura de 1995 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Crusader: No Remorse. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crusader: No Remorse. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/crusader-no-remorse.svg",
-    alt: "Crusader: No Remorse (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0b/Crusader_-_No_Remorse_cover.jpg",
+    alt: "Crusader: No Remorse (box art)",
+    credit: "Wikipedia",
   },
 };

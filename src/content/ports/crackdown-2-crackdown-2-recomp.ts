@@ -25,9 +25,9 @@ export const crackdown2Crackdown2Recomp: Port = {
   summaryEs: "Crackdown 2 es un videojuego desarrollado en exclusiva para Xbox 360, es la secuela del aclamado título de 2007 Crackdown. Gracias a su jugabilidad totalmente nueva e innovadora, su gigantesco mundo lleno de vida, sus mejorados gráficos cell shading e insuperables opciones multijugador, “Crackdown 2” está llamado a convertirse en el juego de acción más completo para Xbox 360. Han pasado 10 años desde que los Agentes genéticamente mejorados acabaran con la guerra de bandas en Pacific City.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/crackdown-2.svg",
-    alt: "Crackdown 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/31/Crackdown2Cover.jpg",
+    alt: "Crackdown 2 (box art)",
+    credit: "Wikipedia",
   },
 };

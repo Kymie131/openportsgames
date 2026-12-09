@@ -25,9 +25,9 @@ export const needForSpeedHotPursuit2NeedForSpeedHotPursuit2NativePcPort: Port = 
   summaryEs: "Need for Speed: Hot Pursuit 2 es un juego de carreras de 2002 desarrollado por EA Black Box y publicado por Electronic Arts. Se centra en persecuciones policiales y coches exóticos.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/need-for-speed-hot-pursuit-2.svg",
-    alt: "Need for Speed: Hot Pursuit 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/30/NFS_Hot_Pursuit_2_box_art.jpg",
+    alt: "Need for Speed: Hot Pursuit 2 (box art)",
+    credit: "Wikipedia",
   },
 };

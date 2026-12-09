@@ -25,9 +25,9 @@ export const castawayPc: Port = {
   summaryEs: "The Sims 2: Castaway es un videojuego de simulación de 2007 publicado por Electronic Arts para PlayStation 2.",
   notes: "Fan-made source port of The Sims 2: Castaway. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Sims 2: Castaway. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-sims-2-castaway.svg",
-    alt: "The Sims 2: Castaway (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/81/The_Sims_2_-_Castaway_Coverart.png",
+    alt: "The Sims 2: Castaway (box art)",
+    credit: "Wikipedia",
   },
 };

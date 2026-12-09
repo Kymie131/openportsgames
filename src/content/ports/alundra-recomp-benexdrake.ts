@@ -25,9 +25,9 @@ export const alundraRecompBenexdrake: Port = {
   summaryEs: "Alundra es un videojuego de acción y aventura de 1997 publicado por Psygnosis para PlayStation.",
   notes: "Fan-made source port of Alundra. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Alundra. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/alundra.svg",
-    alt: "Alundra (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9b/Alundra.jpg",
+    alt: "Alundra (box art)",
+    credit: "Wikipedia",
   },
 };

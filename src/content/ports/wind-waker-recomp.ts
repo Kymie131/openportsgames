@@ -26,13 +26,13 @@ export const windWakerRecomp: Port = {
   notesEs:
     "Recompilación estática de The Legend of Zelda: The Wind Waker (GameCube) a una app nativa. El jugador aporta su propia imagen de disco obtenida legalmente; el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20The%20Wind%20Waker%20(USA).png",
     alt: "The Legend of Zelda: The Wind Waker (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20The%20Wind%20Waker%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Legend%20of%20Zelda,%20The%20-%20The%20Wind%20Waker%20(USA).png",
       alt: "The Legend of Zelda: The Wind Waker (screenshot)",
       credit: "Libretro",
     },

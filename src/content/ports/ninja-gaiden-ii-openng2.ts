@@ -25,9 +25,9 @@ export const ninjaGaidenIiOpenng2: Port = {
   summaryEs: "Ninja Gaiden II es el segundo videojuego en tercera persona de la famosa y aclamada serie Ninja Gaiden. El juego fue creado por Tomonobu Itagaki y por Tecmo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ninja-gaiden-ii.svg",
-    alt: "Ninja Gaiden II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4f/Ninja_Gaiden_II.jpg",
+    alt: "Ninja Gaiden II (box art)",
+    credit: "Wikipedia",
   },
 };

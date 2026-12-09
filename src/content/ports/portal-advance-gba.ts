@@ -29,9 +29,9 @@ export const portalAdvanceGba: Port = {
     "GBA puzzle game inspired by Portal. The player controls a weighted companion cube and fires linked portals to cross each test chamber; it is a from-scratch clone, not a port of Valve's engine.",
   notesEs:
     "Juego de puzles para GBA inspirado en Portal. El jugador controla un cubo de compañía y dispara portales enlazados para superar cada cámara; es un clon desde cero, no un port del motor de Valve.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/portal.svg",
-    alt: "Portal (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/400/header.jpg",
+    alt: "Portal (box art)",
+    credit: "Steam",
   },
 };

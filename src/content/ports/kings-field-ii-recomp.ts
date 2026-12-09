@@ -26,8 +26,8 @@ export const kingsFieldIiRecomp: Port = {
   notes: "Fan-made source port of King's Field II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de King's Field II. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field-ii.svg",
-    alt: "King's Field II (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20II%20(Japan)%20(PlayStation%20the%20Best)%20(Rev%201).png",
+    alt: "King's Field II (box art)",
+    credit: "libretro",
   },
 };

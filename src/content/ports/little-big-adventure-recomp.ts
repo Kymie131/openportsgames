@@ -25,9 +25,9 @@ export const littleBigAdventureRecomp: Port = {
   summaryEs: "Little Big Adventure es un videojuego de acción y aventura de 1994 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Little Big Adventure. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Little Big Adventure. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/little-big-adventure.svg",
-    alt: "Little Big Adventure (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/83/Little_Big_Adventure.jpg",
+    alt: "Little Big Adventure (box art)",
+    credit: "Wikipedia",
   },
 };

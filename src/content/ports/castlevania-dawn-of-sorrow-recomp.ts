@@ -30,8 +30,8 @@ export const castlevaniaDawnOfSorrowRecomp: Port = {
   notesEs:
     "Recompilación estática AOT con shaders D3D12/Vulkan y parche PT-BR en memoria. Requiere tu propia ROM.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-dawn-of-sorrow.svg",
-    alt: "Castlevania: Dawn of Sorrow (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Castlevania%20-%20Dawn%20of%20Sorrow%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Castlevania: Dawn of Sorrow (box art)",
+    credit: "libretro",
   },
 };

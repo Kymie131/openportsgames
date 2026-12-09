@@ -26,9 +26,9 @@ export const shadowTowerAbyssStarRecomp: Port = {
   summaryEs: "Shadow Tower Abyss es un videojuego de rol de 2003 publicado por FromSoftware para PlayStation 2.",
   notes: "Fan-made recompilation of Shadow Tower Abyss. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Shadow Tower Abyss. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/shadow-tower-abyss.svg",
-    alt: "Shadow Tower Abyss (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/01/Shadow_Tower_Abyss.jpg",
+    alt: "Shadow Tower Abyss (box art)",
+    credit: "Wikipedia",
   },
 };

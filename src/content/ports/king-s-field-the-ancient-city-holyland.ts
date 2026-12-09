@@ -27,8 +27,8 @@ export const kingSFieldTheAncientCityHolyland: Port = {
   notes: "Fan-made decompilation of King's Field: The Ancient City. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de King's Field: The Ancient City. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field-the-ancient-city.svg",
-    alt: "King's Field: The Ancient City (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/King's%20Field%20-%20The%20Ancient%20City%20(USA).png",
+    alt: "King's Field: The Ancient City (box art)",
+    credit: "libretro",
   },
 };

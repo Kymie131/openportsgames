@@ -21,10 +21,10 @@ export const StarWarsEpisode1Racer: Port = {
       size: "83.4 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/star-wars-episode-1-racer.svg",
-    alt: "Star Wars Episode 1: Racer (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ae/SWracer.jpg",
+    alt: "Star Wars: Episode I - Racer (box art)",
+    credit: "Wikipedia",
   },
   notes: "Star Wars Episode 1 Racer Decompilation project.",
   notesEs: "Proyecto de decompilación de Star Wars Episode I: Racer.",

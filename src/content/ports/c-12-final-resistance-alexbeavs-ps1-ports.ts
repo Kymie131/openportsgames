@@ -25,9 +25,9 @@ export const c12FinalResistanceAlexbeavsPs1Ports: Port = {
   summaryEs: "C-12: Final Resistance es un videojuego de acción y aventura de 2001 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of C-12: Final Resistance. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de C-12: Final Resistance. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/c-12-final-resistance.svg",
-    alt: "C-12: Final Resistance (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8a/C-12_-_Final_Resistance_Coverart.png",
+    alt: "C-12: Final Resistance (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,8 +26,8 @@ export const inazumaEleven3Recomp: Port = {
   notes: "Fan-made source port of Inazuma Eleven 3: Sekai e no Chousen!! The Ogre. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Inazuma Eleven 3: Sekai e no Chousen!! The Ogre. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/inazuma-eleven-3-sekai-e-no-chousen-the-ogre.svg",
-    alt: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Inazuma%20Eleven%203%20-%20Sekai%20e%20no%20Chousen!!%20-%20The%20Ogre%20(Japan).png",
+    alt: "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre (box art)",
+    credit: "libretro",
   },
 };

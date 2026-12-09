@@ -39,8 +39,8 @@ export const valkyrieProfile2Pc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/valkyrie-profile-2-silmeria.svg",
-    alt: "Valkyrie Profile 2: Silmeria (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Valkyrie%20Profile%202%20-%20Silmeria%20(Europe,%20Australia).png",
+    alt: "Valkyrie Profile 2: Silmeria (box art)",
+    credit: "libretro",
   },
 };

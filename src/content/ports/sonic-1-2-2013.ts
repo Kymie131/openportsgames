@@ -52,7 +52,7 @@ export const sonic12: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA,%20Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Sonic%20The%20Hedgehog%20(USA,%20Europe).png",
     alt: "Sonic the Hedgehog / Sonic the Hedgehog 2 (cover)",
     credit: "Box art",
   },

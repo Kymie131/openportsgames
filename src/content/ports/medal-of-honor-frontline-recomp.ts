@@ -26,13 +26,13 @@ export const medalOfHonorFrontlineRecomp: Port = {
   notesEs:
     "Recompilación estática de Medal of Honor: Frontline (GameCube) con ReXGlue. Requiere el juego original.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Medal%20of%20Honor%20-%20Frontline%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Medal%20of%20Honor%20-%20Frontline%20(Europe).png",
     alt: "Medal of Honor: Frontline (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Snaps/Medal%20of%20Honor%20-%20Frontline%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Medal%20of%20Honor%20-%20Frontline%20(Europe).png",
       alt: "Medal of Honor: Frontline (screenshot)",
       credit: "Libretro",
     },

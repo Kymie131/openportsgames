@@ -26,9 +26,9 @@ export const superSmashBrosMeleeAimelee: Port = {
   summaryEs: "Super Smash Bros. Melee es un videojuego de lucha de 2001 publicado por Nintendo para GameCube.",
   notes: "Fan-made source port of Super Smash Bros. Melee. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. Melee. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-smash-bros-melee.svg",
-    alt: "Super Smash Bros. Melee (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/75/Super_Smash_Bros_Melee_box_art.png",
+    alt: "Super Smash Bros. Melee (box art)",
+    credit: "Wikipedia",
   },
 };

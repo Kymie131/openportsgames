@@ -48,7 +48,7 @@ export const fearEffect2RetroHelixRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Fear%20Effect%202%20-%20Retro%20Helix%20(Europe)%20(En,Fr,De).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Fear%20Effect%202%20-%20Retro%20Helix%20(Europe)%20(En,Fr,De).png",
     alt: "Fear Effect 2: Retro Helix (box art)",
     credit: "Box art",
   },

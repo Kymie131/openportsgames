@@ -25,9 +25,9 @@ export const callOfDutyBlackOpsIiBo2360Nx: Port = {
   summaryEs: "Call of Duty: Black Ops II es un shooter en primera persona de 2012 desarrollado por Treyarch y publicado por Activision. Su campaña abarca la Guerra Fría y una guerra de drones en 2025.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops-ii.svg",
-    alt: "Call of Duty: Black Ops II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Call_of_Duty_Black_Ops_II_box_artwork.png",
+    alt: "Call of Duty: Black Ops II (box art)",
+    credit: "Wikipedia",
   },
 };

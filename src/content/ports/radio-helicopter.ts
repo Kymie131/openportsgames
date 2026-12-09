@@ -24,9 +24,9 @@ export const RadioHelicopter: Port = {
   summary: "Radio Helicopter is the European release of MiniCopter: Adventure Flight, a 2008 RC helicopter simulation developed by Sonic Powered for the Wii.",
   summaryEs: "Radio Helicopter es la versión europea de MiniCopter: Adventure Flight, una simulación de helicópteros RC de 2008 desarrollada por Sonic Powered para Wii.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/radio-helicopter.svg",
-    alt: "Radio Helicopter (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Radio%20Helicopter%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Radio Helicopter (box art)",
+    credit: "libretro",
   },
   notes: "A work-in-progress matching decompilation of Radio Helicopter.",
   notesEs: "Decompilación que coincide de Radio Helicopter, en desarrollo.",

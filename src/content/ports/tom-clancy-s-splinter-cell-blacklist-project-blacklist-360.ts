@@ -26,9 +26,9 @@ export const tomClancySSplinterCellBlacklistProjectBlacklist360: Port = {
   summaryEs: "Tom Clancy's Splinter Cell: Blacklist es un videojuego de acción y aventura de 2013 publicado por Ubisoft para Xbox 360.",
   notes: "Fan-made recompilation of Tom Clancy's Splinter Cell: Blacklist. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tom Clancy's Splinter Cell: Blacklist. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tom-clancy-s-splinter-cell-blacklist.svg",
-    alt: "Tom Clancy's Splinter Cell: Blacklist (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png",
+    alt: "Tom Clancy's Splinter Cell: Blacklist (box art)",
+    credit: "Wikipedia",
   },
 };

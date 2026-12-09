@@ -49,9 +49,9 @@ export const doomPlaystationClassicCoreEngines: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom-playstation.svg",
-    alt: "Doom (PlayStation) (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Doom%20(Europe)%20(EDC).png",
+    alt: "Doom (PlayStation) (box art)",
+    credit: "libretro",
   },
   notes: "Doom (Playstation) (id Software, 1995) for Android (source port). Latest release: 3.5.0. Needs your own copy of the game (.bin and .cue files).",
   notesEs: "Doom (Playstation) (id Software, 1995) para Android (port de código). Última release: 3.5.0. Necesita tu propia copia del juego.",

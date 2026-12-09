@@ -25,9 +25,9 @@ export const usReleaseOfFinalFantasyVi: Port = {
   summaryEs: "Final Fantasy III es un videojuego de rol de 2006 publicado por Square Enix para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy III. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-iii.svg",
-    alt: "Final Fantasy III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/86/Ff3cover.jpg",
+    alt: "Final Fantasy III (box art)",
+    credit: "Wikipedia",
   },
 };

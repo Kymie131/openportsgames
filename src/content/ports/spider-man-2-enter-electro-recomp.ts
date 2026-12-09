@@ -48,13 +48,13 @@ export const spiderMan2EnterElectroRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Spider-Man%202%20-%20Enter%20-%20Electro%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spider-Man%202%20-%20Enter%20-%20Electro%20(Europe).png",
     alt: "Spider-Man 2: Enter Electro (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Spider-Man%202%20-%20Enter%20-%20Electro%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Spider-Man%202%20-%20Enter%20-%20Electro%20(Europe).png",
       alt: "Spider-Man 2: Enter Electro (screenshot)",
       credit: "Libretro",
     },

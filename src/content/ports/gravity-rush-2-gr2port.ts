@@ -25,9 +25,9 @@ export const gravityRush2Gr2port: Port = {
   summaryEs: "Gravity Rush 2 es un videojuego de acción y aventura de 2017 publicado por SIE Japan Studio para PlayStation 4.",
   notes: "Fan-made source port of Gravity Rush 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gravity Rush 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gravity-rush-2.svg",
-    alt: "Gravity Rush 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/94/Gravity_Rush_2.jpg",
+    alt: "Gravity Rush 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,8 +26,8 @@ export const snatcherSegaCd: Port = {
   notes: "Fan-made source port of Snatcher. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Snatcher. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/snatcher.svg",
-    alt: "Snatcher (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega-CD_-_Sega_CD/master/Named_Boxarts/Snatcher%20(Europe).png",
+    alt: "Snatcher (box art)",
+    credit: "libretro",
   },
 };

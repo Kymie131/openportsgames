@@ -29,13 +29,13 @@ export const aceCombatXRecomp: Port = {
   notesEs:
     "Listado en el índice comunitario PortsDR, sin repositorio público. Necesitas el juego original.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Boxarts/Ace%20Combat%20X%20-%20Skies%20of%20Deception%20(Europe)%20(En,Ja,Fr,De,Es,It,Ko).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Ace%20Combat%20X%20-%20Skies%20of%20Deception%20(Europe)%20(En,Ja,Fr,De,Es,It,Ko).png",
     alt: "Ace Combat X: Skies of Deception (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%20Portable/Named_Snaps/Ace%20Combat%20X%20-%20Skies%20of%20Deception%20(Europe)%20(En,Ja,Fr,De,Es,It,Ko).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Ace%20Combat%20X%20-%20Skies%20of%20Deception%20(Europe)%20(En,Ja,Fr,De,Es,It,Ko).png",
       alt: "Ace Combat X: Skies of Deception (screenshot)",
       credit: "Libretro",
     },

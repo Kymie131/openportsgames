@@ -38,8 +38,8 @@ export const twistedMetalBlackPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/twisted-metal-black.svg",
-    alt: "Twisted Metal: Black (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Twisted%20Metal%20-%20Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Twisted Metal: Black (box art)",
+    credit: "libretro",
   },
 };

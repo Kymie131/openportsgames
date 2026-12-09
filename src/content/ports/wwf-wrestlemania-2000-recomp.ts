@@ -26,13 +26,13 @@ export const wwfWrestlemania2000Recomp: Port = {
   notesEs:
     "Recompilación estática de WWF WrestleMania 2000 (N64) con N64Recomp y el renderizador RT64. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/WWF%20WrestleMania%202000%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/WWF%20WrestleMania%202000%20(Europe).png",
     alt: "WWF WrestleMania 2000 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/WWF%20WrestleMania%202000%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/WWF%20WrestleMania%202000%20(Europe).png",
       alt: "WWF WrestleMania 2000 (screenshot)",
       credit: "Libretro",
     },

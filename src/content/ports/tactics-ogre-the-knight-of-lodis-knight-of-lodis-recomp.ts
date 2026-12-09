@@ -26,9 +26,9 @@ export const tacticsOgreTheKnightOfLodisKnightOfLodisRecomp: Port = {
   summaryEs: "Tactics Ogre: The Knight of Lodis es un videojuego de estrategia de 2001 publicado por Atlus para Game Boy Advance.",
   notes: "Fan-made recompilation of Tactics Ogre: The Knight of Lodis. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tactics Ogre: The Knight of Lodis. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tactics-ogre-the-knight-of-lodis.svg",
-    alt: "Tactics Ogre: The Knight of Lodis (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f0/TacticsTKOL.jpg",
+    alt: "Tactics Ogre: The Knight of Lodis (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const dissidia012FinalFantasyDissidia012Pc: Port = {
   summaryEs: "Dissidia 012 Final Fantasy es un videojuego de lucha de 2011 publicado por Square Enix para PlayStation Portable.",
   notes: "Fan-made source port of Dissidia 012 Final Fantasy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dissidia 012 Final Fantasy. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dissidia-012-final-fantasy.svg",
-    alt: "Dissidia 012 Final Fantasy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Dissidia_Duodecim_012_Final_Fantasy.png",
+    alt: "Dissidia 012 Final Fantasy (box art)",
+    credit: "Wikipedia",
   },
 };

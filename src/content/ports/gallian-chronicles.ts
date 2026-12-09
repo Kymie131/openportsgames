@@ -29,9 +29,9 @@ export const gallianChronicles: Port = {
     "Native Windows ports of Valkyria Chronicles II and III from the PSP versions, built with PSPRecomp and PortableKit. The launcher sets up both games from your own disc images. Latest release: v0.9.5b.",
   notesEs:
     "Ports nativos para Windows de Valkyria Chronicles II y III desde las versiones de PSP, hechos con PSPRecomp y PortableKit. El launcher prepara ambos juegos desde tus propias imágenes de disco. Última release: v0.9.5b.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/valkyria-chronicles-ii.svg",
-    alt: "Valkyria Chronicles II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Valkyria_Chronicles_II.jpg",
+    alt: "Valkyria Chronicles II (box art)",
+    credit: "Wikipedia",
   },
 };

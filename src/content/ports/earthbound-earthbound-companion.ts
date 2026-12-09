@@ -25,9 +25,9 @@ export const earthboundEarthboundCompanion: Port = {
   summaryEs: "EarthBound es un videojuego de rol de 1994 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made recompilation of EarthBound. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de EarthBound. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/earthbound.svg",
-    alt: "EarthBound (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/EarthBound_Box.jpg",
+    alt: "EarthBound (box art)",
+    credit: "Wikipedia",
   },
 };

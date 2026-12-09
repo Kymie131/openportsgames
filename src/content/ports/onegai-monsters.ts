@@ -23,9 +23,9 @@ export const OnegaiMonsters: Port = {
   summary: "Onegai Monsters is a 1999 monster-raising role-playing game developed and published by Bottom Up for the Nintendo 64 in Japan.",
   summaryEs: "Onegai Monsters es un videojuego de rol y crianza de monstruos de 1999 desarrollado y publicado por Bottom Up para Nintendo 64 en Japón.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/onegai-monsters.svg",
-    alt: "Onegai Monsters (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Onegai%20Monsters%20(Japan).png",
+    alt: "Onegai Monsters (box art)",
+    credit: "libretro",
   },
   notes: "Decompilation of Onegai Monsters (Other).",
   notesEs: "Decompilación de Onegai Monsters (Other).",

@@ -27,8 +27,8 @@ export const tekkenDarkResurrectionPspRecomp: Port = {
   notes: "Fan-made recompilation of Tekken: Dark Resurrection. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tekken: Dark Resurrection. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tekken-dark-resurrection.svg",
-    alt: "Tekken: Dark Resurrection (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Tekken%20-%20Dark%20Resurrection%20(Asia)%20(En)%20(v1.02).png",
+    alt: "Tekken: Dark Resurrection (box art)",
+    credit: "libretro",
   },
 };

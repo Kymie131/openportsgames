@@ -25,9 +25,9 @@ export const pokemonScarletVioletPokinative: Port = {
   summaryEs: "Pokémon Scarlet & Violet es un videojuego de rol de 2022 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Pokémon Scarlet & Violet. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Scarlet & Violet. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-scarlet-violet.svg",
-    alt: "Pokémon Scarlet & Violet (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/Pok%C3%A9mon_Scarlet_and_Violet_banner.png",
+    alt: "Pokémon Scarlet & Violet (box art)",
+    credit: "Wikipedia",
   },
 };

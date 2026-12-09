@@ -21,7 +21,7 @@ export const DoshinTheGiant: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Doshin%20the%20Giant%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Doshin%20the%20Giant%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Doshin the Giant (box art)",
     credit: "Box art",
   },

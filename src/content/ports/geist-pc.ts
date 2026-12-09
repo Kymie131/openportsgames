@@ -26,8 +26,8 @@ export const geistPc: Port = {
   notes: "Native Windows port via static recompilation, built from your own disc, with up to 8x resolution, texture packs and keyboard/mouse support.",
   notesEs: "Port nativo para Windows por recompilación estática, creado desde tu propio disco, con hasta 8x de resolución, paquetes de texturas y ratón/teclado.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/geist.svg",
-    alt: "Geist (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Geist%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Geist (box art)",
+    credit: "libretro",
   },
 };

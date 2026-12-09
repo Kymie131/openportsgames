@@ -38,8 +38,8 @@ export const vigilante8Vigilante8Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/vigilante-8.svg",
-    alt: "Vigilante 8 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vigilante%208%20(Europe).png",
+    alt: "Vigilante 8 (box art)",
+    credit: "libretro",
   },
 };

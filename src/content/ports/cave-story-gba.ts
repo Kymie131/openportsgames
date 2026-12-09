@@ -29,9 +29,9 @@ export const caveStoryGba: Port = {
     "GBA port of the Cave Story Mega Drive homebrew by andwn. The whole game is playable, with the original and SNES-style soundtracks, save support and GBA button mapping; release GBA0.90b still has minor graphical bugs.",
   notesEs:
     "Port para GBA del homebrew Cave Story Mega Drive de andwn. El juego completo es jugable, con la banda sonora original y la de estilo SNES, guardado y controles de GBA; la versión GBA0.90b aún tiene pequeños fallos gráficos.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/cave-story.svg",
-    alt: "Cave Story (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/83/Cave_Story_title_screen.png",
+    alt: "Cave Story (box art)",
+    credit: "Wikipedia",
   },
 };

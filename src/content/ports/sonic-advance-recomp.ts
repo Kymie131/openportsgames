@@ -34,7 +34,7 @@ export const sonicAdvanceRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Advance/Named_Boxarts/Sonic%20Advance%20(USA)%20(En,Ja).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%20(USA)%20(En,Ja).png",
     alt: "Sonic Advance (box art)",
     credit: "Box art",
   },

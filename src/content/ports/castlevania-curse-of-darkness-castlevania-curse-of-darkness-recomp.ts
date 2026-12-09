@@ -38,8 +38,8 @@ export const castlevaniaCurseOfDarknessCastlevaniaCurseOfDarknessRecomp: Port = 
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-curse-of-darkness.svg",
-    alt: "Castlevania: Curse of Darkness (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Castlevania%20-%20Curse%20of%20Darkness%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Castlevania: Curse of Darkness (box art)",
+    credit: "libretro",
   },
 };

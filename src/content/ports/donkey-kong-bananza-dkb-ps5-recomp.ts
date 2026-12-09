@@ -25,9 +25,9 @@ export const donkeyKongBananzaDkbPs5Recomp: Port = {
   summaryEs: "BananzaNative es un fork de Hookshot que ejecuta Donkey Kong Bananza y Mario Kart World (Nintendo Switch 2) de forma nativa en Linux x86-64. Sigue al Hookshot original y no incluye archivos del juego.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-bananza.svg",
-    alt: "Donkey Kong Bananza (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png",
+    alt: "Donkey Kong Bananza (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,9 +26,9 @@ export const wantedWeaponsOfFateXbox360Recompilation: Port = {
   summaryEs: "Wanted: Weapons of Fate es un videojuego de disparos de 2009 publicado por Warner Bros. Interactive Entertainment para Xbox 360.",
   notes: "Fan-made recompilation of Wanted: Weapons of Fate. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Wanted: Weapons of Fate. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wanted-weapons-of-fate.svg",
-    alt: "Wanted: Weapons of Fate (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b0/Wanted_Weapons_of_Fate_Cover.jpg",
+    alt: "Wanted: Weapons of Fate (box art)",
+    credit: "Wikipedia",
   },
 };

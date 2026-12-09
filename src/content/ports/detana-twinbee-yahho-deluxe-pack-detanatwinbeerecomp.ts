@@ -25,9 +25,9 @@ export const detanaTwinbeeYahhoDeluxePackDetanatwinbeerecomp: Port = {
   summaryEs: "Detana TwinBee Yahho! Deluxe Pack es un videojuego de acción y aventura de 1995 publicado por Konami para PlayStation.",
   notes: "Fan-made source port of Detana TwinBee Yahho! Deluxe Pack. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Detana TwinBee Yahho! Deluxe Pack. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/detana-twinbee-yahho-deluxe-pack.svg",
-    alt: "Detana TwinBee Yahho! Deluxe Pack (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b2/PS1_Detana_TwinBee_Yahho%21_Deluxe_Pack_cover_art.jpg",
+    alt: "Detana TwinBee Yahho! Deluxe Pack (box art)",
+    credit: "Wikipedia",
   },
 };

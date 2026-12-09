@@ -26,8 +26,8 @@ export const pikminPikminPs3Port: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pikmin.svg",
-    alt: "Pikmin (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Pikmin%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Pikmin (box art)",
+    credit: "libretro",
   },
 };

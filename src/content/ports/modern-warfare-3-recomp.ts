@@ -29,9 +29,9 @@ export const modernWarfare3Recomp: Port = {
     "Static recompilation of the Xbox 360 version for Windows, Linux and Android. Requires your own disc.",
   notesEs:
     "Recompilación estática de la versión de Xbox 360 para Windows, Linux y Android. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-modern-warfare-3.svg",
-    alt: "Call of Duty: Modern Warfare 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bf/Call_of_Duty_Modern_Warfare_3_box_art.png",
+    alt: "Call of Duty: Modern Warfare 3 (box art)",
+    credit: "Wikipedia",
   },
 };

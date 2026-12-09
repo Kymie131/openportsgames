@@ -25,9 +25,9 @@ export const wwe2k14Wwe2k14RecompJarrodfeng: Port = {
   summaryEs: "WWE 2K14 es un videojuego de lucha libre profesional desarrollado por Yuke's y Visual Concepts y publicado por 2K Sports, que está disponible para las consolas PlayStation 3 y Xbox 360. Es el primer juego publicado por 2K Sports desde que Take-Two consiguió la licencia de THQ tras su quiebra. Es una secuela de WWE '13 y el primer juego de la serie WWE 2K. Fue lanzado el 29 de octubre de 2013 en Norteamérica y el 1 de noviembre en Europa, al igual que en Sudamérica.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wwe-2k14.svg",
-    alt: "WWE 2K14 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/ec/WWE_2K14_cover.jpg",
+    alt: "WWE 2K14 (box art)",
+    credit: "Wikipedia",
   },
 };

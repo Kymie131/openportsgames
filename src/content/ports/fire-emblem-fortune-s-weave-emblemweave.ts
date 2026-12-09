@@ -25,9 +25,9 @@ export const fireEmblemFortuneSWeaveEmblemweave: Port = {
   summaryEs: "Fire Emblem: Fortune's Weave es un videojuego de estrategia de 2026 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Fire Emblem: Fortune's Weave. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fire Emblem: Fortune's Weave. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-fortune-s-weave.svg",
-    alt: "Fire Emblem: Fortune's Weave (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Fire_Emblem_Fortune%27s_Weave_cover.jpg",
+    alt: "Fire Emblem: Fortune's Weave (box art)",
+    credit: "Wikipedia",
   },
 };

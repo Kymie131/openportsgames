@@ -24,9 +24,9 @@ export const novaTheSquirrelNes: Port = {
   summary: "Nova the Squirrel (NES) is a 2019 homebrew platform game for the Nintendo Entertainment System, developed by NovaSquirrel.",
   summaryEs: "Nova the Squirrel (NES) es un juego de plataformas homebrew de 2019 para Nintendo Entertainment System, desarrollado por NovaSquirrel.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/nova-the-squirrel.svg",
-    alt: "Nova the Squirrel (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Nova%20the%20Squirrel%20(2018-06-03)(NovaSquirrel)%5BBuild%201074%5D.png",
+    alt: "Nova the Squirrel (box art)",
+    credit: "libretro",
   },
   notes: "Nova the Squirrel (Homebrew, 2019) running on nes through source port. Latest release: v1.0.6a. You need your own copy of the game.",
   notesEs: "Nova the Squirrel (Homebrew, 2019) en nes mediante port de código. Última release: v1.0.6a. Necesitas tu propia copia del juego.",

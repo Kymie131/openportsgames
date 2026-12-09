@@ -25,9 +25,9 @@ export const pokepark2WondersBeyondPokepark2Wiicompiled: Port = {
   summaryEs: "PokéPark 2: Wonders Beyond es un juego de acción y aventura de 2011 desarrollado por Creatures Inc. y publicado por Nintendo para Wii. Pikachu y sus amigos exploran PokéPark para rescatar a Pokémon desaparecidos.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokepark-2-wonders-beyond.svg",
-    alt: "PokéPark 2: Wonders Beyond (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9Park_2_-_Wonders_Beyond_cover.png",
+    alt: "PokéPark 2: Wonders Beyond (box art)",
+    credit: "Wikipedia",
   },
 };

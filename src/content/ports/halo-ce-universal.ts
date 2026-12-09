@@ -26,7 +26,7 @@ export const haloCeUniversal: Port = {
   notesEs:
     "Port nativo basado en decompilación de Halo: Combat Evolved (Xbox) para Windows, Linux y Android. El jugador aporta su propia imagen de disco de Xbox obtenida legalmente; el repositorio no incluye contenido del juego. La build de Android es para arm64 con OpenGL ES 3 y SDL3, requiere Android 9 o superior y se juega mejor con un mando Bluetooth o USB; el multijugador por system link funciona entre Windows, Linux y Android.",
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Halo%20-%20Combat%20Evolved%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Halo%20-%20Combat%20Evolved%20(USA).png",
     alt: "Halo: Combat Evolved (box art)",
     credit: "Box art",
   },

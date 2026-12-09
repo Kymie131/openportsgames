@@ -33,7 +33,7 @@ export const linksAwakeningDxHdSwitch: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Game%20Boy%20Color/Named_Boxarts/Legend%20of%20Zelda,%20The%20-%20Link%27s%20Awakening%20DX%20(USA,%20Europe)%20(Rev%202)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Legend%20of%20Zelda,%20The%20-%20Link%27s%20Awakening%20DX%20(USA,%20Europe)%20(Rev%202)%20(SGB%20Enhanced)%20(GB%20Compatible).png",
     alt: "The Legend of Zelda: Link's Awakening DX (box art)",
     credit: "libretro",
   },

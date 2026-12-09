@@ -26,8 +26,8 @@ export const psxSpiderMan: Port = {
   notes: "Fan-made source port of Spider Man. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Spider Man. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/spider-man.svg",
-    alt: "Spider Man (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spider-Man%20(Europe).png",
+    alt: "Spider Man (box art)",
+    credit: "libretro",
   },
 };

@@ -31,7 +31,7 @@ export const jfryyReshadowtower: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Shadow%20Tower%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Shadow%20Tower%20(USA).png",
     alt: "Shadow Tower (box art)",
     credit: "libretro",
   },

@@ -26,9 +26,9 @@ export const sleepingDogsNintendoSwitchPort: Port = {
   summaryEs: "Sleeping Dogs es un videojuego de acción y aventura de 2012 publicado por Square Enix para Xbox 360.",
   notes: "Fan-made source port of Sleeping Dogs. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Sleeping Dogs. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sleeping-dogs.svg",
-    alt: "Sleeping Dogs (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/202170/header.jpg",
+    alt: "Sleeping Dogs (box art)",
+    credit: "Steam",
   },
 };

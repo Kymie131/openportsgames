@@ -26,9 +26,9 @@ export const destructionDerby2Dd2PsxDecomp: Port = {
   summaryEs: "Destruction Derby 2 es un videojuego de carreras de 1996 publicado por Psygnosis para PlayStation.",
   notes: "Fan-made source port of Destruction Derby 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Destruction Derby 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/destruction-derby-2.svg",
-    alt: "Destruction Derby 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/03/Destruction_Derby_2_Coverart.png",
+    alt: "Destruction Derby 2 (box art)",
+    credit: "Wikipedia",
   },
 };

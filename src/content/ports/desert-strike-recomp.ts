@@ -26,8 +26,8 @@ export const desertStrikeRecomp: Port = {
   notes: "Fan-made source port of Desert Strike: Return to the Gulf. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Desert Strike: Return to the Gulf. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/desert-strike-return-to-the-gulf.svg",
-    alt: "Desert Strike: Return to the Gulf (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Desert%20Strike%20-%20Return%20to%20the%20Gulf%20(Europe).png",
+    alt: "Desert Strike: Return to the Gulf (box art)",
+    credit: "libretro",
   },
 };

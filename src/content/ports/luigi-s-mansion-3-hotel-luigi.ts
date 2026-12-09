@@ -26,9 +26,9 @@ export const luigiSMansion3HotelLuigi: Port = {
   summaryEs: "Luigi's Mansion 3 es un videojuego de acción y aventura de 2019 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Luigi's Mansion 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Luigi's Mansion 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/luigi-s-mansion-3.svg",
-    alt: "Luigi's Mansion 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/38/Luigi%27s_Mansion_3.jpg",
+    alt: "Luigi's Mansion 3 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const marioKartDsMkdsrust: Port = {
   summaryEs: "Mario Kart DS es un videojuego de carreras de 2005 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of Mario Kart DS. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Kart DS. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-ds.svg",
-    alt: "Mario Kart DS (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/86/Mario_Kart_DS_cover.jpg",
+    alt: "Mario Kart DS (box art)",
+    credit: "Wikipedia",
   },
 };

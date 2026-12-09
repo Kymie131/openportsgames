@@ -25,9 +25,9 @@ export const pinballNs: Port = {
   summaryEs: "Pokémon Pinball es un videojuego de rol de 1999 publicado por Nintendo para Game Boy Color.",
   notes: "Fan-made source port of Pokémon Pinball. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Pinball. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-pinball.svg",
-    alt: "Pokémon Pinball (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Pok%C3%A9mon_Pinball_Coverart.png",
+    alt: "Pokémon Pinball (box art)",
+    credit: "Wikipedia",
   },
 };

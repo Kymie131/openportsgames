@@ -25,9 +25,9 @@ export const marvelVsCapcomClashOfSuperHeroesRecomp: Port = {
   summaryEs: "Marvel vs. Capcom: Clash of Super Heroes es un videojuego de lucha de 1998 publicado por Capcom para Arcade.",
   notes: "Fan-made source port of Marvel vs. Capcom: Clash of Super Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Marvel vs. Capcom: Clash of Super Heroes. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/marvel-vs-capcom-clash-of-super-heroes.svg",
-    alt: "Marvel vs. Capcom: Clash of Super Heroes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b7/MvC_Cover_Art.png",
+    alt: "Marvel vs. Capcom: Clash of Super Heroes (box art)",
+    credit: "Wikipedia",
   },
 };

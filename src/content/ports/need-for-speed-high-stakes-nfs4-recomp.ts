@@ -25,9 +25,9 @@ export const needForSpeedHighStakesNfs4Recomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/need-for-speed-high-stakes.svg",
-    alt: "Need for Speed: High Stakes (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e2/NFS_High_Stakes_box.jpg",
+    alt: "Need for Speed: High Stakes (box art)",
+    credit: "Wikipedia",
   },
 };

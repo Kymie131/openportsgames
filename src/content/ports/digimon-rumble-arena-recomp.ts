@@ -25,9 +25,9 @@ export const digimonRumbleArenaRecomp: Port = {
   summaryEs: "Digimon Rumble Arena es un videojuego de acción y aventura de 2001 publicado por Bandai para PlayStation.",
   notes: "Fan-made source port of Digimon Rumble Arena. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon Rumble Arena. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/digimon-rumble-arena.svg",
-    alt: "Digimon Rumble Arena (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/56/Digimon_Rumble_Arena_cover.png",
+    alt: "Digimon Rumble Arena (box art)",
+    credit: "Wikipedia",
   },
 };

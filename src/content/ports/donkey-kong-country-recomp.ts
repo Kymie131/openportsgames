@@ -25,9 +25,9 @@ export const donkeyKongCountryRecomp: Port = {
   summaryEs: "Donkey Kong Country es un videojuego de plataformas de 1994 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made source port of Donkey Kong Country. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-country.svg",
-    alt: "Donkey Kong Country (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Donkey_Kong_Country_SNES_cover.png",
+    alt: "Donkey Kong Country (box art)",
+    credit: "Wikipedia",
   },
 };

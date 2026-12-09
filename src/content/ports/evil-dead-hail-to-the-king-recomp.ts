@@ -25,9 +25,9 @@ export const evilDeadHailToTheKingRecomp: Port = {
   summaryEs: "Evil Dead: Hail to the King es un videojuego de acción y aventura de 2000 publicado por THQ para PlayStation.",
   notes: "Fan-made source port of Evil Dead: Hail to the King. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Evil Dead: Hail to the King. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/evil-dead-hail-to-the-king.svg",
-    alt: "Evil Dead: Hail to the King (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ac/Evil_Dead_-_Hail_to_the_King_Coverart.png",
+    alt: "Evil Dead: Hail to the King (box art)",
+    credit: "Wikipedia",
   },
 };

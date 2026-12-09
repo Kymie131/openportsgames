@@ -25,9 +25,9 @@ export const ssx3OriginalXboxSsx3RecompApexjcl: Port = {
   summaryEs: "SSX 3 es un videojuego de acción y aventura de 2003 publicado por EA Sports Big para Xbox.",
   notes: "Fan-made source port of SSX 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de SSX 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ssx-3.svg",
-    alt: "SSX 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
+    alt: "SSX 3 (box art)",
+    credit: "Wikipedia",
   },
 };

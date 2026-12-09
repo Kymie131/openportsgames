@@ -26,8 +26,8 @@ export const harryPotterAndThePrisonerOfAzkabanHp3Recompiled: Port = {
   notes: "Fan-made source port of Harry Potter and the Prisoner of Azkaban. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Harry Potter and the Prisoner of Azkaban. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-prisoner-of-azkaban.svg",
-    alt: "Harry Potter and the Prisoner of Azkaban (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Harry%20Potter%20and%20the%20Prisoner%20of%20Azkaban%20(Europe)%20(En,Fr,De,Es,It,Nl,Sv).png",
+    alt: "Harry Potter and the Prisoner of Azkaban (box art)",
+    credit: "libretro",
   },
 };

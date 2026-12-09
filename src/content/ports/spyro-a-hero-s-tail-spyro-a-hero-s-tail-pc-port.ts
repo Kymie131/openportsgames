@@ -26,9 +26,9 @@ export const spyroAHeroSTailSpyroAHeroSTailPcPort: Port = {
   summaryEs: "Spyro: A Hero's Tail es un videojuego de plataformas de 2004 publicado por Vivendi Universal Games para GameCube.",
   notes: "Fan-made source port of Spyro: A Hero's Tail. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Spyro: A Hero's Tail. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/spyro-a-hero-s-tail.svg",
-    alt: "Spyro: A Hero's Tail (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/Spyro_-_A_Hero%27s_Tail_Coverart.jpg",
+    alt: "Spyro: A Hero's Tail (box art)",
+    credit: "Wikipedia",
   },
 };

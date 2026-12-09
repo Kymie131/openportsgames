@@ -25,9 +25,9 @@ export const wcwNwoRevengeTurnbuckleDive: Port = {
   summaryEs: "WCW/nWo Revenge es un videojuego de lucha de 1998 publicado por THQ para Nintendo 64.",
   notes: "Fan-made source port of WCW/nWo Revenge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de WCW/nWo Revenge. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wcw-nwo-revenge.svg",
-    alt: "WCW/nWo Revenge (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1d/WCWnWoRevengebox.jpg",
+    alt: "WCW/nWo Revenge (box art)",
+    credit: "Wikipedia",
   },
 };

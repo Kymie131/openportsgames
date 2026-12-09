@@ -25,9 +25,9 @@ export const fightNightRound2Pc: Port = {
   summaryEs: "Fight Night Round 2 es un videojuego de deportes de 2005 publicado por EA Sports para Xbox.",
   notes: "Fan-made recompilation of Fight Night Round 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Fight Night Round 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fight-night-round-2.svg",
-    alt: "Fight Night Round 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Fight_night_round_2_neutral_cover.jpg",
+    alt: "Fight Night Round 2 (box art)",
+    credit: "Wikipedia",
   },
 };

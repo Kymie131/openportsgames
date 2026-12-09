@@ -28,7 +28,7 @@ export const parasiteEveIiDecomp: Port = {
   notesEs:
     "Decompilación completada de la versión USA de Parasite Eve II (PlayStation). Código de investigación; requiere archivos del juego de una copia que poseas.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Parasite%20Eve%20II%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Parasite%20Eve%20II%20(USA).png",
     alt: "Parasite Eve II (box art)",
     credit: "Box art",
   },

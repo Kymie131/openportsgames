@@ -25,9 +25,9 @@ export const teamBuddiesRevivalPc: Port = {
   summaryEs: "Team Buddies es un videojuego de estrategia de 2000 publicado por Psygnosis para PlayStation.",
   notes: "Fan-made source port of Team Buddies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Team Buddies. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/team-buddies.svg",
-    alt: "Team Buddies (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Team_Buddies_Cover_Art.jpg",
+    alt: "Team Buddies (box art)",
+    credit: "Wikipedia",
   },
 };

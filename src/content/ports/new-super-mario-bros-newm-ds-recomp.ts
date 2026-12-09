@@ -25,9 +25,9 @@ export const newSuperMarioBrosNewmDsRecomp: Port = {
   summaryEs: "New Super Mario Bros. es un videojuego de plataformas de 2006 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of New Super Mario Bros.. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de New Super Mario Bros.. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/new-super-mario-bros.svg",
-    alt: "New Super Mario Bros. (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/db/NewSuperMarioBrothers.jpg",
+    alt: "New Super Mario Bros. (box art)",
+    credit: "Wikipedia",
   },
 };

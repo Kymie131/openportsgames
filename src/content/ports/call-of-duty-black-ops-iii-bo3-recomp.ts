@@ -25,9 +25,9 @@ export const callOfDutyBlackOpsIiiBo3Recomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/call-of-duty-black-ops-iii.svg",
-    alt: "Call of Duty: Black Ops III (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg",
+    alt: "Call of Duty: Black Ops III (box art)",
+    credit: "Wikipedia",
   },
 };

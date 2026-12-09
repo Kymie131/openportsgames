@@ -49,7 +49,7 @@ export const descentAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Descent%20(1995).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Descent%20(1995).png",
     alt: "Descent (box art)",
     credit: "Box art",
   },

@@ -25,9 +25,9 @@ export const newSuperMarioBrosWiiNsmbWiiRecompiled: Port = {
   summaryEs: "New Super Mario Bros. Wii es un videojuego de plataformas de 2009 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of New Super Mario Bros. Wii. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de New Super Mario Bros. Wii. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/new-super-mario-bros-wii.svg",
-    alt: "New Super Mario Bros. Wii (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8f/NewSuperMarioBrosWiiBoxart.png",
+    alt: "New Super Mario Bros. Wii (box art)",
+    credit: "Wikipedia",
   },
 };

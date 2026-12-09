@@ -38,8 +38,8 @@ export const yuGiOhForbiddenMemoriesYuGiOhForbiddenMemoriesRecompiled: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/yu-gi-oh-forbidden-memories.svg",
-    alt: "Yu-Gi-Oh! Forbidden Memories (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Yu-Gi-Oh!%20Forbidden%20Memories%20(Europe).png",
+    alt: "Yu-Gi-Oh! Forbidden Memories (box art)",
+    credit: "libretro",
   },
 };

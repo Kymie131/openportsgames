@@ -21,7 +21,7 @@ export const TigerWoodsPgaTour2004: Port = {
   sourceVerified: true,
   originalSystems: ["GameCube"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20GameCube/Named_Boxarts/Tiger%20Woods%20PGA%20Tour%202004%20(Europe)%20(Disc%201)%20(Rev%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Tiger%20Woods%20PGA%20Tour%202004%20(Europe)%20(Disc%201)%20(Rev%201).png",
     alt: "Tiger Woods PGA Tour 2004 (box art)",
     credit: "Box art",
   },

@@ -26,9 +26,9 @@ export const theKingOfFightersNeowaveXbeRecomp: Port = {
   summaryEs: "The King of Fighters Neowave es un videojuego de lucha de 2004 publicado por SNK Playmore para Xbox.",
   notes: "Fan-made recompilation of The King of Fighters Neowave. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The King of Fighters Neowave. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-king-of-fighters-neowave.svg",
-    alt: "The King of Fighters Neowave (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/29/The_King_of_Fighters_Neowave_boxart.jpg",
+    alt: "The King of Fighters Neowave (box art)",
+    credit: "Wikipedia",
   },
 };

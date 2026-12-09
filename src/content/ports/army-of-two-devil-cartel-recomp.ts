@@ -29,9 +29,9 @@ export const armyOfTwoDevilCartelRecomp: Port = {
     "Static recompilation of the Xbox 360 game for Windows. Requires your own copy of the game.",
   notesEs:
     "Recompilación estática del juego de Xbox 360 para Windows. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/army-of-two-the-devil-s-cartel.svg",
-    alt: "Army of Two: The Devil's Cartel (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c4/ArmyOfTwo3.jpg",
+    alt: "Army of Two: The Devil's Cartel (box art)",
+    credit: "Wikipedia",
   },
 };

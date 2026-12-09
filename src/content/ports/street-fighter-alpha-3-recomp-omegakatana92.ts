@@ -25,9 +25,9 @@ export const streetFighterAlpha3RecompOmegakatana92: Port = {
   summaryEs: "Street Fighter Alpha 3 es un videojuego de lucha de 1998 publicado por Capcom para Arcade.",
   notes: "Fan-made source port of Street Fighter Alpha 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Street Fighter Alpha 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-alpha-3.svg",
-    alt: "Street Fighter Alpha 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/aa/Street_Fighter_Alpha_3_flyer.png",
+    alt: "Street Fighter Alpha 3 (box art)",
+    credit: "Wikipedia",
   },
 };

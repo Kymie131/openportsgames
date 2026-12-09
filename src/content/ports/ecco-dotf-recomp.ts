@@ -24,7 +24,7 @@ export const eccoDotfRecomp: Port = {
   summary: "Ecco the Dolphin: Defender of the Future is a 2000 action-adventure game developed by Appaloosa Interactive and published by Sega for the Dreamcast. It follows Ecco through a future ocean threatened by alien forces.",
   summaryEs: "Ecco the Dolphin: Defender of the Future es un videojuego de acción y aventura de 2000 desarrollado por Appaloosa Interactive y publicado por Sega para Dreamcast. Sigue a Ecco por un océano futurista amenazado por fuerzas alienígenas.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Dreamcast/Named_Boxarts/Ecco%20the%20Dolphin%20-%20Defender%20of%20the%20Future%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Ecco%20the%20Dolphin%20-%20Defender%20of%20the%20Future%20(Japan).png",
     alt: "Ecco the Dolphin: Defender of the Future (box art)",
     credit: "libretro",
   },

@@ -25,9 +25,9 @@ export const gearsOfWar3Pc: Port = {
   summaryEs: "Gears of War 3 es un videojuego de disparos de 2011 publicado por Microsoft Studios para Xbox 360.",
   notes: "Fan-made source port of Gears of War 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gears of War 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gears-of-war-3.svg",
-    alt: "Gears of War 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Gears_of_War_3_box_artwork.png",
+    alt: "Gears of War 3 (box art)",
+    credit: "Wikipedia",
   },
 };

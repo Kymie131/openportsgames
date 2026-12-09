@@ -25,9 +25,9 @@ export const banjoTooieTooierecomp: Port = {
   summaryEs: "Banjo Tooie es un videojuego de plataformas de 2000 publicado por Rare para Nintendo 64.",
   notes: "Fan-made source port of Banjo Tooie. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Banjo Tooie. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/banjo-tooie.svg",
-    alt: "Banjo Tooie (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/41/Banjo-Tooie_Coverart.png",
+    alt: "Banjo Tooie (box art)",
+    credit: "Wikipedia",
   },
 };

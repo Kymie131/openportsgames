@@ -25,9 +25,9 @@ export const theLastGuardianTheLastGuardianPcPort: Port = {
   summaryEs: "The Last Guardian , referido previamente bajo el nombre provisional Project Trico, es un videojuego perteneciente al género de acción-aventura desarrollado por el SIE Japan Studio y publicado por Sony Interactive Entertainment en exclusiva para la consola PlayStation 4. En el juego, los jugadores controlan a un niño que se hace amigo de una criatura gigante mitad pájaro, mitad mamífero, llamada Trico. The Last Guardian se lanzó en todo el mundo en diciembre del año 2016.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-last-guardian.svg",
-    alt: "The Last Guardian (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/25/The_Last_Guardian_cover_art.jpg",
+    alt: "The Last Guardian (box art)",
+    credit: "Wikipedia",
   },
 };

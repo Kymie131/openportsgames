@@ -25,9 +25,9 @@ export const grandTheftAutoVFivepocket: Port = {
   summaryEs: "Grand Theft Auto V es un videojuego de mundo abierto de 2013 publicado por Rockstar Games para Xbox 360.",
   notes: "Fan-made source port of Grand Theft Auto V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto V. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/grand-theft-auto-v.svg",
-    alt: "Grand Theft Auto V (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
+    alt: "Grand Theft Auto V (box art)",
+    credit: "Wikipedia",
   },
 };

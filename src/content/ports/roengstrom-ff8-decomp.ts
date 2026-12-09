@@ -23,7 +23,7 @@ export const roengstromFf8Decomp: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Final%20Fantasy%20VIII%20(Europe,%20Australia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20VIII%20(Europe,%20Australia).png",
     alt: "Final Fantasy VIII (box art)",
     credit: "Box art",
   },

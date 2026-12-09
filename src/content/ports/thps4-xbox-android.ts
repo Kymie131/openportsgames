@@ -26,9 +26,9 @@ export const thps4XboxAndroid: Port = {
   summaryEs: "Tony Hawk's Pro Skater 4 es un juego de skate de 2002 con niveles de recorrido libre, skaters profesionales y el sistema de combos de la serie.",
   notes: "Unofficial Android port of the Xbox version; this is the public release channel. Game data is not included.",
   notesEs: "Port no oficial para Android de la versión de Xbox; este es el canal público de versiones. No incluye datos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater-4.svg",
-    alt: "Tony Hawk's Pro Skater 4 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8e/THPS4.jpg",
+    alt: "Tony Hawk's Pro Skater 4 (box art)",
+    credit: "Wikipedia",
   },
 };

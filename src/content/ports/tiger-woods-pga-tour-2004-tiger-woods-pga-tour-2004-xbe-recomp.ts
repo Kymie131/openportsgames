@@ -25,9 +25,9 @@ export const tigerWoodsPgaTour2004TigerWoodsPgaTour2004XbeRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tiger-woods-pga-tour-2004.svg",
-    alt: "Tiger Woods PGA Tour 2004 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4d/Tiger_Woods_PGA_Tour_2004_cover.jpg",
+    alt: "Tiger Woods PGA Tour 2004 (box art)",
+    credit: "Wikipedia",
   },
 };

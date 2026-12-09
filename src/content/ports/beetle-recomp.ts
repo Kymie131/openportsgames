@@ -25,9 +25,9 @@ export const beetleRecomp: Port = {
   summaryEs: "Beetle Adventure Racing! es un videojuego de carreras de 1999 publicado por Electronic Arts para Nintendo 64.",
   notes: "Fan-made recompilation of Beetle Adventure Racing!. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Beetle Adventure Racing!. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/beetle-adventure-racing.svg",
-    alt: "Beetle Adventure Racing! (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b4/BAR_gamebox.PNG",
+    alt: "Beetle Adventure Racing! (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -29,9 +29,9 @@ export const port007QuantumOfSolacePc: Port = {
     "PC recompilation of the Xbox 360 version using ReXGlue. Requires your own copy of the game.",
   notesEs:
     "Recompilación para PC de la versión de Xbox 360 con ReXGlue. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/007-quantum-of-solace.svg",
-    alt: "007: Quantum of Solace (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Quantum_of_Solace_Cover_Art.PNG",
+    alt: "007: Quantum of Solace (box art)",
+    credit: "Wikipedia",
   },
 };

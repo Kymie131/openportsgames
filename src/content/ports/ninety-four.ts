@@ -25,9 +25,9 @@ export const ninetyFour: Port = {
   summaryEs: "NHL '94 es un videojuego de deportes de 1993 publicado por Electronic Arts para Sega Mega Drive / Genesis.",
   notes: "Fan-made decompilation of NHL '94. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de NHL '94. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/nhl-94.svg",
-    alt: "NHL '94 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/40/NHL_%2794_Cover.jpg",
+    alt: "NHL '94 (box art)",
+    credit: "Wikipedia",
   },
 };

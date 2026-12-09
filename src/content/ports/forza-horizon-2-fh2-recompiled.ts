@@ -25,9 +25,9 @@ export const forzaHorizon2Fh2Recompiled: Port = {
   summaryEs: "Forza Horizon 2 es un videojuego de carreras de 2014 publicado por Xbox Game Studios para Xbox 360.",
   notes: "Fan-made source port of Forza Horizon 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Forza Horizon 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/forza-horizon-2.svg",
-    alt: "Forza Horizon 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2e/Forza_Horizon_2_Cover_Art.png",
+    alt: "Forza Horizon 2 (box art)",
+    credit: "Wikipedia",
   },
 };

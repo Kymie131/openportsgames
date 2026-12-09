@@ -45,7 +45,7 @@ export const keeperFx: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/DOS/Named_Boxarts/Dungeon%20Keeper.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Dungeon%20Keeper.png",
     alt: "Dungeon Keeper (box art)",
     credit: "Box art",
   },

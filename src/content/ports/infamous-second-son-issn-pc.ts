@@ -25,9 +25,9 @@ export const infamousSecondSonIssnPc: Port = {
   summaryEs: "Infamous Second Son es un videojuego de acción-aventura hack & slash de mundo abierto desarrollado por Sucker Punch Productions y publicado por Sony Computer Entertainment. La secuela independiente de inFAMOUS 2 de 2011 y la tercera entrega de la serie inFAMOUS, el juego fue lanzado para PlayStation 4 el 21 de marzo de 2014. El protagonista controlado por el jugador posee habilidades de superpoderes que los jugadores usan en combate y cuando viajan por la ciudad.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/infamous-second-son.svg",
-    alt: "inFAMOUS Second Son (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_boxart.jpg",
+    alt: "inFAMOUS Second Son (box art)",
+    credit: "Wikipedia",
   },
 };

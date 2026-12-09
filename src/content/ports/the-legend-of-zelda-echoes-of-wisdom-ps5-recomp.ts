@@ -25,9 +25,9 @@ export const theLegendOfZeldaEchoesOfWisdomPs5Recomp: Port = {
   summaryEs: "The Legend of Zelda: Echoes of Wisdom es un videojuego de acción y aventura de 2024 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of The Legend of Zelda: Echoes of Wisdom. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Echoes of Wisdom. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-echoes-of-wisdom.svg",
-    alt: "The Legend of Zelda: Echoes of Wisdom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1e/The_Legend_of_Zelda_%E2%80%93_Echoes_of_Wisdom.jpg",
+    alt: "The Legend of Zelda: Echoes of Wisdom (box art)",
+    credit: "Wikipedia",
   },
 };

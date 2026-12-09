@@ -25,9 +25,9 @@ export const legaiaRecomp: Port = {
   summaryEs: "Legend of Legaia es un videojuego de rol de 1998 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Legend of Legaia. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Legend of Legaia. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/legend-of-legaia.svg",
-    alt: "Legend of Legaia (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3f/Legend_of_Legaia_cover.jpg",
+    alt: "Legend of Legaia (box art)",
+    credit: "Wikipedia",
   },
 };

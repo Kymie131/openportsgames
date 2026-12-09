@@ -25,9 +25,9 @@ export const paperMarioTheOrigamiKingPmtokRecomp: Port = {
   summaryEs: "Paper Mario: The Origami King es un videojuego de rol de 2020 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Paper Mario: The Origami King. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Paper Mario: The Origami King. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/paper-mario-the-origami-king.svg",
-    alt: "Paper Mario: The Origami King (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/59/Paper_Mario_The_Origami_King.jpg",
+    alt: "Paper Mario: The Origami King (box art)",
+    credit: "Wikipedia",
   },
 };

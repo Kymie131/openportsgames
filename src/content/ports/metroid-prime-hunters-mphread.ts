@@ -25,9 +25,9 @@ export const metroidPrimeHuntersMphread: Port = {
   summaryEs: "Metroid Prime Hunters es un videojuego de disparos de 2006 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of Metroid Prime Hunters. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Metroid Prime Hunters. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metroid-prime-hunters.svg",
-    alt: "Metroid Prime Hunters (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b2/Mph_cover_updated.jpg",
+    alt: "Metroid Prime Hunters (box art)",
+    credit: "Wikipedia",
   },
 };

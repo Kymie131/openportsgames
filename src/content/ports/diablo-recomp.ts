@@ -48,13 +48,13 @@ export const diabloRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Diablo%20(Europe)%20(En,Fr,De,Sv).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Diablo%20(Europe)%20(En,Fr,De,Sv).png",
     alt: "Diablo (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Diablo%20(Europe)%20(En,Fr,De,Sv).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Diablo%20(Europe)%20(En,Fr,De,Sv).png",
       alt: "Diablo (screenshot)",
       credit: "Libretro",
     },

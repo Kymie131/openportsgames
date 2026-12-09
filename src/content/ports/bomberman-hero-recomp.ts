@@ -25,13 +25,13 @@ export const bombermanHeroRecomp: Port = {
   notesEs:
     "Recompilación estática de Bomberman Hero (N64, USA) con N64Recomp y RT64. Añade widescreen, framerate libre, cargas instantáneas y soporte de mods y texture packs.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Bomberman%20Hero%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Bomberman%20Hero%20(USA).png",
     alt: "Bomberman Hero (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/Bomberman%20Hero%20(USA).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Bomberman%20Hero%20(USA).png",
       alt: "Bomberman Hero (screenshot)",
       credit: "Libretro",
     },

@@ -26,9 +26,9 @@ export const undertaleWii: Port = {
   summaryEs: "Undertale es un videojuego de rol de 2015 desarrollado y publicado por Toby Fox. Un niño humano cae al subsuelo y puede perdonar o combatir a los monstruos que encuentra.",
   notes: "Undertale ported to the Wii with WiiLÖVE. No game data is included.",
   notesEs: "Undertale portado a Wii con WiiLÖVE. No incluye datos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/undertale.svg",
-    alt: "Undertale (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg",
+    alt: "Undertale (box art)",
+    credit: "Steam",
   },
 };

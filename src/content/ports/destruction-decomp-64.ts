@@ -25,9 +25,9 @@ export const destructionDecomp64: Port = {
   summaryEs: "Destruction Derby 64 es un videojuego de carreras de 1999 publicado por THQ para Nintendo 64.",
   notes: "Fan-made source port of Destruction Derby 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Destruction Derby 64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/destruction-derby-64.svg",
-    alt: "Destruction Derby 64 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/df/Destruction_Derby_64_cover.jpg",
+    alt: "Destruction Derby 64 (box art)",
+    credit: "Wikipedia",
   },
 };

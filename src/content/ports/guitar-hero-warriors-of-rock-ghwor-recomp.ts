@@ -25,9 +25,9 @@ export const guitarHeroWarriorsOfRockGhworRecomp: Port = {
   summaryEs: "Guitar Hero: Warriors of Rock es un videojuego de música de 2010 publicado por Activision para Xbox 360.",
   notes: "Fan-made source port of Guitar Hero: Warriors of Rock. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Guitar Hero: Warriors of Rock. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/guitar-hero-warriors-of-rock.svg",
-    alt: "Guitar Hero: Warriors of Rock (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bb/Guitar_Hero_Warriors_of_Rock_Game_Cover.jpg",
+    alt: "Guitar Hero: Warriors of Rock (box art)",
+    credit: "Wikipedia",
   },
 };

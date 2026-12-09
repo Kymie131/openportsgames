@@ -25,9 +25,9 @@ export const marioLuigiSuperstarSagaMarioluigisuperstarsagarecomp: Port = {
   summaryEs: "Mario & Luigi: Superstar Saga es un videojuego de rol de 2003 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Mario & Luigi: Superstar Saga. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario & Luigi: Superstar Saga. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-luigi-superstar-saga.svg",
-    alt: "Mario & Luigi: Superstar Saga (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/MarioAndLuigiSuperstarSagaGBACoverArtUS.jpg",
+    alt: "Mario & Luigi: Superstar Saga (box art)",
+    credit: "Wikipedia",
   },
 };

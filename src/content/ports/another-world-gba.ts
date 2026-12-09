@@ -32,9 +32,9 @@ export const anotherWorldGba: Port = {
     "GBA conversion by Cyril Foxy Cogordan, reverse-engineered from the Atari ST version and finished with Eric Chahi's support. The freeware ROM runs on hardware or emulators; source code and original assets are not distributed.",
   notesEs:
     "Conversión para GBA de Cyril Foxy Cogordan, reconstruida por ingeniería inversa desde la versión de Atari ST y terminada con el apoyo de Eric Chahi. La ROM freeware funciona en hardware o emulador; el código y los recursos originales no se distribuyen.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/another-world.svg",
-    alt: "Another World (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1246390/header.jpg",
+    alt: "Another World (box art)",
+    credit: "Steam",
   },
 };

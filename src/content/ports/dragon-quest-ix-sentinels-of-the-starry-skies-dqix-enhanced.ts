@@ -26,9 +26,9 @@ export const dragonQuestIxSentinelsOfTheStarrySkiesDqixEnhanced: Port = {
   summaryEs: "Dragon Quest IX es un videojuego de rol de 2009 publicado por Square Enix para Nintendo DS.",
   notes: "Fan-made source port of Dragon Quest IX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Quest IX. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-quest-ix.svg",
-    alt: "Dragon Quest IX (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bb/DragonQuestIXBoxArtJP.png",
+    alt: "Dragon Quest IX (box art)",
+    credit: "Wikipedia",
   },
 };

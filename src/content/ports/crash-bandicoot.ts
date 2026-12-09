@@ -60,7 +60,7 @@ export const crashBandicoot: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Crash%20Bandicoot%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%20(Europe).png",
     alt: "Crash Bandicoot (box art)",
     credit: "Box art",
   },

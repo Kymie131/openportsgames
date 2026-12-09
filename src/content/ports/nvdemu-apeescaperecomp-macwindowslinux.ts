@@ -54,7 +54,7 @@ export const nvdemuApeescaperecompMacwindowslinux: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ape%20Escape%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Ape%20Escape%20(USA).png",
     alt: "Ape Escape (box art)",
     credit: "Box art",
   },

@@ -25,9 +25,9 @@ export const jetForceGeminiJetForceGeminiRecompiled: Port = {
   summaryEs: "Jet Force Gemini es un juego de ciencia ficción de acción en tercera persona lanzado para Nintendo 64, desarrollado por Rare, apoyado por Nintendo y publicado por la misma el 11 de octubre de 1999. En la aventura, el jugador atraviesa numerosos y variados planetas eliminando hormigas alienígenas e intentando salvar una raza llamada Tribals, la cual ha sido esclavizada por Mizar, quien representa el enemigo final y líder del ejército de Drones.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/jet-force-gemini.svg",
-    alt: "Jet Force Gemini (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Jet_Force_Gemini_box.jpg",
+    alt: "Jet Force Gemini (box art)",
+    credit: "Wikipedia",
   },
 };

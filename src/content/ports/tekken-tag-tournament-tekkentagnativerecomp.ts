@@ -25,9 +25,9 @@ export const tekkenTagTournamentTekkentagnativerecomp: Port = {
   summaryEs: "Tekken Tag Tournament es un videojuego de lucha de 1999 publicado por Namco para PlayStation 2.",
   notes: "Fan-made source port of Tekken Tag Tournament. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tekken Tag Tournament. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tekken-tag-tournament.svg",
-    alt: "Tekken Tag Tournament (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/Tekken_Tag_Tournament.jpg",
+    alt: "Tekken Tag Tournament (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -38,8 +38,8 @@ export const fZeroFzerosnesrecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/f-zero.svg",
-    alt: "F-Zero (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/F-Zero%20(Europe).png",
+    alt: "F-Zero (box art)",
+    credit: "libretro",
   },
 };

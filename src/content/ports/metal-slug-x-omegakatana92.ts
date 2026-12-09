@@ -25,9 +25,9 @@ export const metalSlugXOmegakatana92: Port = {
   summaryEs: "Metal Slug X es un videojuego de disparos de 1999 publicado por SNK para Arcade.",
   notes: "Fan-made source port of Metal Slug X. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Metal Slug X. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metal-slug-x.svg",
-    alt: "Metal Slug X (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/312610/header.jpg",
+    alt: "Metal Slug X (box art)",
+    credit: "Steam",
   },
 };

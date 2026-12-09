@@ -26,8 +26,8 @@ export const kingSFieldEnhanced: Port = {
   notes: "Fan-made source port of King's Field. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de King's Field. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
-    alt: "King's Field (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20(Europe)%20(En,Fr,De).png",
+    alt: "King's Field (box art)",
+    credit: "libretro",
   },
 };

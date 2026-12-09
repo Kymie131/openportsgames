@@ -32,7 +32,7 @@ export const yyozcanTokisakiPort: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%203/Named_Boxarts/Killzone%202%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Killzone%202%20(USA).png",
     alt: "Killzone 2 (box art)",
     credit: "libretro",
   },

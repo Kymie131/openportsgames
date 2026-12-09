@@ -25,9 +25,9 @@ export const proEvolutionSoccer2017Pro17port: Port = {
   summaryEs: "Pro Evolution Soccer 2017 es un videojuego de deportes de 2017 publicado por Konami para PlayStation 4.",
   notes: "Fan-made source port of Pro Evolution Soccer 2017. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pro Evolution Soccer 2017. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pro-evolution-soccer-2017.svg",
-    alt: "Pro Evolution Soccer 2017 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f7/Pro_Evolution_2017_Cover_Art.png",
+    alt: "Pro Evolution Soccer 2017 (box art)",
+    credit: "Wikipedia",
   },
 };

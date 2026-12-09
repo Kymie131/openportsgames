@@ -25,9 +25,9 @@ export const finalFantasyOriginsRecomp: Port = {
   summaryEs: "Final Fantasy Origins es un videojuego de acción y aventura de 2002 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Final Fantasy Origins. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy Origins. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-origins.svg",
-    alt: "Final Fantasy Origins (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/FinalFantasyOriginsCover.png",
+    alt: "Final Fantasy Origins (box art)",
+    credit: "Wikipedia",
   },
 };

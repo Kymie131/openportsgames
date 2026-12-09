@@ -23,7 +23,7 @@ export const zestydevySmash64r: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Super%20Smash%20Bros.%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Super%20Smash%20Bros.%20(USA).png",
     alt: "Super Smash Bros (box art)",
     credit: "Box art",
   },

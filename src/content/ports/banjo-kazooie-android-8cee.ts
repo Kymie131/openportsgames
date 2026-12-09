@@ -21,7 +21,7 @@ export const banjoKazooieAndroid8cee: Port = {
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Banjo-Kazooie%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Banjo-Kazooie%20(USA).png",
     alt: "Banjo-Kazooie (box art)",
     credit: "Box art",
   },

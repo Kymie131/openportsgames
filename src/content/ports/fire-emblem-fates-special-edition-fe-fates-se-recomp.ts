@@ -27,9 +27,9 @@ export const fireEmblemFatesSpecialEditionFeFatesSeRecomp: Port = {
   summaryEs: "Fire Emblem Fates es un videojuego de estrategia de 2015 publicado por Nintendo para Nintendo 3DS.",
   notes: "Fan-made recompilation of Fire Emblem Fates. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Fire Emblem Fates. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fire-emblem-fates.svg",
-    alt: "Fire Emblem Fates (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1c/Fire_Emblem_Fates_special_edition_cover_art.jpg",
+    alt: "Fire Emblem Fates (box art)",
+    credit: "Wikipedia",
   },
 };

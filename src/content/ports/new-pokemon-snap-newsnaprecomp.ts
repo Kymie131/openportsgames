@@ -25,9 +25,9 @@ export const newPokemonSnapNewsnaprecomp: Port = {
   summaryEs: "New Pokémon Snap es un juego de fotografía de 2021 en el que el jugador recorre hábitats Pokémon y puntúa fotos de comportamientos salvajes.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/new-pokemon-snap.svg",
-    alt: "New Pokémon Snap (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Newpokemonsnap.png",
+    alt: "New Pokémon Snap (box art)",
+    credit: "Wikipedia",
   },
 };

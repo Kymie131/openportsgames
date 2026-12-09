@@ -26,8 +26,8 @@ export const streetFighterExPlusAlphaRecompAlexbeavsPs1Ports: Port = {
   notes: "Fan-made source port of Street Fighter EX Plus Alpha. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Street Fighter EX Plus Alpha. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-ex-plus-alpha.svg",
-    alt: "Street Fighter EX Plus Alpha (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20EX%20Plus%20Alpha%20(Europe).png",
+    alt: "Street Fighter EX Plus Alpha (box art)",
+    credit: "libretro",
   },
 };

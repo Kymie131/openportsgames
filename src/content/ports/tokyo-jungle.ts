@@ -25,9 +25,9 @@ export const tokyoJungle: Port = {
   summaryEs: "Tokyo Jungle es un videojuego de acción y aventura de 2012 publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "Fan-made source port of Tokyo Jungle. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tokyo Jungle. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tokyo-jungle.svg",
-    alt: "Tokyo Jungle (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8b/Tokyo_Jungle_Official_Cover_Art.png",
+    alt: "Tokyo Jungle (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const perfectDarkZeroReworked: Port = {
   summaryEs: "Perfect Dark Zero es un videojuego de disparos de 2005 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Perfect Dark Zero. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Perfect Dark Zero. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/perfect-dark-zero.svg",
-    alt: "Perfect Dark Zero (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b7/Perfect_Dark_Zero_Coverart.png",
+    alt: "Perfect Dark Zero (box art)",
+    credit: "Wikipedia",
   },
 };

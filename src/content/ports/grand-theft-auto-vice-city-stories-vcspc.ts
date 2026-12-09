@@ -25,9 +25,9 @@ export const grandTheftAutoViceCityStoriesVcspc: Port = {
   summaryEs: "Grand Theft Auto: Vice City Stories es un videojuego de mundo abierto de 2006 publicado por Rockstar Games para PlayStation Portable.",
   notes: "Fan-made source port of Grand Theft Auto: Vice City Stories. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto: Vice City Stories. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/grand-theft-auto-vice-city-stories.svg",
-    alt: "Grand Theft Auto: Vice City Stories (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3e/GTA_Vice_City_Stories_PSP_boxart.jpg",
+    alt: "Grand Theft Auto: Vice City Stories (box art)",
+    credit: "Wikipedia",
   },
 };

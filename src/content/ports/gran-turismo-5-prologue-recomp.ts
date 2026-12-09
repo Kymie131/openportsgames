@@ -29,9 +29,9 @@ export const granTurismo5PrologueRecomp: Port = {
     "Project Tourline Prologue is a native Windows recompilation of Gran Turismo 5 Prologue (BCUS98158 v03.00). Requires your own copy.",
   notesEs:
     "Project Tourline Prologue es una recompilación nativa para Windows de Gran Turismo 5 Prologue (BCUS98158 v03.00). Requiere tu propia copia.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gran-turismo-5-prologue.svg",
-    alt: "Gran Turismo 5 Prologue (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/86/Gran_Turismo_5_Prologue.jpg",
+    alt: "Gran Turismo 5 Prologue (box art)",
+    credit: "Wikipedia",
   },
 };

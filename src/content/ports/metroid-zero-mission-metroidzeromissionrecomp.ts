@@ -25,9 +25,9 @@ export const metroidZeroMissionMetroidzeromissionrecomp: Port = {
   summaryEs: "Metroid: Zero Mission es un videojuego de acción y aventura de 2004 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Metroid: Zero Mission. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Metroid: Zero Mission. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metroid-zero-mission.svg",
-    alt: "Metroid: Zero Mission (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Metroid_--_Zero_Mission_%28box_art%29.jpg",
+    alt: "Metroid: Zero Mission (box art)",
+    credit: "Wikipedia",
   },
 };

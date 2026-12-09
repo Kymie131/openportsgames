@@ -25,9 +25,9 @@ export const phantomDustPc: Port = {
   summaryEs: "Phantom Dust es un videojuego de estrategia de 2004 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Phantom Dust. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Phantom Dust. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/phantom-dust.svg",
-    alt: "Phantom Dust (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/37/Phantom_Dust_Coverart.png",
+    alt: "Phantom Dust (box art)",
+    credit: "Wikipedia",
   },
 };

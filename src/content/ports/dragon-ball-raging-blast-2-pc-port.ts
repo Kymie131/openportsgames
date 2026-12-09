@@ -25,9 +25,9 @@ export const dragonBallRagingBlast2PcPort: Port = {
   summaryEs: "Dragon Ball: Raging Blast 2 es un videojuego de lucha de 2010 publicado por Bandai Namco para Xbox 360.",
   notes: "Fan-made source port of Dragon Ball: Raging Blast 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball: Raging Blast 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-raging-blast-2.svg",
-    alt: "Dragon Ball: Raging Blast 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Raging_Blast_2.jpg",
+    alt: "Dragon Ball: Raging Blast 2 (box art)",
+    credit: "Wikipedia",
   },
 };

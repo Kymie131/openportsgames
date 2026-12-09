@@ -21,7 +21,7 @@ export const TouristTrophy: Port = {
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Tourist%20Trophy%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tourist%20Trophy%20(USA).png",
     alt: "Tourist Trophy (box art)",
     credit: "Box art",
   },

@@ -27,8 +27,8 @@ export const superMetroidLauncher: Port = {
   notes: "Fan-made source port of Super Metroid. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Metroid. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-metroid.svg",
-    alt: "Super Metroid (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Metroid%20(Europe)%20(En,Fr,De).png",
+    alt: "Super Metroid (box art)",
+    credit: "libretro",
   },
 };

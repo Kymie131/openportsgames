@@ -25,9 +25,9 @@ export const warioLand3Warioland3recomp: Port = {
   summaryEs: "Wario Land 3 es un videojuego de plataformas de 2000 publicado por Nintendo para Game Boy Color.",
   notes: "Fan-made source port of Wario Land 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Wario Land 3. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wario-land-3.svg",
-    alt: "Wario Land 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cb/Warioland3.jpg",
+    alt: "Wario Land 3 (box art)",
+    credit: "Wikipedia",
   },
 };

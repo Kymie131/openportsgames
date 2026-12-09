@@ -26,9 +26,9 @@ export const armoredCoreVOveredv: Port = {
   summaryEs: "Armored Core V es un videojuego de acción y aventura de 2012 publicado por Bandai Namco Games para PlayStation 3.",
   notes: "Fan-made recompilation of Armored Core V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Armored Core V. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/armored-core-v.svg",
-    alt: "Armored Core V (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Armored_Core_V_cover.png",
+    alt: "Armored Core V (box art)",
+    credit: "Wikipedia",
   },
 };

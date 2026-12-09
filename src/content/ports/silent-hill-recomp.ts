@@ -26,8 +26,8 @@ export const silentHillRecomp: Port = {
   notes: "Fan-made source port of Silent Hill. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Silent Hill. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/silent-hill.svg",
-    alt: "Silent Hill (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill (box art)",
+    credit: "libretro",
   },
 };

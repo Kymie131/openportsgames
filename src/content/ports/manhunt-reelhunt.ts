@@ -25,9 +25,9 @@ export const manhuntReelhunt: Port = {
   summaryEs: "Manhunt es un videojuego de acción y aventura de 2003 publicado por Rockstar Games para PlayStation 2.",
   notes: "Fan-made source port of Manhunt. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Manhunt. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/manhunt.svg",
-    alt: "Manhunt (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/12130/header.jpg",
+    alt: "Manhunt (box art)",
+    credit: "Steam",
   },
 };

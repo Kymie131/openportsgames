@@ -30,9 +30,9 @@ export const simcitySnesPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/simcity.svg",
-    alt: "SimCity (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/SimCity%20(Europe).png",
+    alt: "SimCity (box art)",
+    credit: "libretro",
   },
   notes: "SimCity (Nintendo, 1991) running on Windows through static recompilation. Latest release: v1.4.1. You need your own copy of the game.",
   notesEs: "SimCity (Nintendo, 1991) en Windows mediante recompilación estática. Última release: v1.4.1. Necesitas tu propia copia del juego.",

@@ -26,10 +26,10 @@ export const TailsAdventureTailsAdventureRemake: Port = {
       size: "4.7 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tails-adventure-tails-adventure-remake.svg",
-    alt: "Tails Adventure (Tails Adventure Remake) (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f0/Tails_Adventure_Coverart.png",
+    alt: "Tails Adventure (box art)",
+    credit: "Wikipedia",
   },
   notes: "Tails Adventure remade from the ground up for PC and Android.",
   notesEs: "Tails Adventure rehacido desde cero para PC y Android.",

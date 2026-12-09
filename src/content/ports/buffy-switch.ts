@@ -26,8 +26,8 @@ export const buffySwitch: Port = {
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/buffy-the-vampire-slayer.svg",
-    alt: "Buffy the Vampire Slayer (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Buffy%20the%20Vampire%20Slayer%20(USA).png",
+    alt: "Buffy the Vampire Slayer (box art)",
+    credit: "libretro",
   },
 };

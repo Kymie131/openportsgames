@@ -26,9 +26,9 @@ export const residentEvilTheDarksideChroniclesRecomp: Port = {
   summaryEs: "Resident Evil: The Darkside Chronicles es un videojuego de disparos de 2009 publicado por Capcom para Wii.",
   notes: "Fan-made recompilation of Resident Evil: The Darkside Chronicles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Resident Evil: The Darkside Chronicles. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/resident-evil-the-darkside-chronicles.svg",
-    alt: "Resident Evil: The Darkside Chronicles (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/91/REDC_Cover.jpg",
+    alt: "Resident Evil: The Darkside Chronicles (box art)",
+    credit: "Wikipedia",
   },
 };

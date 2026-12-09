@@ -21,7 +21,7 @@ export const WiiFitPlus: Port = {
   sourceVerified: true,
   originalSystems: ["Wii"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Wii/Named_Boxarts/Wii%20Fit%20Plus%20(Asia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Fit%20Plus%20(Asia).png",
     alt: "Wii Fit Plus (box art)",
     credit: "Box art",
   },

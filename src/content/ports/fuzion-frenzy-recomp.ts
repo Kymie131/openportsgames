@@ -25,9 +25,9 @@ export const fuzionFrenzyRecomp: Port = {
   summaryEs: "Fuzion Frenzy es un videojuego de estrategia de 2001 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Fuzion Frenzy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fuzion Frenzy. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/fuzion-frenzy.svg",
-    alt: "Fuzion Frenzy (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/96/Fuzion_Frenzy_Coverart.png",
+    alt: "Fuzion Frenzy (box art)",
+    credit: "Wikipedia",
   },
 };

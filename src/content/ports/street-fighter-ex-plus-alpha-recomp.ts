@@ -34,13 +34,13 @@ export const streetFighterExPlusAlphaRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Street%20Fighter%20EX%20Plus%20Alpha%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20EX%20Plus%20Alpha%20(Europe).png",
     alt: "Street Fighter EX Plus Alpha (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Street%20Fighter%20EX%20Plus%20Alpha%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Street%20Fighter%20EX%20Plus%20Alpha%20(Europe).png",
       alt: "Street Fighter EX Plus Alpha (screenshot)",
       credit: "Libretro",
     },

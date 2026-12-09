@@ -25,9 +25,9 @@ export const gearsOfWar2Gow2Recomp: Port = {
   summaryEs: "Gears of War 2 es un videojuego de disparos de 2008 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Gears of War 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gears of War 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/gears-of-war-2.svg",
-    alt: "Gears of War 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e0/Gears_of_War_2_Game_Cover.jpg",
+    alt: "Gears of War 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const metalGearRisingRevengeanceMetalGearRisingRevengeanceReplatinum: Por
   summaryEs: "Metal Gear Rising: Revengeance es un juego de acción de 2013 desarrollado por PlatinumGames y publicado por Konami. Raiden, un ninja cibernético, se enfrenta a compañías militares privadas con un combate rápido basado en paradas.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metal-gear-rising-revengeance.svg",
-    alt: "Metal Gear Rising: Revengeance (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3b/Metal_Gear_Rising_Revengeance_box_artwork.jpg",
+    alt: "Metal Gear Rising: Revengeance (box art)",
+    credit: "Wikipedia",
   },
 };

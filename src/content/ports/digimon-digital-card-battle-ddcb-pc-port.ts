@@ -25,9 +25,9 @@ export const digimonDigitalCardBattleDdcbPcPort: Port = {
   summaryEs: "Digimon Digital Card Battle es un videojuego de acción y aventura de 2000 publicado por Unknown para PlayStation.",
   notes: "Fan-made source port of Digimon Digital Card Battle. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon Digital Card Battle. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/digimon-digital-card-battle.svg",
-    alt: "Digimon Digital Card Battle (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3e/Digimondigitalcardbattle.jpg",
+    alt: "Digimon Digital Card Battle (box art)",
+    credit: "Wikipedia",
   },
 };

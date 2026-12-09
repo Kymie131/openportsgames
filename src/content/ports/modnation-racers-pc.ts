@@ -27,9 +27,9 @@ export const modnationRacersPc: Port = {
     "ModNation Racers es un juego de carreras de karts de 2010 desarrollado por United Front Games y publicado por Sony Computer Entertainment. Se centra en circuitos y personajes creados por usuarios.",
   notes: "Native Windows recompilation built from your own copy of the game.",
   notesEs: "Recompilación nativa para Windows creada desde tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/modnation-racers.svg",
-    alt: "ModNation Racers (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/ModNation_Racers_box.jpg",
+    alt: "ModNation Racers (box art)",
+    credit: "Wikipedia",
   },
 };

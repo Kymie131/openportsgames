@@ -26,9 +26,9 @@ export const sonicRidersTurbulence: Port = {
   summaryEs: "Sonic Riders es un videojuego de carreras de 2006 publicado por Sega para GameCube.",
   notes: "Fan-made source port of Sonic Riders. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Sonic Riders. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-riders.svg",
-    alt: "Sonic Riders (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/15/Sonic_Riders_Coverart.png",
+    alt: "Sonic Riders (box art)",
+    credit: "Wikipedia",
   },
 };

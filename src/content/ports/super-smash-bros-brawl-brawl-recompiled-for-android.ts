@@ -25,9 +25,9 @@ export const superSmashBrosBrawlBrawlRecompiledForAndroid: Port = {
   summaryEs: "Super Smash Bros. Brawl es un videojuego de lucha distribuido por Nintendo para la videoconsola Wii. Como la tercera entrega de la serie Super Smash Bros., la lista de personajes de Brawl se expande con respecto a la de su predecesor Super Smash Bros. Melee, y es el primer juego dentro de la serie en presentar personajes de franquicias externas a Nintendo, con la inclusión de Solid Snake de la serie Metal Gear de Konami, y Sonic de la serie Sonic the Hedgehog de Sega.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/super-smash-bros-brawl.svg",
-    alt: "Super Smash Bros. Brawl (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f3/SSBB_Cover.jpg",
+    alt: "Super Smash Bros. Brawl (box art)",
+    credit: "Wikipedia",
   },
 };

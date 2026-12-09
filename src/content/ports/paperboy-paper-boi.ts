@@ -26,8 +26,8 @@ export const paperboyPaperBoi: Port = {
   notes: "Fan-made source port of Paperboy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Paperboy. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/paperboy.svg",
-    alt: "Paperboy (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/Paperboy%20(Europe).png",
+    alt: "Paperboy (box art)",
+    credit: "libretro",
   },
 };

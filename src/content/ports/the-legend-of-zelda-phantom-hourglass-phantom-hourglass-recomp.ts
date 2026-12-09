@@ -25,9 +25,9 @@ export const theLegendOfZeldaPhantomHourglassPhantomHourglassRecomp: Port = {
   summaryEs: "The Legend of Zelda: Phantom Hourglass es un videojuego de acción y aventura de 2007 desarrollado por Nintendo EAD y publicado por Nintendo para Nintendo DS. Secuela directa de The Wind Waker, sigue a Link en su búsqueda de Tetra por el Mundo del Rey del Mar.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-phantom-hourglass.svg",
-    alt: "The Legend of Zelda: Phantom Hourglass (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/The_Legend_of_Zelda_Phantom_Hourglass_Game_Cover.jpg",
+    alt: "The Legend of Zelda: Phantom Hourglass (box art)",
+    credit: "Wikipedia",
   },
 };

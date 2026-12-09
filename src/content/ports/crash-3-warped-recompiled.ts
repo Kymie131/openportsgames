@@ -26,8 +26,8 @@ export const crash3WarpedRecompiled: Port = {
   notes: "Fan-made source port of Crash Bandicoot 3: Warped. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot 3: Warped. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/crash-bandicoot-3-warped.svg",
-    alt: "Crash Bandicoot 3: Warped (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%203%20-%20Warped%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Crash Bandicoot 3: Warped (box art)",
+    credit: "libretro",
   },
 };

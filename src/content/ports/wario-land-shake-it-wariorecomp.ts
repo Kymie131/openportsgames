@@ -38,8 +38,8 @@ export const warioLandShakeItWariorecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/wario-land-shake-it.svg",
-    alt: "Wario Land: Shake It! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wario%20Land%20-%20Shake%20It!%20(USA)%20(En,Fr,Es).png",
+    alt: "Wario Land: Shake It! (box art)",
+    credit: "libretro",
   },
 };

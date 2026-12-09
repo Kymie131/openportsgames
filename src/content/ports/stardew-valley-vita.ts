@@ -25,9 +25,9 @@ export const stardewValleyVita: Port = {
   summaryEs: "Stardew Valley es un juego de simulación agrícola de 2016 desarrollado y publicado por ConcernedApe. El jugador restaura una granja, hace amistad con los vecinos y explora el valle.",
   notes: "Unofficial PS Vita port of Stardew Valley 1.6, built from your own Steam copy. No game files are included.",
   notesEs: "Port no oficial para PS Vita de Stardew Valley 1.6, creado a partir de tu copia de Steam. No incluye archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/stardew-valley.svg",
-    alt: "Stardew Valley (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/413150/header.jpg",
+    alt: "Stardew Valley (box art)",
+    credit: "Steam",
   },
 };

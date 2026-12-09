@@ -53,7 +53,7 @@ export const spaceStationSiliconValleyRecomp: Port = {
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/SpaceStation%20Silicon%20Valley%20(USA)%20(Rev%201).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/SpaceStation%20Silicon%20Valley%20(USA)%20(Rev%201).png",
       alt: "Space Station Silicon Valley (screenshot)",
       credit: "Libretro",
     },

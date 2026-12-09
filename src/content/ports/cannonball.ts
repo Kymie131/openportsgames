@@ -33,7 +33,7 @@ export const cannonball: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Mega%20Drive%20-%20Genesis/Named_Boxarts/OutRun%20(USA,%20Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Boxarts/OutRun%20(USA,%20Europe).png",
     alt: "OutRun (cover)",
     credit: "Box art",
   },

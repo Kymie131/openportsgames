@@ -27,7 +27,7 @@ export const k64retCv64: Port = {
   notes: "Castlevania: decompilation by k64ret for Windows. Bring your own copy of the game.",
   notesEs: "Castlevania: decompilación de k64ret para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20Entertainment%20System/Named_Boxarts/Castlevania%20(Europe)%20(Virtual%20Console).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Castlevania%20(Europe)%20(Virtual%20Console).png",
     alt: "Castlevania (box art)",
     credit: "Box art",
   },

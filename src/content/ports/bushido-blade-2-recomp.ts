@@ -48,13 +48,13 @@ export const bushidoBlade2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Bushido%20Blade%202%20(Japan,%20Asia).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Bushido%20Blade%202%20(Japan,%20Asia).png",
     alt: "Bushido Blade 2 (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Bushido%20Blade%202%20(Japan,%20Asia).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Bushido%20Blade%202%20(Japan,%20Asia).png",
       alt: "Bushido Blade 2 (screenshot)",
       credit: "Libretro",
     },

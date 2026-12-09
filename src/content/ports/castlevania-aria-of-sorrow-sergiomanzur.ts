@@ -25,9 +25,9 @@ export const castlevaniaAriaOfSorrowSergiomanzur: Port = {
   summaryEs: "Castlevania: Aria of Sorrow es un videojuego que forma parte de la serie de Castlevania creada por Konami. Se lanzó para la consola Game Boy Advance en 2003, y es el cuarto juego que utiliza el célebre estilo aventura-rpg de Castlevania: Symphony of the Night, siendo considerado su mejor heredero, secuela y su réplica portátil. El título japonés es Castlevania: Akatsuki no Minuet.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-aria-of-sorrow.svg",
-    alt: "Castlevania: Aria of Sorrow (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ab/AriaofSorrowCover.jpg",
+    alt: "Castlevania: Aria of Sorrow (box art)",
+    credit: "Wikipedia",
   },
 };

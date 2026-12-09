@@ -25,9 +25,9 @@ export const excitebike64Recomp: Port = {
   summaryEs: "Excitebike 64 es un videojuego de carreras de 2000 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of Excitebike 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Excitebike 64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/excitebike-64.svg",
-    alt: "Excitebike 64 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/85/Excitebike64cover.jpg",
+    alt: "Excitebike 64 (box art)",
+    credit: "Wikipedia",
   },
 };

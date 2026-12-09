@@ -25,9 +25,9 @@ export const galeriansGaleriansRecompiled: Port = {
   summaryEs: "Galerians es un videojuego de terror desarrollado por Polygon Magic, publicado por ASCII Corporation y distribuido por Crave Entertainment para la PlayStation. El juego sigue a un joven llamado Rion que descubre que tiene poderes psíquicos. Él tiene amnesia, y en el proceso de descubrir su identidad, el descubre que es la última esperanza de la humanidad por la supervivencia contra los Galerians, seres humanos genéticamente mejorados. El juego cuenta con una secuela, Galerians: Ash para PlayStation 2.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/galerians.svg",
-    alt: "Galerians (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/24/Galerians_Coverart.png",
+    alt: "Galerians (box art)",
+    credit: "Wikipedia",
   },
 };

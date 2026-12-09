@@ -25,9 +25,9 @@ export const ufcUndisputed3Ufc3mons: Port = {
   summaryEs: "UFC Undisputed 3 es un videojuego de artes marciales mixtas desarrollado por Yuke's para PlayStation 3 y Xbox 360. Se basa en la marca Ultimate Fighting Championship (UFC) y fue lanzado el 14 de febrero de 2012 en Norteamérica y el 17 en Europa. El 5 de junio de 2012, se anunció que THQ había vendido la licencia de UFC a Electronic Arts y cerró el taller que trabajó en la franquicia.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ufc-undisputed-3.svg",
-    alt: "UFC Undisputed 3 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d0/UFC_Undisputed_3_cover.png",
+    alt: "UFC Undisputed 3 (box art)",
+    credit: "Wikipedia",
   },
 };

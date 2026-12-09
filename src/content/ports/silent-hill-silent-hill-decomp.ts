@@ -26,8 +26,8 @@ export const silentHillSilentHillDecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/silent-hill.svg",
-    alt: "Silent Hill (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill (box art)",
+    credit: "libretro",
   },
 };

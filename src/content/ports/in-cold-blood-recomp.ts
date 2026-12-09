@@ -48,13 +48,13 @@ export const inColdBloodRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/In%20Cold%20Blood%20(USA)%20(Disc%201).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/In%20Cold%20Blood%20(USA)%20(Disc%201).png",
     alt: "In Cold Blood (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/In%20Cold%20Blood%20(USA)%20(Disc%201).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/In%20Cold%20Blood%20(USA)%20(Disc%201).png",
       alt: "In Cold Blood (screenshot)",
       credit: "Libretro",
     },

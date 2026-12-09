@@ -46,10 +46,10 @@ export const Wc1Re: Port = {
       size: "35.8 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/wc1-re.svg",
-    alt: "wc1-re (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png",
+    alt: "Warcraft: Orcs & Humans (box art)",
+    credit: "Wikipedia",
   },
   notes: "Wing Commander 1 source reconstruction and SDL2 port.",
   notesEs: "Reconstrucción del código fuente y port a SDL2 de Wing Commander 1.",

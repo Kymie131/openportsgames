@@ -56,7 +56,7 @@ export const laureladastraMcdub3Nx: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Midnight%20Club%203%20-%20DUB%20Edition%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Midnight%20Club%203%20-%20DUB%20Edition%20(USA).png",
     alt: "Midnight Club 3: DUB Edition (box art)",
     credit: "libretro",
   },

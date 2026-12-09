@@ -23,7 +23,7 @@ export const danielgomesvieira2000Burnout3Pc: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Xbox"],
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox/Named_Boxarts/Burnout%203%20-%20Takedown%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Burnout%203%20-%20Takedown%20(USA).png",
     alt: "Burnout 3: Takedown (box art)",
     credit: "Box art",
   },

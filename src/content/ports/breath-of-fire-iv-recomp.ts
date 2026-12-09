@@ -25,9 +25,9 @@ export const breathOfFireIvRecomp: Port = {
   summaryEs: "Breath of Fire IV es un videojuego de rol de 2000 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Breath of Fire IV. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Breath of Fire IV. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/breath-of-fire-iv.svg",
-    alt: "Breath of Fire IV (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/17/BoFIVBox.png",
+    alt: "Breath of Fire IV (box art)",
+    credit: "Wikipedia",
   },
 };

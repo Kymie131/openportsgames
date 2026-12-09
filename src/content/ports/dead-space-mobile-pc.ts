@@ -29,9 +29,9 @@ export const deadSpaceMobilePc: Port = {
     "Native PC port of the 2011 Android game. The original 32-bit ARM code runs on the dynarmic JIT while Android libraries, OpenGL ES and audio are reimplemented with SDL2. Adds mouse/keyboard and controller support, a new renderer, texture packs and higher frame rates. Requires your own APK.",
   notesEs:
     "Port nativo para PC del juego de Android de 2011. El código ARM de 32 bits original se ejecuta en el JIT dynarmic mientras las librerías de Android, OpenGL ES y el audio se reimplementan con SDL2. Añade teclado/ratón y mando, un renderizador nuevo, packs de texturas y más FPS. Requiere tu propio APK.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dead-space.svg",
-    alt: "Dead Space (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/header.jpg",
+    alt: "Dead Space (box art)",
+    credit: "Steam",
   },
 };

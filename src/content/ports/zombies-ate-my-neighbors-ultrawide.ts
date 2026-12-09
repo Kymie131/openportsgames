@@ -25,9 +25,9 @@ export const zombiesAteMyNeighborsUltrawide: Port = {
   summaryEs: "Zombies Ate My Neighbors es un videojuego de acción y aventura de 1993 publicado por Konami para Super Nintendo.",
   notes: "Fan-made source port of Zombies Ate My Neighbors. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Zombies Ate My Neighbors. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/zombies-ate-my-neighbors.svg",
-    alt: "Zombies Ate My Neighbors (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/75/Zombies_Ate_My_Neighbors_box.jpg",
+    alt: "Zombies Ate My Neighbors (box art)",
+    credit: "Wikipedia",
   },
 };

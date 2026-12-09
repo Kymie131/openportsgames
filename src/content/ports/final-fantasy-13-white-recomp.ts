@@ -29,9 +29,9 @@ export const finalFantasy13WhiteRecomp: Port = {
     "WhiteRecomp builds the game from your Steam copy for Windows, macOS, Linux and Android. Requires your own game files.",
   notesEs:
     "WhiteRecomp compila el juego desde tu copia de Steam para Windows, macOS, Linux y Android. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/final-fantasy-xiii.svg",
-    alt: "Final Fantasy XIII (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Final_Fantasy_XIII_EU_box_art.jpg",
+    alt: "Final Fantasy XIII (box art)",
+    credit: "Wikipedia",
   },
 };

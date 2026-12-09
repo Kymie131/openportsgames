@@ -26,13 +26,13 @@ export const wcwNwoWorldTourRecomp: Port = {
   notesEs:
     "Recompilación estática de WCW vs. nWo World Tour (N64) con N64Recomp y el renderizador RT64. Requiere el propio juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/WCW%20vs.%20nWo%20-%20World%20Tour%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/WCW%20vs.%20nWo%20-%20World%20Tour%20(Europe).png",
     alt: "WCW vs. nWo World Tour (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Snaps/WCW%20vs.%20nWo%20-%20World%20Tour%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/WCW%20vs.%20nWo%20-%20World%20Tour%20(Europe).png",
       alt: "WCW vs. nWo World Tour (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const hogsOfWarFrontschweineRecompiled: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/hogs-of-war.svg",
-    alt: "Hogs of War (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Hogs-of-war.JPG",
+    alt: "Hogs of War (box art)",
+    credit: "Wikipedia",
   },
 };

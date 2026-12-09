@@ -24,10 +24,10 @@ export const stellargamesBakagain: Port = {
   originalSystems: ["MS-DOS"],
   summary: "Betrayal at Krondor is a 1993 role-playing game developed by Dynamix and published by Sierra On-Line. Bak-Again is a modern Unity remake that uses the original game's data.",
   summaryEs: "Betrayal at Krondor es un videojuego de rol de 1993 desarrollado por Dynamix y publicado por Sierra On-Line. Bak-Again es un remake moderno en Unity que usa los datos del juego original.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/bak-again.svg",
-    alt: "Bak-Again (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/20/Betrayal_at_Krondor6.jpg",
+    alt: "Betrayal at Krondor (box art)",
+    credit: "Wikipedia",
   },
   notes: "Bak-Again: engine remake by stellargames for Android, Windows, Linux. Bring your own copy of the game.",
   notesEs: "Bak-Again: recreación de motor de stellargames para Android, Windows, Linux. Aporta tu propia copia del juego.",

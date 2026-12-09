@@ -26,9 +26,9 @@ export const metalGearAcid2Recomp: Port = {
   summaryEs: "Metal Gear Acid 2 es un videojuego de estrategia de 2005 publicado por Konami para PlayStation Portable.",
   notes: "Fan-made recompilation of Metal Gear Acid 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Metal Gear Acid 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/metal-gear-acid-2.svg",
-    alt: "Metal Gear Acid 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/MGA2_box.jpg",
+    alt: "Metal Gear Acid 2 (box art)",
+    credit: "Wikipedia",
   },
 };

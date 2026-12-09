@@ -25,9 +25,9 @@ export const dungeonsAndDragonsTowerOfDoomRecomp: Port = {
   summaryEs: "Dungeons & Dragons: Tower of Doom es un videojuego de rol de 1994 publicado por Unknown para Arcade.",
   notes: "Fan-made source port of Dungeons & Dragons: Tower of Doom. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dungeons & Dragons: Tower of Doom. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dungeons-dragons-tower-of-doom.svg",
-    alt: "Dungeons & Dragons: Tower of Doom (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/99/Tower_of_Doom_sales_flyer.png",
+    alt: "Dungeons & Dragons: Tower of Doom (box art)",
+    credit: "Wikipedia",
   },
 };

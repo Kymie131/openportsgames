@@ -54,9 +54,9 @@ export const EvosSpaceAdventures: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/evo-s-space-adventures.svg",
-    alt: "Evo's Space Adventures (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Evo's%20Space%20Adventures%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Evo's Space Adventures (box art)",
+    credit: "libretro",
   },
   notes:
     "Evo's Space Adventures for PSX. A proof of concept, matching PSX decompilation, leveraging tools from N64 decomp projects.",

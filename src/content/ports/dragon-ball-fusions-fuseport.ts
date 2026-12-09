@@ -25,9 +25,9 @@ export const dragonBallFusionsFuseport: Port = {
   summaryEs: "Dragon Ball Fusions es un videojuego de rol de 2016 publicado por Unknown para Nintendo 3DS.",
   notes: "Fan-made source port of Dragon Ball Fusions. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Fusions. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-fusions.svg",
-    alt: "Dragon Ball Fusions (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/90/Dragon_Ball_Fusions_Cover.jpg",
+    alt: "Dragon Ball Fusions (box art)",
+    credit: "Wikipedia",
   },
 };

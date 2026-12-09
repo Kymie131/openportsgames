@@ -25,9 +25,9 @@ export const battlefieldBadCompanyRexglueRecomp: Port = {
   summaryEs: "Battlefield: Bad Company es un videojuego de disparos en primera persona de 2008 publicado por EA Games para Xbox 360 y PlayStation 3.",
   notes: "Fan-made recompilation of Battlefield: Bad Company. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Battlefield: Bad Company. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/battlefield-bad-company.svg",
-    alt: "Battlefield: Bad Company (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/62/Battlefield_Bad_Company_Game_Cover.png",
+    alt: "Battlefield: Bad Company (box art)",
+    credit: "Wikipedia",
   },
 };

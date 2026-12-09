@@ -28,13 +28,13 @@ export const digimonWorldRecomp: Port = {
   notesEs:
     "Recompilación de Digimon World (PlayStation) alojada en GitLab. Necesitas tus propios datos del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Digimon%20World%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Digimon%20World%20(Europe).png",
     alt: "Digimon World (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Digimon%20World%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Digimon%20World%20(Europe).png",
       alt: "Digimon World (screenshot)",
       credit: "Libretro",
     },

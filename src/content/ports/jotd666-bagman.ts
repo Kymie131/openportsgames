@@ -25,9 +25,9 @@ export const jotd666Bagman: Port = {
   summary: "Bagman is a 1982 arcade platform game developed by Valadon Automation and published by Stern Electronics. Players control a bag-carrying thief who collects money and escapes while evading guards.",
   summaryEs: "Bagman es un juego de plataformas arcade de 1982 desarrollado por Valadon Automation y publicado por Stern Electronics. El jugador controla a un ladrón con un saco que recoge dinero y escapa mientras evita a los guardias.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/bagman-bagman-arcade-68k-transcode.svg",
-    alt: "Bagman (bagman (arcade -> 68k transcode)) (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Bagman%20(Stern%20Electronics,%20revision%20A3).png",
+    alt: "Bagman (box art)",
+    credit: "libretro",
   },
   notes: "Bagman (bagman (arcade -> 68k transcode)): engine remake by jotd666 for Windows. Bring your own copy of the game.",
   notesEs: "Bagman (bagman (arcade -> 68k transcode)): recreación de motor de jotd666 para Windows. Aporta tu propia copia del juego.",

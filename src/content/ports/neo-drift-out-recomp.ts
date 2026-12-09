@@ -33,13 +33,13 @@ export const neoDriftOutRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo/Named_Boxarts/Neo%20Drift%20Out%20-%20New%20Technology.png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo/master/Named_Boxarts/Neo%20Drift%20Out%20-%20New%20Technology.png",
     alt: "Neo Drift Out (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/SNK%20-%20Neo%20Geo/Named_Snaps/Neo%20Drift%20Out%20-%20New%20Technology.png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/SNK_-_Neo_Geo/master/Named_Snaps/Neo%20Drift%20Out%20-%20New%20Technology.png",
       alt: "Neo Drift Out (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const iNinjaRecompiled: Port = {
   summaryEs: "I-Ninja es un videojuego de plataformas de 2003 publicado por Namco para Xbox.",
   notes: "Fan-made recompilation of I-Ninja. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de I-Ninja. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/i-ninja.svg",
-    alt: "I-Ninja (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/53/I-Ninja.jpg",
+    alt: "I-Ninja (box art)",
+    credit: "Wikipedia",
   },
 };

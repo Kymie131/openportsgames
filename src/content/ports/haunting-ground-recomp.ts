@@ -25,9 +25,9 @@ export const hauntingGroundRecomp: Port = {
   summaryEs: "Haunting Ground es un videojuego de acción y aventura de 2005 publicado por Capcom para PlayStation 2.",
   notes: "Fan-made source port of Haunting Ground. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Haunting Ground. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/haunting-ground.svg",
-    alt: "Haunting Ground (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7e/HauntingGround_NA_PS2cover.jpg",
+    alt: "Haunting Ground (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -31,9 +31,9 @@ export const theLordsOfMidnightGba: Port = {
     "GBA remake of the ZX Spectrum classic. It keeps the first-person exploration, character recruitment, night cycle and strategic map, with a GBA-friendly menu and save system. Version 1.4 is the final release.",
   notesEs:
     "Remake para GBA del clásico de ZX Spectrum. Conserva la exploración en primera persona, el reclutamiento de personajes, el ciclo de noche y el mapa estratégico, con menús y guardado adaptados a GBA. La versión 1.4 es la release final.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-lords-of-midnight.svg",
-    alt: "The Lords of Midnight (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1b/LordsOfMidnight.jpg",
+    alt: "The Lords of Midnight (box art)",
+    credit: "Wikipedia",
   },
 };

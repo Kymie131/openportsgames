@@ -29,10 +29,10 @@ export const tonyHawkProvingGroundRecomp: Port = {
       size: "39.4 MB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-proving-ground.svg",
-    alt: "Tony Hawk's Proving Ground (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony-hawk-ground.JPG",
+    alt: "Tony Hawk's Proving Ground (box art)",
+    credit: "Wikipedia",
   },
   notes: "Tony Hawk's Proving Ground statically recompiled from the Xbox 360 version for PC. Bring your own game.",
   notesEs: "Tony Hawk's Proving Ground recompilado estáticamente desde la versión de Xbox 360 para PC. Aporta tu propio juego.",

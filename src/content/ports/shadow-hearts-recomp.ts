@@ -16,7 +16,7 @@ export const shadowHeartsRecomp: Port = {
   verified: false,
   sourceVerified: true,
   addedAt: "2026-10-25",  originalSystems: ["PlayStation 2"],  summary: "Shadow Hearts is a 2001 role-playing game developed by Sacnoth and published by Aruze. Set in an alternate 1913, Yuri Volte Hyuga battles demons and a secret society across China and Europe with the Judgement Ring system.",  summaryEs: "Shadow Hearts es un juego de rol de 2001 desarrollado por Sacnoth y publicado por Aruze. Ambientado en un 1913 alternativo, Yuri Volte Hyuga lucha contra demonios y una sociedad secreta por China y Europa con el sistema Judgement Ring.",  cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation%202/Named_Boxarts/Shadow%20Hearts%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shadow%20Hearts%20(USA).png",
     alt: "Shadow Hearts (box art)",
     credit: "libretro",
   },

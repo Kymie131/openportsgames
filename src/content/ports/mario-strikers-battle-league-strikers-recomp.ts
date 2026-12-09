@@ -25,9 +25,9 @@ export const marioStrikersBattleLeagueStrikersRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-strikers-battle-league.svg",
-    alt: "Mario Strikers: Battle League (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4e/Mario_strikers_battle_league.jpeg",
+    alt: "Mario Strikers: Battle League (box art)",
+    credit: "Wikipedia",
   },
 };

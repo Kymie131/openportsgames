@@ -26,8 +26,8 @@ export const battleArenaToshindenNjh1001: Port = {
   notes: "Fan-made recompilation of Battle Arena Toshinden. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Battle Arena Toshinden. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/battle-arena-toshinden.svg",
-    alt: "Battle Arena Toshinden (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Battle%20Arena%20Toshinden%20(Europe).png",
+    alt: "Battle Arena Toshinden (box art)",
+    credit: "libretro",
   },
 };

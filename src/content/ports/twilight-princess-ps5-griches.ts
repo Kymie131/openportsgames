@@ -25,9 +25,9 @@ export const twilightPrincessPs5Griches: Port = {
   summaryEs: "The Legend of Zelda: Twilight Princess es un videojuego de acción y aventura de 2006 desarrollado y publicado por Nintendo. Link se transforma en lobo mientras combate al Reino del Crepúsculo.",
   notes: "PS5 homebrew port of Dusklight on RADV, Aurora and SDL3. Bring your own disc image.",
   notesEs: "Port homebrew para PS5 de Dusklight sobre RADV, Aurora y SDL3. Aporta tu propia imagen de disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-twilight-princess.svg",
-    alt: "The Legend of Zelda: Twilight Princess (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+    alt: "The Legend of Zelda: Twilight Princess (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const daytonaUsaDaytonaUsaRexglueRecompilation: Port = {
   summaryEs: "Daytona USA es un juego de carreras de 1994 desarrollado por Sega AM2 y publicado por Sega para arcades. Es conocido por sus rápidas carreras de stock cars, sus cabinas enlazadas para cuatro jugadores y la canción \\\"Let's Go Away\\\".",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/daytona-usa.svg",
-    alt: "Daytona USA (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Daytona_USA_arcade_flyer.jpg",
+    alt: "Daytona USA (box art)",
+    credit: "Wikipedia",
   },
 };

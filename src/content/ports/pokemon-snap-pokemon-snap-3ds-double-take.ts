@@ -25,9 +25,9 @@ export const pokemonSnapPokemonSnap3dsDoubleTake: Port = {
   summaryEs: "Pokémon Snap es un videojuego creado por HAL Laboratory y Pax Softnica para la consola Nintendo 64, y posteriormente publicado para la Consola Virtual de la consola Wii de Nintendo en diciembre de 2007. A diferencia de otros juegos sobre Pokémon, que suelen ser sobre luchas entre Pokémon, el protagonista de éste es un fotógrafo que desde una plataforma móvil se desplaza a lo largo de todo un escenario consiguiendo fotos de todas las especies que es posible encontrar.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-snap.svg",
-    alt: "Pokémon Snap (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0a/Pok%C3%A9mon_Snap_Coverart.png",
+    alt: "Pokémon Snap (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const conkerSBadFurDayConker3dsrecomp: Port = {
   summaryEs: "Conker's Bad Fur Day es un videojuego de plataformas de 2001 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made recompilation of Conker's Bad Fur Day. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Conker's Bad Fur Day. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/conker-s-bad-fur-day.svg",
-    alt: "Conker's Bad Fur Day (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg",
+    alt: "Conker's Bad Fur Day (box art)",
+    credit: "Wikipedia",
   },
 };

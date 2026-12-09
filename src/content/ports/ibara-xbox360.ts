@@ -42,8 +42,8 @@ export const ibaraXbox360: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/ibara.svg",
-    alt: "Ibara (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Ibara%20(2005_03_22%20MASTER%20VER..).png",
+    alt: "Ibara (box art)",
+    credit: "libretro",
   },
 };

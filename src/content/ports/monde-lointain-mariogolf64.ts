@@ -23,7 +23,7 @@ export const mondeLointainMariogolf64: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo 64"],
   cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mario%20Golf%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Mario%20Golf%20(USA).png",
     alt: "Mario Golf (box art)",
     credit: "Box art",
   },

@@ -28,8 +28,8 @@ export const superMarioRpgLegendOfTheSevenStarsSnesRecomp: Port = {
   notes: "Fan-made recompilation of Super Mario RPG: Legend of the Seven Stars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Super Mario RPG: Legend of the Seven Stars. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-rpg-legend-of-the-seven-stars.svg",
-    alt: "Super Mario RPG: Legend of the Seven Stars (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20RPG%20-%20Legend%20of%20the%20Seven%20Stars%20(USA).png",
+    alt: "Super Mario RPG: Legend of the Seven Stars (box art)",
+    credit: "libretro",
   },
 };

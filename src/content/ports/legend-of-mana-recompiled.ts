@@ -25,9 +25,9 @@ export const legendOfManaRecompiled: Port = {
   summaryEs: "Legend of Mana es un videojuego de rol de 1999 publicado por Square Enix para PlayStation.",
   notes: "Fan-made source port of Legend of Mana. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Legend of Mana. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/legend-of-mana.svg",
-    alt: "Legend of Mana (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1175830/header.jpg",
+    alt: "Legend of Mana (box art)",
+    credit: "Steam",
   },
 };

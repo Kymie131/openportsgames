@@ -25,9 +25,9 @@ export const theSims2StaticRecompilation: Port = {
   summaryEs: "The Sims 2 es un videojuego de simulación de 2004 publicado por Electronic Arts para Xbox.",
   notes: "Fan-made recompilation of The Sims 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Sims 2. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-sims-2.svg",
-    alt: "The Sims 2 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bd/The_sims_2.jpg",
+    alt: "The Sims 2 (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -25,9 +25,9 @@ export const unicornOverlordPcRecomp: Port = {
   summaryEs: "Unicorn Overlord es un videojuego de estrategia de 2024 publicado por Atlus para Nintendo Switch.",
   notes: "Fan-made source port of Unicorn Overlord. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Unicorn Overlord. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/unicorn-overlord.svg",
-    alt: "Unicorn Overlord (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Unicorn_Overlord_cover.jpg",
+    alt: "Unicorn Overlord (box art)",
+    credit: "Wikipedia",
   },
 };

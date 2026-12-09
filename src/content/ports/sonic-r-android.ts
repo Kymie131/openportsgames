@@ -33,13 +33,13 @@ export const sonicRAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sega%20-%20Saturn/Named_Boxarts/Sonic%20R%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sonic%20R%20(Europe).png",
     alt: "Sonic R (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sega%20-%20Saturn/Named_Snaps/Sonic%20R%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Snaps/Sonic%20R%20(Europe).png",
       alt: "Sonic R (screenshot)",
       credit: "Libretro",
     },

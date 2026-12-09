@@ -27,7 +27,7 @@ export const kazuyetteRrPcPort: Port = {
   notes: "Ridge Racer: source port by kazuyette for Windows. Bring your own copy of the game.",
   notesEs: "Ridge Racer: source port de kazuyette para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Ridge%20Racer%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Ridge%20Racer%20(USA).png",
     alt: "Ridge Racer (box art)",
     credit: "Box art",
   },

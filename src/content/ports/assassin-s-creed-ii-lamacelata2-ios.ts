@@ -25,9 +25,9 @@ export const assassinSCreedIiLamacelata2Ios: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/assassin-s-creed-ii.svg",
-    alt: "Assassin's Creed II (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/77/Assassins_Creed_2_Box_Art.JPG",
+    alt: "Assassin's Creed II (box art)",
+    credit: "Wikipedia",
   },
 };

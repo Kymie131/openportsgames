@@ -34,13 +34,13 @@ export const battleArenaToshindenRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Battle%20Arena%20Toshinden%20(Europe).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Battle%20Arena%20Toshinden%20(Europe).png",
     alt: "Battle Arena Toshinden (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Battle%20Arena%20Toshinden%20(Europe).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Battle%20Arena%20Toshinden%20(Europe).png",
       alt: "Battle Arena Toshinden (screenshot)",
       credit: "Libretro",
     },

@@ -25,9 +25,9 @@ export const kartRecomp: Port = {
   summaryEs: "Mario Kart World es un videojuego de carreras de 2025 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Mario Kart World. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mario Kart World. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-world.svg",
-    alt: "Mario Kart World (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png",
+    alt: "Mario Kart World (box art)",
+    credit: "Wikipedia",
   },
 };

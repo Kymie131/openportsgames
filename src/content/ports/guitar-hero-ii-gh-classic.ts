@@ -33,8 +33,8 @@ export const guitarHeroIiGhClassic: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/guitar-hero-ii.svg",
-    alt: "Guitar Hero II (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Guitar%20Hero%20II%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Guitar Hero II (box art)",
+    credit: "libretro",
   },
 };

@@ -38,8 +38,8 @@ export const madagascarSwitch: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/madagascar.svg",
-    alt: "Madagascar (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Madagascar%20(USA).png",
+    alt: "Madagascar (box art)",
+    credit: "libretro",
   },
 };

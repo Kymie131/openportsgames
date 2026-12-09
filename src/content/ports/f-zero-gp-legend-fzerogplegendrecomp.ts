@@ -25,9 +25,9 @@ export const fZeroGpLegendFzerogplegendrecomp: Port = {
   summaryEs: "F-Zero: GP Legend es un videojuego de carreras de 2003 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of F-Zero: GP Legend. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de F-Zero: GP Legend. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/f-zero-gp-legend.svg",
-    alt: "F-Zero: GP Legend (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f5/F-Zero_GP_Legend_packshot.gif",
+    alt: "F-Zero: GP Legend (box art)",
+    credit: "Wikipedia",
   },
 };

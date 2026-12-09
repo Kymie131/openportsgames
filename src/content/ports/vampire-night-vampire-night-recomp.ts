@@ -25,9 +25,9 @@ export const vampireNightVampireNightRecomp: Port = {
   summaryEs: "Vampire Night es un videojuego de disparos de 2001 publicado por Sega para PlayStation 2.",
   notes: "Fan-made recompilation of Vampire Night. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Vampire Night. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/vampire-night.svg",
-    alt: "Vampire Night (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/45/Vampire_Night_Flyer.jpeg",
+    alt: "Vampire Night (box art)",
+    credit: "Wikipedia",
   },
 };

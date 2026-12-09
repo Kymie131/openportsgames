@@ -42,8 +42,8 @@ export const fightersMegamixRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/fighters-megamix.svg",
-    alt: "Fighters Megamix (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Fighters%20Megamix%20(Europe).png",
+    alt: "Fighters Megamix (box art)",
+    credit: "libretro",
   },
 };

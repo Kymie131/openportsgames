@@ -48,13 +48,13 @@ export const destructionDerbyRawRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Boxarts/Destruction%20Derby%20Raw%20(Europe)%20(En,Fr,De,Es,It).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Destruction%20Derby%20Raw%20(Europe)%20(En,Fr,De,Es,It).png",
     alt: "Destruction Derby Raw (box art)",
     credit: "Box art",
   },
   screenshots: [
     {
-      src: "https://thumbnails.libretro.com/Sony%20-%20PlayStation/Named_Snaps/Destruction%20Derby%20Raw%20(Europe)%20(En,Fr,De,Es,It).png",
+      src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Destruction%20Derby%20Raw%20(Europe)%20(En,Fr,De,Es,It).png",
       alt: "Destruction Derby Raw (screenshot)",
       credit: "Libretro",
     },

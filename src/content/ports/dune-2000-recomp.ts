@@ -25,9 +25,9 @@ export const dune2000Recomp: Port = {
   summaryEs: "Dune 2000 es un videojuego de estrategia de 1998 publicado por Westwood Studios para PlayStation.",
   notes: "Fan-made source port of Dune 2000. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dune 2000. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/dune-2000.svg",
-    alt: "Dune 2000 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Dune_2000_Boxart.jpg",
+    alt: "Dune 2000 (box art)",
+    credit: "Wikipedia",
   },
 };

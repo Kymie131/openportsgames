@@ -30,10 +30,10 @@ export const tools81NflHeadCoach09StaticRecomp: Port = {
       size: "570 KB",
     },
   ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/nfl-head-coach-09.svg",
-    alt: "NFL Head Coach 09 (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/Nflheadcoach09.jpg",
+    alt: "NFL Head Coach 09 (box art)",
+    credit: "Wikipedia",
   },
   notes: "NFL Head Coach 09: static recompilation by tools81 for Windows. Bring your own copy of the game.",
   notesEs: "NFL Head Coach 09: recompilación estática de tools81 para Windows. Aporta tu propia copia del juego.",

@@ -29,9 +29,9 @@ export const mechassault2Pc: Port = {
     "Unofficial Windows port of the Xbox game with bot matches and a scenario editor. Requires your own disc.",
   notesEs:
     "Port no oficial para Windows del juego de Xbox con partidas contra bots y editor de escenarios. Requiere tu propio disco.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/mechassault-2-lone-wolf.svg",
-    alt: "MechAssault 2: Lone Wolf (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/27/Mechassaultlonewolfcover.jpg",
+    alt: "MechAssault 2: Lone Wolf (box art)",
+    credit: "Wikipedia",
   },
 };

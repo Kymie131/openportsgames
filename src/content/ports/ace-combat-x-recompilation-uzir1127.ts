@@ -25,9 +25,9 @@ export const aceCombatXRecompilationUzir1127: Port = {
   summaryEs: "Ace Combat X: Skies of Deception es un videojuego de disparos de 2006 publicado por Namco para PlayStation Portable.",
   notes: "Fan-made source port of Ace Combat X: Skies of Deception. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Ace Combat X: Skies of Deception. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/ace-combat-x-skies-of-deception.svg",
-    alt: "Ace Combat X: Skies of Deception (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/22/Acx_cover1.jpg",
+    alt: "Ace Combat X: Skies of Deception (box art)",
+    credit: "Wikipedia",
   },
 };

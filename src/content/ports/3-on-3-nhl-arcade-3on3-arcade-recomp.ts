@@ -25,9 +25,9 @@ export const port3On3NhlArcade3on3ArcadeRecomp: Port = {
   summaryEs: "3 on 3 NHL Arcade es un videojuego de deportes publicado por EA Sports en 2009.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/3-on-3-nhl-arcade.svg",
-    alt: "3 on 3 NHL Arcade (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/ea/3_on_3_NHL_Arcade_cover.jpg",
+    alt: "3 on 3 NHL Arcade (box art)",
+    credit: "Wikipedia",
   },
 };

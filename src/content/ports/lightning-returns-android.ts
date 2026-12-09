@@ -29,9 +29,9 @@ export const lightningReturnsAndroid: Port = {
     "Static recompilation of the Xbox 360 version for Android arm64. Requires your own copy of the game.",
   notesEs:
     "Recompilación estática de la versión de Xbox 360 para Android arm64. Requiere tu propia copia del juego.",
-  cover: {
-    src: "https://openportsgames.com/covers/generated/lightning-returns-final-fantasy-xiii.svg",
-    alt: "Lightning Returns: Final Fantasy XIII (generated cover)",
-    credit: "OpenPortsGames",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Lightning_Returns_Final_Fantasy_XIII_Cover_Art.png",
+    alt: "Lightning Returns: Final Fantasy XIII (box art)",
+    credit: "Wikipedia",
   },
 };

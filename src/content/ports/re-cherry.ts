@@ -26,7 +26,7 @@ export const reCherry: Port = {
   notesEs:
     "Recompilación nativa de Lollipop Chainsaw (Xbox 360). El jugador aporta su propio material obtenido legalmente (volcado del disco); el repositorio no incluye contenido del juego.",
   cover: {
-    src: "https://thumbnails.libretro.com/Microsoft%20-%20Xbox%20360/Named_Boxarts/Lollipop%20Chainsaw%20(Japan).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox_360/master/Named_Boxarts/Lollipop%20Chainsaw%20(Japan).png",
     alt: "Lollipop Chainsaw (box art)",
     credit: "Box art",
   },

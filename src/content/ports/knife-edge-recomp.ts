@@ -16,7 +16,7 @@ export const knifeEdgeRecomp: Port = {
   verified: false,
   sourceVerified: true,
   addedAt: "2026-10-25",  originalSystems: ["Nintendo 64"],  summary: "Knife Edge: Nose Gunner is a 1998 rail shooter developed by Kemco for the Nintendo 64. Players pilot a hovercraft through corridors and open stages, dodging obstacles and shooting enemies with lock-on weapons.",  summaryEs: "Knife Edge: Nose Gunner es un shooter sobre raíles de 1998 desarrollado por Kemco para Nintendo 64. El jugador pilota un aerodeslizador por pasillos y escenarios abiertos, esquivando obstáculos y disparando a los enemigos con armas de fijación.",  cover: {
-    src: "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Knife%20Edge%20-%20Nose%20Gunner%20(USA).png",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Knife%20Edge%20-%20Nose%20Gunner%20(USA).png",
     alt: "Knife Edge: Nose Gunner (box art)",
     credit: "libretro",
   },
