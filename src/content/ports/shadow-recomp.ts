@@ -18,6 +18,8 @@ export const shadowRecomp: Port = {
   sources: ["https://github.com/BigSnek9/ShadowRecomp"],
   license: { spdx: "MIT" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-11-16",
   originalSystems: ["GameCube"],

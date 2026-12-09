@@ -18,6 +18,8 @@ export const marathonRecompiled: Port = {
   sources: ["https://github.com/Player124413/MarathonRecomp_android-test-edition"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Unknown"],
   cover: {

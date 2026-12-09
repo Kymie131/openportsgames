@@ -18,6 +18,8 @@ export const chexQuestGba: Port = {
   sources: ["https://bitbucket.org/Mackya/chexquestgba/"],
   license: { spdx: "NOASSERTION", note: "Doom engine GPL-2.0; Chex Quest assets are proprietary" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-01",
   originalSystems: ["MS-DOS"],

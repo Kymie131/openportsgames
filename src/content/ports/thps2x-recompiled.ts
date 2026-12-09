@@ -49,12 +49,6 @@ export const thps2xRecompiled: Port = {
     "Recompilación estática del juego de Xbox.",
     "Necesita tus propios archivos de Xbox."
   ],
-  "downloads": [
-    {
-      "label": "Windows",
-      "url": "https://github.com/almost-drowned-rat/THPS2X-Recompiled/releases/download/v1.2.6/THPS2X-Recompiled-v1.2.6-win64.zip",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/boxart/thps2x-recompiled.png",
     alt: "Tony Hawk's Pro Skater 2x (Xbox box art)",

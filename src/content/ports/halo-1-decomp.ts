@@ -20,13 +20,6 @@ export const halo1Decomp: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Xbox"],
-  downloads: [
-    {
-      label: "Android",
-      url: "https://github.com/OpenCommunityEdition/OpenCE/releases/download/build-374/halo-android-release.zip",
-      size: "18.6 MB",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
     alt: "Halo: Combat Evolved (box art)",

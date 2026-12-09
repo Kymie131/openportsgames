@@ -18,6 +18,8 @@ export const gzh0821PvzgeWeb: Port = {
   sources: ["https://github.com/Gzh0821/pvzge_web"],
   license: { spdx: "Apache-2.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-10-23",

@@ -18,6 +18,8 @@ export const soulbladeRecomp: Port = {
   sources: ["https://github.com/fabioap-cpu/SoulBlade_Recomp"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
   summary: "&quot;Soul Blade&quot; is a 2D platform action game with classic hand-drawn 2D animations that provide a smooth and immersive visual experience. The combat system is built around the &quot;swordplay&quot; mechanism, delivering intense and exhilarating battles.",

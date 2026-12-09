@@ -18,6 +18,7 @@ export const jojoEohPcPoc: Port = {
   sources: ["https://github.com/Mevlock/jojo-eoh-pc-poc"],
   license: { spdx: "GPL-2.0" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-09",
   originalSystems: ["PlayStation 4"],

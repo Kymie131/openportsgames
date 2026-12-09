@@ -19,6 +19,7 @@ export const bananzaNative: Port = {
   sources: ["https://github.com/CrownParkComputing/BananzaNative"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-11-17",

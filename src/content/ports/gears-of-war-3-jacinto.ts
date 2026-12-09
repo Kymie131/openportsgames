@@ -18,6 +18,8 @@ export const gearsOfWar3Jacinto: Port = {
   sources: ["https://www.nexusmods.com/gearsofwar3"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: false,
   originalSystems: ["Xbox 360"],
   warning:

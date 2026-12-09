@@ -18,6 +18,8 @@ export const tekkenPc: Port = {
   sources: ["https://github.com/fabioap-cpu/Tekken1Recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["PlayStation"],
   summary: "Tekken (鉄拳) is a 1994 fighting game developed and published by Namco. It was originally released on arcades, then ported to the PlayStation home console in 1995. One of the earliest 3D polygon-based games of the genre, Tekken was Namco's answer to Virtua Fighter and was designed by Seiichi Ishii, who himself was also the game's designer when he worked at Sega previously. The game was developed on the purpose-built low-cost System 11 board, based on PlayStation hardware.",

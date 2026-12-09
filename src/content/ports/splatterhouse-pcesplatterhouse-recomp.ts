@@ -18,6 +18,7 @@ export const splatterhousePcesplatterhouseRecomp: Port = {
   sources: ["https://github.com/ijezabella/pcesplatterhouse-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-09",
   originalSystems: ["TurboGrafx-16"],

@@ -18,6 +18,8 @@ export const genrythefox0ProjectIron6: Port = {
   sources: ["https://github.com/GenryTheFox0/Project-Iron-6"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["Xbox 360"],

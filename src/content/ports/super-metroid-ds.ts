@@ -18,6 +18,8 @@ export const superMetroidDs: Port = {
   sources: ["https://github.com/linuxkafe/SuperMetroidDS"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Super Nintendo"],
   cover: {

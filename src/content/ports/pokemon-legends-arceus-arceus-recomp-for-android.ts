@@ -18,6 +18,8 @@ export const pokemonLegendsArceusArceusRecompForAndroid: Port = {
   sources: ["https://github.com/JayElDragon/Pokemon-Legends-Arceus"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-01",
   originalSystems: ["Nintendo Switch"],

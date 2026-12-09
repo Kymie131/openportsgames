@@ -18,6 +18,8 @@ export const missingthepixelMtrPgr4: Port = {
   sources: ["https://github.com/MissingThePixel/MTR-PGR4"],
   license: { spdx: "NOASSERTION" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["Xbox 360"],

@@ -18,6 +18,8 @@ export const metroidPrimeDecomp: Port = {
   sources: ["https://github.com/PrimeDecomp/prime"],
   license: { spdx: "CC0-1.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["GameCube"],
   related: ["metroid-prime-port"],

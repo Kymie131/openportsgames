@@ -18,6 +18,7 @@ export const princeOfPersiaTheForgottenSandsForgottenSandsAndroidRecomp: Port = 
   sources: ["https://github.com/retrogameworld/ForgottenSandsRecomp-Android"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-08",
   originalSystems: ["Xbox 360"],

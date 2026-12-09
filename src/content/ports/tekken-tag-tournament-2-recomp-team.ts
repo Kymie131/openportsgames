@@ -18,6 +18,8 @@ export const tekkenTagTournament2RecompTeam: Port = {
   sources: ["https://github.com/thatcalikid760/TTT2-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-24",
   originalSystems: ["Xbox 360"],

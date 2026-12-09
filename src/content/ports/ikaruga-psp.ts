@@ -18,6 +18,8 @@ export const ikarugaPsp: Port = {
   sources: ["https://github.com/unjordi/ikaruga-psp"],
   license: { spdx: "MIT" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-11-18",

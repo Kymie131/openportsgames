@@ -18,6 +18,8 @@ export const sonsegajpHwder: Port = {
   sources: ["https://github.com/sonsegajp/HWDER"],
   license: { spdx: "NOASSERTION" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["Nintendo Switch"],

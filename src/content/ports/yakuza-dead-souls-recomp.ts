@@ -18,6 +18,8 @@ export const yakuzaDeadSoulsRecomp: Port = {
   sources: ["https://github.com/canersaka/Yakuza-Dead-Souls-Recompiled"],
   license: { spdx: "MIT" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["PlayStation 3"],
   summary: "Yakuza: Dead Souls is a 2011 action-adventure survival horror video game developed and published by Sega for the PlayStation 3. The game is a spin-off of the Like a Dragon series. The game was originally scheduled for release in Japan on March 17, 2011 two days after the release of Yakuza 4 in North America; however, after the 2011 Tōhoku earthquake and tsunami, the release was indefinitely delayed. A new release date, setting the game's release for June 9, was announced on April 7. The game was also released in North America and Europe by Sega in March 2012.",

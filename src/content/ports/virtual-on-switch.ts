@@ -18,6 +18,8 @@ export const virtualOnSwitch: Port = {
   sources: ["https://github.com/Thorhax/Virtual-On-NX-Modern"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-11-18",
   originalSystems: ["Arcade"],

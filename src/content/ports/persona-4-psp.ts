@@ -18,6 +18,8 @@ export const persona4Psp: Port = {
   sources: ["https://github.com/tojikoumori/P4toPSP"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["PlayStation 2"],
   related: ["shin-megami-tensei-persona-4"],

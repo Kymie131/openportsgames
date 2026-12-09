@@ -53,28 +53,6 @@ export const sonicRidersRecomp: Port = {
     "Recompilación estática del juego de GameCube.",
     "Necesita tus propios archivos del juego."
   ],
-  "downloads": [
-    {
-      "label": "Windows",
-      "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.8.0/SonicRiders-PC-Setup-v0.8.0.zip",
-    },
-    {
-      "label": "Linux",
-      "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.8.0/SonicRiders-Linux-Setup-v0.8.0.zip",
-    },
-    {
-      "label": "Android",
-      "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.8.0/SonicRiders-Android-Setup-v0.8.0.zip",
-    },
-    {
-      "label": "iOS",
-      "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.8.0/SonicRiders-iOS-Setup-v0.8.0.zip",
-    },
-    {
-      "label": "Switch",
-      "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/download/v0.8.0/SonicRiders-Switch-Setup-v0.8.0.zip",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/boxart/sonic-riders-recomp.png",
     alt: "Sonic Riders (Nintendo GameCube box art)",

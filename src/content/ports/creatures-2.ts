@@ -18,6 +18,8 @@ export const Creatures2: Port = {
   sources: ["https://github.com/adamcolquhoun/Creatures-2-Decompilation"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Unknown"],
   cover: {

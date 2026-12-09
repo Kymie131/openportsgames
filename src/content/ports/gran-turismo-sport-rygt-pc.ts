@@ -18,6 +18,8 @@ export const granTurismoSportRygtPc: Port = {
   sources: ["https://github.com/mlgprorektm8/RyGT"],
   license: { spdx: "GPL-2.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-21",
   originalSystems: ["PlayStation 4"],

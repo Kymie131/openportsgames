@@ -18,6 +18,7 @@ export const perfectDark2: Port = {
   sources: ["https://github.com/MikeHazeJr/perfect-dark-2"],
   license: { spdx: "MIT" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-09",
   originalSystems: ["Nintendo 64"],

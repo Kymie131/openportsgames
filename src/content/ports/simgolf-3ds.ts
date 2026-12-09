@@ -18,6 +18,8 @@ export const simgolf3ds: Port = {
   sources: ["https://github.com/infosecanalyst-creator/opensgolf-3ds"],
   license: { spdx: "GPL-2.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-11-18",

@@ -18,6 +18,8 @@ export const bluisbluPvz: Port = {
   sources: ["https://github.com/bluisblu/pvz"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-10-23",

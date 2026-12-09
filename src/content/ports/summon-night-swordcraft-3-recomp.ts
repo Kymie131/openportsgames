@@ -18,6 +18,8 @@ export const summonNightSwordcraft3Recomp: Port = {
   sources: ["https://github.com/Nicktendonick/SummonNightSwordcraftStory3Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   originalSystems: ["Game Boy Advance"],
   summary: "Summon Night: Craft Sword Monogatari - Hajimari no Ishi is a 2003 action role-playing game developed by Flight-Plan and published by Banpresto for the Game Boy Advance.",
   summaryEs: "Summon Night: Craft Sword Monogatari - Hajimari no Ishi es un videojuego de rol de acción de 2003 desarrollado por Flight-Plan y publicado por Banpresto para Game Boy Advance.",

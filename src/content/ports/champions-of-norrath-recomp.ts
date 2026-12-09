@@ -18,6 +18,8 @@ export const championsOfNorrathRecomp: Port = {
   sources: ["https://github.com/sandroct/CoNRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation 2"],

@@ -23,23 +23,6 @@ export const puddzAstralchainPc: Port = {
   originalSystems: ["Nintendo Switch"],
   summary: "Astral Chain is a 2019 action-adventure game developed by PlatinumGames and published by Nintendo for the Nintendo Switch. It was directed by Takahisa Taura, who was previously lead game designer for Nier: Automata, under supervision by Devil May Cry and Bayonetta series creator Hideki Kamiya, and character designs from manga artist Masakazu Katsura.",
   summaryEs: "Astral Chain es videojuego de acción-aventura desarrollado por PlatinumGames y publicado por Nintendo para la Nintendo Switch. Está dirigida por Takahisa Taura, quien anteriormente fue diseñadora de juegos para NieR: Automata, bajo la supervisión del creador de la serie Devil May Cry y Bayonetta, y diseños de personajes del artista de manga Masakazu Katsura. Fue lanzado el 30 de agosto de 2019.",
-  downloads: [
-    {
-      label: "Windows",
-      url: "https://github.com/Puddz/AstralChain-PC/releases/download/2026-11-16/AstralChain-PC-2026-11-16.zip",
-      size: "6.6 MB",
-    },
-    {
-      label: "Windows",
-      url: "https://github.com/Puddz/AstralChain-PC/releases/download/2026-11-16/AstralChain-PC-texture-dump-2026-11-16.zip",
-      size: "6.6 MB",
-    },
-    {
-      label: "Windows",
-      url: "https://github.com/Puddz/AstralChain-PC/releases/download/2026-11-16/AstralChain-PC-dlss-fsr-2026-11-16.zip",
-      size: "6.6 MB",
-    },
-  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/67/Astral_Chain.jpg",
     alt: "Astral Chain (box art)",

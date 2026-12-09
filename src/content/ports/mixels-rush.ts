@@ -18,6 +18,8 @@ export const MixelsRush: Port = {
   sources: ["https://github.com/Nugetinc/MixelsRushDecompilation"],
   license: { spdx: "NOASSERTION" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Unknown"],
   summary: "Mixels Rush is a action-adventure game published by Cartoon Network Studios in 2015.",

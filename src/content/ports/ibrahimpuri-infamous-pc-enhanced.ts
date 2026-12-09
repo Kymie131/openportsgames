@@ -18,6 +18,8 @@ export const ibrahimpuriInfamousPcEnhanced: Port = {
   sources: ["https://github.com/ibrahimpuri/inFamous-PC-Enhanced"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-10-23",
   originalSystems: ["PlayStation 3"],

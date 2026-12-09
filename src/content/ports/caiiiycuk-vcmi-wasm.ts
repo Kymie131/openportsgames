@@ -18,6 +18,8 @@ export const caiiiycukVcmiWasm: Port = {
   sources: ["https://github.com/caiiiycuk/vcmi-wasm"],
   license: { spdx: "GPL-2.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-10-23",

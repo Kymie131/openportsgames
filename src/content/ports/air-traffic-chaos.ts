@@ -18,6 +18,8 @@ export const AirTrafficChaos: Port = {
   sources: ["https://github.com/sasja-san/atc"],
   license: { spdx: "NOASSERTION" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Nintendo DS"],
   cover: {

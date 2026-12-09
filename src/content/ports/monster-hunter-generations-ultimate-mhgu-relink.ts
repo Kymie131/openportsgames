@@ -18,6 +18,7 @@ export const monsterHunterGenerationsUltimateMhguRelink: Port = {
   sources: ["https://github.com/MEKCCK/MHGU-Relink"],
   license: { spdx: "MIT" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-09",
   originalSystems: ["Nintendo Switch"],

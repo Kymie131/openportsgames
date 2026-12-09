@@ -18,6 +18,8 @@ export const sm64dsEnhanced3ds: Port = {
   sources: ["https://github.com/ethanseagull/sm64ds-enhanced"],
   license: { spdx: "MIT" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-11-17",
   originalSystems: ["Nintendo DS"],

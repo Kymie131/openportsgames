@@ -18,6 +18,8 @@ export const gearsOfWar2Hollow: Port = {
   sources: ["https://www.moddb.com/mods/gears-of-war-2-hollow"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: false,
   originalSystems: ["Xbox 360"],
   warning:

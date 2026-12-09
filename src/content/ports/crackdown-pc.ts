@@ -18,6 +18,8 @@ export const crackdownPc: Port = {
   sources: ["https://github.com/Unowa001/crackdown-recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Xbox 360"],
   cover: {

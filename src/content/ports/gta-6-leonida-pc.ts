@@ -18,6 +18,8 @@ export const gta6LeonidaPc: Port = {
   sources: ["https://github.com/ubiquitarianism/leonida"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-11-18",

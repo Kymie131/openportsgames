@@ -18,6 +18,8 @@ export const doomdarksRevengeGba: Port = {
   sources: ["https://www.geocities.ws/quirky_2k1/index.html"],
   license: { spdx: "NOASSERTION", note: "mixed/freeware; no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-01",
   originalSystems: ["ZX Spectrum"],

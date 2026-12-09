@@ -18,6 +18,8 @@ export const diddyKongRacingPcCyscott: Port = {
   sources: ["https://github.com/cyscott/dkr-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Nintendo 64"],
   cover: {

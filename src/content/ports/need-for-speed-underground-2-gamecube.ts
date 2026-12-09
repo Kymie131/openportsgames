@@ -18,6 +18,8 @@ export const needForSpeedUnderground2Gamecube: Port = {
   sources: ["https://github.com/cobanov/nfsu2-decomp"],
   license: { spdx: "CC0-1.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["GameCube"],
   cover: {

@@ -18,6 +18,8 @@ export const spiderManWebOfShadowsPc: Port = {
   sources: ["https://github.com/toowasmir/WebOfShadowsRecomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Xbox 360"],
   cover: {

@@ -18,6 +18,8 @@ export const aceCombat6FiresOfLiberationGracemeriarecomp: Port = {
   sources: ["https://github.com/Dipshet/GracemeriaRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-12-01",
   originalSystems: ["Xbox 360"],

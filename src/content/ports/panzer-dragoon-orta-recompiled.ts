@@ -48,12 +48,6 @@ export const panzerDragoonOrtaRecompiled: Port = {
     "Renderizador Vulkan.",
     "Necesita tus propios archivos de Xbox."
   ],
-  "downloads": [
-    {
-      "label": "Windows",
-      "url": "https://github.com/almost-drowned-rat/Orta-Recompiled/releases/download/v1.1.2/Orta-Recompiled-v1.1.2-win64.zip",
-    },
-  ],
   cover: {
     src: "https://openportsgames.com/covers/boxart/panzer-dragoon-orta-recompiled.png",
     alt: "Panzer Dragoon Orta (Xbox box art)",

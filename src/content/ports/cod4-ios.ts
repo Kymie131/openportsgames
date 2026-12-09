@@ -15,7 +15,7 @@ export const cod4Ios: Port = {
   platforms: ["ios", "switch"],
   status: "beta",
   release: { version: null, date: null },
-  sources: ["https://github.com/DevZer0D4Y/COD4iOS-COD4NS"],
+  sources: ["https://github.com/DevZer0D4Y/ReCoD4"],
   license: { spdx: "GPL-3.0" },
   verified: false,
   originalSystems: ["Windows"],

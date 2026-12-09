@@ -24,11 +24,6 @@ export const Flame: Port = {
   downloads: [
     {
       label: "Windows",
-      url: "https://github.com/DiaLight/Flame/releases/download/v260206/Quuz-LevelFixes-LordsOnly-20261029.zip",
-      size: "20 KB",
-    },
-    {
-      label: "Windows",
       url: "https://github.com/DiaLight/Flame/releases/download/v260206/Flame-1.7.0-260228.zip",
       size: "2.8 MB",
     },

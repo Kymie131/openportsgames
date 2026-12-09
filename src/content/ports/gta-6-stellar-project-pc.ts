@@ -18,6 +18,8 @@ export const gta6StellarProjectPc: Port = {
   sources: ["https://github.com/Defintelythijsss/Stellar-Project"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   wip: true,
   addedAt: "2026-11-18",

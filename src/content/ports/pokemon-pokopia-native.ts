@@ -18,6 +18,7 @@ export const pokemonPokopiaNative: Port = {
   sources: ["https://github.com/xFractals/pokopia-native"],
   license: { spdx: "MIT" },
   verified: false,
+  sourceDead: true,
   sourceVerified: true,
   addedAt: "2026-11-04",
   originalSystems: ["Nintendo Switch 2"],

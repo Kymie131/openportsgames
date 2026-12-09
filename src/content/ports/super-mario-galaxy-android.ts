@@ -18,6 +18,8 @@ export const superMarioGalaxyAndroid: Port = {
   sources: ["https://github.com/OpenPort-Labs/Galaxy-Android"],
   license: { spdx: "GPL-3.0" },
   verified: false,
+
+  sourceDead: true,
   sourceVerified: true,
   originalSystems: ["Wii"],
   related: ["petari", "super-mario-galaxy-nebula"],
