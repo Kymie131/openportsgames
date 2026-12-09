@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const midnightClubLosAngelesRemixOnline: Port = {
   schema: "port",
   id: "midnight-club-los-angeles-remix-online",
+  kind: "tool",
   title: "Midnight Club: Los Angeles (Remix Online)",
   game: "Midnight Club: Los Angeles",
   developers: ["Razgriz1232"],

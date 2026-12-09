@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const orreLauncher: Port = {
   schema: "port",
   id: "orre-launcher",
+  kind: "tool",
   title: "Orre Launcher (Pokémon Colosseum + XD)",
   game: "Pokémon Colosseum",
   developers: ["chasem-dev"],

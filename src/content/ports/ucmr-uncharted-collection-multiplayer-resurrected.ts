@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const ucmrUnchartedCollectionMultiplayerResurrected: Port = {
   schema: "port",
   id: "ucmr-uncharted-collection-multiplayer-resurrected",
+  kind: "tool",
   title: "UCMR: Uncharted Collection Multiplayer Resurrected",
   game: "Uncharted: The Nathan Drake Collection",
   developers: ["UC-Resurrected"],

@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const segaRallyChampionshipEmulationWrapper: Port = {
   schema: "port",
   id: "sega-rally-championship-emulation-wrapper",
+  kind: "tool",
   title: "Sega Rally Championship (Emulation Wrapper)",
   game: "Sega Rally Championship",
   developers: ["wanszai"],

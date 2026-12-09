@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const fireEmblemTheSacredStonesFe8ExtendedFrontend: Port = {
   schema: "port",
   id: "fire-emblem-the-sacred-stones-fe8-extended-frontend",
+  kind: "tool",
   title: "Fire Emblem: The Sacred Stones (FE8 Extended Frontend)",
   game: "Fire Emblem: The Sacred Stones",
   developers: ["stephenjayakar"],

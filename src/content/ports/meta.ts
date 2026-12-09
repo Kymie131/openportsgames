@@ -4217,7 +4217,6 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "pokemon-mystery-dungeon-explorers-of-sky-skyrecomp": ["Nintendo DS"],
   "pokemon-mystery-dungeon-red-rescue-team-pmdredrescueteamrecomp": ["Game Boy Advance"],
   "paper-mario-the-origami-king-pmtok-recomp": ["Nintendo Switch"],
-  "pokemon-firered-mamesj": ["Nintendo DS"],
   "pokemon-mystery-dungeon-red-rescue-team-josiahg2502-glitch": ["Game Boy Advance"],
   "pokemon-scarlet-violet-pokinative": ["Nintendo Switch"],
   "pokopia-ps5-port": ["Nintendo Switch 2"],

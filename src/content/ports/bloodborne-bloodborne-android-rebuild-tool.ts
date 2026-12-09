@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const bloodborneBloodborneAndroidRebuildTool: Port = {
   schema: "port",
   id: "bloodborne-bloodborne-android-rebuild-tool",
+  kind: "tool",
   title: "Bloodborne (Bloodborne Android Rebuild Tool)",
   game: "Bloodborne",
   developers: ["ducvd89"],

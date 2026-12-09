@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const superMarioAllStarsSmasLauncher: Port = {
   schema: "port",
   id: "super-mario-all-stars-smas-launcher",
+  kind: "tool",
   title: "Super Mario All-Stars (SMAS Launcher)",
   game: "Super Mario All-Stars",
   developers: ["qurious-pixel"],

@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const zelda3Launcher: Port = {
   schema: "port",
   id: "zelda-3-launcher",
+  kind: "tool",
   title: "Zelda 3 Launcher",
   game: "The Legend of Zelda: A Link to the Past",
   developers: ["RadzPrower"],

@@ -113,6 +113,20 @@ const TOOL_IDS = [
   "droidplay-core",
   "nx2androidx",
   "ioquake3-wiiu",
+  "fifa-street-restreet-mod-switcher",
+  "fire-emblem-the-sacred-stones-fe8-extended-frontend",
+  "super-mario-all-stars-smas-launcher",
+  "super-metroid-launcher",
+  "top-spin-4-launcher",
+  "zelda-3-launcher",
+  "orre-launcher",
+  "bloodborne-bloodborne-android-rebuild-tool",
+  "sega-rally-championship-emulation-wrapper",
+  "midnight-club-los-angeles-remix-online",
+  "ratchet-clank-rac-rs-multiplayer",
+  "ucmr-uncharted-collection-multiplayer-resurrected",
+  "mario-kart-wii-service-pack-mkw-sp",
+  "pokemon-fulldex",
 ];
 const NON_GAME_IDS = [...SYSTEM_IDS, ...TOOL_IDS].sort();
 

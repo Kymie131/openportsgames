@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const marioKartWiiServicePackMkwSp: Port = {
   schema: "port",
   id: "mario-kart-wii-service-pack-mkw-sp",
+  kind: "tool",
   title: "Mario Kart Wii - Service Pack (mkw-sp)",
   game: "Mario Kart Wii",
   developers: ["mkw-sp"],

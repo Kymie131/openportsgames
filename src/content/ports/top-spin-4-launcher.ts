@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const topSpin4Launcher: Port = {
   schema: "port",
   id: "top-spin-4-launcher",
+  kind: "tool",
   title: "Top Spin 4 Launcher",
   game: "Top Spin 4",
   developers: ["Mabec-games"],

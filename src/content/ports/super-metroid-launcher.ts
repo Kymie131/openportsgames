@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const superMetroidLauncher: Port = {
   schema: "port",
   id: "super-metroid-launcher",
+  kind: "tool",
   title: "Super Metroid Launcher",
   game: "Super Metroid",
   developers: ["RadzPrower"],

@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const pokemonFulldex: Port = {
   schema: "port",
   id: "pokemon-fulldex",
+  kind: "tool",
   title: "Pokemon Fulldex",
   game: "Pokemon FireRed",
   developers: ["mamesj"],

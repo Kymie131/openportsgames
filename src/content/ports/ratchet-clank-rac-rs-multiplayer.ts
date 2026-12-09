@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const ratchetClankRacRsMultiplayer: Port = {
   schema: "port",
   id: "ratchet-clank-rac-rs-multiplayer",
+  kind: "tool",
   title: "Ratchet & Clank (rac-rs Multiplayer)",
   game: "Ratchet & Clank",
   developers: ["adamlbunch"],

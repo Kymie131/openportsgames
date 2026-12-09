@@ -3,6 +3,7 @@ import type { Port } from "@/lib/ports/schema";
 export const fifaStreetRestreetModSwitcher: Port = {
   schema: "port",
   id: "fifa-street-restreet-mod-switcher",
+  kind: "tool",
   title: "FIFA Street (ReStreet Mod Switcher)",
   game: "FIFA Street",
   developers: ["smelbravo"],

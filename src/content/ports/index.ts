@@ -4218,7 +4218,6 @@ import { pokemonStadiumPlethron } from "./pokemon-stadium-plethron";
 import { pokemonMysteryDungeonExplorersOfSkySkyrecomp } from "./pokemon-mystery-dungeon-explorers-of-sky-skyrecomp";
 import { pokemonMysteryDungeonRedRescueTeamPmdredrescueteamrecomp } from "./pokemon-mystery-dungeon-red-rescue-team-pmdredrescueteamrecomp";
 import { paperMarioTheOrigamiKingPmtokRecomp } from "./paper-mario-the-origami-king-pmtok-recomp";
-import { pokemonFireredMamesj } from "./pokemon-firered-mamesj";
 import { pokemonMysteryDungeonRedRescueTeamJosiahg2502Glitch } from "./pokemon-mystery-dungeon-red-rescue-team-josiahg2502-glitch";
 import { pokemonScarletVioletPokinative } from "./pokemon-scarlet-violet-pokinative";
 import { pokopiaPs5Port } from "./pokopia-ps5-port";
@@ -8740,7 +8739,6 @@ export const portCases: Port[] = [
   pokemonMysteryDungeonExplorersOfSkySkyrecomp,
   pokemonMysteryDungeonRedRescueTeamPmdredrescueteamrecomp,
   paperMarioTheOrigamiKingPmtokRecomp,
-  pokemonFireredMamesj,
   pokemonMysteryDungeonRedRescueTeamJosiahg2502Glitch,
   pokemonScarletVioletPokinative,
   pokopiaPs5Port,
