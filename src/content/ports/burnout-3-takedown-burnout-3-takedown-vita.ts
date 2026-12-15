@@ -12,7 +12,7 @@ export const burnout3TakedownBurnout3TakedownVita: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psvita"],
   status: "beta",
   release: { version: "0.8.3", date: "2026-12-07" },
   sources: ["https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita"],

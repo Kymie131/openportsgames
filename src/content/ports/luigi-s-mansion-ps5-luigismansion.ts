@@ -12,7 +12,7 @@ export const luigiSMansionPs5Luigismansion: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps5"],
   status: "beta",
   release: { version: "1.0.0", date: "2026-10-24" },
   sources: ["https://github.com/leafyjerk/PS5_LuigisMansion"],

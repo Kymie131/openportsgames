@@ -12,7 +12,7 @@ export const superMarioOdysseySmoAndroidPort: Port = {
   genre: "platformer",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "0.6", date: "2026-11-26" },
   sources: ["https://github.com/Deez-coder/SMO-android-port"],

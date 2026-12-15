@@ -4633,6 +4633,34 @@ import { wiiPlayWiisportsWiiplayQilinrecomp } from "./wii-play-wiisports-wiiplay
 import { yakuzaDeadSoulsRecompIvanbarbosafilho } from "./yakuza-dead-souls-recomp-ivanbarbosafilho";
 import { yuGiOhTheDuelistsOfTheRoses } from "./yu-gi-oh-the-duelists-of-the-roses";
 import { xenogearsProjectZenogias } from "./xenogears-project-zenogias";
+import { doorKickersActionSquadNextos } from "./door-kickers-action-squad-nextos";
+import { angryBirdsClassicNextos } from "./angry-birds-classic-nextos";
+import { beachBuggyRacing2Nextos } from "./beach-buggy-racing-2-nextos";
+import { beachBuggyRacingNextos } from "./beach-buggy-racing-nextos";
+import { blossomTalesTheSleepingKingNextos } from "./blossom-tales-the-sleeping-king-nextos";
+import { bombChickenNextos } from "./bomb-chicken-nextos";
+import { deadTriggerNextos } from "./dead-trigger-nextos";
+import { freedomPlanet2Nextos } from "./freedom-planet-2-nextos";
+import { geometryDashSubzeroNextos } from "./geometry-dash-subzero-nextos";
+import { gunbrickReloadedNextos } from "./gunbrick-reloaded-nextos";
+import { horizonChaseNextos } from "./horizon-chase-nextos";
+import { huntdownNextos } from "./huntdown-nextos";
+import { magicRampageNextos } from "./magic-rampage-nextos";
+import { merchantOfTheSkiesNextos } from "./merchant-of-the-skies-nextos";
+import { foragerNextos } from "./forager-nextos";
+import { oceanhornChronosDungeonNextos } from "./oceanhorn-chronos-dungeon-nextos";
+import { offTheRoadOpenWorldDrivingNextos } from "./off-the-road-open-world-driving-nextos";
+import { partyHardGoNextos } from "./party-hard-go-nextos";
+import { prizefighters2Nextos } from "./prizefighters-2-nextos";
+import { retroCityRampageDxNextos } from "./retro-city-rampage-dx-nextos";
+import { sallyFaceNextos } from "./sally-face-nextos";
+import { scourgebringerNextos } from "./scourgebringer-nextos";
+import { skateboardParty3Nextos } from "./skateboard-party-3-nextos";
+import { streetsOfRage4Nextos } from "./streets-of-rage-4-nextos";
+import { summertimeSagaNextos } from "./summertime-saga-nextos";
+import { suzyCubeNextos } from "./suzy-cube-nextos";
+import { swordigoNextos } from "./swordigo-nextos";
+import { residentEvil4PlatinumIosNextos } from "./resident-evil-4-platinum-ios-nextos";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9265,4 +9293,32 @@ export const portCases: Port[] = [
   yakuzaDeadSoulsRecompIvanbarbosafilho,
   yuGiOhTheDuelistsOfTheRoses,
   xenogearsProjectZenogias,
+  doorKickersActionSquadNextos,
+  angryBirdsClassicNextos,
+  beachBuggyRacing2Nextos,
+  beachBuggyRacingNextos,
+  blossomTalesTheSleepingKingNextos,
+  bombChickenNextos,
+  deadTriggerNextos,
+  freedomPlanet2Nextos,
+  geometryDashSubzeroNextos,
+  gunbrickReloadedNextos,
+  horizonChaseNextos,
+  huntdownNextos,
+  magicRampageNextos,
+  merchantOfTheSkiesNextos,
+  foragerNextos,
+  oceanhornChronosDungeonNextos,
+  offTheRoadOpenWorldDrivingNextos,
+  partyHardGoNextos,
+  prizefighters2Nextos,
+  retroCityRampageDxNextos,
+  sallyFaceNextos,
+  scourgebringerNextos,
+  skateboardParty3Nextos,
+  streetsOfRage4Nextos,
+  summertimeSagaNextos,
+  suzyCubeNextos,
+  swordigoNextos,
+  residentEvil4PlatinumIosNextos,
 ];

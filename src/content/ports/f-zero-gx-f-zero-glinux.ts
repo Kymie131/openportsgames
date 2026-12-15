@@ -12,7 +12,7 @@ export const fZeroGxFZeroGlinux: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["linux"],
   status: "beta",
   release: { version: "0.9.5", date: "2026-11-27" },
   sources: ["https://github.com/Mabec-games/F-ZERO-GLINUX"],

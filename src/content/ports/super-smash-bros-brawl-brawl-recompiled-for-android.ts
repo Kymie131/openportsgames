@@ -12,7 +12,7 @@ export const superSmashBrosBrawlBrawlRecompiledForAndroid: Port = {
   genre: "fighting",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "0.5.9", date: "2026-12-06" },
   sources: ["https://github.com/RenaeTheRaven/BrawlRecompiled-Android"],

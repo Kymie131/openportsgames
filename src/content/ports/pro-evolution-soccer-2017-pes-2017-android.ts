@@ -12,7 +12,7 @@ export const proEvolutionSoccer2017Pes2017Android: Port = {
   genre: "sports",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "0.2.0", date: "2026-10-27" },
   sources: ["https://github.com/dzakyraf/pes2017-recomp"],

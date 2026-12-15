@@ -12,7 +12,7 @@ export const monsterHunter4UltimateHeavenfallForAndroid: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "1.2.0", date: "2026-12-12" },
   sources: ["https://github.com/popzol/Heavenfall-Ports-recomp"],

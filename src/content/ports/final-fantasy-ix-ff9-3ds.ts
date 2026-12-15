@@ -12,7 +12,7 @@ export const finalFantasyIxFf93ds: Port = {
   genre: "rpg",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["3ds"],
   status: "beta",
   release: { version: "0.7.1", date: "2026-12-13" },
   sources: ["https://github.com/maurizi/ff9-3ds"],

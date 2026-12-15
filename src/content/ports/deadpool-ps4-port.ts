@@ -12,7 +12,7 @@ export const deadpoolPs4Port: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps4"],
   status: "beta",
   release: { version: "0.1", date: "2026-11-15" },
   sources: ["https://github.com/thegh0sts/Deadpool-PS4-PORT"],

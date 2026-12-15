@@ -12,7 +12,7 @@ export const granTurismo2Gt2Psp: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psp"],
   status: "beta",
   release: { version: null, date: null },
   sources: ["https://github.com/gutster95/gt2-psp-recomp"],

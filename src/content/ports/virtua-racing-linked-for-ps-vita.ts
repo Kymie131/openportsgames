@@ -12,7 +12,7 @@ export const virtuaRacingLinkedForPsVita: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psvita"],
   status: "beta",
   release: { version: null, date: null },
   sources: ["https://github.com/caderbyshire/virtua-racing-vita"],

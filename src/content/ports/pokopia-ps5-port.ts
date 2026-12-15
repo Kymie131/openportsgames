@@ -12,7 +12,7 @@ export const pokopiaPs5Port: Port = {
   genre: "simulation",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps5"],
   status: "beta",
   release: { version: "1.2.1", date: "2026-12-02" },
   sources: ["https://github.com/KongaTime/pokopia-ps5-port"],

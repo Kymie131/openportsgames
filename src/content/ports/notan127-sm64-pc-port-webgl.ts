@@ -12,7 +12,7 @@ export const notan127Sm64PcPortWebgl: Port = {
   genre: "platformer",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["web"],
   status: "alpha",
   release: { version: null, date: null },
   sources: ["https://github.com/NotAn127/SM64-PC-Port-WebGL"],

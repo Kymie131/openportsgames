@@ -12,7 +12,7 @@ export const monsterHunter3UltimateMh3uForAndroidAndPc: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["windows", "android"],
   status: "beta",
   release: { version: "1.2.1", date: "2026-12-13" },
   sources: ["https://github.com/khorne-hub/3u-native"],

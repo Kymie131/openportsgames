@@ -12,7 +12,7 @@ export const skate3Skate3Switch: Port = {
   genre: "sports",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["switch"],
   status: "beta",
   release: { version: "1.0", date: "2026-10-06" },
   sources: ["https://github.com/andrewnakas/skate3-switch"],

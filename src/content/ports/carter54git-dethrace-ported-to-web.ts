@@ -12,7 +12,7 @@ export const carter54gitDethracePortedToWeb: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["web"],
   status: "alpha",
   release: { version: null, date: null },
   sources: ["https://github.com/Carter54git/dethrace-ported-to-web"],

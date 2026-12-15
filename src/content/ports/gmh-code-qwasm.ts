@@ -12,7 +12,7 @@ export const gmhCodeQwasm: Port = {
   genre: "shooter",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["web"],
   status: "alpha",
   release: { version: null, date: null },
   sources: ["https://github.com/GMH-Code/Qwasm"],

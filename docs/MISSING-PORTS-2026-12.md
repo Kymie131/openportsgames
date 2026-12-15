@@ -1,5 +1,12 @@
 # Missing ports backlog - 2026-12-15
 
+## Lote 2026-12-15 (competidores)
+
+- **NextOS Ports**: 28 ports de juegos móviles/indie para consolas portátiles Linux (AArch64/PortMaster), con `platforms: ["linux"]` y sistema original `Mobile`/`Windows` según el juego. Todos comparten el repo de NextOS (añadido a la lista de fuentes compartidas del test).
+- **PortMaster**: 1.459 ports propios no están en el catálogo; se dejan pendientes porque comparten un monorepo y carecen de metadatos de juego.
+- **Separación por consola**: corregidos 40 ports con `platforms` equivocado (Android, iOS, Switch, 3DS, PSP, PS Vita, PS4, PS5, web, Linux). El hub de consola ya separa `running` (ports que apuntan a esa consola por `platforms`) de `games` (juegos originales de esa consola por `originalSystems`).
+- **+20 carátulas** vía Wikipedia/Steam.
+
 ## Lote 2026-12-15
 
 - **+21 ports** de awesome-decomp-games y **+90** de RecompBox (juegos ya existentes en el catálogo): total **4.631** fichas.

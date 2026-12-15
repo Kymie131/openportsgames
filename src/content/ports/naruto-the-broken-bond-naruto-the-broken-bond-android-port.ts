@@ -12,7 +12,7 @@ export const narutoTheBrokenBondNarutoTheBrokenBondAndroidPort: Port = {
   genre: "fighting",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "2.5-android-beta.42", date: "2026-11-10" },
   sources: ["https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port"],

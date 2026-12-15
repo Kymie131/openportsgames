@@ -12,7 +12,7 @@ export const granTurismo2Gt2Android: Port = {
   genre: "racing",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "0.9.5.4", date: "2026-11-23" },
   sources: ["https://github.com/PhantasmProject/gt2-android"],

@@ -12,7 +12,7 @@ export const conkerLiveReloadedConkerAndroidEvolved: Port = {
   genre: "platformer",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "0.3.0", date: "2026-11-04" },
   sources: ["https://github.com/codepdbh/conker-android-evolved"],

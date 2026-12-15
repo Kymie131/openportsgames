@@ -12,7 +12,7 @@ export const pokemonLegendsArceusArceusRecompForAndroid: Port = {
   genre: "rpg",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "1.2", date: "2026-11-17" },
   sources: ["https://github.com/JayElDragon/Pokemon-Legends-Arceus"],

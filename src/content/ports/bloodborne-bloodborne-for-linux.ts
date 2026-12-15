@@ -12,7 +12,7 @@ export const bloodborneBloodborneForLinux: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["linux"],
   status: "beta",
   release: { version: "0.70-linux.12", date: "2026-12-12" },
   sources: ["https://github.com/ayozetr/bloodborne_linux"],

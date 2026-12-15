@@ -12,7 +12,7 @@ export const assassinSCreedIiLamacelata2Ios: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ios"],
   status: "beta",
   release: { version: "1.0", date: "2026-11-17" },
   sources: ["https://github.com/Ke619/LamaCelata2-iOS"],

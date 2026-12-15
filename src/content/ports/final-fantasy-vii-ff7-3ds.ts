@@ -12,7 +12,7 @@ export const finalFantasyViiFf73ds: Port = {
   genre: "rpg",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["3ds"],
   status: "beta",
   release: { version: "0.1.0-alpha.4", date: "2026-12-13" },
   sources: ["https://github.com/jrbarkin/ff7-3ds"],

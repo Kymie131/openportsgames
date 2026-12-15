@@ -12,7 +12,7 @@ export const starFoxAdventuresStarFoxAdventuresForPsVita: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psvita"],
   status: "beta",
   release: { version: "0.2.0", date: "2026-11-14" },
   sources: ["https://github.com/tchisholm20/starfox-adventures-vita"],

@@ -12,7 +12,7 @@ export const metalGearRisingRevengeanceMgrPs4: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps4"],
   status: "beta",
   release: { version: "00.09", date: "2026-11-04" },
   sources: ["https://github.com/iHaiDeeZ/MGR-PS4"],

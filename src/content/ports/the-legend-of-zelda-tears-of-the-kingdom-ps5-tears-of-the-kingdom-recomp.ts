@@ -12,7 +12,7 @@ export const theLegendOfZeldaTearsOfTheKingdomPs5TearsOfTheKingdomRecomp: Port =
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps5"],
   status: "beta",
   release: { version: "0.1.13", date: "2026-12-14" },
   sources: ["https://github.com/Cloudiny/totk-ps5-recomp"],

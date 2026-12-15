@@ -12,7 +12,7 @@ export const pokemonStadium2PokemonStadium2ForNew3ds: Port = {
   genre: "rpg",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["3ds"],
   status: "beta",
   release: { version: "1.1.0", date: "2026-12-06" },
   sources: ["https://github.com/davzzzd/Stadium2-n3ds"],

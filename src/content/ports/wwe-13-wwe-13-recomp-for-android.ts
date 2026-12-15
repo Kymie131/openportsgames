@@ -12,7 +12,7 @@ export const wwe13Wwe13RecompForAndroid: Port = {
   genre: "sports",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "1.0.7.2", date: "2026-12-03" },
   sources: ["https://github.com/dzepdzep/wwe13-recomp-android"],

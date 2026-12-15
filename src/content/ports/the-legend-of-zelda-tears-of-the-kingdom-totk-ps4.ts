@@ -12,7 +12,7 @@ export const theLegendOfZeldaTearsOfTheKingdomTotkPs4: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps4"],
   status: "beta",
   release: { version: "00.72", date: "2026-10-24" },
   sources: ["https://github.com/iHaiDeeZ/TOTK-PS4"],

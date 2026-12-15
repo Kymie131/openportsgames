@@ -12,7 +12,7 @@ export const haloCeVitaChupathingyce: Port = {
   genre: "shooter",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psvita"],
   status: "beta",
   release: { version: "1.1.3", date: "2026-11-28" },
   sources: ["https://github.com/ChupathingyCE/halo-ce-vita"],

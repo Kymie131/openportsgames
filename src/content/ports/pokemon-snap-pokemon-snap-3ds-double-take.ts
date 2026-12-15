@@ -12,7 +12,7 @@ export const pokemonSnapPokemonSnap3dsDoubleTake: Port = {
   genre: "shooter",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["3ds"],
   status: "beta",
   release: { version: null, date: null },
   sources: ["https://github.com/xXDankeyKongXx/psnap-3ds"],

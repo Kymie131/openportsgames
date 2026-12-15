@@ -12,7 +12,7 @@ export const pokemonHeartgoldAndSoulsilverClnPokemonHgssPsvita: Port = {
   genre: "rpg",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["psvita"],
   status: "beta",
   release: { version: "1.0.0", date: "2026-12-14" },
   sources: ["https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"],

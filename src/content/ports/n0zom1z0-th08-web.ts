@@ -12,7 +12,7 @@ export const n0zom1z0Th08Web: Port = {
   genre: "shooter",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["web"],
   status: "beta",
   release: { version: "0.1.0", date: "2026-08-26" },
   sources: ["https://github.com/N0zoM1z0/th08-web"],

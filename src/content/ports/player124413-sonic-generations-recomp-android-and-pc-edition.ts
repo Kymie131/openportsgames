@@ -12,7 +12,7 @@ export const player124413SonicGenerationsRecompAndroidAndPcEdition: Port = {
   genre: "platformer",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["windows", "android"],
   status: "alpha",
   release: { version: null, date: null },
   sources: ["https://github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition"],

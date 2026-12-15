@@ -12,7 +12,7 @@ export const luigiSMansionLuigiSMansionAndroidPort: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: "3.2", date: "2026-11-18" },
   sources: ["https://github.com/JayElDragon/luigis-mansion-android"],

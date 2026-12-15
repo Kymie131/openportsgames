@@ -12,7 +12,7 @@ export const theLegendOfZeldaEchoesOfWisdomPs5Recomp: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["ps5"],
   status: "beta",
   release: { version: "0.1.4", date: "2026-12-13" },
   sources: ["https://github.com/Cloudiny/eow-ps5-recomp"],

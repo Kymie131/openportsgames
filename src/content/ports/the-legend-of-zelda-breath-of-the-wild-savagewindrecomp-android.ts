@@ -12,7 +12,7 @@ export const theLegendOfZeldaBreathOfTheWildSavagewindrecompAndroid: Port = {
   genre: "action-adventure",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["android"],
   status: "beta",
   release: { version: null, date: null },
   sources: ["https://github.com/deivid22srk/SavageWindRecomp-Android"],
