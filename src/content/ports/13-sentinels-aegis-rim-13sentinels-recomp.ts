@@ -25,7 +25,7 @@ export const port13SentinelsAegisRim13sentinelsRecomp: Port = {
   summaryEs: "13 Sentinels: Aegis Rim es un videojuego de estrategia de 2019 publicado por Atlus para Nintendo Switch.",
   notes: "Fan-made source port of 13 Sentinels: Aegis Rim. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de 13 Sentinels: Aegis Rim. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3f/13_Sentinels_Aegis_Rim_cover_art.jpg",
     alt: "13 Sentinels: Aegis Rim (box art)",
     credit: "Wikipedia",

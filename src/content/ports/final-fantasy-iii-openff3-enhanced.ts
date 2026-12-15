@@ -14,7 +14,7 @@ export const finalFantasyIiiOpenff3Enhanced: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.3", date: "2026-12-08" },
+  release: { version: "1.1.7", date: "2026-12-13" },
   sources: ["https://github.com/ausnick2001/OpenFF3-Enhanced"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const finalFantasyIiiOpenff3Enhanced: Port = {
   summaryEs: "Final Fantasy III es un videojuego de rol de 2006 publicado por Square Enix para Nintendo DS.",
   notes: "Fan-made source port of Final Fantasy III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy III. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/86/Ff3cover.jpg",
     alt: "Final Fantasy III (box art)",
     credit: "Wikipedia",

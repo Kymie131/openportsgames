@@ -25,7 +25,7 @@ export const narutoTheBrokenBondNarutoTheBrokenBondAndroidPort: Port = {
   summaryEs: "Naruto: The Broken Bond es un videojuego de Ubisoft Montreal para Xbox360 del 2008. Es la secuela de Naruto: Rise of a Ninja. El juego fue presentado en la edición del E3 de 2008. El juego cuenta con las voces originales en japonés.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Naruto_The_Broken_Bond.jpg",
     alt: "Naruto: The Broken Bond (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const vidanoxBanjotooierecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0.0-build", date: "2026-09-17" },
+  release: { version: "1.0.2", date: "2026-12-11" },
   sources: ["https://github.com/Vidanox/BanjoTooieRecompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

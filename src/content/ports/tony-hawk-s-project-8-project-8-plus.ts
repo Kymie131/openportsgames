@@ -14,7 +14,7 @@ export const tonyHawkSProject8Project8Plus: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.2", date: "2026-10-27" },
+  release: { version: "0.9.3", date: "2026-12-06" },
   sources: ["https://github.com/MaxLeiter/project-8-plus"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const tonyHawkSProject8Project8Plus: Port = {
   summaryEs: "Tony Hawk's Project 8 es la octava entrega de la saga de videojuegos Tony Hawk's. Fue lanzado para las consolas de Sony y Microsoft de la sexta generación y las de séptima generación el 7 de noviembre de 2006. Es completamente diferente a su homólogo Tony Hawk's Downhill Jam. El nombre \\\"Project 8\\\" se refiere a que es el octavo juego de la franquicia, así como la competición \\\"Project 8\\\" que está incluida en historia del juego.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8c/Tony_Hawk%27s_Project_8_cover.jpg",
     alt: "Tony Hawk's Project 8 (box art)",
     credit: "Wikipedia",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const forzaMotorsportRedlineRecompiled: Port = {
+  schema: "port",
+  id: "forza-motorsport-redline-recompiled",
+  title: "Forza Motorsport (Redline Recompiled)",
+  game: "Forza Motorsport",
+  developers: ["DivxPlays"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.3.0-alpha", date: "2026-11-13" },
+  sources: ["https://github.com/DivxPlays/redline-recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Forza Motorsport is a 2005 racing video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Forza Motorsport es un videojuego de carreras de 2005 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made recompilation of Forza Motorsport. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Forza Motorsport. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Forza%20Motorsport%20(USA).png",
+    alt: "Forza Motorsport (box art)",
+    credit: "libretro",
+  },
+};

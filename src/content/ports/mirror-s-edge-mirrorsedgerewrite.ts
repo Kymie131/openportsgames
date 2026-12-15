@@ -25,7 +25,7 @@ export const mirrorSEdgeMirrorsedgerewrite: Port = {
   summaryEs: "Mirror's Edge es un videojuego de acción y aventura de 2010 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Mirror's Edge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mirror's Edge. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/97/Mirror%27s_Edge.jpg",
     alt: "Mirror's Edge (box art)",
     credit: "Wikipedia",

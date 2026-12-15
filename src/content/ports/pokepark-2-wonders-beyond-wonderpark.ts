@@ -25,7 +25,7 @@ export const pokepark2WondersBeyondWonderpark: Port = {
   summaryEs: "PokéPark 2: Wonders Beyond es un videojuego de acción y aventura de 2011 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of PokéPark 2: Wonders Beyond. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de PokéPark 2: Wonders Beyond. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9Park_2_-_Wonders_Beyond_cover.png",
     alt: "PokéPark 2: Wonders Beyond (box art)",
     credit: "Wikipedia",

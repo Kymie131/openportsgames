@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const soulBlazerRecomp: Port = {
+  schema: "port",
+  id: "soul-blazer-recomp",
+  title: "Soul Blazer Recomp",
+  game: "Soul Blazer",
+  developers: ["NineKain"],
+  publisher: "Enix",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-05" },
+  sources: ["https://github.com/NineKain/soulblazerecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Super Nintendo"],
+  summary: "Soul Blazer is a 1992 role-playing video game published by Enix for Super Nintendo.",
+  summaryEs: "Soul Blazer es un videojuego de rol de 1992 publicado por Enix para Super Nintendo.",
+  notes: "Fan-made source port of Soul Blazer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Soul Blazer. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Soul%20Blazer%20(Europe).png",
+    alt: "Soul Blazer (box art)",
+    credit: "libretro",
+  },
+};

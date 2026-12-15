@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoVGtavNx: Port = {
+  schema: "port",
+  id: "grand-theft-auto-v-gtav-nx",
+  title: "Grand Theft Auto V (gtav-nx)",
+  game: "Grand Theft Auto V",
+  developers: ["LoLrD"],
+  publisher: "Rockstar Games",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-10" },
+  sources: ["https://github.com/LoLrD/gtav-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Grand Theft Auto V is a 2013 action-adventure video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Grand Theft Auto V es un videojuego de acción y aventura de 2013 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made recompilation of Grand Theft Auto V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Grand Theft Auto V. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
+    alt: "Grand Theft Auto V (box art)",
+    credit: "Wikipedia",
+  },
+};

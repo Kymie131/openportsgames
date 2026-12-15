@@ -14,7 +14,7 @@ export const nierReincarnationReInComp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.4", date: "2026-12-05" },
+  release: { version: "1.0.4", date: "2026-12-14" },
   sources: ["https://github.com/veritr1x/reincomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const nierReincarnationReInComp: Port = {
   summaryEs: "NieR Reincarnation es un videojuego de rol de 2021 publicado por Square Enix para Mobile.",
   notes: "Fan-made recompilation of NieR Reincarnation. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de NieR Reincarnation. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/16/Nier_Reincarnation_artwork.jpg",
     alt: "NieR Reincarnation (box art)",
     credit: "Wikipedia",

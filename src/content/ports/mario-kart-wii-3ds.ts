@@ -14,7 +14,7 @@ export const marioKartWii3ds: Port = {
   originalGameLicense: "proprietary",
   platforms: ["3ds"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-11-09" },
+  release: { version: "0.8.3", date: "2026-11-29" },
   sources: ["https://github.com/MiniBandit/MKW-3DS"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

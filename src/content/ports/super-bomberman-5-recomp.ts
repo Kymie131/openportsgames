@@ -21,8 +21,8 @@ export const superBomberman5Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "3.2.2",
-    "date": "2026-11-08"
+    "version": "3.2.3",
+    "date": "2026-12-03"
   },
   "sources": [
     "https://github.com/MauricioSuporte/SuperBomberman5SNESRecomp"

@@ -14,7 +14,7 @@ export const superMarioBros35: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.3", date: "2026-11-30" },
+  release: { version: "1.0.4", date: "2026-12-12" },
   sources: ["https://github.com/gminustwo/bros35"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const superMarioBros35: Port = {
   summaryEs: "Super Mario Bros. 35 es un videojuego de plataformas competitivo online con elementos de battle royale. Fue desarrollado por Arika y publicado por Nintendo y estuvo disponible exclusivamente en el servicio on-line de Nintendo Switch desde el 1 de octubre de 2020 hasta su retiro de la plataforma el 1 de abril de 2021. Se creó para celebrar el 35.º aniversario de Super Mario Bros.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/13/Super_Mario_Bros_35.png",
     alt: "Super Mario Bros. 35 (box art)",
     credit: "Wikipedia",

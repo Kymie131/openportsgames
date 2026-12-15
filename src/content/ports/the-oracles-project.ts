@@ -14,7 +14,7 @@ export const theOraclesProject: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.4.0", date: "2026-11-05" },
+  release: { version: "1.5.0", date: "2026-11-15" },
   sources: ["https://github.com/thibautbus/top"],
   license: { spdx: "MIT" },
   verified: false,

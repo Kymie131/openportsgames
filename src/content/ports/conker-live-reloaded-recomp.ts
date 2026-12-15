@@ -14,7 +14,7 @@ export const conkerLiveReloadedRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.4", date: "2026-11-03" },
+  release: { version: "1.4.3", date: "2026-11-16" },
   sources: ["https://github.com/Mabec-games/Conker-Recomped-and-Reloaded"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bayonetta3Ps5Recomp: Port = {
+  schema: "port",
+  id: "bayonetta-3-ps5-recomp",
+  title: "Bayonetta 3 (PS5 Recomp)",
+  game: "Bayonetta 3",
+  developers: ["Cloudiny"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch","ps5"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-13" },
+  sources: ["https://github.com/Cloudiny/bayo3-ps5-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Bayonetta 3 is a 2022 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Bayonetta 3 es un videojuego de acción y aventura de 2022 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Bayonetta 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bayonetta 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fe/Bayonetta_3_cover.webp",
+    alt: "Bayonetta 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

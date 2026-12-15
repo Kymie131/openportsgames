@@ -14,7 +14,7 @@ export const orbitalsRevolvers: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4", date: "2026-12-08" },
+  release: { version: "1.4.1", date: "2026-12-10" },
   sources: ["https://github.com/Misterobots/Revolvers"],
   license: { spdx: "MIT" },
   verified: false,

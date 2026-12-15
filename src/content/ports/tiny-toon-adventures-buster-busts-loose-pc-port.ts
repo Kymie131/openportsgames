@@ -21,7 +21,7 @@ export const TinyToonAdventuresBusterBustsLoosePcPort: Port = {
       size: "1.0 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5d/Buster_Busts_Loose_box_art.jpg",
     alt: "Tiny Toon Adventures: Buster Busts Loose! (box art)",
     credit: "Wikipedia",

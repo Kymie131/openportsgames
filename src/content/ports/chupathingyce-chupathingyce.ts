@@ -14,7 +14,7 @@ export const chupathingyceChupathingyce: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.8.0", date: "2026-10-22" },
+  release: { version: "0.9.2c", date: "2026-12-03" },
   sources: ["https://github.com/ChupathingyCE/chupathingyce"],
   license: { spdx: "GPL-3.0" },
   verified: false,

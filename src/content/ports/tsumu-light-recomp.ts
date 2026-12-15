@@ -14,7 +14,7 @@ export const tsumuLightRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.1", date: "2026-10-31" },
+  release: { version: "0.1.2", date: "2026-11-23" },
   sources: ["https://github.com/mstan/TsumuLightRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

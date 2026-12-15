@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dinoCrisisModernEdition: Port = {
+  schema: "port",
+  id: "dino-crisis-modern-edition",
+  title: "Dino Crisis - Modern Edition",
+  game: "Dino Crisis",
+  developers: ["Rotmill"],
+  publisher: "Capcom",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.08", date: "2026-12-12" },
+  sources: ["https://github.com/Rotmill/Dino-Crisis-Modern-Edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Dino Crisis is a 1999 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Dino Crisis es un videojuego de acción y aventura de 1999 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Dino Crisis. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dino Crisis. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dino%20Crisis%20(Europe).png",
+    alt: "Dino Crisis (box art)",
+    credit: "libretro",
+  },
+};

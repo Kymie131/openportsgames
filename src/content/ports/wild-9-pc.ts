@@ -14,7 +14,7 @@ export const wild9Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-11-01" },
+  release: { version: "0.2.4", date: "2026-11-30" },
   sources: ["https://github.com/plinkr/Wild9Recomp"],
   license: { spdx: "MIT" },
   verified: false,

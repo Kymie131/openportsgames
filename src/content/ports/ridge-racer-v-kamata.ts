@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ridgeRacerVKamata: Port = {
+  schema: "port",
+  id: "ridge-racer-v-kamata",
+  title: "Ridge Racer V (Kamata)",
+  game: "Ridge Racer V",
+  developers: ["danisandoval"],
+  publisher: "Namco",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.1", date: "2026-12-10" },
+  sources: ["https://github.com/danisandoval/Kamata"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ridge Racer V is a 2000 racing video game published by Namco for PlayStation 2.",
+  summaryEs: "Ridge Racer V es un videojuego de carreras de 2000 publicado por Namco para PlayStation 2.",
+  notes: "Fan-made source port of Ridge Racer V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ridge Racer V. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ridge%20Racer%20V%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Ridge Racer V (box art)",
+    credit: "libretro",
+  },
+};

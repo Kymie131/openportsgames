@@ -25,7 +25,7 @@ export const dragonBallGtFinalBoutMstan: Port = {
   summaryEs: "Dragon Ball GT: Final Bout es un videojuego de lucha de 1997 publicado por Bandai para PlayStation.",
   notes: "Fan-made recompilation of Dragon Ball GT: Final Bout. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Dragon Ball GT: Final Bout. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/06/Db_gt_box.jpg",
     alt: "Dragon Ball GT: Final Bout (box art)",
     credit: "Wikipedia",

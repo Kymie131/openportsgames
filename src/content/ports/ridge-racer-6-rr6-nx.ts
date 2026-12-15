@@ -14,7 +14,7 @@ export const ridgeRacer6Rr6Nx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2.1", date: "2026-11-23" },
+  release: { version: "1.0.3.1", date: "2026-12-02" },
   sources: ["https://github.com/ChanseyIsTheBest/rr6-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const ridgeRacer6Rr6Nx: Port = {
   summaryEs: "Ridge Racer 6 es el penúltimo videojuego de la serie de videojuegos Ridge Racer, se encuentra disponible solamente para la consola Xbox 360. Cuenta con treinta nuevos circuitos y alrededor de 130 autos. El modo multijugador en línea permite un máximo de 14 jugadores compitiendo simultáneamente. Además se pueden descargar nuevos contenidos mediante el servicio Xbox Live de Microsoft, por ejemplo el replay \\\"fantasma\\\" de otro jugador para intentar batirlo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/Ridge_Racer_6.jpg",
     alt: "Ridge Racer 6 (box art)",
     credit: "Wikipedia",

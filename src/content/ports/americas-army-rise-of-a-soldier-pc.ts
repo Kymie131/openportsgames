@@ -14,7 +14,7 @@ export const americasArmyRiseOfASoldierPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-11-18" },
+  release: { version: "1.2", date: "2026-12-07" },
   sources: ["https://github.com/PepperBelly01/AARoaS-XBERecomp"],
   license: { spdx: "MIT" },
   verified: false,

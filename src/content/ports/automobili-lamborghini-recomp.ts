@@ -14,7 +14,7 @@ export const automobiliLamborghiniRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "0.11.0", date: "2026-11-10" },
+  release: { version: "0.12.0", date: "2026-12-09" },
   sources: ["https://github.com/alondero/automobililamborghini-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

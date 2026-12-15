@@ -14,7 +14,7 @@ export const chrissotraidisBellpad: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-10-19" },
+  release: { version: "0.2.5", date: "2026-11-20" },
   sources: ["https://github.com/chrissotraidis/bellpad"],
   license: { spdx: "NOASSERTION" },
   verified: false,

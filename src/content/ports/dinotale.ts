@@ -14,7 +14,7 @@ export const dinoTale: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.8", date: "2026-11-10" },
+  release: { version: "0.1.10", date: "2026-12-11" },
   sources: ["https://github.com/wootbeer/dinotale"],
   license: { spdx: "GPL-3.0" },
   verified: false,

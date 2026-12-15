@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const exciteTruckNiceCrash: Port = {
+  schema: "port",
+  id: "excite-truck-nice-crash",
+  title: "Excite Truck (Nice Crash)",
+  game: "Excite Truck",
+  developers: ["ablindingnight"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1-preview", date: "2026-12-11" },
+  sources: ["https://github.com/ablindingnight/nice-crash"],
+  license: { spdx: "CC0-1.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Excite Truck is a 2006 action-adventure video game published by Nintendo for Wii.",
+  summaryEs: "Excite Truck es un videojuego de acción y aventura de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Excite Truck. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Excite Truck. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Excite%20Truck%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Excite Truck (box art)",
+    credit: "libretro",
+  },
+};

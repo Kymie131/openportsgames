@@ -14,7 +14,7 @@ export const andrewaltimitLegendOfLegaiaRe: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9.0", date: "2026-10-23" },
+  release: { version: "1.58.1", date: "2026-12-13" },
   sources: ["https://github.com/AndrewAltimit/legend-of-legaia-re"],
   license: { spdx: "Unlicense" },
   verified: false,

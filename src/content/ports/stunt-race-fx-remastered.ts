@@ -25,7 +25,7 @@ export const stuntRaceFxRemastered: Port = {
   summaryEs: "Stunt Race FX es un videojuego de carreras de 1994 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made source port of Stunt Race FX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Stunt Race FX. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/64/StuntraceSNES_boxart.jpg",
     alt: "Stunt Race FX (box art)",
     credit: "Wikipedia",

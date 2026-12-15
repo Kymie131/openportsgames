@@ -14,7 +14,7 @@ export const recompCodeStreetRecompV3: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.1", date: "2026-10-20" },
+  release: { version: "2.0", date: "2026-10-23" },
   sources: ["https://github.com/recomp-code/street-recomp-v3"],
   license: { spdx: "GPL-3.0" },
   verified: false,

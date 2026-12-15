@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fuzionFrenzyFuzionfrenzyNx: Port = {
+  schema: "port",
+  id: "fuzion-frenzy-fuzionfrenzy-nx",
+  title: "Fuzion Frenzy (Fuzionfrenzy Nx)",
+  game: "Fuzion Frenzy",
+  developers: ["brendongl"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-12-11" },
+  sources: ["https://github.com/brendongl/fuzionfrenzy-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Fuzion Frenzy is a 2001 strategy video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Fuzion Frenzy es un videojuego de estrategia de 2001 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Fuzion Frenzy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fuzion Frenzy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Fuzion%20Frenzy%20(USA).png",
+    alt: "Fuzion Frenzy (box art)",
+    credit: "libretro",
+  },
+};

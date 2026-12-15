@@ -14,7 +14,7 @@ export const sonicTheFightersSonicTheFightersRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-12-05" },
+  release: { version: "1.0.3", date: "2026-12-13" },
   sources: ["https://github.com/ZinexDa/sonic-the-fighters-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const sonicTheFightersSonicTheFightersRecompiled: Port = {
   summaryEs: "Sonic the Fighters es un videojuego de lucha desarrollado por Sega-AM2 para máquinas arcade. Emplea gráficos en 3D y cuenta con personajes y escenarios de la saga Sonic como luchadores.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5b/Sonic_the_Fighters.png",
     alt: "Sonic The Fighters (box art)",
     credit: "Wikipedia",

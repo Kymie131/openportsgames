@@ -14,7 +14,7 @@ export const starWarsTheCloneWarsPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.9.1b", date: "2026-11-02" },
+  release: { version: "0.9.2b", date: "2026-12-11" },
   sources: ["https://github.com/GTTeancum/StarWars-CloneWars-PC"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

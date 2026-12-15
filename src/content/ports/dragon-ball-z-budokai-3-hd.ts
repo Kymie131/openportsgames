@@ -14,7 +14,7 @@ export const dragonBallZBudokai3Hd: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.6.2", date: "2026-11-08" },
+  release: { version: "1.5.7.2", date: "2026-11-30" },
   sources: ["https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

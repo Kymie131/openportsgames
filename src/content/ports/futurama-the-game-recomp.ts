@@ -20,8 +20,8 @@ export const futuramaTheGameRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.7.0",
-    "date": "2026-11-05"
+    "version": "1.8.0",
+    "date": "2026-11-06"
   },
   "sources": [
     "https://github.com/hiburn8/Futurama-The-Game-The-Recomp"

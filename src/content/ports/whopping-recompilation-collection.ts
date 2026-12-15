@@ -14,7 +14,7 @@ export const whoppingRecompilationCollection: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0.8", date: "2026-10-31" },
+  release: { version: "2.0.0", date: "2026-12-06" },
   sources: ["https://github.com/TekRantGaming/whopping-recompilation-collection"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

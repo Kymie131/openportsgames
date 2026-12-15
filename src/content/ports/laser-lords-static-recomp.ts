@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const laserLordsStaticRecomp: Port = {
+  schema: "port",
+  id: "laser-lords-static-recomp",
+  title: "Laser Lords static recomp",
+  game: "Laser Lords",
+  developers: ["tools81"],
+  publisher: "Philips Interactive Media",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-03" },
+  sources: ["https://github.com/tools81/laser-lords-static-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["CD-i"],
+  summary: "Laser Lords is a 1992 action-adventure video game published by Philips Interactive Media for CD-i.",
+  summaryEs: "Laser Lords es un videojuego de acción y aventura de 1992 publicado por Philips Interactive Media para CD-i.",
+  notes: "Fan-made source port of Laser Lords. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Laser Lords. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Philips_-_CD-i/master/Named_Boxarts/Laser%20Lords%20(Europe).png",
+    alt: "Laser Lords (box art)",
+    credit: "libretro",
+  },
+};

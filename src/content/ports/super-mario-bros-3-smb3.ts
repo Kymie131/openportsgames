@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioBros3Smb3: Port = {
+  schema: "port",
+  id: "super-mario-bros-3-smb3",
+  title: "Super Mario Bros. 3 (smb3)",
+  game: "Super Mario Bros. 3",
+  developers: ["vectorDev58"],
+  publisher: "Nintendo",
+  originalYear: 1988,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.3", date: "2026-12-13" },
+  sources: ["https://github.com/vectorDev58/smb3"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Super Mario Bros. 3 is a 1988 platformer video game published by Nintendo for Nintendo Entertainment System.",
+  summaryEs: "Super Mario Bros. 3 es un videojuego de plataformas de 1988 publicado por Nintendo para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Super Mario Bros. 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Bros. 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Super%20Mario%20Bros.%203%20(1988)(Nintendo)(PlayChoice-10).png",
+    alt: "Super Mario Bros. 3 (box art)",
+    credit: "libretro",
+  },
+};

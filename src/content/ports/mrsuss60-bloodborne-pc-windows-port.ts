@@ -14,7 +14,7 @@ export const mrsuss60BloodbornePcWindowsPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.5", date: "2026-10-21" },
+  release: { version: "1.0.0", date: "2026-11-25" },
   sources: ["https://github.com/Mrsuss60/bloodborne_pc_windows_port"],
   license: { spdx: "GPL-2.0" },
   verified: false,

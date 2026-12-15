@@ -14,7 +14,7 @@ export const lostParadiseNative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9.1", date: "2026-12-05" },
+  release: { version: "1.9.2", date: "2026-12-12" },
   sources: ["https://github.com/Fwha/Lost-Paradise"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const lostParadiseNative: Port = {
   summaryEs: "Fist of the North Star: Lost Paradise es un videojuego de acción y aventura de 2018 publicado por Sega para PlayStation 4.",
   notes: "Fan-made source port of Fist of the North Star: Lost Paradise. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fist of the North Star: Lost Paradise. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/Fist_of_the_North_Star_Lost_Paradise_cover.png",
     alt: "Fist of the North Star: Lost Paradise (box art)",
     credit: "Wikipedia",

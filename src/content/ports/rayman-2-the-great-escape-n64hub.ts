@@ -14,7 +14,7 @@ export const rayman2TheGreatEscapeN64hub: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.22", date: "2026-11-23" },
+  release: { version: "0.1.23", date: "2026-12-11" },
   sources: ["https://github.com/n64hub/rayman-2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const rayman2TheGreatEscapeN64hub: Port = {
   summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para Nintendo 64.",
   notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/61/Rayman_2.jpg",
     alt: "Rayman 2: The Great Escape (box art)",
     credit: "Wikipedia",

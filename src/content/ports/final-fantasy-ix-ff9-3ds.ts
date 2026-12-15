@@ -14,7 +14,7 @@ export const finalFantasyIxFf93ds: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5", date: "2026-11-29" },
+  release: { version: "0.7.1", date: "2026-12-13" },
   sources: ["https://github.com/maurizi/ff9-3ds"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const finalFantasyIxFf93ds: Port = {
   summaryEs: "Final Fantasy IX es un videojuego de rol de 2000 de Square, que sigue a Zidane y sus amigos mientras descubren una guerra entre reinos. Este port se basa en la versión de Steam con Memoria y Moguri Mod.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/51/Ffixbox.jpg",
     alt: "Final Fantasy IX (box art)",
     credit: "Wikipedia",

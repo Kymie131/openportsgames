@@ -14,7 +14,7 @@ export const superMarioGalaxyNebula: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "1.0.2", date: "2026-10-27" },
+  release: { version: "2.0.0-beta.1", date: "2026-11-23" },
   sources: ["https://github.com/keepvaibin/nebula"],
   license: { spdx: "GPL-3.0" },
   verified: false,

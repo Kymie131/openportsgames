@@ -14,7 +14,7 @@ export const conkerSBadFurDayReloaded: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "1.4.7", date: "2026-10-28" },
+  release: { version: "1.4.8", date: "2026-12-03" },
   sources: ["https://github.com/DahSidiAbdallah/ConkerBFDReloaded"],
   license: { spdx: "MIT" },
   verified: false,

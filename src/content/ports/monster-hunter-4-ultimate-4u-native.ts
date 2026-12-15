@@ -14,7 +14,7 @@ export const monsterHunter4Ultimate4uNative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-11-21" },
+  release: { version: "1.2.1", date: "2026-12-13" },
   sources: ["https://github.com/khorne-hub/4u-native"],
   license: { spdx: "GPL-3.0" },
   verified: false,

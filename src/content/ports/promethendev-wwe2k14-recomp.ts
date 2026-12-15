@@ -14,7 +14,7 @@ export const promethendevWwe2k14Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-10-19" },
+  release: { version: "1.7.3", date: "2026-11-28" },
   sources: ["https://github.com/PromethenDev/wwe2k14-recomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

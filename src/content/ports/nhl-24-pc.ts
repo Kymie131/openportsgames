@@ -27,7 +27,7 @@ export const nhl24Pc: Port = {
     "NHL 24 es un juego de hockey sobre hielo de 2023 desarrollado por EA Vancouver y publicado por EA Sports. Incluye equipos y jugadores de la NHL y modos online.",
   notes: "Play NHL 24 on PC with this native port. Requires your own copy of the game.",
   notesEs: "Juega NHL 24 en PC con este port nativo. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/63/NHL_24_cover_art.jpg",
     alt: "NHL 24 (box art)",
     credit: "Wikipedia",

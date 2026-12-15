@@ -19,8 +19,8 @@ export const marvelVsCapcom2Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.1",
-    "date": "2026-11-08"
+    "version": "1.0.9",
+    "date": "2026-12-02"
   },
   "sources": [
     "https://github.com/dalves408/mvsc2-recomp"

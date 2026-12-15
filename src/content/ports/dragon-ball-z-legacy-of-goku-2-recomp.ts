@@ -14,7 +14,7 @@ export const dragonBallZLegacyOfGoku2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.3", date: "2026-10-18" },
+  release: { version: "0.0.7", date: "2026-12-05" },
   sources: ["https://github.com/mstan/DragonBallZLegacyofGokuIIRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

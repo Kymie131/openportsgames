@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dreamTeamPc: Port = {
+  schema: "port",
+  id: "dream-team-pc",
+  title: "Dream Team PC",
+  game: "Mario & Luigi: Dream Team",
+  developers: ["meandmydawgcoco-collab"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-13" },
+  sources: ["https://github.com/meandmydawgcoco-collab/dream-team-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Mario & Luigi: Dream Team is a 2013 role-playing video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Mario & Luigi: Dream Team es un videojuego de rol de 2013 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of Mario & Luigi: Dream Team. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario & Luigi: Dream Team. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bc/MarioLuigiDreamTeam.jpg",
+    alt: "Mario & Luigi: Dream Team (box art)",
+    credit: "Wikipedia",
+  },
+};

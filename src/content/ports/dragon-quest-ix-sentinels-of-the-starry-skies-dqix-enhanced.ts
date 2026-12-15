@@ -14,7 +14,7 @@ export const dragonQuestIxSentinelsOfTheStarrySkiesDqixEnhanced: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "36.5", date: "2026-12-06" },
+  release: { version: "36.7", date: "2026-12-14" },
   sources: ["https://github.com/sackchief/dqix-enhanced"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -26,7 +26,7 @@ export const dragonQuestIxSentinelsOfTheStarrySkiesDqixEnhanced: Port = {
   summaryEs: "Dragon Quest IX es un videojuego de rol de 2009 publicado por Square Enix para Nintendo DS.",
   notes: "Fan-made source port of Dragon Quest IX. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Quest IX. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bb/DragonQuestIXBoxArtJP.png",
     alt: "Dragon Quest IX (box art)",
     credit: "Wikipedia",

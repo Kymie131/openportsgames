@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jakAndDaxterThePrecursorLegacyPrecursor: Port = {
+  schema: "port",
+  id: "jak-and-daxter-the-precursor-legacy-precursor",
+  title: "Jak and Daxter: The Precursor Legacy (Precursor)",
+  game: "Jak and Daxter: The Precursor Legacy",
+  developers: ["thebardockgames"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.2.1-beta", date: "2026-10-25" },
+  sources: ["https://github.com/thebardockgames/Precursor"],
+  license: { spdx: "ISC" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Jak and Daxter: The Precursor Legacy is a 2001 platformer video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Jak and Daxter: The Precursor Legacy es un videojuego de plataformas de 2001 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made decompilation of Jak and Daxter: The Precursor Legacy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Jak and Daxter: The Precursor Legacy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Jak%20and%20Daxter%20-%20The%20Precursor%20Legacy%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Jak and Daxter: The Precursor Legacy (box art)",
+    credit: "libretro",
+  },
+};

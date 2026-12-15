@@ -25,7 +25,7 @@ export const superHangOn: Port = {
   summaryEs: "Super Hang-On es un videojuego de carreras de 1987 publicado por Sega para Sega Mega Drive / Genesis.",
   notes: "Fan-made recompilation of Super Hang-On. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Super Hang-On. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/95/Super_hang_on_arcade_flyer.png",
     alt: "Super Hang-On (box art)",
     credit: "Wikipedia",

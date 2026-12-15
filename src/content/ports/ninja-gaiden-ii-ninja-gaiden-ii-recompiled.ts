@@ -14,7 +14,7 @@ export const ninjaGaidenIiNinjaGaidenIiRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.3", date: "2026-11-29" },
+  release: { version: "0.9.11", date: "2026-12-13" },
   sources: ["https://github.com/gamboozino/ng2recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const ninjaGaidenIiNinjaGaidenIiRecompiled: Port = {
   summaryEs: "Ninja Gaiden II es el segundo videojuego en tercera persona de la famosa y aclamada serie Ninja Gaiden. El juego fue creado por Tomonobu Itagaki y por Tecmo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/4f/Ninja_Gaiden_II.jpg",
     alt: "Ninja Gaiden II (box art)",
     credit: "Wikipedia",

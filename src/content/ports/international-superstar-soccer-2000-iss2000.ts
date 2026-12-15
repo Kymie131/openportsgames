@@ -25,7 +25,7 @@ export const internationalSuperstarSoccer2000Iss2000: Port = {
   summaryEs: "International Superstar Soccer 2000 es un videojuego de deportes de 2000 publicado por Konami para Nintendo 64.",
   notes: "Fan-made recompilation of International Superstar Soccer 2000. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de International Superstar Soccer 2000. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5c/International_Superstar_Soccer_2000_Coverart.png",
     alt: "International Superstar Soccer 2000 (box art)",
     credit: "Wikipedia",

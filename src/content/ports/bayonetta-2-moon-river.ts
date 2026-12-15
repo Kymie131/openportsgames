@@ -14,7 +14,7 @@ export const bayonetta2MoonRiver: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.10.0", date: "2026-12-08" },
+  release: { version: "0.14.1", date: "2026-12-14" },
   sources: ["https://github.com/Zexyen/Moon-River"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const bayonetta2MoonRiver: Port = {
   summaryEs: "Bayonetta 2 (ベヨネッタ2) es un videojuego de acción publicado por Nintendo y desarrollado por PlatinumGames para la videoconsola Wii U con los propietarios de la franquicia Sega actuando como asesores. A diferencia del juego anterior, que estaba disponible en la PlayStation 3 y Xbox 360, la segunda entrega de la saga estaría disponible sólo en consolas de Nintendo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Bayonetta_2_box_artwork.png",
     alt: "Bayonetta 2 (box art)",
     credit: "Wikipedia",

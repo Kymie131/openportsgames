@@ -19,8 +19,8 @@ export const theWarriorsRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.3-alpha",
-    "date": "2026-11-05"
+    "version": "0.1.5-alpha",
+    "date": "2026-11-09"
   },
   "sources": [
     "https://github.com/Matt-code-d/TheWarriorsRecomp"

@@ -48,9 +48,9 @@ export const kingsFieldRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
-    alt: "King's Field (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20(Europe)%20(En,Fr,De).png",
+    alt: "King's Field (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

@@ -14,7 +14,7 @@ export const concreteJunglePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1", date: "2026-11-02" },
+  release: { version: "0.2.3", date: "2026-11-25" },
   sources: ["https://github.com/Adolini1715/Concrete-Jungle-PC"],
   license: { spdx: "MIT" },
   verified: false,

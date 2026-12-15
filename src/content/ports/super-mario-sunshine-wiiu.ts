@@ -41,7 +41,7 @@ export const superMarioSunshineWiiu: Port = {
       size: "36.1 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/05/Super_Mario_Sunshine_Box_Art.png",
     alt: "Super Mario Sunshine (box art)",
     credit: "Wikipedia",

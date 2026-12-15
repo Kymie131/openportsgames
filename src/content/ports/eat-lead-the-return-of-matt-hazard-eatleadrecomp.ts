@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const eatLeadTheReturnOfMattHazardEatleadrecomp: Port = {
+  schema: "port",
+  id: "eat-lead-the-return-of-matt-hazard-eatleadrecomp",
+  title: "Eat Lead: The Return of Matt Hazard (EatLeadRecomp)",
+  game: "Eat Lead: The Return of Matt Hazard",
+  developers: ["HandsomeStrife"],
+  publisher: "D3 Publisher",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-playtest.3", date: "2026-12-12" },
+  sources: ["https://github.com/HandsomeStrife/EatLeadRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Eat Lead: The Return of Matt Hazard is a 2009 shooter video game published by D3 Publisher for Xbox 360.",
+  summaryEs: "Eat Lead: The Return of Matt Hazard es un videojuego de disparos de 2009 publicado por D3 Publisher para Xbox 360.",
+  notes: "Fan-made source port of Eat Lead: The Return of Matt Hazard. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Eat Lead: The Return of Matt Hazard. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Eat_Lead.jpg",
+    alt: "Eat Lead: The Return of Matt Hazard (box art)",
+    credit: "Wikipedia",
+  },
+};

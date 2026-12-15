@@ -14,7 +14,7 @@ export const rwwo8OdysseyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.2.6", date: "2026-11-16" },
+  release: { version: "0.3.0", date: "2026-12-04" },
   sources: ["https://github.com/rwwo8/OdysseyRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

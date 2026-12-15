@@ -14,7 +14,7 @@ export const residentEvil3Revisited: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "stable",
-  release: { version: "1.7.0", date: "2026-10-20" },
+  release: { version: "2.3.1", date: "2026-11-12" },
   sources: ["https://github.com/BrazilianHobbyist/Project-RE-Visited-RE3"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

@@ -26,7 +26,7 @@ export const thirdAgePcRecomp: Port = {
   summaryEs: "The Lord of the Rings: The Third Age es un videojuego de rol de 2004 publicado por EA Games para Game Boy Advance.",
   notes: "Fan-made source port of The Lord of the Rings: The Third Age. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Lord of the Rings: The Third Age. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/95/Thirdagebox.jpg",
     alt: "The Lord of the Rings: The Third Age (box art)",
     credit: "Wikipedia",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const killzoneShadowfallOwl: Port = {
+  schema: "port",
+  id: "killzone-shadowfall-owl",
+  title: "Killzone Shadowfall Owl",
+  game: "Killzone Shadow Fall",
+  developers: ["buser2"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","ps4"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-12-14" },
+  sources: ["https://github.com/buser2/killzone-shadowfall-owl"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 4"],
+  summary: "Killzone Shadow Fall is a 2013 shooter video game published by Sony Interactive Entertainment for PlayStation 4.",
+  summaryEs: "Killzone Shadow Fall es un videojuego de disparos de 2013 publicado por Sony Interactive Entertainment para PlayStation 4.",
+  notes: "Fan-made source port of Killzone Shadow Fall. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Killzone Shadow Fall. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Killzone_Shadow_Fall_Box.jpg",
+    alt: "Killzone Shadow Fall (box art)",
+    credit: "Wikipedia",
+  },
+};

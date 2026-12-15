@@ -14,7 +14,7 @@ export const rush2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.0.51", date: "2026-11-11" },
+  release: { version: "1.0.65", date: "2026-12-11" },
   sources: ["https://github.com/bryantmh/rush2recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const armsDesktopAndVr: Port = {
+  schema: "port",
+  id: "arms-desktop-and-vr",
+  title: "Arms Desktop and VR",
+  game: "Arms",
+  developers: ["ShawnGengar"],
+  publisher: "Nintendo",
+  originalYear: 2017,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-12-10" },
+  sources: ["https://github.com/ShawnGengar/arms-vr"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Arms is a 2017 fighting video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Arms es un videojuego de lucha de 2017 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Arms. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Arms. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/arms.svg",
+    alt: "Arms (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

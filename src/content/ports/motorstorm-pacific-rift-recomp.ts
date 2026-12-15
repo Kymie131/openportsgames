@@ -14,7 +14,7 @@ export const motorstormPacificRiftRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.5", date: "2026-12-08" },
+  release: { version: "0.1.11", date: "2026-12-14" },
   sources: ["https://github.com/OddTrie/MotorstormPCificRift"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -27,7 +27,7 @@ export const motorstormPacificRiftRecomp: Port = {
     "MotorStorm: Pacific Rift es un juego de carreras de 2008 desarrollado por Evolution Studios y publicado por Sony Computer Entertainment. Compite por una isla tropical.",
   notes: "Static recompilation of the PS3 game for PC. Requires your own copy.",
   notesEs: "Recompilación estática del juego de PS3 para PC. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/MotorStorm_Pacific_Rift.jpg",
     alt: "MotorStorm: Pacific Rift (box art)",
     credit: "Wikipedia",

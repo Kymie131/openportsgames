@@ -25,7 +25,7 @@ export const metalGearSolidTheTwinSnakesTwoSnakesOneBox: Port = {
   summaryEs: "Metal Gear Solid: The Twin Snakes es un videojuego de acción y sigilo desarrollado por Silicon Knights y producido por Konami. Fue distribuido en el año 2004 para la consola GameCube de Nintendo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8c/Ttsbox.jpg",
     alt: "Metal Gear Solid: The Twin Snakes (box art)",
     credit: "Wikipedia",

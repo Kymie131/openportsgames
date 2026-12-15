@@ -14,7 +14,7 @@ export const skate3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "2.0.2", date: "2026-07-24" },
+  release: { version: "2.1.1", date: "2026-12-08" },
   sources: ["https://github.com/mchughalex/skate3recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

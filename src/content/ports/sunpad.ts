@@ -14,7 +14,7 @@ export const sunpad: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ios","macos"],
   status: "beta",
-  release: { version: "0.3.1", date: "2026-11-11" },
+  release: { version: "0.4.1", date: "2026-12-11" },
   sources: ["https://github.com/chrissotraidis/sunpad"],
   license: { spdx: "GPL-3.0" },
   verified: false,

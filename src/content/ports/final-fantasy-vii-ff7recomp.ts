@@ -14,7 +14,7 @@ export const finalFantasyViiFf7recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.29", date: "2026-12-08" },
+  release: { version: "2.0.43", date: "2026-12-14" },
   sources: ["https://github.com/bhuiyah/ff7-recomp-android"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const finalFantasyViiFf7recomp: Port = {
   summaryEs: "Final Fantasy VII es un videojuego de rol desarrollado y publicado por la empresa Square para la plataforma PlayStation. Publicado en 1997, se trata de la séptima entrega de la serie Final Fantasy y la primera de la saga en presentar gráficos tridimensionales, mostrando personajes completamente renderizados sobre escenarios prerrenderizados.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg",
     alt: "Final Fantasy VII (box art)",
     credit: "Wikipedia",

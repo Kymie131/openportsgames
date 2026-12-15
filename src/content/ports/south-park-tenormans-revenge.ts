@@ -14,7 +14,7 @@ export const southParkTenormansRevenge: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.1.0", date: "2026-10-17" },
+  release: { version: "2.0.0", date: "2026-12-03" },
   sources: ["https://github.com/TekRantGaming/south-park-tenormans-revenge-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

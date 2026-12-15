@@ -14,7 +14,7 @@ export const OutpostKalokiX: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.1.1", date: "2026-10-18" },
+  release: { version: "2.0.0", date: "2026-12-03" },
   sources: ["https://github.com/TekRantGaming/outpost-kaloki-x-recompiled"],
   license: { spdx: "NOASSERTION" },
   verified: false,

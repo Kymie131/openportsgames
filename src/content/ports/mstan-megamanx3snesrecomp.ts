@@ -14,7 +14,7 @@ export const mstanMegamanx3snesrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.6", date: "2026-10-18" },
+  release: { version: "0.1.1", date: "2026-11-01" },
   sources: ["https://github.com/mstan/MegamanX3SNESRecomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

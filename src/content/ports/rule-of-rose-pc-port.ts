@@ -14,7 +14,7 @@ export const ruleOfRosePcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-11-28" },
+  release: { version: "0.1.6", date: "2026-12-13" },
   sources: ["https://github.com/ptfpinho23/rule-of-rose-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const ruleOfRosePcPort: Port = {
   summaryEs: "Rule of Rose es un videojuego de acción y aventura de 2006 publicado por Atlus para PlayStation 2.",
   notes: "Fan-made recompilation of Rule of Rose. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Rule of Rose. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d8/RuleofRose.jpg",
     alt: "Rule of Rose (box art)",
     credit: "Wikipedia",

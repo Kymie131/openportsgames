@@ -14,7 +14,7 @@ export const pilotwingsResortPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.1", date: "2026-11-02" },
+  release: { version: "0.1.3", date: "2026-12-09" },
   sources: ["https://github.com/thefixinhixon/woohoo-flight-school"],
   license: { spdx: "GPL-3.0" },
   verified: false,

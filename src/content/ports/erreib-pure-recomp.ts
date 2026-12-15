@@ -14,7 +14,7 @@ export const erreibPureRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-10-20" },
+  release: { version: "0.3.0", date: "2026-12-04" },
   sources: ["https://github.com/erreib/pure-recomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,

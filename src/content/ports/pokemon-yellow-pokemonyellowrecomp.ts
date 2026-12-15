@@ -14,7 +14,7 @@ export const pokemonYellowPokemonyellowrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.4", date: "2026-06-26" },
+  release: { version: "0.1.0", date: "2026-12-06" },
   sources: ["https://github.com/mstan/PokemonYellowRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

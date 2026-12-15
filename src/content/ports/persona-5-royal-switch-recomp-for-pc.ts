@@ -25,7 +25,7 @@ export const persona5RoyalSwitchRecompForPc: Port = {
   summaryEs: "Persona 5 Royal es un videojuego de rol de 2019 publicado por Sega para Nintendo Switch.",
   notes: "Fan-made source port of Persona 5 Royal. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Persona 5 Royal. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1687950/header.jpg",
     alt: "Persona 5 Royal (box art)",
     credit: "Steam",

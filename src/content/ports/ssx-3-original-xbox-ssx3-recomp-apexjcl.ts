@@ -14,7 +14,7 @@ export const ssx3OriginalXboxSsx3RecompApexjcl: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.12.1", date: "2026-12-04" },
+  release: { version: "2026.12.2", date: "2026-12-10" },
   sources: ["https://github.com/apexJCL/ssx3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const ssx3OriginalXboxSsx3RecompApexjcl: Port = {
   summaryEs: "SSX 3 es un videojuego de acción y aventura de 2003 publicado por EA Sports Big para Xbox.",
   notes: "Fan-made source port of SSX 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de SSX 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
     alt: "SSX 3 (box art)",
     credit: "Wikipedia",

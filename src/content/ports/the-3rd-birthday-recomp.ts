@@ -14,7 +14,7 @@ export const the3rdBirthdayRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.6", date: "2026-11-03" },
+  release: { version: "0.9.26", date: "2026-12-09" },
   sources: ["https://github.com/BasedYuki/the-3rd-birthday-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -25,7 +25,7 @@ export const digimonWorldOnBevy: Port = {
   summaryEs: "Digimon World es un videojuego de rol de 1999 publicado por Bandai para PlayStation.",
   notes: "Fan-made source port of Digimon World. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon World. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Digimonworld.jpg",
     alt: "Digimon World (box art)",
     credit: "Wikipedia",

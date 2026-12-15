@@ -330,7 +330,7 @@ if (APPLY) {
     let src = readFileSync(file, "utf8");
     const alt = `${item.game} (box art)`.replace(/"/g, '\\"');
     const block = `  cover: {\n    src: "${item.image}",\n    alt: "${alt}",\n    credit: "${item.credit}",\n  },`;
-    const generated = src.match(/cover\s*:\s*\{[\s\S]*?src\s*:\s*"([^"]*\/covers\/generated\/[^"]*)"[\s\S]*?\}/);
+    const generated = src.match(/cover\s*:\s*\{[\s\S]*?src\s*:\s*"([^"]*\/covers\/generated\/[^"]*)"[\s\S]*?\},?/);
     if (generated) {
       src = src.replace(generated[0], block);
       writeFileSync(file, src, "utf8");

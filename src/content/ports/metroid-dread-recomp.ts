@@ -20,8 +20,8 @@ export const metroidDreadRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.5.0",
-    "date": "2026-10-30"
+    "version": "0.7.0",
+    "date": "2026-12-13"
   },
   "sources": [
     "https://github.com/yozander2009-stack/Metroid-Dread-Recomp"

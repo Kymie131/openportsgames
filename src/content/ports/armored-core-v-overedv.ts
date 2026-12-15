@@ -14,7 +14,7 @@ export const armoredCoreVOveredv: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.7-beta", date: "2026-12-08" },
+  release: { version: "0.3.6-beta", date: "2026-12-13" },
   sources: ["https://github.com/shameless-vibecoder/OveredV"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const armoredCoreVOveredv: Port = {
   summaryEs: "Armored Core V es un videojuego de acción y aventura de 2012 publicado por Bandai Namco Games para PlayStation 3.",
   notes: "Fan-made recompilation of Armored Core V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Armored Core V. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/64/Armored_Core_V_cover.png",
     alt: "Armored Core V (box art)",
     credit: "Wikipedia",

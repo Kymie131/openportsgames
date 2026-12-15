@@ -14,7 +14,7 @@ export const riotashley81JpgVagrantstoryRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-10-22" },
+  release: { version: "0.1.11", date: "2026-10-25" },
   sources: ["https://github.com/riotashley81-jpg/vagrantstory_recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

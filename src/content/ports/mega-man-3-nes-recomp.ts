@@ -14,7 +14,7 @@ export const megaMan3NesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.3", date: "2026-10-19" },
+  release: { version: "0.2.1", date: "2026-12-02" },
   sources: ["https://github.com/mstan/Megaman3NESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const fefwRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-11-16" },
+  release: { version: "0.6.1", date: "2026-12-03" },
   sources: ["https://github.com/metrist38/fefw-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

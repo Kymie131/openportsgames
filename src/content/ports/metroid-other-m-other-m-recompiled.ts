@@ -14,7 +14,7 @@ export const metroidOtherMOtherMRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-12-01" },
+  release: { version: "1.0.5", date: "2026-12-13" },
   sources: ["https://github.com/gminustwo/otherm-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const metroidOtherMOtherMRecompiled: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Metroid_Other_M_Cover.jpg",
     alt: "Metroid: Other M (box art)",
     credit: "Wikipedia",

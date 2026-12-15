@@ -25,7 +25,7 @@ export const kulaWorldRerolled: Port = {
   summaryEs: "Kula World es un videojuego de puzles de 1998 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Kula World. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Kula World. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/65/Kula_World_Coverart.png",
     alt: "Kula World (box art)",
     credit: "Wikipedia",

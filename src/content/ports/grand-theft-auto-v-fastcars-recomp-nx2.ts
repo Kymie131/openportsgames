@@ -25,7 +25,7 @@ export const grandTheftAutoVFastcarsRecompNx2: Port = {
   summaryEs: "Grand Theft Auto V es un juego de acción de mundo abierto de 2013 desarrollado por Rockstar North y publicado por Rockstar Games. Sigue a tres criminales en Los Santos mientras planean atracos.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
     alt: "Grand Theft Auto V (box art)",
     credit: "Wikipedia",

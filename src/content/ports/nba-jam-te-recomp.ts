@@ -20,8 +20,8 @@ export const nbaJamTeRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2026.11.6",
-    "date": "2026-11-07"
+    "version": "2026.12.04",
+    "date": "2026-12-04"
   },
   "sources": [
     "https://github.com/PocketLucho/NBA-JAM---Recompiled"

@@ -14,7 +14,7 @@ export const theHouseOfTheDeadIiiRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-12-07" },
+  release: { version: "1.2.1", date: "2026-12-13" },
   sources: ["https://github.com/Kerubu/hotd3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const theHouseOfTheDeadIiiRecompiled: Port = {
   summaryEs: "The House of the Dead III es un videojuego de disparos de 2002 publicado por Sega para Arcade.",
   notes: "Fan-made recompilation of The House of the Dead III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The House of the Dead III. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/08/The_House_of_the_Dead_III_Poster.png",
     alt: "The House of the Dead III (box art)",
     credit: "Wikipedia",

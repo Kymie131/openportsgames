@@ -10,7 +10,7 @@ export const nbaHangtimeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-10-20" },
+  release: { version: "0.1.3", date: "2026-12-11" },
   sources: ["https://github.com/8bitninja64/HangtimeRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

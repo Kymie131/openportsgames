@@ -14,7 +14,7 @@ export const newPokemonSnapPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.0", date: "2026-11-18" },
+  release: { version: "1.5.0", date: "2026-12-10" },
   sources: ["https://github.com/finalpantasy/new-pokemon-snap-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

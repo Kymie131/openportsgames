@@ -14,7 +14,7 @@ export const sprRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.8", date: "2026-11-16" },
+  release: { version: "0.3.0", date: "2026-12-11" },
   sources: ["https://github.com/Elie-0066/SPR-Recomp-Project"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -29,7 +29,7 @@ export const sprRecomp: Port = {
     "Native Windows recompilation of Splatoon Raiders with a Vulkan renderer. Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Splatoon Raiders con renderizador Vulkan. No incluye archivos del juego: debes aportar tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/ba/SplatoonRaidersCoverArt.jpg",
     alt: "Splatoon Raiders (box art)",
     credit: "Wikipedia",

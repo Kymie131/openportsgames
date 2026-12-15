@@ -14,7 +14,7 @@ export const carl0srmzLittleplanet: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-11" },
+  release: { version: "1.1", date: "2026-11-19" },
   sources: ["https://github.com/carl0srmz/littleplanet"],
   license: { spdx: "NOASSERTION" },
   verified: false,

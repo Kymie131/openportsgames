@@ -26,7 +26,7 @@ export const tomClancySGhostReconAdvancedWarfighterGhostr3tcon: Port = {
   summaryEs: "Tom Clancy's Ghost Recon Advanced Warfighter es un videojuego de disparos de 2006 publicado por Ubisoft para Xbox 360.",
   notes: "Fan-made source port of Tom Clancy's Ghost Recon Advanced Warfighter. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Tom Clancy's Ghost Recon Advanced Warfighter. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/24/Ghost_Recon_Advanced_Warfighter_cover.jpg",
     alt: "Tom Clancy's Ghost Recon Advanced Warfighter (box art)",
     credit: "Wikipedia",

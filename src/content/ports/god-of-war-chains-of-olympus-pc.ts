@@ -14,7 +14,7 @@ export const godOfWarChainsOfOlympusPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.0", date: "2026-11-07" },
+  release: { version: "1.7.0", date: "2026-12-13" },
   sources: ["https://github.com/DrummingBird1/gow-psp-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

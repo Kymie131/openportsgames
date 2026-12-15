@@ -14,7 +14,7 @@ export const diablo3Android: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.2.22", date: "2026-11-16" },
+  release: { version: "0.2.27", date: "2026-11-30" },
   sources: ["https://github.com/Desm0nt/diablo3-port"],
   license: { spdx: "MIT" },
   verified: false,

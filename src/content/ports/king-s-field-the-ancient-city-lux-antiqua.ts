@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingSFieldTheAncientCityLuxAntiqua: Port = {
+  schema: "port",
+  id: "king-s-field-the-ancient-city-lux-antiqua",
+  title: "King's Field: The Ancient City (Lux Antiqua)",
+  game: "King's Field: The Ancient City",
+  developers: ["SeventySixx"],
+  publisher: "FromSoftware",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.3", date: "2026-12-12" },
+  sources: ["https://github.com/SeventySixx/LuxAntiqua"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "King's Field: The Ancient City is a 2001 role-playing video game published by FromSoftware for PlayStation 2.",
+  summaryEs: "King's Field: The Ancient City es un videojuego de rol de 2001 publicado por FromSoftware para PlayStation 2.",
+  notes: "Fan-made source port of King's Field: The Ancient City. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de King's Field: The Ancient City. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/King's%20Field%20-%20The%20Ancient%20City%20(USA).png",
+    alt: "King's Field: The Ancient City (box art)",
+    credit: "libretro",
+  },
+};

@@ -25,7 +25,7 @@ export const powerDriftLikethewind: Port = {
   summaryEs: "Power Drift es un videojuego de carreras de 1988 publicado por Sega para Arcade.",
   notes: "Fan-made source port of Power Drift. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Power Drift. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5c/Power_Drift_arcade_flyer.jpg",
     alt: "Power Drift (box art)",
     credit: "Wikipedia",

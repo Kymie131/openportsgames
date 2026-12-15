@@ -14,7 +14,7 @@ export const crashTwinsanityPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-11-08" },
+  release: { version: "1.4.1", date: "2026-12-04" },
   sources: ["https://github.com/GioPixelGH/Crash-Twinsanity-Windows"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

@@ -25,7 +25,7 @@ export const deadOrAlive4Doa4Recomp: Port = {
   summaryEs: "Dead or Alive 4 es un videojuego de lucha de 2005 publicado por Tecmo para Xbox 360.",
   notes: "Fan-made source port of Dead or Alive 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dead or Alive 4. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/40/Doa4cover.jpg",
     alt: "Dead or Alive 4 (box art)",
     credit: "Wikipedia",

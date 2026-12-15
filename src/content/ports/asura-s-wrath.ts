@@ -14,7 +14,7 @@ export const asuraSWrath: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.6", date: "2026-11-26" },
+  release: { version: "1.0.7", date: "2026-12-03" },
   sources: ["https://github.com/Redgrave961/Vajra"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const asuraSWrath: Port = {
   summaryEs: "Asura's Wrath es un videojuego de acción en colaboración de CyberConnect2 y Capcom, fue anunciado en el Tokyo Game Show 2010. Fue lanzado el 24 de febrero de 2012 para Xbox360 y PlayStation 3. Según el productor del videojuego Kazuhiro Tsuchiya, Asura's Wrath toma elementos del hinduismo y el budismo y los mezcla con la ciencia ficción. El protagonista y otros personajes del videojuego están basados en los asuras de la cosmología hinduista y la cosmogonía budista.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d8/Asura%27s_Wrath_Cover_Art.png",
     alt: "Asura's Wrath (box art)",
     credit: "Wikipedia",

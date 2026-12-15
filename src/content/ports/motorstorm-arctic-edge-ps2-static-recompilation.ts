@@ -26,7 +26,7 @@ export const motorstormArcticEdgePs2StaticRecompilation: Port = {
   summaryEs: "MotorStorm: Arctic Edge es un videojuego de carreras de 2009 publicado por Sony Computer Entertainment para PlayStation 2.",
   notes: "Fan-made recompilation of MotorStorm: Arctic Edge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de MotorStorm: Arctic Edge. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/MotorStorm_Arctic_Edge.jpg",
     alt: "MotorStorm: Arctic Edge (box art)",
     credit: "Wikipedia",

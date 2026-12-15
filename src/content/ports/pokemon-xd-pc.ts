@@ -14,7 +14,7 @@ export const pokemonXdPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.12", date: "2026-12-01" },
+  release: { version: "0.9.8", date: "2026-12-14" },
   sources: ["https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port"],
   license: { spdx: "MIT" },
   verified: false,
@@ -27,7 +27,7 @@ export const pokemonXdPc: Port = {
     "Pokémon XD: Gale of Darkness es un juego de rol de 2005 desarrollado por Genius Sonority y publicado por Nintendo para GameCube. Sigue a Michael y Eevee contra los Pokémon Sombra de Cipher.",
   notes: "Native Windows port of the GameCube game. Requires your own copy.",
   notesEs: "Port nativo para Windows del juego de GameCube. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b7/Pok%C3%A9mon_XD-_Gale_of_Darkness_Coverart.png",
     alt: "Pokémon XD: Gale of Darkness (box art)",
     credit: "Wikipedia",

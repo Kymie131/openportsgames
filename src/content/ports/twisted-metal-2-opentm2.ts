@@ -14,7 +14,7 @@ export const twistedMetal2Opentm2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.14", date: "2026-12-07" },
+  release: { version: "1.1.22", date: "2026-12-14" },
   sources: ["https://github.com/Tokatta007/OpenTM2"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -26,7 +26,7 @@ export const twistedMetal2Opentm2: Port = {
   summaryEs: "Twisted Metal 2 es un videojuego de acción y aventura de 1996 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made recompilation of Twisted Metal 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Twisted Metal 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/dd/Twisted_Metal_2.jpg",
     alt: "Twisted Metal 2 (box art)",
     credit: "Wikipedia",

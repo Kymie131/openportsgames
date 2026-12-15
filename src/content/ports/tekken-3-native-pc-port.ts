@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tekken3NativePcPort: Port = {
+  schema: "port",
+  id: "tekken-3-native-pc-port",
+  title: "Tekken 3 (Native PC Port)",
+  game: "Tekken 3",
+  developers: ["LittleHelperVR"],
+  publisher: "Namco",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-02" },
+  sources: ["https://github.com/LittleHelperVR/tekken3-native-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Tekken 3 is a 1998 fighting video game published by Namco for PlayStation.",
+  summaryEs: "Tekken 3 es un videojuego de lucha de 1998 publicado por Namco para PlayStation.",
+  notes: "Fan-made source port of Tekken 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tekken 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tekken%203%20(Europe)%20(Demo).png",
+    alt: "Tekken 3 (box art)",
+    credit: "libretro",
+  },
+};

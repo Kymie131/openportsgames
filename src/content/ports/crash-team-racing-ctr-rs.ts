@@ -14,7 +14,7 @@ export const crashTeamRacingCtrRs: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.5", date: "2026-12-08" },
+  release: { version: "0.3.8", date: "2026-12-13" },
   sources: ["https://github.com/elipp/ctr-rs"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const crashTeamRacingCtrRs: Port = {
   summaryEs: "Crash Team Racing es un videojuego de carreras de 1999 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Crash Team Racing. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Team Racing. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/4f/CrashTeamRacingNACover.png",
     alt: "Crash Team Racing (box art)",
     credit: "Wikipedia",

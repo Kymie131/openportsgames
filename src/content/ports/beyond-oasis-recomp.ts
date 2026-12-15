@@ -19,8 +19,8 @@ export const beyondOasisRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.5",
-    "date": "2026-11-03"
+    "version": "1.9",
+    "date": "2026-12-14"
   },
   "sources": [
     "https://github.com/OriginalSwayze/beyond-oasis-recomp"

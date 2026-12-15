@@ -25,7 +25,7 @@ export const zeldaInsideTheDream: Port = {
   summaryEs: "Zelda II: The Adventure of Link es un videojuego de acción y aventura de 1987 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Zelda II: The Adventure of Link. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Zelda II: The Adventure of Link. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/Zelda_II_The_Adventure_of_Link_box.jpg",
     alt: "Zelda II: The Adventure of Link (box art)",
     credit: "Wikipedia",

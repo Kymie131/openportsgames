@@ -14,7 +14,7 @@ export const soulcaliburIiHdRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-10-16" },
+  release: { version: "0.3.0", date: "2026-10-26" },
   sources: ["https://github.com/n0madic/Soulcalibur2HD-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

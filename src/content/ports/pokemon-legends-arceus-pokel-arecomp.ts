@@ -14,7 +14,7 @@ export const pokemonLegendsArceusPokelArecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.27.2", date: "2026-11-28" },
+  release: { version: "0.27.3", date: "2026-12-06" },
   sources: ["https://github.com/fabioschmidt01/PokeL-ARecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const pokemonLegendsArceusPokelArecomp: Port = {
   summaryEs: "Pokémon Legends: Arceus es un juego de rol de acción de 2022 desarrollado por Game Freak y publicado por Nintendo para Nintendo Switch. Ambientado en la región de Hisui, invita a capturar e investigar Pokémon en zonas abiertas.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
     alt: "Pokémon Legends: Arceus (box art)",
     credit: "Wikipedia",

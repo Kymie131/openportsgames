@@ -14,7 +14,7 @@ export const xenoblade2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.3", date: "2026-11-19" },
+  release: { version: "0.4.0", date: "2026-12-11" },
   sources: ["https://github.com/weile10000/xc2-ns2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const xenoblade2Pc: Port = {
   summaryEs: "Xenoblade Chronicles 2 es un videojuego de rol de 2017 en el que Rex y la Blade Pyra buscan el Elíseo entre naciones titánicas.",
   notes: "Static recompilation of the Nintendo Switch 2 Edition to Windows with Vulkan, including 4K cutscenes. No game data is included.",
   notesEs: "Recompilación estática de la Nintendo Switch 2 Edition a Windows con Vulkan, incluidas escenas en 4K. No incluye datos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/4a/Xenoblade_Chronicles_2.jpg",
     alt: "Xenoblade Chronicles 2 (box art)",
     credit: "Wikipedia",

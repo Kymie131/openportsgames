@@ -14,7 +14,7 @@ export const tsukihimePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.6", date: "2026-12-01" },
+  release: { version: "1.3.0", date: "2026-12-08" },
   sources: ["https://github.com/Broomstick-Girl-Magical-Amber/tsukire-pc-port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const harvestMoonAnimalParadePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.2.7", date: "2026-11-30" },
+  release: { version: "0.3.2", date: "2026-12-09" },
   sources: ["https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -29,7 +29,7 @@ export const harvestMoonAnimalParadePc: Port = {
     "Native PC port for Windows, Linux, macOS and Android with widescreen and frame interpolation. Requires your own copy.",
   notesEs:
     "Port nativo para PC en Windows, Linux, macOS y Android con pantalla ancha e interpolación de frames. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c8/Harvest_Moon_-_Animal_Parade_Coverart.png",
     alt: "Harvest Moon: Animal Parade (box art)",
     credit: "Wikipedia",

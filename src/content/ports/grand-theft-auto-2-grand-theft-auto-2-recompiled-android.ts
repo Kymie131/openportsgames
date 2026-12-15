@@ -14,7 +14,7 @@ export const grandTheftAuto2GrandTheftAuto2RecompiledAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.3", date: "2026-12-06" },
+  release: { version: "0.9.4", date: "2026-12-08" },
   sources: ["https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const grandTheftAuto2GrandTheftAuto2RecompiledAndroid: Port = {
   summaryEs: "Grand Theft Auto 2 es un videojuego de acción y aventura de mundo abierto desarrollado por DMA Design y distribuido por Rockstar Games. Es la secuela de Grand Theft Auto de 1997 y la tercera entrega de la serie Grand Theft Auto luego de Grand Theft Auto: London, ambientado en una metrópolis retrofuturista conocida como \\\"Anywhere City\\\", el juego se centra en que los jugadores asumen el papel de un criminal mientras de ambular por un mundo abierto, realizan trabajos para varios sindicatos del crimen y tienen rienda suelta para hacer lo que deseen para lograr su objetivo.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2e/GTA2_Box_art.jpg",
     alt: "Grand Theft Auto 2 (box art)",
     credit: "Wikipedia",

@@ -19,8 +19,8 @@ export const untilDawnPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.3.1",
-    "date": "2026-11-04"
+    "version": "0.5.0",
+    "date": "2026-11-24"
   },
   "sources": [
     "https://github.com/SuperCatElvis/UntilDawn_PC"

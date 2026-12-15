@@ -14,7 +14,7 @@ export const smokedoggy044Cod2BroNativeLoader: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.2.2", date: "2026-11-01" },
+  release: { version: "1.0.11", date: "2026-11-24" },
   sources: ["https://github.com/SmokeDoggy044/CoD2-BRO-Native-Loader"],
   license: { spdx: "GPL-2.0" },
   verified: false,

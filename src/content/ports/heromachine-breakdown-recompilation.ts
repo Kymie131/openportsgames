@@ -14,7 +14,7 @@ export const heromachineBreakdownRecompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-10-08" },
+  release: { version: "0.3.2", date: "2026-12-11" },
   sources: ["https://github.com/Heromachine/Breakdown-Recompilation"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

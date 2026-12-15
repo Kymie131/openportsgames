@@ -14,7 +14,7 @@ export const apexjclBlinx2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.10.3", date: "2026-10-22" },
+  release: { version: "2026.12.2", date: "2026-12-10" },
   sources: ["https://github.com/apexJCL/blinx2-recomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

@@ -14,7 +14,7 @@ export const xenosagaEpisodeIDerWilleZurMachtXsgIDecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.47", date: "2026-12-07" },
+  release: { version: "0.1.48", date: "2026-12-10" },
   sources: ["https://github.com/designgears/xsg-i-decomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

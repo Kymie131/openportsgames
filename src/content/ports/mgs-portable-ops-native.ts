@@ -20,8 +20,8 @@ export const mgsPortableOpsNative: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.0-rc1",
-    "date": "2026-11-08"
+    "version": "0.1.0-rc3",
+    "date": "2026-12-10"
   },
   "sources": [
     "https://github.com/zexk/portable-ops-native"

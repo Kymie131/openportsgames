@@ -29,7 +29,7 @@ export const bloxorzGba: Port = {
     "Complete GBA remake built with Butano. It includes all 33 levels from the Flash original, converts the sprites and level data into GBA tilesets, and can be played in an emulator or from a flash cartridge.",
   notesEs:
     "Remake completo para GBA hecho con Butano. Incluye los 33 niveles del original Flash, convierte los sprites y los datos de nivel en tilesets de GBA y puede jugarse en emulador o desde un cartucho flash.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/78/Bloxorz_title_screen.png",
     alt: "Bloxorz (box art)",
     credit: "Wikipedia",

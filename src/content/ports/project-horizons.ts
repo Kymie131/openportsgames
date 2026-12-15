@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectHorizons: Port = {
+  schema: "port",
+  id: "project-horizons",
+  title: "Project Horizons",
+  game: "Animal Crossing: New Horizons",
+  developers: ["ProjectHorizons"],
+  publisher: "Nintendo",
+  originalYear: 2020,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-11" },
+  sources: ["https://github.com/ProjectHorizons/Horizons"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Animal Crossing: New Horizons is a 2020 simulation video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Animal Crossing: New Horizons es un videojuego de simulación de 2020 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Animal Crossing: New Horizons. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Animal Crossing: New Horizons. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg",
+    alt: "Animal Crossing: New Horizons (box art)",
+    credit: "Wikipedia",
+  },
+};

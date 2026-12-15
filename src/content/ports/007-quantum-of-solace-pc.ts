@@ -14,7 +14,7 @@ export const port007QuantumOfSolacePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.5", date: "2026-11-30" },
+  release: { version: "0.4.1", date: "2026-12-14" },
   sources: ["https://github.com/thegh0sts/007-QOS-X360-PORT"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const port007QuantumOfSolacePc: Port = {
     "PC recompilation of the Xbox 360 version using ReXGlue. Requires your own copy of the game.",
   notesEs:
     "Recompilación para PC de la versión de Xbox 360 con ReXGlue. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Quantum_of_Solace_Cover_Art.PNG",
     alt: "007: Quantum of Solace (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const theLegendOfZeldaALinkBetweenWorldsAlbwNative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.23", date: "2026-11-30" },
+  release: { version: "0.6.1", date: "2026-12-13" },
   sources: ["https://github.com/spacestate1/albw-native"],
   license: { spdx: "MIT" },
   verified: false,

@@ -22,8 +22,8 @@ export const primerecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.0",
-    "date": "2026-11-14"
+    "version": "0.2.1",
+    "date": "2026-12-10"
   },
   "sources": [
     "https://github.com/gminustwo/primerecomp"

@@ -14,7 +14,7 @@ export const pokemonLetsGoRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.7.6", date: "2026-11-01" },
+  release: { version: "0.7.8", date: "2026-11-21" },
   sources: ["https://github.com/raulzrrs/letsgo-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

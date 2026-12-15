@@ -25,7 +25,7 @@ export const trialsHdTrialsHdRecomp: Port = {
   summaryEs: "Trials HD es un videojuego del Xbox Live Arcade desarrollado por RedLynx y distribuido por Microsoft Game Studios. Fue lanzado el 12 de agosto de 2009 como parte del segundo Xbox Live Summer of Arcade. Es un videojuego de puzle/carreras representado en 2.5 dimensiones. El jugador debe guiar una motocicleta de trial a través de escenarios con varios obstáculos intentando llegar a la línea de meta.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c8/Trialshd.jpg",
     alt: "Trials HD (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const animalCrossingNewHorizonsAcnhrecompNycolazs: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1f/Animal_Crossing_New_Horizons.jpg",
     alt: "Animal Crossing: New Horizons (box art)",
     credit: "Wikipedia",

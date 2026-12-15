@@ -25,7 +25,7 @@ export const digimonWorld2PcPort: Port = {
   summaryEs: "Digimon World 2 es un videojuego de rol de 2000 publicado por Bandai para PlayStation.",
   notes: "Fan-made source port of Digimon World 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon World 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7c/Digimonworld2.jpg",
     alt: "Digimon World 2 (box art)",
     credit: "Wikipedia",

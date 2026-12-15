@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetClankGoingCommandoRacRs2: Port = {
+  schema: "port",
+  id: "ratchet-clank-going-commando-rac-rs-2",
+  title: "Ratchet & Clank: Going Commando (RAC-RS 2)",
+  game: "Ratchet & Clank: Going Commando",
+  developers: ["AsobiCodes"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-12-14" },
+  sources: ["https://github.com/AsobiCodes/rac-rs2"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ratchet & Clank: Going Commando is a 2003 platformer video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Ratchet & Clank: Going Commando es un videojuego de plataformas de 2003 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Ratchet & Clank: Going Commando. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ratchet & Clank: Going Commando. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Ratchet_and_clank_gc_image.jpg",
+    alt: "Ratchet & Clank: Going Commando (box art)",
+    credit: "Wikipedia",
+  },
+};

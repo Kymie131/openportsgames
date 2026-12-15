@@ -25,7 +25,7 @@ export const captainAmericaSuperSoldierCaptainAmericaSuperSoldierPc: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Captain_America_Super_Soldier.jpg",
     alt: "Captain America: Super Soldier (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const timesplittersFuturePerfectThedoffman: Port = {
   summaryEs: "TimeSplitters: Future Perfect es un videojuego de disparos de 2005 publicado por Electronic Arts para Xbox.",
   notes: "Fan-made recompilation of TimeSplitters: Future Perfect. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de TimeSplitters: Future Perfect. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/48/TimeSplitters_-_Future_Perfect_cover.jpg",
     alt: "TimeSplitters: Future Perfect (box art)",
     credit: "Wikipedia",

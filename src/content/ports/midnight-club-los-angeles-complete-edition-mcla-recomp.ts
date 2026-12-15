@@ -26,7 +26,7 @@ export const midnightClubLosAngelesCompleteEditionMclaRecomp: Port = {
   summaryEs: "Midnight Club: Los Angeles es un videojuego de carreras de 2008 publicado por Rockstar Games para Xbox 360.",
   notes: "Fan-made recompilation of Midnight Club: Los Angeles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Midnight Club: Los Angeles. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ea/Midnight_Club-Los_Angeles.jpg",
     alt: "Midnight Club: Los Angeles (box art)",
     credit: "Wikipedia",

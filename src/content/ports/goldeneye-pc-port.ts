@@ -14,7 +14,7 @@ export const GoldeneyePcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.5.0", date: "2026-10-07" },
+  release: { version: "0.7.0", date: "2026-11-28" },
   sources: ["https://github.com/jkdansereau/goldeneye-pc-port"],
   license: { spdx: "MIT" },
   verified: false,

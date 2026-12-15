@@ -20,8 +20,8 @@ export const virtuaTennisRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2026.11.7",
-    "date": "2026-11-07"
+    "version": "2026.11.23",
+    "date": "2026-11-23"
   },
   "sources": [
     "https://github.com/PocketLucho/Virtua-Tennis---Recompilation"

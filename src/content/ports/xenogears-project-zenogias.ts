@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenogearsProjectZenogias: Port = {
+  schema: "port",
+  id: "xenogears-project-zenogias",
+  title: "Xenogears (Project Zenogias)",
+  game: "Xenogears",
+  developers: ["project-geas"],
+  publisher: "Square",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.5", date: "2026-12-09" },
+  sources: ["https://github.com/project-geas/zenogias"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Xenogears is a 1998 role-playing video game published by Square for PlayStation.",
+  summaryEs: "Xenogears es un videojuego de rol de 1998 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Xenogears. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Xenogears. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Xenogears%20(Japan)%20(Disc%201).png",
+    alt: "Xenogears (box art)",
+    credit: "libretro",
+  },
+};

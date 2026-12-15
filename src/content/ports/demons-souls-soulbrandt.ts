@@ -20,8 +20,8 @@ export const demonsSoulsSoulbrandt: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.1",
-    "date": "2026-11-07"
+    "version": "0.2.2",
+    "date": "2026-12-13"
   },
   "sources": [
     "https://github.com/JonathanDC64/Soulbrandt"

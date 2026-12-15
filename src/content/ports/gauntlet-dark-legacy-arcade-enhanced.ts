@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gauntletDarkLegacyArcadeEnhanced: Port = {
+  schema: "port",
+  id: "gauntlet-dark-legacy-arcade-enhanced",
+  title: "Gauntlet: Dark Legacy - Arcade Enhanced",
+  game: "Gauntlet Dark Legacy",
+  developers: ["meathax"],
+  publisher: "Midway Games",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6.4", date: "2026-12-12" },
+  sources: ["https://github.com/meathax/gauntletdarkleg"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Arcade"],
+  summary: "Gauntlet Dark Legacy is a 2001 action-adventure video game published by Midway Games for Arcade.",
+  summaryEs: "Gauntlet Dark Legacy es un videojuego de acción y aventura de 2001 publicado por Midway Games para Arcade.",
+  notes: "Fan-made source port of Gauntlet Dark Legacy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Gauntlet Dark Legacy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e4/Gauntlet_Dark_Legacy_Coverart.png",
+    alt: "Gauntlet Dark Legacy (box art)",
+    credit: "Wikipedia",
+  },
+};

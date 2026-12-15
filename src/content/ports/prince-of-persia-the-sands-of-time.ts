@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const princeOfPersiaTheSandsOfTime: Port = {
+  schema: "port",
+  id: "prince-of-persia-the-sands-of-time",
+  title: "Prince of Persia: The Sands of Time",
+  game: "Prince of Persia: The Sands of Time",
+  developers: ["jeremybris"],
+  publisher: "Ubisoft",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.0", date: "2026-12-13" },
+  sources: ["https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Prince of Persia: The Sands of Time is a 2003 action-adventure video game published by Ubisoft for Xbox.",
+  summaryEs: "Prince of Persia: The Sands of Time es un videojuego de acción y aventura de 2003 publicado por Ubisoft para Xbox.",
+  notes: "Fan-made source port of Prince of Persia: The Sands of Time. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Prince of Persia: The Sands of Time. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time%20(USA).png",
+    alt: "Prince of Persia: The Sands of Time (box art)",
+    credit: "libretro",
+  },
+};

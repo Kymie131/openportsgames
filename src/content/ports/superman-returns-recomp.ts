@@ -14,7 +14,7 @@ export const supermanReturnsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "2026.11.09-5f94108", date: "2026-11-09" },
+  release: { version: "2026.11.28-e0994a34", date: "2026-11-28" },
   sources: ["https://github.com/MrPowerUp82/superman_returns_recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

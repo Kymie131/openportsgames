@@ -14,7 +14,7 @@ export const chaotixRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.15.27", date: "2026-11-29" },
+  release: { version: "0.16.4", date: "2026-12-13" },
   sources: ["https://github.com/YuutaTsubasa/ChaotixRecompiled"],
   license: { spdx: "MIT" },
   verified: false,
@@ -55,9 +55,9 @@ export const chaotixRecompiled: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/knuckles-chaotix.svg",
-    alt: "Knuckles' Chaotix (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_32X/master/Named_Boxarts/Knuckles'%20Chaotix%20(Europe).png",
+    alt: "Knuckles' Chaotix (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

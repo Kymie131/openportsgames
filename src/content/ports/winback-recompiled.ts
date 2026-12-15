@@ -19,8 +19,8 @@ export const winbackRecompiled: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.2",
-    "date": "2026-11-04"
+    "version": "0.3.0",
+    "date": "2026-11-07"
   },
   "sources": [
     "https://github.com/RetroPulse03/WinBackRecomp"

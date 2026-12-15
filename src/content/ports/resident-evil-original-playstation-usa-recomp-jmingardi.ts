@@ -25,7 +25,7 @@ export const residentEvilOriginalPlaystationUsaRecompJmingardi: Port = {
   summaryEs: "Resident Evil es un videojuego de acción y aventura de 1996 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Resident Evil. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Resident Evil. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/304240/header.jpg",
     alt: "Resident Evil (box art)",
     credit: "Steam",

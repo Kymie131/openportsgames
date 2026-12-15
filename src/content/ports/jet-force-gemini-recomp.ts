@@ -25,7 +25,7 @@ export const jetForceGeminiRecomp: Port = {
   summaryEs: "Jet Force Gemini es un videojuego de acción y aventura de 1999 publicado por Rare Ltd. para Nintendo 64.",
   notes: "Fan-made recompilation of Jet Force Gemini. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Jet Force Gemini. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Jet_Force_Gemini_box.jpg",
     alt: "Jet Force Gemini (box art)",
     credit: "Wikipedia",

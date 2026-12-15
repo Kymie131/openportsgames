@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theOrder1886Lxnis: Port = {
+  schema: "port",
+  id: "the-order-1886-lxnis",
+  title: "The Order: 1886 (lxnis)",
+  game: "The Order: 1886",
+  developers: ["lxnis"],
+  publisher: "Ready at Dawn",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","ps4"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-10-29" },
+  sources: ["https://github.com/quinaaa/Order1886-PC"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 4"],
+  summary: "The Order: 1886 is a 2015 shooter video game published by Ready at Dawn for PlayStation 4.",
+  summaryEs: "The Order: 1886 es un videojuego de disparos de 2015 publicado por Ready at Dawn para PlayStation 4.",
+  notes: "Fan-made source port of The Order: 1886. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Order: 1886. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/The_Order_1886_Cover_Art.png",
+    alt: "The Order: 1886 (box art)",
+    credit: "Wikipedia",
+  },
+};

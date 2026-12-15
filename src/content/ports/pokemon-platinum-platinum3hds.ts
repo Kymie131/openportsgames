@@ -25,7 +25,7 @@ export const pokemonPlatinumPlatinum3hds: Port = {
   summaryEs: "Pokemon Platinum es un videojuego de rol de 2008 publicado por The Pokémon Company para Nintendo DS.",
   notes: "Fan-made source port of Pokemon Platinum. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Platinum. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/ca/Pokemon_Platinum.png",
     alt: "Pokemon Platinum (box art)",
     credit: "Wikipedia",

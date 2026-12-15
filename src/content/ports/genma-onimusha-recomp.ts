@@ -14,7 +14,7 @@ export const genmaOnimushaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.1", date: "2026-10-30" },
+  release: { version: "0.8.0", date: "2026-12-09" },
   sources: ["https://github.com/rafaelkenedy/genma-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

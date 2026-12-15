@@ -14,7 +14,7 @@ export const jetSetRadioFutureJsrfUnleashedNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.6-switch", date: "2026-11-22" },
+  release: { version: "0.5.7-switch", date: "2026-11-30" },
   sources: ["https://github.com/Eladerino/JetSetRadioFuture-Unleashed-NX"],
   license: { spdx: "MIT" },
   verified: false,

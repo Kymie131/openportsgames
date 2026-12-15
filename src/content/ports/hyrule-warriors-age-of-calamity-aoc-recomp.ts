@@ -25,7 +25,7 @@ export const hyruleWarriorsAgeOfCalamityAocRecomp: Port = {
   summaryEs: "Hyrule Warriors: Age of Calamity es un videojuego de acción y aventura de 2020 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Hyrule Warriors: Age of Calamity. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Hyrule Warriors: Age of Calamity. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Hyrule_Warriors_Age_Of_Calamity.jpg",
     alt: "Hyrule Warriors: Age of Calamity (box art)",
     credit: "Wikipedia",

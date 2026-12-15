@@ -26,7 +26,7 @@ export const princeOfPersiaWarriorWithinAndroid: Port = {
   summaryEs: "Prince of Persia: Warrior Within es un videojuego de acción y aventura de 2004 publicado por Ubisoft para PlayStation 2.",
   notes: "Fan-made recompilation of Prince of Persia: Warrior Within. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Prince of Persia: Warrior Within. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Prince_of_Persia_-_Warrior_Within_Coverart.png",
     alt: "Prince of Persia: Warrior Within (box art)",
     credit: "Wikipedia",

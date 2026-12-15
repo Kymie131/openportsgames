@@ -14,7 +14,7 @@ export const halo3Halo3Reloaded: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.20.1", date: "2026-12-09" },
+  release: { version: "0.20.4", date: "2026-12-10" },
   sources: ["https://github.com/madebyjordan/halo-3-reloaded"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const halo3Halo3Reloaded: Port = {
   summaryEs: "Halo 3 es un videojuego de disparos de 2007 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Halo 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Halo 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Halo_3_final_boxshot.JPG",
     alt: "Halo 3 (box art)",
     credit: "Wikipedia",

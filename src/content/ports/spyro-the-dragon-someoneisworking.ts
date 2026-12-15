@@ -14,7 +14,7 @@ export const spyroTheDragonSomeoneisworking: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-11-15" },
+  release: { version: "0.2.0", date: "2026-12-10" },
   sources: ["https://github.com/SomeoneIsWorking/psx-spyro"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const spyroTheDragonSomeoneisworking: Port = {
   summaryEs: "Spyro the Dragon es un videojuego de plataformas desarrollado por Insomniac Games y publicado por Sony Computer Entertainment para PlayStation el 10 de septiembre de 1998. El primer juego de la serie Spyro, está protagonizado por el personaje principal, un joven dragón púrpura llamado Spyro, quien debe viajar a través del Reino del Dragón para derrotar a Gnasty Gnorc, quien ha superado a los 5 Mundos del Dragón atrapando a los otros dragones en cristal y convirtiendo su tesoro de gemas en un ejército de secuaces a sus órdenes.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/53/Spyro_the_Dragon.jpg",
     alt: "Spyro the Dragon (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const warioLand4Warioland4recomp: Port = {
   summaryEs: "Wario Land 4 es un videojuego de plataformas de 2001 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Wario Land 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Wario Land 4. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9a/Wario_Land_4_NA_Box_Art.png",
     alt: "Wario Land 4 (box art)",
     credit: "Wikipedia",

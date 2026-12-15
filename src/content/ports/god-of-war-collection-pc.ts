@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarCollectionPc: Port = {
+  schema: "port",
+  id: "god-of-war-collection-pc",
+  title: "God of War Collection PC",
+  game: "God of War",
+  developers: ["Supermedo"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-12-13" },
+  sources: ["https://github.com/Supermedo/gowc-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "God of War is a 2005 action-adventure video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "God of War es un videojuego de acción y aventura de 2005 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of God of War. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de God of War. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg",
+    alt: "God of War (box art)",
+    credit: "Steam",
+  },
+};

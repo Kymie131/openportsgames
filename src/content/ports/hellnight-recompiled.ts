@@ -21,8 +21,8 @@ export const hellnightRecompiled: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.7",
-    "date": "2026-10-26"
+    "version": "0.1.11",
+    "date": "2026-11-16"
   },
   "sources": [
     "https://github.com/goodshepherd23/Hellnight-Recompiled"

@@ -25,7 +25,7 @@ export const rockNRollRacingCris9870: Port = {
   summaryEs: "Rock n' Roll Racing es un videojuego de carreras de 1993 publicado por Interplay Entertainment para Super Nintendo.",
   notes: "Fan-made source port of Rock n' Roll Racing. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rock n' Roll Racing. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ef/Rock_N%27_Roll_Racing_Cover.jpg",
     alt: "Rock n' Roll Racing (box art)",
     credit: "Wikipedia",

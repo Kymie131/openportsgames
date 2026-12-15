@@ -14,7 +14,7 @@ export const kingSFieldTheAncientCityHolyland: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-12-06" },
+  release: { version: "0.4.3", date: "2026-12-11" },
   sources: ["https://github.com/Voicedrew11/holyland"],
   license: { spdx: "MIT" },
   verified: false,

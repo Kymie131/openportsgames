@@ -25,7 +25,7 @@ export const grandTheftAutoViceCityStoriesGtaStoriesRecompiled: Port = {
   summaryEs: "Grand Theft Auto: Vice City Stories es un juego de acción de mundo abierto de 2006 ambientado en Vice City en 1984, lanzado originalmente para PlayStation Portable. Vic Vance construye un imperio criminal antes de los hechos de Vice City.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3e/GTA_Vice_City_Stories_PSP_boxart.jpg",
     alt: "Grand Theft Auto: Vice City Stories (box art)",
     credit: "Wikipedia",

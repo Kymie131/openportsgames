@@ -19,8 +19,8 @@ export const stuntmanPc: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.1-alpha",
-    "date": "2026-10-31"
+    "version": "0.2.0-alpha",
+    "date": "2026-11-07"
   },
   "sources": [
     "https://github.com/LAB0ULANGE/stuntman-pc"

@@ -30,7 +30,7 @@ export const theOperationsTeamAceCombatInfinityRecomp: Port = {
       size: "29.7 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f3/Ace_Combat_Infinity_Cover_Art.png",
     alt: "Ace Combat Infinity (box art)",
     credit: "Wikipedia",

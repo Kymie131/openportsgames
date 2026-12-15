@@ -26,7 +26,7 @@ export const persona2InnocentSinPersona2PspRecomp: Port = {
   summaryEs: "Persona 2: Innocent Sin es un videojuego de rol de 1999 publicado por Atlus para PlayStation.",
   notes: "Fan-made recompilation of Persona 2: Innocent Sin. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Persona 2: Innocent Sin. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/22/Persona_2_IS_Box_art.png",
     alt: "Persona 2: Innocent Sin (box art)",
     credit: "Wikipedia",

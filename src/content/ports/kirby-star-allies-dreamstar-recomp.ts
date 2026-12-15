@@ -25,7 +25,7 @@ export const kirbyStarAlliesDreamstarRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/65/Kirby_Star_Allies.jpg",
     alt: "Kirby Star Allies (box art)",
     credit: "Wikipedia",

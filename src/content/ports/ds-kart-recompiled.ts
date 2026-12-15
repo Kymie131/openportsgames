@@ -14,7 +14,7 @@ export const dsKartRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.0.5", date: "2026-11-15" },
+  release: { version: "1.1.2", date: "2026-12-03" },
   sources: ["https://github.com/AlonsoTlol/DS-Kart-Recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

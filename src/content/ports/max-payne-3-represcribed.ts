@@ -25,7 +25,7 @@ export const maxPayne3Represcribed: Port = {
   summaryEs: "Max Payne 3 es un videojuego de disparos de 2012 publicado por Rockstar Games para Xbox 360.",
   notes: "Fan-made recompilation of Max Payne 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Max Payne 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Max_Payne_3_Cover.jpg",
     alt: "Max Payne 3 (box art)",
     credit: "Wikipedia",

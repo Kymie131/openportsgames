@@ -14,7 +14,7 @@ export const superDodgeBallRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-02" },
+  release: { version: "1.0.1", date: "2026-12-10" },
   sources: ["https://github.com/saftle/Super-Dodge-Ball-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -25,7 +25,7 @@ export const virtuaRacingVrRecomp: Port = {
   summaryEs: "Virtua Racing es un videojuego de carreras de 2000 publicado por Unknown para Arcade.",
   notes: "Fan-made source port of Virtua Racing. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Virtua Racing. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/Virtua_Racing_arcade_flyer.jpg",
     alt: "Virtua Racing (box art)",
     credit: "Wikipedia",

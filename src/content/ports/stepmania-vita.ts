@@ -26,7 +26,7 @@ export const stepmaniaVita: Port = {
   summaryEs: "StepMania es un motor de juegos de ritmo y baile de código abierto compatible con simfiles estilo DDR y paquetes de canciones personalizados.",
   notes: "StepMania 5 port for the PlayStation Vita. Bring your own song packs.",
   notesEs: "Port de StepMania 5 para PlayStation Vita. Aporta tus propios paquetes de canciones.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/a/ad/StepMania_5.0.5_Demo.jpg",
     alt: "StepMania (box art)",
     credit: "Wikipedia",

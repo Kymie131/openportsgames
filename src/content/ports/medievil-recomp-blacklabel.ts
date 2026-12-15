@@ -14,7 +14,7 @@ export const medievilRecompBlacklabel: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","macos"],
   status: "alpha",
-  release: { version: "1.0.3", date: "2026-11-02" },
+  release: { version: "1.0.4", date: "2026-11-14" },
   sources: ["https://github.com/BlackLabelHQ/MediEvilRecomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

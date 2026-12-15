@@ -14,7 +14,7 @@ export const astralChainAstralChainRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.25.0", date: "2026-11-29" },
+  release: { version: "1.25.1", date: "2026-12-02" },
   sources: ["https://github.com/captainj-sparrow/astral-chain-pc-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const astralChainAstralChainRecomp: Port = {
   summaryEs: "Astral Chain es videojuego de acción-aventura desarrollado por PlatinumGames y publicado por Nintendo para la Nintendo Switch. Está dirigida por Takahisa Taura, quien anteriormente fue diseñadora de juegos para NieR: Automata, bajo la supervisión del creador de la serie Devil May Cry y Bayonetta, y diseños de personajes del artista de manga Masakazu Katsura. Fue lanzado el 30 de agosto de 2019.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/67/Astral_Chain.jpg",
     alt: "Astral Chain (box art)",
     credit: "Wikipedia",

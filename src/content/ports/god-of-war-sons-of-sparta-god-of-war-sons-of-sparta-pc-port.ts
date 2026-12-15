@@ -14,7 +14,7 @@ export const godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.2", date: "2026-11-29" },
+  release: { version: "0.2.0", date: "2026-12-10" },
   sources: ["https://github.com/saulob/god-of-war-sons-of-sparta-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const godOfWarSonsOfSpartaGodOfWarSonsOfSpartaPcPort: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/God_of_War_Sons_of_Sparta.webp",
     alt: "God of War: Sons of Sparta (box art)",
     credit: "Wikipedia",

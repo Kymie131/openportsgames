@@ -14,7 +14,7 @@ export const ral1009Nsmbwiicompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-10-12" },
+  release: { version: "0.3.1", date: "2026-11-29" },
   sources: ["https://github.com/ral1009/NSMBWiicompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

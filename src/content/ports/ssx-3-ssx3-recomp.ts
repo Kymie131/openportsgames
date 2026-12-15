@@ -14,7 +14,7 @@ export const ssx3Ssx3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.10", date: "2026-12-06" },
+  release: { version: "1.0.0", date: "2026-12-13" },
   sources: ["https://github.com/koenhendriks/SSX3-recomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const ssx3Ssx3Recomp: Port = {
   summaryEs: "SSX 3 es un videojuego de snowboarding publicado por Electronic Arts y desarrollado por EA Sports BIG, que fue lanzado a finales del 2003. Es la tercera instalación en la serie de juegos SSX, y está aprobado con THX.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/SSX_3_Coverart.png",
     alt: "SSX 3 (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const megaManLegends2MotherLode: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-12-03" },
+  release: { version: "0.2.2", date: "2026-12-09" },
   sources: ["https://github.com/Vedsuvius/mother-lode"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const megaManLegends2MotherLode: Port = {
   summaryEs: "Mega Man Legends 2 es un videojuego de acción y aventura de 2000 publicado por Capcom para PlayStation.",
   notes: "Fan-made source port of Mega Man Legends 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mega Man Legends 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d9/MMLegends2Box.jpg",
     alt: "Mega Man Legends 2 (box art)",
     credit: "Wikipedia",

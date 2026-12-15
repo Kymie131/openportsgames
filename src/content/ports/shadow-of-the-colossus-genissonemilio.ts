@@ -14,7 +14,7 @@ export const shadowOfTheColossusGenissonemilio: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.28", date: "2026-12-09" },
+  release: { version: "1.2.34", date: "2026-12-14" },
   sources: ["https://github.com/GenissonEmilio/ShadowOfTheColossusPC"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const shadowOfTheColossusGenissonemilio: Port = {
   summaryEs: "Shadow of the Colossus es un videojuego de acción y aventura de 2005 publicado por Sony Interactive Entertainment para PlayStation 2.",
   notes: "Fan-made source port of Shadow of the Colossus. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Shadow of the Colossus. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Shadow_of_the_Colossus_%282005%29_cover.jpg",
     alt: "Shadow of the Colossus (box art)",
     credit: "Wikipedia",

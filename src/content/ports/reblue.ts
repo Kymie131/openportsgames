@@ -14,7 +14,7 @@ export const reblue: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "stable",
-  release: { version: "1.3.1", date: "2026-10-05" },
+  release: { version: "1.5.0", date: "2026-12-13" },
   sources: ["https://github.com/zolaware/reblue"],
   license: { spdx: "BSD-3-Clause" },
   verified: true,

@@ -21,8 +21,8 @@ export const spikeoutFinalEditionRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.0-preview2",
-    "date": "2026-11-09"
+    "version": "0.2.1",
+    "date": "2026-12-11"
   },
   "sources": [
     "https://github.com/tastyrepublic/spikeout-recomp"

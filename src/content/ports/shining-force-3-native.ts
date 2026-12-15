@@ -14,7 +14,7 @@ export const shiningForce3Native: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.9.2", date: "2026-11-18" },
+  release: { version: "0.9.5", date: "2026-12-11" },
   sources: ["https://github.com/mattkuhnQAAI/sfiii-native"],
   license: { spdx: "MIT" },
   verified: false,
@@ -29,7 +29,7 @@ export const shiningForce3Native: Port = {
     "Experimental native port of Saturn Scenarios 1–3 with widescreen, controller and save support for Windows, Linux and Apple Silicon. Requires your own disc.",
   notesEs:
     "Port nativo experimental de los escenarios 1–3 de Saturn con pantalla ancha, mando y guardado para Windows, Linux y Apple Silicon. Requiere tu propio disco.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Shining_Force_III_cover.jpg",
     alt: "Shining Force III (box art)",
     credit: "Wikipedia",

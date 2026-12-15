@@ -14,7 +14,7 @@ export const bluewake: Port = {
   originalGameLicense: "proprietary",
   platforms: ["macos","ios","windows","linux","android"],
   status: "beta",
-  release: { version: "0.11.0", date: "2026-11-08" },
+  release: { version: "0.14.0", date: "2026-12-13" },
   sources: ["https://github.com/chrissotraidis/bluewake"],
   license: { spdx: "GPL-3.0" },
   verified: false,

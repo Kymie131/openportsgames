@@ -14,7 +14,7 @@ export const halo2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.9", date: "2026-12-03" },
+  release: { version: "1.2.1", date: "2026-12-12" },
   sources: ["https://github.com/dalves408/halo2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const halo2Recomp: Port = {
   summaryEs: "Halo 2 es un videojuego de disparos de 2004 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Halo 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Halo 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/92/Halo2-cover.png",
     alt: "Halo 2 (box art)",
     credit: "Wikipedia",

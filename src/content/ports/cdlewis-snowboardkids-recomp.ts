@@ -14,7 +14,7 @@ export const cdlewisSnowboardkidsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.0.6", date: "2026-10-13" },
+  release: { version: "1.0.10", date: "2026-12-04" },
   sources: ["https://github.com/cdlewis/snowboardkids-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

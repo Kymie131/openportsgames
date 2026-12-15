@@ -14,7 +14,7 @@ export const paperMarioTheThousandYearDoorSwitchTtydrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.2", date: "2026-12-08" },
+  release: { version: "0.0.5", date: "2026-12-12" },
   sources: ["https://github.com/gminustwo/ttydrecomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const paperMarioTheThousandYearDoorSwitchTtydrecomp: Port = {
   summaryEs: "Paper Mario: The Thousand-Year Door es un juego del género RPG desarrollado por la compañía Intelligent Systems y publicado por Nintendo para Nintendo GameCube. The Thousand-Year Door es el cuarto juego dentro de la serie de Mario RPG y el segundo de la serie Paper Mario.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg",
     alt: "Paper Mario: The Thousand-Year Door (box art)",
     credit: "Wikipedia",

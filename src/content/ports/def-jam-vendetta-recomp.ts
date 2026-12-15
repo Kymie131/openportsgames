@@ -14,7 +14,7 @@ export const defJamVendettaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "stable",
-  release: { version: "0.4.1", date: "2026-10-17" },
+  release: { version: "0.8.2", date: "2026-12-13" },
   sources: ["https://github.com/jcsix694/def-jam-vendetta-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

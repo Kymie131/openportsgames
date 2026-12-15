@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const port18WheelerAmericanProTruckerQilinRecomp: Port = {
+  schema: "port",
+  id: "18-wheeler-american-pro-trucker-qilin-recomp",
+  title: "18 Wheeler: American Pro Trucker (Qilin Recomp)",
+  game: "18 Wheeler: American Pro Trucker",
+  developers: ["Qilin1066"],
+  publisher: "Sega",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-13" },
+  sources: ["https://github.com/Qilin1066/18Wheeler--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Dreamcast"],
+  summary: "18 Wheeler: American Pro Trucker is a 2000 racing video game published by Sega for Dreamcast.",
+  summaryEs: "18 Wheeler: American Pro Trucker es un videojuego de carreras de 2000 publicado por Sega para Dreamcast.",
+  notes: "Fan-made recompilation of 18 Wheeler: American Pro Trucker. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de 18 Wheeler: American Pro Trucker. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/18%20Wheeler%20-%20American%20Pro%20Trucker%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "18 Wheeler: American Pro Trucker (box art)",
+    credit: "libretro",
+  },
+};

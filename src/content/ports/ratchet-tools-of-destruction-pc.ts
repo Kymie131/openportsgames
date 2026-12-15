@@ -14,7 +14,7 @@ export const ratchetToolsOfDestructionPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-11-02" },
+  release: { version: "1.3.0", date: "2026-11-16" },
   sources: ["https://github.com/Re-TeRo17/ratchet-tod-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

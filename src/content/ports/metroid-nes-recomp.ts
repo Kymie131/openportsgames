@@ -14,7 +14,7 @@ export const metroidNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.2.5", date: "2026-11-01" },
+  release: { version: "0.2.7", date: "2026-12-02" },
   sources: ["https://github.com/mstan/MetroidNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const heylisten: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.4.3", date: "2026-11-20" },
+  release: { version: "0.4.4", date: "2026-11-29" },
   sources: ["https://github.com/Sacrappy/HeyListen"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -27,9 +27,9 @@ export const superman64Recomp: Port = {
   notesEs:
     "Recompilación nativa de Superman (Nintendo 64). El jugador aporta su propio material obtenido legalmente (ROM); el repositorio no incluye contenido del juego. El repositorio original ya no está disponible.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/superman.svg",
-    alt: "Superman (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Superman%20(Europe)%20(En,Fr,De,Es,It,Nl).png",
+    alt: "Superman (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

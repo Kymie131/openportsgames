@@ -23,8 +23,8 @@ export const sonicRidersRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.8.0",
-    "date": "2026-11-11"
+    "version": "0.14.4",
+    "date": "2026-12-12"
   },
   "sources": [
     "https://github.com/teclilla18/sonic-riders-recomp"

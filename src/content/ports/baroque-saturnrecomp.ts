@@ -14,7 +14,7 @@ export const baroqueSaturnrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.11", date: "2026-11-28" },
+  release: { version: "0.1.14", date: "2026-12-13" },
   sources: ["https://github.com/goodshepherd23/Baroque-SaturnRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

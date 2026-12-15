@@ -19,8 +19,8 @@ export const spongebobRevengeRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.4",
-    "date": "2026-11-09"
+    "version": "0.1.8",
+    "date": "2026-11-17"
   },
   "sources": [
     "https://github.com/Spaced1127/SpongeBobRecomp"

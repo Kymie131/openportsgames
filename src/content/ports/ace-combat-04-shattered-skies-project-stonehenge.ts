@@ -26,7 +26,7 @@ export const aceCombat04ShatteredSkiesProjectStonehenge: Port = {
   summaryEs: "Ace Combat 04: Shattered Skies es un videojuego de simulación de 2001 publicado por Namco para PlayStation 2.",
   notes: "Fan-made decompilation of Ace Combat 04: Shattered Skies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Ace Combat 04: Shattered Skies. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/51/Ac04box.jpg",
     alt: "Ace Combat 04: Shattered Skies (box art)",
     credit: "Wikipedia",

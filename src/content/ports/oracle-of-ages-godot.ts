@@ -14,7 +14,7 @@ export const oracleOfAgesGodot: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "0.0.3", date: "2026-10-22" },
+  release: { version: "0.0.7", date: "2026-11-03" },
   sources: ["https://github.com/SHOEGAZEssb/ooa-godot"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

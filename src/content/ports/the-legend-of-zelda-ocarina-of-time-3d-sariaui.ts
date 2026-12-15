@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaOcarinaOfTime3dSariaui: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-ocarina-of-time-3d-sariaui",
+  title: "The Legend of Zelda: Ocarina of Time 3D (SariaUI)",
+  game: "The Legend of Zelda: Ocarina of Time 3D",
+  developers: ["tgacquin"],
+  publisher: "Nintendo",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-24" },
+  sources: ["https://github.com/tgacquin/oot3d-sariaui"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "The Legend of Zelda: Ocarina of Time 3D is a 2011 action-adventure video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "The Legend of Zelda: Ocarina of Time 3D es un videojuego de acción y aventura de 2011 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of The Legend of Zelda: Ocarina of Time 3D. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Ocarina of Time 3D. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/30/The_Legend_of_Zelda_Ocarina_of_Time_3D_box_art.png",
+    alt: "The Legend of Zelda: Ocarina of Time 3D (box art)",
+    credit: "Wikipedia",
+  },
+};

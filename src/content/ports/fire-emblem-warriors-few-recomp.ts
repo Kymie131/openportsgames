@@ -14,7 +14,7 @@ export const fireEmblemWarriorsFewRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-12-06" },
+  release: { version: "0.6.1", date: "2026-12-09" },
   sources: ["https://github.com/Azzulin/FEW-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const fireEmblemWarriorsFewRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e2/Fire_Emblem_Warriors.jpg",
     alt: "Fire Emblem Warriors (box art)",
     credit: "Wikipedia",

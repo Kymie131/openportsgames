@@ -14,7 +14,7 @@ export const verdite2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-10-26" },
+  release: { version: "0.6.2", date: "2026-11-25" },
   sources: ["https://github.com/Voicedrew11/verdite2"],
   license: { spdx: "MIT" },
   verified: false,
@@ -43,9 +43,9 @@ export const verdite2: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/king-s-field.svg",
-    alt: "King's Field (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20(Europe)%20(En,Fr,De).png",
+    alt: "King's Field (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

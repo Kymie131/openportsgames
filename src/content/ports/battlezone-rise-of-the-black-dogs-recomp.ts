@@ -14,7 +14,7 @@ export const battlezoneRiseOfTheBlackDogsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.2-beta", date: "2026-11-10" },
+  release: { version: "0.1.3-beta", date: "2026-12-11" },
   sources: ["https://github.com/wootbeer/bzrecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

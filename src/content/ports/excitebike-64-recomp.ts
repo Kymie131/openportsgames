@@ -14,7 +14,7 @@ export const excitebike64Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.34", date: "2026-12-09" },
+  release: { version: "0.1.35", date: "2026-12-11" },
   sources: ["https://github.com/n64hub/excitebike-64-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const excitebike64Recomp: Port = {
   summaryEs: "Excitebike 64 es un videojuego de carreras de 2000 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of Excitebike 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Excitebike 64. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/85/Excitebike64cover.jpg",
     alt: "Excitebike 64 (box art)",
     credit: "Wikipedia",

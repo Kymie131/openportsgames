@@ -33,8 +33,8 @@ export const godOfThunderAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-thunder.svg",
-    alt: "God of Thunder (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/738470/header.jpg",
+    alt: "God of Thunder (box art)",
+    credit: "Steam",
   },
 };

@@ -14,7 +14,7 @@ export const fZeroFzerosnesrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.1.2", date: "2026-11-25" },
+  release: { version: "2.1.3", date: "2026-12-08" },
   sources: ["https://github.com/RetroPortingToolKit/F-ZeroForever"],
   license: { spdx: "MIT" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spyroYearOfTheDragon: Port = {
+  schema: "port",
+  id: "spyro-year-of-the-dragon",
+  title: "Spyro: Year of the Dragon",
+  game: "Spyro: Year of the Dragon",
+  developers: ["husainsandouk10-beep"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1-alpha", date: "2026-12-10" },
+  sources: ["https://github.com/husainsandouk10-beep/spyro3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Spyro: Year of the Dragon is a 2000 platformer video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Spyro: Year of the Dragon es un videojuego de plataformas de 2000 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Spyro: Year of the Dragon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Spyro: Year of the Dragon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spyro%20-%20Year%20of%20the%20Dragon%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "Spyro: Year of the Dragon (box art)",
+    credit: "libretro",
+  },
+};

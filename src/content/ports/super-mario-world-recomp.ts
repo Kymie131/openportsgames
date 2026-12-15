@@ -13,7 +13,7 @@ export const superMarioWorldRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.14.2", date: "2026-09-22" },
+  release: { version: "0.15.17", date: "2026-12-09" },
   sources: ["https://github.com/mstan/SuperMarioWorldRecomp"],
   discord: "https://discord.gg/S4MvUGQFwd",
   license: {

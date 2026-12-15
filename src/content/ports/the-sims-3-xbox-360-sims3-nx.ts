@@ -25,7 +25,7 @@ export const theSims3Xbox360Sims3Nx: Port = {
   summaryEs: "The Sims 3 es un videojuego de simulación de 2010 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made recompilation of The Sims 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Sims 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Sims3cover.jpg",
     alt: "The Sims 3 (box art)",
     credit: "Wikipedia",

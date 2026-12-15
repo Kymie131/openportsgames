@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const alexKiddInMiracleWorldAkmw40: Port = {
+  schema: "port",
+  id: "alex-kidd-in-miracle-world-akmw40",
+  title: "Alex Kidd in Miracle World (Akmw40)",
+  game: "Alex Kidd in Miracle World",
+  developers: ["mr-finster"],
+  publisher: "Unknown",
+  originalYear: 1986,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.1", date: "2026-12-14" },
+  sources: ["https://github.com/mr-finster/akmw40"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "Alex Kidd in Miracle World is a 1986 action-adventure video game published by Unknown for PlayStation 3.",
+  summaryEs: "Alex Kidd in Miracle World es un videojuego de acción y aventura de 1986 publicado por Unknown para PlayStation 3.",
+  notes: "Fan-made source port of Alex Kidd in Miracle World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Alex Kidd in Miracle World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ae/AlexKiddInMiracleWorldBox.jpg",
+    alt: "Alex Kidd in Miracle World (box art)",
+    credit: "Wikipedia",
+  },
+};

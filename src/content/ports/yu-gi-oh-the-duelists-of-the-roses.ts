@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yuGiOhTheDuelistsOfTheRoses: Port = {
+  schema: "port",
+  id: "yu-gi-oh-the-duelists-of-the-roses",
+  title: "Yu-Gi-Oh! The Duelists of the Roses",
+  game: "Yu-Gi-Oh! The Duelists of the Roses",
+  developers: ["TheBozos"],
+  publisher: "Konami",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-12-08" },
+  sources: ["https://github.com/TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Yu-Gi-Oh! The Duelists of the Roses is a 2001 strategy video game published by Konami for PlayStation 2.",
+  summaryEs: "Yu-Gi-Oh! The Duelists of the Roses es un videojuego de estrategia de 2001 publicado por Konami para PlayStation 2.",
+  notes: "Fan-made source port of Yu-Gi-Oh! The Duelists of the Roses. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yu-Gi-Oh! The Duelists of the Roses. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(Europe)%20(Fr,De,Es,It).png",
+    alt: "Yu-Gi-Oh! The Duelists of the Roses (box art)",
+    credit: "libretro",
+  },
+};

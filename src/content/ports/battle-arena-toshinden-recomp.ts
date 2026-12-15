@@ -14,7 +14,7 @@ export const battleArenaToshindenRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-10-31" },
+  release: { version: "0.1.5", date: "2026-11-23" },
   sources: ["https://github.com/mstan/BattleArenaToshindenRecomp"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,

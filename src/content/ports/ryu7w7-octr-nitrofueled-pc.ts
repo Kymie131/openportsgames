@@ -14,7 +14,7 @@ export const ryu7w7OctrNitrofueledPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.4", date: "2026-10-23" },
+  release: { version: "0.9.9", date: "2026-12-13" },
   sources: ["https://github.com/Ryu7w7/OCTR-NitroFueled-PC"],
   license: { spdx: "GPL-2.0" },
   verified: false,

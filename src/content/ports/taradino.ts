@@ -31,7 +31,7 @@ export const taradino: Port = {
       size: "2.7 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Rise_of_the_Triad_cover.jpg",
     alt: "Rise of the Triad (box art)",
     credit: "Wikipedia",

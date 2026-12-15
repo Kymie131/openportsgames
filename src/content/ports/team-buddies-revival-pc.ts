@@ -14,7 +14,7 @@ export const teamBuddiesRevivalPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.11.0", date: "2026-12-08" },
+  release: { version: "0.13.0", date: "2026-12-14" },
   sources: ["https://github.com/LostTheCodeInside/team-buddies-revival-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const teamBuddiesRevivalPc: Port = {
   summaryEs: "Team Buddies es un videojuego de estrategia de 2000 publicado por Psygnosis para PlayStation.",
   notes: "Fan-made source port of Team Buddies. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Team Buddies. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/05/Team_Buddies_Cover_Art.jpg",
     alt: "Team Buddies (box art)",
     credit: "Wikipedia",

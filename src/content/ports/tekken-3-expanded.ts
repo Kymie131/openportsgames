@@ -14,7 +14,7 @@ export const tekken3Expanded: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.5.0", date: "2026-11-10" },
+  release: { version: "1.6.0", date: "2026-12-05" },
   sources: ["https://github.com/omarma/tekken3-expanded"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

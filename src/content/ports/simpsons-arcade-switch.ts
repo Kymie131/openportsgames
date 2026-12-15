@@ -14,7 +14,7 @@ export const simpsonsArcadeSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch","android"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-15" },
+  release: { version: "1.0.6", date: "2026-12-12" },
   sources: ["https://github.com/cheviman/simpsons-port"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

@@ -25,7 +25,7 @@ export const vandalHeartsRecompAlexbeavsPs1Ports: Port = {
   summaryEs: "Vandal Hearts es un videojuego de estrategia de 1996 publicado por Konami para PlayStation.",
   notes: "Fan-made source port of Vandal Hearts. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Vandal Hearts. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/Vandal_Hearts_Coverart.png",
     alt: "Vandal Hearts (box art)",
     credit: "Wikipedia",

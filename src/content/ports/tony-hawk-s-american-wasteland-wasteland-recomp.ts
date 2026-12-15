@@ -14,7 +14,7 @@ export const tonyHawkSAmericanWastelandWastelandRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-05" },
+  release: { version: "1.1.1", date: "2026-12-13" },
   sources: ["https://github.com/yishirou-01/wasteland-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const tonyHawkSAmericanWastelandWastelandRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/63/Tony_Hawk%27s_American_Wasteland_coverart.jpg",
     alt: "Tony Hawk's American Wasteland (box art)",
     credit: "Wikipedia",

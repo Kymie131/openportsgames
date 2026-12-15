@@ -14,7 +14,7 @@ export const kirbyForgottenLandPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-11-18" },
+  release: { version: "0.5.0", date: "2026-12-04" },
   sources: ["https://github.com/scarxity/kirby-forgotten-land-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

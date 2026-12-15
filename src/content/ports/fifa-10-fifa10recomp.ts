@@ -25,7 +25,7 @@ export const fifa10Fifa10recomp: Port = {
   summaryEs: "FIFA 10 es un videojuego de deportes de 2009 publicado por EA Sports para Xbox 360.",
   notes: "Fan-made recompilation of FIFA 10. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de FIFA 10. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/24/FIFA_10_Cover.jpg",
     alt: "FIFA 10 (box art)",
     credit: "Wikipedia",

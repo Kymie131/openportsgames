@@ -14,7 +14,7 @@ export const pokepark2WondersBeyondPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "alpha",
-  release: { version: "0.6.0-alpha", date: "2026-12-01" },
+  release: { version: "0.8.0-alpha", date: "2026-12-13" },
   sources: ["https://github.com/eliasm4r/WondersBeyondRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -29,7 +29,7 @@ export const pokepark2WondersBeyondPc: Port = {
     "Static recompilation of the Wii game with up to 240 fps, widescreen, HD textures and native Windows, Linux, macOS and Android builds. Requires your own game files.",
   notesEs:
     "Recompilación estática del juego de Wii con hasta 240 fps, pantalla ancha, texturas HD y builds nativas para Windows, Linux, macOS y Android. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Pok%C3%A9Park_2_-_Wonders_Beyond_cover.png",
     alt: "PokéPark 2: Wonders Beyond (box art)",
     credit: "Wikipedia",

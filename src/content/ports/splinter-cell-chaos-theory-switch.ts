@@ -14,7 +14,7 @@ export const splinterCellChaosTheorySwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "alpha",
-  release: { version: "0.3.0", date: "2026-11-11" },
+  release: { version: "0.4.0", date: "2026-12-09" },
   sources: ["https://github.com/itouchdennis/scct-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const splinterCellChaosTheorySwitch: Port = {
   summaryEs: "Splinter Cell: Chaos Theory es el juego de sigilo de 2005 con mecánicas de luz y sombra y misiones cooperativas.",
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/17/Tom_Clancy%27s_Splinter_Cell_-_Chaos_Theory_Coverart.png",
     alt: "Tom Clancy's Splinter Cell: Chaos Theory (box art)",
     credit: "Wikipedia",

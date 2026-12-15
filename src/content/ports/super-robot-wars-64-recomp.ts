@@ -14,7 +14,7 @@ export const superRobotWars64Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.3", date: "2026-11-04" },
+  release: { version: "0.5.4.1", date: "2026-11-26" },
   sources: ["https://github.com/dyzz/srw64-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

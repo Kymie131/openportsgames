@@ -19,8 +19,8 @@ export const disgaeaD2Recomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.2.4",
-    "date": "2026-10-20"
+    "version": "1.0.53",
+    "date": "2026-11-21"
   },
   "sources": [
     "https://github.com/LUUKASR1/disgaea-d2-recomp-windows"

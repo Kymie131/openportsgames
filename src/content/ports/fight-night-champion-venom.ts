@@ -14,7 +14,7 @@ export const fightNightChampionVenom: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.18", date: "2026-12-08" },
+  release: { version: "0.1.21", date: "2026-12-11" },
   sources: ["https://github.com/Syenar/fight-night-champion-venom"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const fightNightChampionVenom: Port = {
   summaryEs: "Fight Night Champion es un videojuego de deportes de 2011 publicado por EA Sports para Xbox 360.",
   notes: "Fan-made source port of Fight Night Champion. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fight Night Champion. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/34/Fight_Night_Champion.jpg",
     alt: "Fight Night Champion (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const imrburnWwe12Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.0-beta", date: "2026-10-22" },
+  release: { version: "1.5.0", date: "2026-11-21" },
   sources: ["https://github.com/iMrBurn/wwe12-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,

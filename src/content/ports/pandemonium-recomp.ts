@@ -25,7 +25,7 @@ export const pandemoniumRecomp: Port = {
   summaryEs: "Pandemonium! es un videojuego de plataformas de 1996 publicado por Crystal Dynamics para PlayStation.",
   notes: "Fan-made source port of Pandemonium!. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pandemonium!. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/243020/header.jpg",
     alt: "Pandemonium! (box art)",
     credit: "Steam",

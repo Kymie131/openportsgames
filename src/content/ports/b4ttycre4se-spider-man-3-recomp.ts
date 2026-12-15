@@ -14,7 +14,7 @@ export const b4ttycre4seSpiderMan3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "1.0.3", date: "2026-11-09" },
+  release: { version: "1.1.1", date: "2026-11-18" },
   sources: ["https://github.com/b4ttycre4se/Spider-Man-3-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

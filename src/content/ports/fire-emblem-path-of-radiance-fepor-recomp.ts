@@ -14,7 +14,7 @@ export const fireEmblemPathOfRadianceFeporRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-12-06" },
+  release: { version: "0.3.4", date: "2026-12-10" },
   sources: ["https://github.com/haegemonia76/fepor-recomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -26,7 +26,7 @@ export const fireEmblemPathOfRadianceFeporRecomp: Port = {
   summaryEs: "Fire Emblem: Path of Radiance es un videojuego de estrategia de 2005 publicado por Nintendo para GameCube.",
   notes: "Fan-made recompilation of Fire Emblem: Path of Radiance. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Fire Emblem: Path of Radiance. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Fire_Emblem_PoR_Boxart.JPG",
     alt: "Fire Emblem: Path of Radiance (box art)",
     credit: "Wikipedia",

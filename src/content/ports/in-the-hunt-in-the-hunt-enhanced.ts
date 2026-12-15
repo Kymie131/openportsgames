@@ -14,7 +14,7 @@ export const inTheHuntInTheHuntEnhanced: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.22", date: "2026-11-27" },
+  release: { version: "0.9.23", date: "2026-12-13" },
   sources: ["https://github.com/meathax/inthehunt"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const inTheHuntInTheHuntEnhanced: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f6/In_the_Hunt_arcade_flyer.jpg",
     alt: "In The Hunt (box art)",
     credit: "Wikipedia",

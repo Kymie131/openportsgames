@@ -14,7 +14,7 @@ export const apeEscapeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.5.7", date: "2026-11-07" },
+  release: { version: "0.5.11", date: "2026-11-22" },
   sources: ["https://github.com/mstan/ApeEscapeRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

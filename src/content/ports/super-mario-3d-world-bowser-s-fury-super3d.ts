@@ -14,7 +14,7 @@ export const superMario3dWorldBowserSFurySuper3d: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-29" },
+  release: { version: "0.8.0", date: "2026-12-13" },
   sources: ["https://github.com/vfjoo888/Super3D"],
   license: { spdx: "MIT" },
   verified: false,

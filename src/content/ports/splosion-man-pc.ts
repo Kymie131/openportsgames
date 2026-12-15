@@ -14,7 +14,7 @@ export const splosionManPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "2.2", date: "2026-11-09" },
+  release: { version: "2.3.5", date: "2026-11-14" },
   sources: ["https://github.com/thefixinhixon/SplosionManRecomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

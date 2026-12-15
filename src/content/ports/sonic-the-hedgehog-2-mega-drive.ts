@@ -14,7 +14,7 @@ export const sonicTheHedgehog2MegaDrive: Port = {
   originalGameLicense: "proprietary",
   platforms: ["genesis"],
   status: "beta",
-  release: { version: "0.9.23", date: "2026-11-10" },
+  release: { version: "1.2.9", date: "2026-12-07" },
   sources: ["https://github.com/mstan/SonicTheHedgehog2Recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const infamous2Infamous2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.23", date: "2026-11-14" },
+  release: { version: "0.2.24", date: "2026-12-01" },
   sources: ["https://github.com/erikomis/infamous2-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

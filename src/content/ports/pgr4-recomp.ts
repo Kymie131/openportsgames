@@ -14,7 +14,7 @@ export const pgr4Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-10-17" },
+  release: { version: "2.0.2", date: "2026-11-23" },
   sources: ["https://github.com/beatrixzy/PGR4-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

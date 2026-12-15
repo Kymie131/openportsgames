@@ -19,8 +19,8 @@ export const snoopyFlyingAceRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.23",
-    "date": "2026-11-08"
+    "version": "0.30",
+    "date": "2026-11-15"
   },
   "sources": [
     "https://github.com/BTr-RJ/RedBaron_Recomp"

@@ -14,7 +14,7 @@ export const brawmarioLibsm64Godot: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.7.2", date: "2026-04-04" },
+  release: { version: "2.8.1", date: "2026-10-29" },
   sources: ["https://github.com/Brawmario/libsm64-godot"],
   license: { spdx: "MIT" },
   verified: false,

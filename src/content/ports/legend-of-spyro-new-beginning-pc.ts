@@ -19,8 +19,8 @@ export const legendOfSpyroNewBeginningPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.1",
-    "date": "2026-11-06"
+    "version": "1.1.0",
+    "date": "2026-11-12"
   },
   "sources": [
     "https://github.com/Starkka15/spyro-anb-pc"

@@ -25,7 +25,7 @@ export const angryBirdsTrilogyRecompiled: Port = {
   summaryEs: "Angry Birds Trilogy es un videojuego de puzles de 2012 publicado por Rovio Entertainment para Nintendo 3DS.",
   notes: "Fan-made source port of Angry Birds Trilogy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Angry Birds Trilogy. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/18/Angry_Birds_Trilogy_3DS.jpg",
     alt: "Angry Birds Trilogy (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const yoshisCookieRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.1.1", date: "2026-10-19" },
+  release: { version: "1.2.0", date: "2026-12-02" },
   sources: ["https://github.com/mstan/YoshisCookieRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,
@@ -33,9 +33,9 @@ export const yoshisCookieRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/yoshi-s-cookie.svg",
-    alt: "Yoshi's Cookie (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Yoshi's%20Cookie%20(1993-04)(Nintendo)(US).png",
+    alt: "Yoshi's Cookie (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

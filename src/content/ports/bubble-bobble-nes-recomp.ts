@@ -14,7 +14,7 @@ export const bubbleBobbleNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-08-27" },
+  release: { version: "1.1.1", date: "2026-11-19" },
   sources: ["https://github.com/Junior-Jones/Bubble-Bobble-NES-Static-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

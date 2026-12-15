@@ -14,7 +14,7 @@ export const battleStadiumDon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0", date: "2026-11-02" },
+  release: { version: "1.1", date: "2026-11-16" },
   sources: ["https://github.com/dvilelaf/battlestadium-don"],
   license: { spdx: "GPL-3.0" },
   verified: false,

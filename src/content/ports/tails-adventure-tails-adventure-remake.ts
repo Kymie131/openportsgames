@@ -26,7 +26,7 @@ export const TailsAdventureTailsAdventureRemake: Port = {
       size: "4.7 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f0/Tails_Adventure_Coverart.png",
     alt: "Tails Adventure (box art)",
     credit: "Wikipedia",

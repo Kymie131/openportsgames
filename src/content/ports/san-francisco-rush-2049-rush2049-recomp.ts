@@ -25,7 +25,7 @@ export const sanFranciscoRush2049Rush2049Recomp: Port = {
   summaryEs: "San Francisco Rush 2049 es un videojuego de carreras de 1999 publicado por Midway para Dreamcast.",
   notes: "Fan-made source port of San Francisco Rush 2049. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de San Francisco Rush 2049. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/20/Rush2049box.jpg",
     alt: "San Francisco Rush 2049 (box art)",
     credit: "Wikipedia",

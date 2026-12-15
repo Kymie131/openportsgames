@@ -14,7 +14,7 @@ export const marioPartySuperstarsSuperstarsrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-12-08" },
+  release: { version: "0.6.3", date: "2026-12-14" },
   sources: ["https://github.com/Buguinha0202/SuperstarsRecomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const marioPartySuperstarsSuperstarsrecomp: Port = {
   summaryEs: "Mario Party Superstars es un videojuego de puzles de 2021 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Mario Party Superstars. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Mario Party Superstars. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Mario_Party_Superstars_cover_art.jpg",
     alt: "Mario Party Superstars (box art)",
     credit: "Wikipedia",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sunsetRidersPcPort: Port = {
+  schema: "port",
+  id: "sunset-riders-pc-port",
+  title: "Sunset Riders PC Port",
+  game: "Sunset Riders",
+  developers: ["cheviman"],
+  publisher: "Konami",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.4", date: "2026-12-12" },
+  sources: ["https://github.com/cheviman/sunset-port"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Arcade"],
+  summary: "Sunset Riders is a 1993 shooter video game published by Konami for Arcade.",
+  summaryEs: "Sunset Riders es un videojuego de disparos de 1993 publicado por Konami para Arcade.",
+  notes: "Fan-made source port of Sunset Riders. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sunset Riders. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Sunset%20Riders%20(2%20Players%20ver%20ABD).png",
+    alt: "Sunset Riders (box art)",
+    credit: "libretro",
+  },
+};

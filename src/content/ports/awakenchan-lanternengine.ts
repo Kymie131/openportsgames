@@ -14,7 +14,7 @@ export const awakenchanLanternengine: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.37", date: "2026-10-23" },
+  release: { version: "0.9.43", date: "2026-11-17" },
   sources: ["https://github.com/Awakenchan/LanternEngine"],
   license: { spdx: "GPL-3.0" },
   verified: false,

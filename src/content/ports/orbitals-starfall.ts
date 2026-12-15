@@ -14,7 +14,7 @@ export const orbitalsStarfall: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.3", date: "2026-12-08" },
+  release: { version: "0.1.4", date: "2026-12-11" },
   sources: ["https://github.com/asomimlrxd/Starfall"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

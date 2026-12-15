@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fifaStreet3PcPort: Port = {
+  schema: "port",
+  id: "fifa-street-3-pc-port",
+  title: "FIFA Street 3 (PC Port)",
+  game: "FIFA Street 3",
+  developers: ["Simon3Sarkis"],
+  publisher: "EA Sports",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-12-12" },
+  sources: ["https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "FIFA Street 3 is a 2008 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "FIFA Street 3 es un videojuego de deportes de 2008 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made recompilation of FIFA Street 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de FIFA Street 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/19/FIFA_Street_3_boxshot.jpg",
+    alt: "FIFA Street 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

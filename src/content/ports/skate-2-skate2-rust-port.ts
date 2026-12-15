@@ -14,7 +14,7 @@ export const skate2Skate2RustPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.6", date: "2026-11-23" },
+  release: { version: "0.3.7", date: "2026-12-06" },
   sources: ["https://github.com/skate6743/skate2-rust-port"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const skate2Skate2RustPort: Port = {
   summaryEs: "Skate 2 es un videojuego de patinaje sobre ruedas desarrollado por la compañía Black Box Games y distribuido por Electronic Arts. Es la secuela del juego de 2007 Skate. Skate 2 fue publicado en enero de 2009 para PlayStation 3 y Xbox 360. El videojuego ha sido calificado con un 16+ en el PEGI por violencia, y con un T en el ESRB por razones bastante más notables que en el juego original, como las actividades delictivas, por los retos de la Sala del Dolor, Campeonatos, Dominar los Spot, Carreras, etc.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bb/Skate_2_Cover.jpg",
     alt: "Skate 2 (box art)",
     credit: "Wikipedia",

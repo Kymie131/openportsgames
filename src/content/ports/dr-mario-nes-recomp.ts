@@ -14,7 +14,7 @@ export const drMarioNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.3.1", date: "2026-10-19" },
+  release: { version: "1.4.0", date: "2026-12-02" },
   sources: ["https://github.com/mstan/DrMarioNesRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

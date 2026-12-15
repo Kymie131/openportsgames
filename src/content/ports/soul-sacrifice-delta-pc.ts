@@ -14,7 +14,7 @@ export const soulSacrificeDeltaPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.3.1", date: "2026-11-19" },
+  release: { version: "0.8.2", date: "2026-12-13" },
   sources: ["https://github.com/vita-recomps/ss-delta"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

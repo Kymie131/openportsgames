@@ -14,7 +14,7 @@ export const theLastGuardianPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "2026.10.27-4825a99", date: "2026-10-27" },
+  release: { version: "2026.11.14-ee3327d", date: "2026-11-14" },
   sources: ["https://github.com/HayatoG/tlg_pc"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

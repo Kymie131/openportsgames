@@ -25,7 +25,7 @@ export const crashTeamRacingTechnicallycomputers: Port = {
   summaryEs: "Crash Team Racing es un videojuego de carreras de 1999 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made recompilation of Crash Team Racing. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Crash Team Racing. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/4f/CrashTeamRacingNACover.png",
     alt: "Crash Team Racing (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const trueCrimeNewYorkCityRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.9.2-beta.6", date: "2026-12-01" },
+  release: { version: "1.0.2", date: "2026-12-13" },
   sources: ["https://github.com/roz1077/true-crime-new-york-city-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -28,7 +28,7 @@ export const trueCrimeNewYorkCityRecomp: Port = {
   notes: "Beta Windows and Linux recompilation of the Xbox US/PAL version. Requires your own copy.",
   notesEs:
     "Recompilación beta para Windows y Linux de la versión Xbox US/PAL. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5f/True_Crime_-_New_York_City_Coverart.jpg",
     alt: "True Crime: New York City (box art)",
     credit: "Wikipedia",

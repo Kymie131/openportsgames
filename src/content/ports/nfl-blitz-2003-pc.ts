@@ -20,8 +20,8 @@ export const nflBlitz2003Pc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.1",
-    "date": "2026-10-22"
+    "version": "1.4",
+    "date": "2026-12-10"
   },
   "sources": [
     "https://github.com/8bitninja64/NFLBlitz2003-PC"

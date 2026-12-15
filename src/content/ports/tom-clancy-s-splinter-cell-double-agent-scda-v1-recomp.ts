@@ -25,7 +25,7 @@ export const tomClancySSplinterCellDoubleAgentScdaV1Recomp: Port = {
   summaryEs: "Tom Clancy's Splinter Cell: Double Agent es un videojuego de acción y aventura de 2006 publicado por Ubisoft para Xbox 360, PlayStation 3, Windows.",
   notes: "Fan-made recompilation of Tom Clancy's Splinter Cell: Double Agent. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tom Clancy's Splinter Cell: Double Agent. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1e/Scda_boxart.jpg",
     alt: "Tom Clancy's Splinter Cell: Double Agent (box art)",
     credit: "Wikipedia",

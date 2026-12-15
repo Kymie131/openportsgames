@@ -14,7 +14,7 @@ export const chanseyisthebestSa2Nx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.3.1", date: "2026-10-20" },
+  release: { version: "1.0.8", date: "2026-11-24" },
   sources: ["https://github.com/ChanseyIsTheBest/sa2-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -19,8 +19,8 @@ export const feAwakeningRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.10",
-    "date": "2026-11-09"
+    "version": "1.0.17",
+    "date": "2026-11-12"
   },
   "sources": [
     "https://github.com/Zelkin1/fe-awakening-recomp"

@@ -25,7 +25,7 @@ export const digimonWorld3Dw3Port: Port = {
   summaryEs: "Digimon World 3 es un videojuego de rol de 2002 publicado por Bandai para PlayStation.",
   notes: "Fan-made source port of Digimon World 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon World 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/43/Digimonworld3boxart.jpg",
     alt: "Digimon World 3 (box art)",
     credit: "Wikipedia",

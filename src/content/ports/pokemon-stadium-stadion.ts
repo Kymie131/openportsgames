@@ -14,7 +14,7 @@ export const pokemonStadiumStadion: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.20", date: "2026-12-03" },
+  release: { version: "0.1.0", date: "2026-12-13" },
   sources: ["https://github.com/team-hippodrome/stadion"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const pokemonStadiumStadion: Port = {
   summaryEs: "Pokémon Stadium es un videojuego de estrategia de 1999 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of Pokémon Stadium. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Stadium. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Pokemonstadiumbox.jpg",
     alt: "Pokémon Stadium (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const kingKongRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.1.3", date: "2026-11-09" },
+  release: { version: "2.1.4", date: "2026-12-01" },
   sources: ["https://github.com/TekRantGaming/king-kong-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

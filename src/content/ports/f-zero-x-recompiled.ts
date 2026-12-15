@@ -25,7 +25,7 @@ export const fZeroXRecompiled: Port = {
   summaryEs: "F-Zero X es un videojuego de carreras de 1998 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of F-Zero X. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de F-Zero X. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/F-Zero_X_box_art.jpg",
     alt: "F-Zero X (box art)",
     credit: "Wikipedia",

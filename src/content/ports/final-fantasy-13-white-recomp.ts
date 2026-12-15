@@ -14,7 +14,7 @@ export const finalFantasy13WhiteRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos", "linux", "android"],
   status: "alpha",
-  release: { version: "0.0.34", date: "2026-12-08" },
+  release: { version: "0.0.39", date: "2026-12-13" },
   sources: ["https://github.com/ps4star/WhiteRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const finalFantasy13WhiteRecomp: Port = {
     "WhiteRecomp builds the game from your Steam copy for Windows, macOS, Linux and Android. Requires your own game files.",
   notesEs:
     "WhiteRecomp compila el juego desde tu copia de Steam para Windows, macOS, Linux y Android. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/47/Final_Fantasy_XIII_EU_box_art.jpg",
     alt: "Final Fantasy XIII (box art)",
     credit: "Wikipedia",

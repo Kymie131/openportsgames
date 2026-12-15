@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yakuzaDeadSoulsRecompIvanbarbosafilho: Port = {
+  schema: "port",
+  id: "yakuza-dead-souls-recomp-ivanbarbosafilho",
+  title: "Yakuza Dead Souls Recomp",
+  game: "Yakuza: Dead Souls",
+  developers: ["IvanBarbosaFilho"],
+  publisher: "Sega",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.2", date: "2026-12-09" },
+  sources: ["https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "Yakuza: Dead Souls is a 2011 action-adventure video game published by Sega for PlayStation 3.",
+  summaryEs: "Yakuza: Dead Souls es un videojuego de acción y aventura de 2011 publicado por Sega para PlayStation 3.",
+  notes: "Fan-made source port of Yakuza: Dead Souls. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yakuza: Dead Souls. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e5/Yakuza-dead-souls-ps3-cover-1.jpg",
+    alt: "Yakuza: Dead Souls (box art)",
+    credit: "Wikipedia",
+  },
+};

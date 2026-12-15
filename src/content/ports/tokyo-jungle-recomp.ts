@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tokyoJungleRecomp: Port = {
+  schema: "port",
+  id: "tokyo-jungle-recomp",
+  title: "Tokyo Jungle Recomp",
+  game: "Tokyo Jungle",
+  developers: ["sumeriangod"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-09" },
+  sources: ["https://github.com/sumeriangod/TokyoJungleRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "Tokyo Jungle is a 2012 action-adventure video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Tokyo Jungle es un videojuego de acción y aventura de 2012 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of Tokyo Jungle. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tokyo Jungle. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8b/Tokyo_Jungle_Official_Cover_Art.png",
+    alt: "Tokyo Jungle (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -14,7 +14,7 @@ export const dragonBallFusionsFuseport: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-06" },
+  release: { version: "0.5.1", date: "2026-12-13" },
   sources: ["https://github.com/RichardJames571/fuseport"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const dragonBallFusionsFuseport: Port = {
   summaryEs: "Dragon Ball Fusions es un videojuego de rol de 2016 publicado por Unknown para Nintendo 3DS.",
   notes: "Fan-made source port of Dragon Ball Fusions. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Fusions. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/90/Dragon_Ball_Fusions_Cover.jpg",
     alt: "Dragon Ball Fusions (box art)",
     credit: "Wikipedia",

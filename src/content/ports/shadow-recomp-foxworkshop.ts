@@ -25,7 +25,7 @@ export const shadowRecompFoxworkshop: Port = {
   summaryEs: "Shadow the Hedgehog es un videojuego de plataformas de 2005 publicado por Nintendo para Xbox.",
   notes: "Fan-made recompilation of Shadow the Hedgehog. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Shadow the Hedgehog. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/ShadowTheHedgehogSA2.png",
     alt: "Shadow the Hedgehog (box art)",
     credit: "Wikipedia",

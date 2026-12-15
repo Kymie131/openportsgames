@@ -14,7 +14,7 @@ export const tonyHawkSProSkater2Thpsource2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.5", date: "2026-12-06" },
+  release: { version: "1.0.0", date: "2026-12-13" },
   sources: ["https://github.com/afcurtis/THPSource2"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const tonyHawkSProSkater2Thpsource2: Port = {
   summaryEs: "Tony Hawk's Pro Skater 2 es el segundo videojuego de la saga Tony Hawk's y fue desarrollado por Neversoft y distribuido por Activision para PlayStation, Nintendo 64, Windows, Windows Mobile, Mac OS, iOS, Dreamcast, Game Boy Color, Game Boy Advance y Xbox. Este es el primer juego de la franquicia qué fue lanzado para Xbox, no obstante, se tenía planeado en lanzar una versión para PlayStation 2, pero su lanzamiento fue cancelado para adelantarlo con Tony Hawk's Pro Skater 3 en 2001.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/Tony_Hawk%27s_Pro_Skater_2_cover.png",
     alt: "Tony Hawk's Pro Skater 2 (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const bayonettaOriginsCerezaAndTheLostDemonStorybook: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-12-08" },
+  release: { version: "0.1.6", date: "2026-12-10" },
   sources: ["https://github.com/Zexyen/storybook"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const bayonettaOriginsCerezaAndTheLostDemonStorybook: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b5/Bayonetta_Origins_Cereza_and_the_Lost_Demon_cover_art.jpg",
     alt: "Bayonetta Origins: Cereza and the Lost Demon (box art)",
     credit: "Wikipedia",

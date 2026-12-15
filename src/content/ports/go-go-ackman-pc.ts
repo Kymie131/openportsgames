@@ -14,7 +14,7 @@ export const goGoAckmanPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-15" },
+  release: { version: "1.0.1", date: "2026-11-20" },
   sources: ["https://github.com/catmidori/gogoackman1recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

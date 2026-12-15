@@ -14,7 +14,7 @@ export const armoredCore4Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-10-29" },
+  release: { version: "0.7.0", date: "2026-11-14" },
   sources: ["https://github.com/SulphurS16/AC4-Port"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

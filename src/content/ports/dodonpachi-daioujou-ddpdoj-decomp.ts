@@ -25,7 +25,7 @@ export const dodonpachiDaioujouDdpdojDecomp: Port = {
   summaryEs: "DoDonPachi DaiOuJou es un videojuego de acción y aventura de 2002 publicado por Unknown para PlayStation 2.",
   notes: "Fan-made source port of DoDonPachi DaiOuJou. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de DoDonPachi DaiOuJou. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/32/DoDonPachi_DaiOuJou_arcade_flyer.jpg",
     alt: "DoDonPachi DaiOuJou (box art)",
     credit: "Wikipedia",

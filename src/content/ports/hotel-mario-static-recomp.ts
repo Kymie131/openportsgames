@@ -19,8 +19,8 @@ export const hotelMarioStaticRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.2",
-    "date": "2026-10-25"
+    "version": "1.0.3",
+    "date": "2026-11-30"
   },
   "sources": [
     "https://github.com/tools81/hotel-mario-static-recomp"

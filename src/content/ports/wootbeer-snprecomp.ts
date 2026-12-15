@@ -14,7 +14,7 @@ export const wootbeerSnprecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-10-22" },
+  release: { version: "0.2.13", date: "2026-12-11" },
   sources: ["https://github.com/wootbeer/snprecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -25,7 +25,7 @@ export const superMarioKartMpolizel: Port = {
   summaryEs: "Super Mario Kart es un videojuego de carreras de 1992 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made recompilation of Super Mario Kart. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Super Mario Kart. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/38/Supermariokart_box.JPG",
     alt: "Super Mario Kart (box art)",
     credit: "Wikipedia",

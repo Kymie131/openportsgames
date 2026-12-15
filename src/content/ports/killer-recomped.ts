@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const killerRecomped: Port = {
+  schema: "port",
+  id: "killer-recomped",
+  title: "Killer Recomped",
+  game: "Killer Instinct",
+  developers: ["MatiasSeb"],
+  publisher: "Rare",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-10" },
+  sources: ["https://github.com/MatiasSeb/Killer-Recomped-Arcade"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Arcade"],
+  summary: "Killer Instinct is a 1994 fighting video game published by Rare for Arcade.",
+  summaryEs: "Killer Instinct es un videojuego de lucha de 1994 publicado por Rare para Arcade.",
+  notes: "Fan-made source port of Killer Instinct. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Killer Instinct. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Killer%20Instinct%20(ROM%20ver.%201.3)%20%5BWorks%20best%20in%2064-bit%20build%5D.png",
+    alt: "Killer Instinct (box art)",
+    credit: "libretro",
+  },
+};

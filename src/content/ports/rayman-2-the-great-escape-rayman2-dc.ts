@@ -14,7 +14,7 @@ export const rayman2TheGreatEscapeRayman2Dc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.23", date: "2026-12-08" },
+  release: { version: "0.26", date: "2026-12-11" },
   sources: ["https://github.com/LoptrGit/rayman2-dc-port"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const rayman2TheGreatEscapeRayman2Dc: Port = {
   summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para Dreamcast.",
   notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/61/Rayman_2.jpg",
     alt: "Rayman 2: The Great Escape (box art)",
     credit: "Wikipedia",

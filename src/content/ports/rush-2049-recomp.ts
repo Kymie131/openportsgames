@@ -14,7 +14,7 @@ export const rush2049Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "web"],
   status: "beta",
-  release: { version: "0.1.54", date: "2026-11-03" },
+  release: { version: "0.1.82", date: "2026-12-02" },
   sources: ["https://github.com/n64hub/rush-2049-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

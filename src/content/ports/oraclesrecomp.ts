@@ -14,7 +14,7 @@ export const oraclesrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "1.0.6", date: "2026-11-02" },
+  release: { version: "1.0.14", date: "2026-12-03" },
   sources: ["https://github.com/kirby-letsgo/oracles-decomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

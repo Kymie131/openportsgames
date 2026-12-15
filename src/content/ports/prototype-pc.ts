@@ -14,7 +14,7 @@ export const prototypePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.5", date: "2026-10-27" },
+  release: { version: "1.2.0", date: "2026-11-28" },
   sources: ["https://github.com/petrishevgeorgii-debug/prototype-pc-slop"],
   license: { spdx: "GPL-2.0" },
   verified: false,

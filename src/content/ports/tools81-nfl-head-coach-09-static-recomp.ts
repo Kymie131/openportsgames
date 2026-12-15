@@ -30,7 +30,7 @@ export const tools81NflHeadCoach09StaticRecomp: Port = {
       size: "570 KB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/97/Nflheadcoach09.jpg",
     alt: "NFL Head Coach 09 (box art)",
     credit: "Wikipedia",

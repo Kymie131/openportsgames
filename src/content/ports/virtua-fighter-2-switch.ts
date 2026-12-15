@@ -25,7 +25,7 @@ export const virtuaFighter2Switch: Port = {
   summaryEs: "Virtua Fighter 2 es el juego de lucha 3D arcade de 1994 que refinó la serie con combate más rápido y escenarios nuevos.",
   notes: "Arcade game running natively on the Nintendo Switch. Bring your own game data.",
   notesEs: "Juego arcade ejecutándose de forma nativa en Nintendo Switch. Aporta tus propios datos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/01/Virtua-fighter-2-box.jpg",
     alt: "Virtua Fighter 2 (box art)",
     credit: "Wikipedia",

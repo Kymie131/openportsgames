@@ -14,7 +14,7 @@ export const paperCut: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos", "linux", "android"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-11-15" },
+  release: { version: "0.7.0", date: "2026-12-14" },
   sources: ["https://github.com/LLCOOLT/paper-cut"],
   license: { spdx: "MIT" },
   verified: false,

@@ -25,7 +25,7 @@ export const theLegendOfZeldaOcarinaOfTimeDekuforge: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es un videojuego de acción y aventura de 2026 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of The Legend of Zelda: Ocarina of Time. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Ocarina of Time. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
     alt: "The Legend of Zelda: Ocarina of Time (box art)",
     credit: "Wikipedia",

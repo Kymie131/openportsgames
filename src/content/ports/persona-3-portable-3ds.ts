@@ -14,7 +14,7 @@ export const persona3Portable3ds: Port = {
   originalGameLicense: "proprietary",
   platforms: ["3ds"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-11-05" },
+  release: { version: "0.4.1", date: "2026-12-13" },
   sources: ["https://github.com/endercodezz/P3P3DS"],
   license: { spdx: "MIT" },
   verified: false,

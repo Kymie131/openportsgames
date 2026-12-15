@@ -14,7 +14,7 @@ export const vagrantStoryPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-12-07" },
+  release: { version: "0.5.2", date: "2026-12-10" },
   sources: ["https://github.com/AliGothenburg/VagrantStory-Port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const vagrantStoryPort: Port = {
   summaryEs: "Vagrant Story es un videojuego de acción y aventura de 2000 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Vagrant Story. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Vagrant Story. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Vagrantstorybox.jpg",
     alt: "Vagrant Story (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const streetsOfRageStreetsOfRageCollection: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.9.8", date: "2026-11-16" },
+  release: { version: "2.9.9", date: "2026-12-14" },
   sources: ["https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp"],
   license: { spdx: "MIT" },
   verified: false,

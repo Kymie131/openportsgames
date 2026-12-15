@@ -14,7 +14,7 @@ export const digimonWorldRecompLordsouth: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.0", date: "2026-12-08" },
+  release: { version: "0.8.1", date: "2026-12-09" },
   sources: ["https://github.com/Lordsouth/psx-recomp-port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const digimonWorldRecompLordsouth: Port = {
   summaryEs: "Digimon World es un videojuego de rol de 1999 publicado por Bandai para PlayStation.",
   notes: "Fan-made source port of Digimon World. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Digimon World. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Digimonworld.jpg",
     alt: "Digimon World (box art)",
     credit: "Wikipedia",

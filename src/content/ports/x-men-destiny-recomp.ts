@@ -14,7 +14,7 @@ export const xMenDestinyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.0-alpha.3", date: "2026-08-31" },
+  release: { version: "0.1.0-alpha.4", date: "2026-12-07" },
   sources: ["https://github.com/florinp93/xmd-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

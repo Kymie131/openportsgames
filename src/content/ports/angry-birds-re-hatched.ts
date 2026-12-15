@@ -19,8 +19,8 @@ export const angryBirdsReHatched: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.0",
-    "date": "2026-10-29"
+    "version": "2.0.0",
+    "date": "2026-12-03"
   },
   "sources": [
     "https://github.com/TekRantGaming/angry-birds-re-hatched-collection"

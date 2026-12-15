@@ -14,7 +14,7 @@ export const narutoRiseOfANinjaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows"],
   status: "alpha",
-  release: { version: "0.2", date: "2026-10-14" },
+  release: { version: "0.4", date: "2026-10-20" },
   sources: ["https://github.com/Masterllgod/naruto-rise-of-a-ninja-port-nativo"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

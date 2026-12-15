@@ -10,7 +10,7 @@ export const Speedbreaker: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.2.4", date: "2026-11-07" },
+  release: { version: "0.2.8-windows-beta.11", date: "2026-12-04" },
   sources: ["https://github.com/SpeedBreakerProject/speedbreaker"],
   license: { spdx: "GPL-3.0" },
   verified: false,

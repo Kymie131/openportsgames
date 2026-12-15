@@ -21,8 +21,8 @@ export const gundamWingEndlessDuelRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.12",
-    "date": "2026-10-26"
+    "version": "0.1.13",
+    "date": "2026-12-08"
   },
   "sources": [
     "https://github.com/TechnicallyComputers/GundamWingEndlessDuelSNESRecomp"

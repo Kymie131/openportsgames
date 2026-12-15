@@ -25,7 +25,7 @@ export const projectGothamRacing2Pgr2recomp: Port = {
   summaryEs: "Project Gotham Racing 2 es un videojuego de carreras de 2003 publicado por Xbox Game Studios para Xbox.",
   notes: "Fan-made source port of Project Gotham Racing 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Project Gotham Racing 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/23/Project_Gotham_Racing_2_Coverart.png",
     alt: "Project Gotham Racing 2 (box art)",
     credit: "Wikipedia",

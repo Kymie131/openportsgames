@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const perfectDarkZeroRestored: Port = {
+  schema: "port",
+  id: "perfect-dark-zero-restored",
+  title: "Perfect Dark Zero (Restored)",
+  game: "Perfect Dark Zero",
+  developers: ["PDZRestored"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.5", date: "2026-12-05" },
+  sources: ["https://github.com/PDZRestored/PerfectDarkZeroRestored"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Perfect Dark Zero is a 2005 shooter video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Perfect Dark Zero es un videojuego de disparos de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Perfect Dark Zero. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Perfect Dark Zero. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b7/Perfect_Dark_Zero_Coverart.png",
+    alt: "Perfect Dark Zero (box art)",
+    credit: "Wikipedia",
+  },
+};

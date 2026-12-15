@@ -14,7 +14,7 @@ export const maxdeadbearKameorepowered: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-10-31" },
+  release: { version: "0.3.4", date: "2026-11-05" },
   sources: ["https://github.com/MaxDeadBear/KameoRePowered"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

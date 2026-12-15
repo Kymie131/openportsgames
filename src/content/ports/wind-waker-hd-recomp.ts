@@ -14,7 +14,7 @@ export const windWakerHdRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["macos"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-11-06" },
+  release: { version: "0.6.2", date: "2026-12-10" },
   sources: ["https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp"],
   license: { spdx: "MPL-2.0" },
   verified: false,

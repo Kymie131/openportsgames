@@ -13,7 +13,7 @@ export const triAevum: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.8.0-beta.1.2", date: "2026-10-22" },
+  release: { version: "0.8.0-beta.2", date: "2026-11-12" },
   sources: ["https://github.com/coccofresco/TriAevum"],
   license: { spdx: "GPL-3.0-or-later" },
   verified: true,

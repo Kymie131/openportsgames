@@ -21,8 +21,8 @@ export const tsukihimeNativePc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.7",
-    "date": "2026-11-07"
+    "version": "0.1.12",
+    "date": "2026-11-28"
   },
   "sources": [
     "https://github.com/Take00C/Tsukihime-Native-PC-Port"

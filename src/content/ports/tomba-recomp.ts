@@ -14,7 +14,7 @@ export const tombaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.23.0-alpha", date: "2026-10-25" },
+  release: { version: "1.0.1", date: "2026-12-09" },
   sources: ["https://github.com/mstan/TombaRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

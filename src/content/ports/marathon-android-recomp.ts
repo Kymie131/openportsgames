@@ -14,7 +14,7 @@ export const marathonAndroidRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "0.2.8", date: "2026-11-18" },
+  release: { version: "0.3.8", date: "2026-12-12" },
   sources: ["https://github.com/SansNope/MarathonRecomp-Android"],
   license: { spdx: "GPL-3.0" },
   verified: false,

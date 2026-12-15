@@ -25,7 +25,7 @@ export const medievilPcPort: Port = {
   summaryEs: "MediEvil es un videojuego de acción y aventura de 2019 publicado por Sony Interactive Entertainment para PlayStation 4.",
   notes: "Fan-made source port of MediEvil. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de MediEvil. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Medievil_cover.jpg",
     alt: "MediEvil (box art)",
     credit: "Wikipedia",

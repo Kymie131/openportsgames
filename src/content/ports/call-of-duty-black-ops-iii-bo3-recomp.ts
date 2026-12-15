@@ -14,7 +14,7 @@ export const callOfDutyBlackOpsIiiBo3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.2", date: "2026-11-19" },
+  release: { version: "0.2.0", date: "2026-12-04" },
   sources: ["https://github.com/arieco57/bo3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const callOfDutyBlackOpsIiiBo3Recomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Black_Ops_3.jpg",
     alt: "Call of Duty: Black Ops III (box art)",
     credit: "Wikipedia",

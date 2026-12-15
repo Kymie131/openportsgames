@@ -14,7 +14,7 @@ export const timesplitters2Timesplitters2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.3", date: "2026-11-30" },
+  release: { version: "1.5.5", date: "2026-12-10" },
   sources: ["https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck"],
   license: { spdx: "GPL-3.0" },
   verified: false,

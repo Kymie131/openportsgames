@@ -14,7 +14,7 @@ export const sonic1GenesisRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.1.1", date: "2026-11-11" },
+  release: { version: "1.2.5", date: "2026-12-05" },
   sources: ["https://github.com/mstan/SonicTheHedgehogRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

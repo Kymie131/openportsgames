@@ -13,7 +13,7 @@ export const metroidPrimeHuntersRecompiled: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.7.3-alpha", date: "2026-09-10" },
+  release: { version: "0.8.3", date: "2026-12-06" },
   sources: ["https://github.com/mstan/MetroidPrimeHuntersRecomp"],
   license: { spdx: "MIT" },
   verified: true,

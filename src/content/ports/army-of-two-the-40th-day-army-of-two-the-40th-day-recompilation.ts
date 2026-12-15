@@ -14,7 +14,7 @@ export const armyOfTwoThe40thDayArmyOfTwoThe40thDayRecompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.3-beta", date: "2026-12-08" },
+  release: { version: "1.0.5-beta", date: "2026-12-11" },
   sources: ["https://github.com/OpenPortroid/The40thDayRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const armyOfTwoThe40thDayArmyOfTwoThe40thDayRecompilation: Port = {
   summaryEs: "Army of Two: The 40th Day es un videojuego de disparos en tercera persona, acción y aventura desarrollado por EA Montreal y publicado por Electronic Arts para PlayStation 3, Xbox 360 y PlayStation Portable. Es la secuela de Army of Two. Fue lanzado el 12 de enero de 2010 en Norteamérica y el 15 de enero en Europa.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/86/Army_of_Two_The_40th_Day.jpg",
     alt: "Army of Two: The 40th Day (box art)",
     credit: "Wikipedia",

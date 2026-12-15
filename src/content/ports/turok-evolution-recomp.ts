@@ -25,7 +25,7 @@ export const turokEvolutionRecomp: Port = {
   summaryEs: "Turok: Evolution es un videojuego de disparos de 2002 publicado por Acclaim Entertainment para Xbox.",
   notes: "Fan-made source port of Turok: Evolution. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Turok: Evolution. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Turokevolutionbox.jpg",
     alt: "Turok: Evolution (box art)",
     credit: "Wikipedia",

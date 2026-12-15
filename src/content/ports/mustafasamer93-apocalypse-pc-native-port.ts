@@ -14,7 +14,7 @@ export const mustafasamer93ApocalypsePcNativePort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-13" },
+  release: { version: "1.1", date: "2026-11-18" },
   sources: ["https://github.com/MustafaSamer93/Apocalypse-PC-Native-Port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

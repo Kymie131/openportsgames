@@ -14,7 +14,7 @@ export const marioParty6Native: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-09-12" },
+  release: { version: "0.5.0", date: "2026-10-23" },
   sources: ["https://github.com/iirg4x/mp6-native-port"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

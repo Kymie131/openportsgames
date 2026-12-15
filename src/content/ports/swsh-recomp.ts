@@ -14,7 +14,7 @@ export const swshRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-15" },
+  release: { version: "0.3.3", date: "2026-11-21" },
   sources: ["https://github.com/raulzrrs/swsh-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -28,7 +28,7 @@ export const swshRecomp: Port = {
     "Native Windows recompilation of Pokémon Sword and Shield built on Let's Go Recomp. Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Pokémon Espada y Escudo basada en Let's Go Recomp. No incluye archivos del juego: debes aportar tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg",
     alt: "Pokémon Sword and Shield (box art)",
     credit: "Wikipedia",

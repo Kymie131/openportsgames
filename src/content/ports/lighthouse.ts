@@ -13,7 +13,7 @@ export const lighthouse: Port = {
   portType: "decompilation",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.2.1", date: "2026-10-27" },
+  release: { version: "1.2.2", date: "2026-10-30" },
   sources: ["https://github.com/HarbourMasters/Lighthouse"],
   discord: "https://discord.gg/Cm2JuQvewN",
   website: "https://www.harbourmasters.org",

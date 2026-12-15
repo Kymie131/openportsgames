@@ -14,7 +14,7 @@ export const nbaJamOnFireEditionNbaJamOfe: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-12-08" },
+  release: { version: "1.2.2", date: "2026-12-11" },
   sources: ["https://github.com/DockingOnly/nbajam-ofe-plus"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

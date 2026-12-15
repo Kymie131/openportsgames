@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spiderMan2Webbug2: Port = {
+  schema: "port",
+  id: "spider-man-2-webbug-2",
+  title: "Spider-Man 2 (WebBug 2)",
+  game: "Spider-Man 2",
+  developers: ["w1284603830"],
+  publisher: "Unknown",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.4", date: "2026-12-13" },
+  sources: ["https://github.com/w1284603830/WebBug2"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Spider-Man 2 is a 2004 open-world video game published by Unknown for Xbox.",
+  summaryEs: "Spider-Man 2 es un videojuego de mundo abierto de 2004 publicado por Unknown para Xbox.",
+  notes: "Fan-made source port of Spider-Man 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Spider-Man 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Spider-Man%202%20(USA).png",
+    alt: "Spider-Man 2 (box art)",
+    credit: "libretro",
+  },
+};

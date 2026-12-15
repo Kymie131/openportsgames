@@ -14,7 +14,7 @@ export const vitomiguelfCrashottPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.02", date: "2026-10-22" },
+  release: { version: "1.07", date: "2026-10-26" },
   sources: ["https://github.com/VitoMiguelF/crashott-pc"],
   license: { spdx: "NOASSERTION" },
   verified: false,

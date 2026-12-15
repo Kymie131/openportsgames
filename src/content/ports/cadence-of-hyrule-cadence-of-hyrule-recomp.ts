@@ -25,7 +25,7 @@ export const cadenceOfHyruleCadenceOfHyruleRecomp: Port = {
   summaryEs: "Cadence of Hyrule es un videojuego de música de 2019 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Cadence of Hyrule. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Cadence of Hyrule. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Cadence_of_Hyrule.jpg",
     alt: "Cadence of Hyrule (box art)",
     credit: "Wikipedia",

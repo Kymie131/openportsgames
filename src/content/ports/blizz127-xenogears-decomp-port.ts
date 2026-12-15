@@ -14,7 +14,7 @@ export const blizz127XenogearsDecompPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.0-r5", date: "2026-09-30" },
+  release: { version: "0.7.96-preview", date: "2026-11-27" },
   sources: ["https://github.com/Blizz127/xenogears-decomp-port"],
   license: { spdx: "NOASSERTION" },
   verified: false,

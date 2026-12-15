@@ -27,7 +27,7 @@ export const unrealChampionship2Recomp: Port = {
     "Unreal Championship 2: The Liandri Conflict es un shooter en primera persona de 2005 desarrollado por Epic Games y publicado por Midway Games para Xbox. Mezcla disparos con combate cuerpo a cuerpo.",
   notes: "Static recompilation of the Xbox game for Windows. Requires your own copy.",
   notesEs: "Recompilación estática del juego de Xbox para Windows. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/89/Unrealchampionship2.jpg",
     alt: "Unreal Championship 2: The Liandri Conflict (box art)",
     credit: "Wikipedia",

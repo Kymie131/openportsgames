@@ -26,7 +26,7 @@ export const superMario64DsEnhancedPcPort: Port = {
   summaryEs: "Super Mario 64 DS es un videojuego de plataformas de 2004 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of Super Mario 64 DS. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario 64 DS. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/Super_Mario_64_DS_Coverart.png",
     alt: "Super Mario 64 DS (box art)",
     credit: "Wikipedia",

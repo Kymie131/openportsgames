@@ -25,7 +25,7 @@ export const crashTagTeamRacingCrashTagTeamRacingPc: Port = {
   summaryEs: "Crash Tag Team Racing es un juego de carreras de 2005 de Radical Entertainment que mezcla karts con plataformas a pie y combate entre vehículos.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/52/TagTeamCover.jpg",
     alt: "Crash Tag Team Racing (box art)",
     credit: "Wikipedia",

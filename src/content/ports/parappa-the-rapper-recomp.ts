@@ -25,7 +25,7 @@ export const parappaTheRapperRecomp: Port = {
   summaryEs: "PaRappa the Rapper es un videojuego de música de 1996 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of PaRappa the Rapper. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de PaRappa the Rapper. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/74/JPPaRappacover.jpg",
     alt: "PaRappa the Rapper (box art)",
     credit: "Wikipedia",

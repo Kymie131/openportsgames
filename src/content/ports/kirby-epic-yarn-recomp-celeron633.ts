@@ -26,7 +26,7 @@ export const kirbyEpicYarnRecompCeleron633: Port = {
   summaryEs: "Kirby's Epic Yarn es un videojuego de plataformas de 2010 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Kirby's Epic Yarn. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Kirby's Epic Yarn. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Kirby%27s_Epic_Yarn_Title.png",
     alt: "Kirby's Epic Yarn (box art)",
     credit: "Wikipedia",

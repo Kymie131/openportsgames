@@ -25,7 +25,7 @@ export const yoKaiWatch4Ykw4recomp: Port = {
   summaryEs: "Yo-kai Watch 4 es un videojuego de rol de 2019 publicado por Level-5 para Nintendo Switch.",
   notes: "Fan-made source port of Yo-kai Watch 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Yo-kai Watch 4. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/87/Yokai_Watch_4.jpg",
     alt: "Yo-kai Watch 4 (box art)",
     credit: "Wikipedia",

@@ -13,7 +13,7 @@ export const symphonyRecomp: Port = {
   openSource: true,
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.1.2p", date: "2026-11-03" },
+  release: { version: "1.3.0p", date: "2026-12-04" },
   sources: ["https://github.com/BlackLabelHQ/SymphonyRecomp"],
   discord: "https://discord.gg/65g8ZEPnbR",
   license: {

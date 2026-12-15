@@ -14,7 +14,7 @@ export const callOfDutyGhostsGhostsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.1.2", date: "2026-12-08" },
+  release: { version: "0.1.3", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/ghosts-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -26,7 +26,7 @@ export const callOfDutyGhostsGhostsRecomp: Port = {
   summaryEs: "Call of Duty: Ghosts es un videojuego de disparos de 2013 publicado por Activision para Xbox 360.",
   notes: "Fan-made recompilation of Call of Duty: Ghosts. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Call of Duty: Ghosts. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Call_of_duty_ghosts_box_art.jpg",
     alt: "Call of Duty: Ghosts (box art)",
     credit: "Wikipedia",

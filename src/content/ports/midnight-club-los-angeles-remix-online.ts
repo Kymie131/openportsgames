@@ -15,7 +15,7 @@ export const midnightClubLosAngelesRemixOnline: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.15", date: "2026-12-08" },
+  release: { version: "0.5.17", date: "2026-12-09" },
   sources: ["https://github.com/Razgriz1232/mcla-online-releases"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -25,7 +25,7 @@ export const xComUfoDefenseRecomp: Port = {
   summaryEs: "X-COM: UFO Defense es un videojuego de estrategia de 1994 publicado por MicroProse para PlayStation.",
   notes: "Fan-made source port of X-COM: UFO Defense. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de X-COM: UFO Defense. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/7760/header.jpg",
     alt: "X-COM: UFO Defense (box art)",
     credit: "Steam",

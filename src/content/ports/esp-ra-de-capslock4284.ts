@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const espRaDeCapslock4284: Port = {
+  schema: "port",
+  id: "esp-ra-de-capslock4284",
+  title: "ESP Ra.De. (CapsLock4284)",
+  game: "ESP Ra.De.",
+  developers: ["CapsLock4284"],
+  publisher: "Atlus and Nihon System",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-12-10" },
+  sources: ["https://github.com/CapsLock4284/ESPRaDe-Recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Arcade"],
+  summary: "ESP Ra.De. is a 1998 shooter video game published by Atlus and Nihon System for Arcade.",
+  summaryEs: "ESP Ra.De. es un videojuego de disparos de 1998 publicado por Atlus and Nihon System para Arcade.",
+  notes: "Fan-made source port of ESP Ra.De.. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de ESP Ra.De.. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/ESP%20Ra.De.%20(Japan,%201998%204_14%20Master%20Ver.).png",
+    alt: "ESP Ra.De. (box art)",
+    credit: "libretro",
+  },
+};

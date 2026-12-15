@@ -14,7 +14,7 @@ export const megaManX2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-11-01" },
+  release: { version: "0.2.4", date: "2026-12-08" },
   sources: ["https://github.com/mstan/MegaManX2Recomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

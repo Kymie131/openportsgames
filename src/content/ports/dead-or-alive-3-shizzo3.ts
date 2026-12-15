@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAlive3Shizzo3: Port = {
+  schema: "port",
+  id: "dead-or-alive-3-shizzo3",
+  title: "Dead or Alive 3 (Shizzo3)",
+  game: "Dead or Alive 3",
+  developers: ["NoRain211"],
+  publisher: "Tecmo",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.2", date: "2026-11-28" },
+  sources: ["https://github.com/NoRain211/Shizzo3"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Dead or Alive 3 is a 2003 fighting video game published by Tecmo for Xbox.",
+  summaryEs: "Dead or Alive 3 es un videojuego de lucha de 2003 publicado por Tecmo para Xbox.",
+  notes: "Fan-made recompilation of Dead or Alive 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Dead or Alive 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Dead%20or%20Alive%203%20(USA)%20%5BPlatinum%20Hits%5D.png",
+    alt: "Dead or Alive 3 (box art)",
+    credit: "libretro",
+  },
+};

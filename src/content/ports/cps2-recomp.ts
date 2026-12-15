@@ -15,7 +15,7 @@ export const cps2Recomp: Port = {
   kind: "tool",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.4.0-beta.3", date: "2026-10-19" },
+  release: { version: "2.6.0", date: "2026-12-13" },
   sources: ["https://github.com/tmcleroy/cps2recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

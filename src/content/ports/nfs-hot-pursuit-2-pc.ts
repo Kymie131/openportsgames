@@ -27,7 +27,7 @@ export const nfsHotPursuit2Pc: Port = {
     "Need for Speed: Hot Pursuit 2 es un juego de carreras de 2002 desarrollado por EA Black Box y publicado por Electronic Arts. Se centra en persecuciones policiales y coches exóticos.",
   notes: "Recompilation of the PS2 Black Box version for Windows. Requires your own copy.",
   notesEs: "Recompilación de la versión Black Box de PS2 para Windows. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/30/NFS_Hot_Pursuit_2_box_art.jpg",
     alt: "Need for Speed: Hot Pursuit 2 (box art)",
     credit: "Wikipedia",

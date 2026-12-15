@@ -19,8 +19,8 @@ export const panzerDragoonOrtaRecompiled: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.1.2",
-    "date": "2026-11-15"
+    "version": "1.3.3",
+    "date": "2026-12-04"
   },
   "sources": [
     "https://github.com/almost-drowned-rat/Orta-Recompiled"

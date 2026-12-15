@@ -14,7 +14,7 @@ export const CtwNative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.5.0", date: "2026-11-01" },
+  release: { version: "0.7.0", date: "2026-12-11" },
   sources: ["https://github.com/official-kryo-to/ctw-native"],
   license: { spdx: "GPL-3.0" },
   verified: false,

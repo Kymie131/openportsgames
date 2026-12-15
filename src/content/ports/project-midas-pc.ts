@@ -14,7 +14,7 @@ export const projectMidasPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "stable",
-  release: { version: "1.0.1", date: "2026-10-18" },
+  release: { version: "1.0.2b", date: "2026-10-23" },
   sources: ["https://github.com/murkantor/Project-Midas"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -20,8 +20,8 @@ export const tmntIvTurtlesInTimePc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.2",
-    "date": "2026-11-01"
+    "version": "1.0.3-rc.1",
+    "date": "2026-12-13"
   },
   "sources": [
     "https://github.com/emanuelcnjunior/TMNT-IV-Turtles-in-Time-PC-Recomp"

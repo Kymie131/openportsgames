@@ -14,7 +14,7 @@ export const chrissotraidisSnappad: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-10-21" },
+  release: { version: "0.2.5", date: "2026-12-11" },
   sources: ["https://github.com/chrissotraidis/snappad"],
   license: { spdx: "NOASSERTION" },
   verified: false,

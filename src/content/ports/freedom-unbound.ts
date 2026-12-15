@@ -25,7 +25,7 @@ export const freedomUnbound: Port = {
   summaryEs: "Monster Hunter Freedom Unite es un videojuego de rol de 2008 publicado por Capcom para PlayStation Portable.",
   notes: "Fan-made recompilation of Monster Hunter Freedom Unite. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Monster Hunter Freedom Unite. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/01/MonsterHunterFreedomUnite.jpg",
     alt: "Monster Hunter Freedom Unite (box art)",
     credit: "Wikipedia",

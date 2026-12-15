@@ -14,7 +14,7 @@ export const zer0ducksgivenForzaMotorsport2Regpu: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.5", date: "2026-10-23" },
+  release: { version: "0.15.1", date: "2026-12-12" },
   sources: ["https://github.com/zer0ducksgiven/Forza-Motorsport-2-ReGPU"],
   license: { spdx: "MIT" },
   verified: false,
@@ -30,7 +30,7 @@ export const zer0ducksgivenForzaMotorsport2Regpu: Port = {
       size: "126.9 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Forzamotorsport2cover.png",
     alt: "Forza Motorsport 2 (box art)",
     credit: "Wikipedia",

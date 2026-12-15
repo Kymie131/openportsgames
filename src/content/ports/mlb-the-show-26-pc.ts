@@ -27,7 +27,7 @@ export const mlbTheShow26Pc: Port = {
     "MLB The Show 26 es un juego de béisbol de 2026 desarrollado por San Diego Studio y publicado por Sony Interactive Entertainment. Continúa la longeva serie de simulación de MLB.",
   notes: "Native Windows port of the Switch version. Requires your own copy of the game.",
   notesEs: "Port nativo para Windows de la versión de Switch. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/MLBTheShow26Cover.webp",
     alt: "MLB The Show 26 (box art)",
     credit: "Wikipedia",

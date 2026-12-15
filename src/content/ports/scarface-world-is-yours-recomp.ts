@@ -27,7 +27,7 @@ export const scarfaceWorldIsYoursRecomp: Port = {
     "Scarface: The World Is Yours es un juego de acción y aventura de 2006 desarrollado por Radical Entertainment y publicado por Sierra Entertainment. Tony Montana reconstruye su imperio.",
   notes: "Xbox static recompilation for Windows. Requires your own copy.",
   notesEs: "Recompilación estática de Xbox para Windows. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f0/The_World_is_Yours.jpg",
     alt: "Scarface: The World Is Yours (box art)",
     credit: "Wikipedia",

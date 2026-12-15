@@ -14,7 +14,7 @@ export const dr89TimeCrisisVr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.4", date: "2026-10-20" },
+  release: { version: "0.9.5", date: "2026-11-13" },
   sources: ["https://github.com/DR-89/time-crisis-vr"],
   license: { spdx: "MIT" },
   verified: false,

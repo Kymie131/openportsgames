@@ -14,7 +14,7 @@ export const yakuzaKenzanYakuzaKenzanRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-12-08" },
+  release: { version: "1.2.1", date: "2026-12-09" },
   sources: ["https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -25,7 +25,7 @@ export const superSmashBrosBrawlProjectNexus: Port = {
   summaryEs: "Super Smash Bros. Brawl es un videojuego de lucha de 2008 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Super Smash Bros. Brawl. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Smash Bros. Brawl. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f3/SSBB_Cover.jpg",
     alt: "Super Smash Bros. Brawl (box art)",
     credit: "Wikipedia",

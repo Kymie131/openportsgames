@@ -14,7 +14,7 @@ export const techprogabeMeleeX: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "4.1", date: "2026-10-06" },
+  release: { version: "4.2", date: "2026-10-26" },
   sources: ["https://github.com/TechProGabe/Melee-X"],
   license: { spdx: "NOASSERTION" },
   verified: false,

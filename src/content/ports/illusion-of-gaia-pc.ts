@@ -14,7 +14,7 @@ export const illusionOfGaiaPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","macos","switch","android","3ds","psvita"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-16" },
+  release: { version: "1.0.1", date: "2026-11-29" },
   sources: ["https://github.com/mrOt4/babel-recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

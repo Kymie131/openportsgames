@@ -14,7 +14,7 @@ export const donpachiRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.17.0", date: "2026-11-28" },
+  release: { version: "0.19.2", date: "2026-12-10" },
   sources: ["https://github.com/CapsLock4284/DonPachi-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

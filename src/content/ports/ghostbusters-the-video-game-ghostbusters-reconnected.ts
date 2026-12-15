@@ -14,7 +14,7 @@ export const ghostbustersTheVideoGameGhostbustersReconnected: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.11", date: "2026-12-06" },
+  release: { version: "1.1.7", date: "2026-12-13" },
   sources: ["https://github.com/mrnecromancer247/ghostbusters-reconnected"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const ghostbustersTheVideoGameGhostbustersReconnected: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/74/Ghostbusters_videogame_front2.jpg",
     alt: "Ghostbusters: The Video Game (box art)",
     credit: "Wikipedia",

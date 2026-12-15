@@ -14,7 +14,7 @@ export const enrique363Voldorium: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.7", date: "2026-10-21" },
+  release: { version: "1.2.5", date: "2026-12-11" },
   sources: ["https://github.com/enrique363/voldorium"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

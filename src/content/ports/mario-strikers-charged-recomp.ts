@@ -14,7 +14,7 @@ export const marioStrikersChargedRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "stable",
-  release: { version: "1.1.1", date: "2026-10-31" },
+  release: { version: "1.2.8", date: "2026-12-10" },
   sources: ["https://github.com/previouslevelgames/recharged"],
   license: {
     spdx: "CC0-1.0",

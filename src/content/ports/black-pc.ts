@@ -14,7 +14,7 @@ export const blackPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-10-24" },
+  release: { version: "0.4.0", date: "2026-11-14" },
   sources: ["https://github.com/Spark198rus/black-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

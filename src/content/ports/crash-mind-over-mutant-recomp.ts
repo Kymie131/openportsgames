@@ -14,7 +14,7 @@ export const crashMindOverMutantRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.2-alpha.4", date: "2026-11-09" },
+  release: { version: "0.2.2-alpha.5", date: "2026-11-12" },
   sources: ["https://github.com/Maxilure/MindOver-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

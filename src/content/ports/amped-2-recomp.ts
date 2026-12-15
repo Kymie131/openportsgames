@@ -20,8 +20,8 @@ export const amped2Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.3.0",
-    "date": "2026-11-04"
+    "version": "0.6.4",
+    "date": "2026-12-05"
   },
   "sources": [
     "https://github.com/Nico-D-eu/RE-Amped2"

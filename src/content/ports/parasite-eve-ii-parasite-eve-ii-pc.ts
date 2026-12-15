@@ -14,7 +14,7 @@ export const parasiteEveIiParasiteEveIiPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.9", date: "2026-11-23" },
+  release: { version: "0.4.0", date: "2026-12-06" },
   sources: ["https://github.com/khasinski/parasite-eve-ii-pc"],
   license: { spdx: "CC0-1.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const parasiteEveIiParasiteEveIiPc: Port = {
   summaryEs: "Parasite Eve II es un videojuego de terror de un jugador publicado en el año 1999 por la compañía japonesa Squaresoft para la videoconsola PlayStation de Sony. A diferencia de su predecesor, Parasite Eve, que es un videojuego de rol o RPG, Parasite Eve II pertenece al género de videojuegos de terror.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/92/Parasite_Eve_II_Coverart.png",
     alt: "Parasite Eve II (box art)",
     credit: "Wikipedia",

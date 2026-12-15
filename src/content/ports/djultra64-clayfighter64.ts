@@ -14,7 +14,7 @@ export const djultra64Clayfighter64: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "2.0", date: "2026-10-14" },
+  release: { version: "2.1.1", date: "2026-10-27" },
   sources: ["https://github.com/djultra64/ClayFighter64"],
   license: { spdx: "GPL-3.0" },
   verified: false,

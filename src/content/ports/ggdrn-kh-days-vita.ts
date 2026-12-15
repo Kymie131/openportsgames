@@ -14,7 +14,7 @@ export const ggdrnKhDaysVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-21" },
+  release: { version: "1.4.0", date: "2026-12-07" },
   sources: ["https://github.com/ggdrn/KH-DAYS-VITA"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

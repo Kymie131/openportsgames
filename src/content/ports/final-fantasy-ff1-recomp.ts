@@ -25,7 +25,7 @@ export const finalFantasyFf1Recomp: Port = {
   summaryEs: "Final Fantasy es un videojuego de rol de 1987 publicado por Nintendo para Nintendo Entertainment System.",
   notes: "Fan-made source port of Final Fantasy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1173770/header.jpg",
     alt: "Final Fantasy (box art)",
     credit: "Steam",

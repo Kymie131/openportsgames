@@ -14,7 +14,7 @@ export const paperMarioTheOrigamiKingOrigamirecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.2", date: "2026-12-07" },
+  release: { version: "0.1.6", date: "2026-12-12" },
   sources: ["https://github.com/gminustwo/origamirecomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const paperMarioTheOrigamiKingOrigamirecomp: Port = {
   summaryEs: "Paper Mario: The Origami King es un videojuego de rol de 2020 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Paper Mario: The Origami King. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Paper Mario: The Origami King. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/59/Paper_Mario_The_Origami_King.jpg",
     alt: "Paper Mario: The Origami King (box art)",
     credit: "Wikipedia",

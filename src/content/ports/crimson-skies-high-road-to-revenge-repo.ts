@@ -14,7 +14,7 @@ export const crimsonSkiesHighRoadToRevengeRepo: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.18.1", date: "2026-11-27" },
+  release: { version: "1.20.0", date: "2026-12-14" },
   sources: ["https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const crimsonSkiesHighRoadToRevengeRepo: Port = {
   summaryEs: "Crimson Skies: High Road to Revenge es un videojuego de disparos de 2003 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Crimson Skies: High Road to Revenge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crimson Skies: High Road to Revenge. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Crimson_Skies_High_Road_to_Revenge_Boxart.jpg",
     alt: "Crimson Skies: High Road to Revenge (box art)",
     credit: "Wikipedia",

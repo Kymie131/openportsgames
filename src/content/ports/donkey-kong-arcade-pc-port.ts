@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongArcadePcPort: Port = {
+  schema: "port",
+  id: "donkey-kong-arcade-pc-port",
+  title: "Donkey Kong Arcade PC Port",
+  game: "Donkey Kong",
+  developers: ["edremix"],
+  publisher: "Nintendo",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-12" },
+  sources: ["https://github.com/edremix/Donkey-Kong-Arcade-PC-Port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Arcade"],
+  summary: "Donkey Kong is a 1994 platformer video game published by Nintendo for Arcade.",
+  summaryEs: "Donkey Kong es un videojuego de plataformas de 1994 publicado por Nintendo para Arcade.",
+  notes: "Fan-made source port of Donkey Kong. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Donkey%20Kong%20(Japan%20set%201).png",
+    alt: "Donkey Kong (box art)",
+    credit: "libretro",
+  },
+};

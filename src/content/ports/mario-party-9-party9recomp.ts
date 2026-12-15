@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioParty9Party9recomp: Port = {
+  schema: "port",
+  id: "mario-party-9-party9recomp",
+  title: "Mario Party 9 (Party9Recomp)",
+  game: "Mario Party 9",
+  developers: ["Hottuck71"],
+  publisher: "Nintendo",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-01" },
+  sources: ["https://github.com/Hottuck71/Party9Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Mario Party 9 is a 2012 platformer video game published by Nintendo for Wii.",
+  summaryEs: "Mario Party 9 es un videojuego de plataformas de 2012 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Mario Party 9. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Party 9. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Party%209%20(Asia).png",
+    alt: "Mario Party 9 (box art)",
+    credit: "libretro",
+  },
+};

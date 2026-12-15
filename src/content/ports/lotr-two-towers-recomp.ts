@@ -14,7 +14,7 @@ export const lotrTwoTowersRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.3", date: "2026-10-20" },
+  release: { version: "1.9.18", date: "2026-12-07" },
   sources: ["https://github.com/Shagg88/Athelas"],
   license: { spdx: "MIT" },
   verified: false,

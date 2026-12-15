@@ -14,7 +14,7 @@ export const doomEternalRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["macos"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-05" },
+  release: { version: "1.1.0", date: "2026-12-08" },
   sources: ["https://github.com/NightSightProductions/DOOM-Eternal-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -26,7 +26,7 @@ export const doomEternalRecomp: Port = {
   summaryEs: "DOOM Eternal es un videojuego de disparos de 2020 publicado por Bethesda Softworks para Nintendo Switch.",
   notes: "Fan-made recompilation of DOOM Eternal. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de DOOM Eternal. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9d/Cover_Art_of_Doom_Eternal.png",
     alt: "DOOM Eternal (box art)",
     credit: "Wikipedia",

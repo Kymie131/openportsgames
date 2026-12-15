@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const splatoonSplatquest: Port = {
+  schema: "port",
+  id: "splatoon-splatquest",
+  title: "Splatoon (SplatQuest)",
+  game: "Splatoon",
+  developers: ["cpstest-tech"],
+  publisher: "Nintendo",
+  originalYear: 2015,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-10" },
+  sources: ["https://github.com/cpstest-tech/SplatQuest"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii U"],
+  summary: "Splatoon is a 2015 shooter video game published by Nintendo for Wii U.",
+  summaryEs: "Splatoon es un videojuego de disparos de 2015 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of Splatoon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Splatoon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Splatoon%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Splatoon (box art)",
+    credit: "libretro",
+  },
+};

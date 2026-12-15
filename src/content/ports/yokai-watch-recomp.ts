@@ -21,8 +21,8 @@ export const yokaiWatchRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.5.1",
-    "date": "2026-11-09"
+    "version": "1.0.0",
+    "date": "2026-11-27"
   },
   "sources": [
     "https://github.com/watchmakerers/clockwork"

@@ -14,7 +14,7 @@ export const toyStory2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-10-31" },
+  release: { version: "0.6.1", date: "2026-11-07" },
   sources: ["https://github.com/PeriBluGaming/ToyStory2Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

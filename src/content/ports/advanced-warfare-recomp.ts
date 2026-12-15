@@ -14,7 +14,7 @@ export const advancedWarfareRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "0.1.12", date: "2026-11-30" },
+  release: { version: "0.1.17", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/aw-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const advancedWarfareRecomp: Port = {
     "Static recompilation of the Xbox 360 version for Windows, Linux and Android. Requires your own two discs.",
   notesEs:
     "Recompilación estática de la versión de Xbox 360 para Windows, Linux y Android. Requiere tus propios dos discos.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3b/Advanced_Warfare.jpg",
     alt: "Call of Duty: Advanced Warfare (box art)",
     credit: "Wikipedia",

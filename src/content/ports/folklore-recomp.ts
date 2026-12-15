@@ -14,7 +14,7 @@ export const folkloreRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.64", date: "2026-11-12" },
+  release: { version: "0.65", date: "2026-11-30" },
   sources: ["https://github.com/Mava-b/folklore-decomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

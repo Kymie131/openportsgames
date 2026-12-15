@@ -25,7 +25,7 @@ export const muppetRacemaniaMuppetRacemaniaRecompiled: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Muppet_RaceMania.jpg",
     alt: "Muppet RaceMania (box art)",
     credit: "Wikipedia",

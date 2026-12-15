@@ -14,7 +14,7 @@ export const theLordOfTheRingsTheTwoTowersPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.0", date: "2026-11-08" },
+  release: { version: "2.0.4", date: "2026-12-08" },
   sources: ["https://github.com/Gumpolas/TooTawersRecomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

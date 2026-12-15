@@ -13,7 +13,7 @@ export const crashBandicoot: Port = {
   openSource: true,
   platforms: ["windows", "linux", "android"],
   status: "stable",
-  release: { version: "2.3.1", date: "2026-10-21" },
+  release: { version: "2.9", date: "2026-11-30" },
   sources: ["https://github.com/Matteo842/CrashBandicoot-Launcher"],
   license: { spdx: "MIT" },
   verified: true,

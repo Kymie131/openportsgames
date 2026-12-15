@@ -14,7 +14,7 @@ export const _3on3NhlArcadeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.1", date: "2026-10-06" },
+  release: { version: "0.1.2", date: "2026-11-30" },
   sources: ["https://github.com/Wndwsqrrl/3on3NHL-recomp"],
   license: { spdx: "MIT" },
   verified: false,

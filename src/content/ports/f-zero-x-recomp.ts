@@ -14,7 +14,7 @@ export const fZeroXRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-11-03" },
+  release: { version: "1.2.3", date: "2026-11-04" },
   sources: ["https://github.com/Zorkats/G-Diffuser"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

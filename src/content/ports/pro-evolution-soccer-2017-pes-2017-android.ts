@@ -25,7 +25,7 @@ export const proEvolutionSoccer2017Pes2017Android: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/Pro_Evolution_2017_Cover_Art.png",
     alt: "Pro Evolution Soccer 2017 (box art)",
     credit: "Wikipedia",

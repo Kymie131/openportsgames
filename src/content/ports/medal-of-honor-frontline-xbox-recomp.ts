@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const medalOfHonorFrontlineXboxRecomp: Port = {
+  schema: "port",
+  id: "medal-of-honor-frontline-xbox-recomp",
+  title: "Medal of Honor: Frontline (Xbox Recomp)",
+  game: "Medal of Honor: Frontline",
+  developers: ["MrBaldyMod"],
+  publisher: "EA Games",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.4", date: "2026-12-12" },
+  sources: ["https://github.com/MrBaldyMod/project-golden-lion"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Medal of Honor: Frontline is a 2002 shooter video game published by EA Games for Xbox.",
+  summaryEs: "Medal of Honor: Frontline es un videojuego de disparos de 2002 publicado por EA Games para Xbox.",
+  notes: "Fan-made source port of Medal of Honor: Frontline. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Medal of Honor: Frontline. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Medal%20of%20Honor%20-%20Frontline%20(USA).png",
+    alt: "Medal of Honor: Frontline (box art)",
+    credit: "libretro",
+  },
+};

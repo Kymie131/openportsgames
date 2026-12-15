@@ -14,7 +14,7 @@ export const basara4Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-10-24" },
+  release: { version: "1.0.9", date: "2026-11-21" },
   sources: ["https://github.com/razzconnect/basara4-native-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

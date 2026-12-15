@@ -14,7 +14,7 @@ export const bayonetta2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.2.7", date: "2026-10-20" },
+  release: { version: "0.3.5", date: "2026-12-12" },
   sources: ["https://github.com/K0NL/B2recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -20,8 +20,8 @@ export const theatrhythmFinalBarLinePc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.5d",
-    "date": "2026-11-09"
+    "version": "1.0.6",
+    "date": "2026-12-06"
   },
   "sources": [
     "https://github.com/YAPhoa/theatrhythm-fbl-pc"

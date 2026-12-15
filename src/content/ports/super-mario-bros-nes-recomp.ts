@@ -14,7 +14,7 @@ export const superMarioBrosNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.12.5", date: "2026-11-01" },
+  release: { version: "1.12.15", date: "2026-12-02" },
   sources: ["https://github.com/mstan/SuperMarioBrosNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

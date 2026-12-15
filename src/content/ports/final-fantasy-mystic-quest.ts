@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyMysticQuest: Port = {
+  schema: "port",
+  id: "final-fantasy-mystic-quest",
+  title: "Final Fantasy Mystic Quest",
+  game: "Final Fantasy: Mystic Quest",
+  developers: ["rages4calm"],
+  publisher: "Square",
+  originalYear: 1992,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.2", date: "2026-12-13" },
+  sources: ["https://github.com/rages4calm/FinalFantasyMysticQuestSNESRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy: Mystic Quest is a 1992 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy: Mystic Quest es un videojuego de rol de 1992 publicado por Square para Super Nintendo.",
+  notes: "Fan-made source port of Final Fantasy: Mystic Quest. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy: Mystic Quest. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Final_Fantasy_Mystic_US_boxart.jpg",
+    alt: "Final Fantasy: Mystic Quest (box art)",
+    credit: "Wikipedia",
+  },
+};

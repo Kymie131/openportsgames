@@ -21,8 +21,8 @@ export const outrunnersPort: Port = {
   ],
   "status": "stable",
   "release": {
-    "version": "1.1.3",
-    "date": "2026-11-06"
+    "version": "1.4.4",
+    "date": "2026-12-04"
   },
   "sources": [
     "https://github.com/cheviman/outrunners-port"

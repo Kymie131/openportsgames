@@ -14,7 +14,7 @@ export const gears3RecompAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-11-10" },
+  release: { version: "1.1.1", date: "2026-11-23" },
   sources: ["https://github.com/Jauidev/Gears3Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const switchWakerHd: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-11-07" },
+  release: { version: "1.3.0", date: "2026-11-12" },
   sources: ["https://github.com/centollOS/SwitchWakerHD"],
   license: { spdx: "MPL-2.0" },
   verified: false,

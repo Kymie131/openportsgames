@@ -25,7 +25,7 @@ export const fable3: Port = {
   summaryEs: "Fable III es un videojuego de rol de 2010 publicado por Microsoft Game Studios para Xbox 360.",
   notes: "Fan-made source port of Fable III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fable III. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Fableiii.jpg",
     alt: "Fable III (box art)",
     credit: "Wikipedia",

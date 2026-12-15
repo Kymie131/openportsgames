@@ -19,8 +19,8 @@ export const b3Express: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.5",
-    "date": "2026-11-09"
+    "version": "0.4.3",
+    "date": "2026-12-06"
   },
   "sources": [
     "https://github.com/LuvAbyss/B3-Express"

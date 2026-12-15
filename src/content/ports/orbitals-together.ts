@@ -14,7 +14,7 @@ export const orbitalsTogether: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.14", date: "2026-12-08" },
+  release: { version: "0.6.19", date: "2026-12-13" },
   sources: ["https://github.com/sinedgiveaways/Orbitals-Together"],
   license: { spdx: "GPL-3.0" },
   verified: false,

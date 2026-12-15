@@ -14,7 +14,7 @@ export const animalCrossingGcAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "0.5.0", date: "2026-10-06" },
+  release: { version: "0.6.0", date: "2026-12-05" },
   sources: ["https://github.com/zwaetschge/ACGC-Android-Port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

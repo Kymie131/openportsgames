@@ -14,7 +14,7 @@ export const inazumaEleven3SekaiHenoChousenTheOgreRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.41", date: "2026-11-22" },
+  release: { version: "0.1.42", date: "2026-12-14" },
   sources: ["https://github.com/matheus2x/ie3ogre-nds-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -26,7 +26,7 @@ export const inazumaEleven3SekaiHenoChousenTheOgreRecomp: Port = {
   summaryEs: "Inazuma Eleven 3 es un videojuego de rol de 2010 publicado por Level-5 para Nintendo DS.",
   notes: "Fan-made recompilation of Inazuma Eleven 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Inazuma Eleven 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8b/InazumaEleven3.jpg",
     alt: "Inazuma Eleven 3 (box art)",
     credit: "Wikipedia",

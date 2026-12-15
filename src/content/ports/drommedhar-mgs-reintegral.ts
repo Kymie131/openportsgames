@@ -14,7 +14,7 @@ export const drommedharMgsReintegral: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-10-15" },
+  release: { version: "0.3.1", date: "2026-11-07" },
   sources: ["https://github.com/Drommedhar/mgs-reintegral"],
   license: { spdx: "NOASSERTION" },
   verified: false,

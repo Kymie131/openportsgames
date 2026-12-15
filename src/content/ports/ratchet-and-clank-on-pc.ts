@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetAndClankOnPc: Port = {
+  schema: "port",
+  id: "ratchet-and-clank-on-pc",
+  title: "Ratchet and Clank on PC",
+  game: "Ratchet and Clank",
+  developers: ["YAPhoa"],
+  publisher: "Insomniac Games",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","ps4"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-04" },
+  sources: ["https://github.com/YAPhoa/rnc-pc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 4"],
+  summary: "Ratchet and Clank is a 2002 platformer video game published by Insomniac Games for PlayStation 4.",
+  summaryEs: "Ratchet and Clank es un videojuego de plataformas de 2002 publicado por Insomniac Games para PlayStation 4.",
+  notes: "Fan-made source port of Ratchet and Clank. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ratchet and Clank. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ratchet-and-clank.svg",
+    alt: "Ratchet and Clank (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const topSpin4Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-01" },
+  release: { version: "1.0.1", date: "2026-11-07" },
   sources: ["https://github.com/shaneomac1337/Top-Spin-4-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

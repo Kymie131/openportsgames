@@ -20,8 +20,8 @@ export const mlbPowerPros2008Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.6",
-    "date": "2026-11-02"
+    "version": "0.1.8.1",
+    "date": "2026-11-28"
   },
   "sources": [
     "https://github.com/HopeAero/MLBPowerPros2008Recomp"

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonPlatinumPokeplatinumPc: Port = {
+  schema: "port",
+  id: "pokemon-platinum-pokeplatinum-pc",
+  title: "Pokemon Platinum (Pokeplatinum Pc)",
+  game: "Pokemon Platinum",
+  developers: ["Pokemon-PC"],
+  publisher: "The Pokémon Company",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.08", date: "2026-12-08" },
+  sources: ["https://github.com/Pokemon-PC/pokeplatinum-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo DS"],
+  summary: "Pokemon Platinum is a 2008 role-playing video game published by The Pokémon Company for Nintendo DS.",
+  summaryEs: "Pokemon Platinum es un videojuego de rol de 2008 publicado por The Pokémon Company para Nintendo DS.",
+  notes: "Fan-made source port of Pokemon Platinum. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Platinum. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ca/Pokemon_Platinum.png",
+    alt: "Pokemon Platinum (box art)",
+    credit: "Wikipedia",
+  },
+};

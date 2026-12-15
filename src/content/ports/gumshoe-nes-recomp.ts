@@ -14,7 +14,7 @@ export const gumshoeNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.5.3", date: "2026-11-01" },
+  release: { version: "1.6.0", date: "2026-12-02" },
   sources: ["https://github.com/mstan/GumshoeNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const roadRashJailbreakJailbreakRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.7", date: "2026-11-30" },
+  release: { version: "1.2.9", date: "2026-12-08" },
   sources: ["https://github.com/Hotwire114/jailbreak-recomp"],
   license: { spdx: "LGPL-2.1" },
   verified: false,
@@ -25,7 +25,7 @@ export const roadRashJailbreakJailbreakRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5b/Road_Rash_-_Jailbreak_coverart.png",
     alt: "Road Rash: Jailbreak (box art)",
     credit: "Wikipedia",

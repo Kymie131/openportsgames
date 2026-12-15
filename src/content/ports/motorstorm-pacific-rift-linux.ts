@@ -25,7 +25,7 @@ export const motorstormPacificRiftLinux: Port = {
   summaryEs: "MotorStorm: Pacific Rift es un videojuego de carreras de 2008 publicado por Sony Computer Entertainment para PlayStation 3.",
   notes: "Fan-made recompilation of MotorStorm: Pacific Rift. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de MotorStorm: Pacific Rift. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/12/MotorStorm_Pacific_Rift.jpg",
     alt: "MotorStorm: Pacific Rift (box art)",
     credit: "Wikipedia",

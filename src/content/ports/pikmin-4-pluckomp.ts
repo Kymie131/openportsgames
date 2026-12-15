@@ -14,7 +14,7 @@ export const pikmin4Pluckomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-12-04" },
+  release: { version: "0.3.0", date: "2026-12-11" },
   sources: ["https://github.com/TheDemandingNinja/Pluckomp"],
   license: { spdx: "MIT" },
   verified: false,

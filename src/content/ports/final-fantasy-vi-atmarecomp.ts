@@ -14,7 +14,7 @@ export const finalFantasyViAtmarecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-12-06" },
+  release: { version: "0.4.0", date: "2026-12-14" },
   sources: ["https://github.com/GeigeeTech/AtmaRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -26,7 +26,7 @@ export const finalFantasyViAtmarecomp: Port = {
   summaryEs: "Final Fantasy VI es un videojuego de rol de 1994 publicado por Square para Super Nintendo.",
   notes: "Fan-made recompilation of Final Fantasy VI. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Final Fantasy VI. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg",
     alt: "Final Fantasy VI (box art)",
     credit: "Wikipedia",

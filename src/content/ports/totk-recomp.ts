@@ -20,8 +20,8 @@ export const totkRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.3.11",
-    "date": "2026-11-05"
+    "version": "0.5.2",
+    "date": "2026-12-05"
   },
   "sources": [
     "https://github.com/valentderah/totk-pc-recomp"

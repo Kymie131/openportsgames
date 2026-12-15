@@ -25,7 +25,7 @@ export const fightingLayerRelayer: Port = {
   summaryEs: "Fighting Layer es un videojuego de lucha de 1998 publicado por Namco para Arcade.",
   notes: "Fan-made source port of Fighting Layer. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fighting Layer. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Fighting_Layer.jpg",
     alt: "Fighting Layer (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const mortalKombatKompleteEditionMk9ByLauta: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.4", date: "2026-11-25" },
+  release: { version: "1.4.7", date: "2026-12-12" },
   sources: ["https://github.com/machinebreak/mk9-lauta"],
   license: { spdx: "GPL-3.0" },
   verified: false,

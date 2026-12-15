@@ -15,7 +15,7 @@ export const pokemonFulldex: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9.0", date: "2026-12-08" },
+  release: { version: "1.9.2", date: "2026-12-14" },
   sources: ["https://github.com/mamesj/fulldex"],
   license: { spdx: "GPL-3.0" },
   verified: false,

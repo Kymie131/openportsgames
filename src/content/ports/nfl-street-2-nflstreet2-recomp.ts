@@ -25,7 +25,7 @@ export const nflStreet2Nflstreet2Recomp: Port = {
   summaryEs: "NFL Street 2 es un videojuego de acción y aventura de 2004 publicado por Electronic Arts para GameCube.",
   notes: "Fan-made source port of NFL Street 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de NFL Street 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bf/NFL_Street_2.jpg",
     alt: "NFL Street 2 (box art)",
     credit: "Wikipedia",

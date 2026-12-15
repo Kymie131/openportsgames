@@ -14,7 +14,7 @@ export const mk7Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-11-16" },
+  release: { version: "1.2.4", date: "2026-12-14" },
   sources: ["https://github.com/nvd123-YT/MK7Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

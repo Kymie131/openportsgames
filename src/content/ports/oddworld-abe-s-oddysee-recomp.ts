@@ -14,7 +14,7 @@ export const oddworldAbeSOddyseeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.3", date: "2026-09-30" },
+  release: { version: "0.1.5", date: "2026-11-15" },
   sources: ["https://github.com/alexbeavs-ps1-ports/oddworld-abe-s-oddysee-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -48,9 +48,9 @@ export const oddworldAbeSOddyseeRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/oddworld-abe-s-oddysee.svg",
-    alt: "Oddworld: Abe's Oddysee (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Oddworld%20-%20Abe's%20Oddysee%20(Europe).png",
+    alt: "Oddworld: Abe's Oddysee (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

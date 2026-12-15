@@ -26,7 +26,7 @@ export const twilightPrincessDusklightSwitch: Port = {
   summaryEs: "The Legend of Zelda: Twilight Princess es un videojuego de acción y aventura de 2006 publicado por Nintendo para GameCube, Wii.",
   notes: "Fan-made decompilation of The Legend of Zelda: Twilight Princess. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de The Legend of Zelda: Twilight Princess. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
     alt: "The Legend of Zelda: Twilight Princess (box art)",
     credit: "Wikipedia",

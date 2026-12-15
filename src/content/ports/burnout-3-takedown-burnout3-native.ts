@@ -14,7 +14,7 @@ export const burnout3TakedownBurnout3Native: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.0", date: "2026-11-24" },
+  release: { version: "1.5.2", date: "2026-12-10" },
   sources: ["https://github.com/u0rhs/burnout3-native"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const burnout3TakedownBurnout3Native: Port = {
   summaryEs: "Burnout 3: Takedown es un videojuego de carreras de 2004 publicado por Electronic Arts para PlayStation 2.",
   notes: "Fan-made source port of Burnout 3: Takedown. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Burnout 3: Takedown. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/93/Burnout_3_-_Takedown_Coverart.jpg",
     alt: "Burnout 3: Takedown (box art)",
     credit: "Wikipedia",

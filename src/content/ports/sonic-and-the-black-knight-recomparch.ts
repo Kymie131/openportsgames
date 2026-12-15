@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicAndTheBlackKnightRecomparch: Port = {
+  schema: "port",
+  id: "sonic-and-the-black-knight-recomparch",
+  title: "Sonic and the Black Knight (RecompArch)",
+  game: "Sonic and the Black Knight",
+  developers: ["Flankrat"],
+  publisher: "Unknown",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.48", date: "2026-12-14" },
+  sources: ["https://github.com/Flankrat/RecompArch"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Sonic and the Black Knight is a 2009 platformer video game published by Unknown for Wii.",
+  summaryEs: "Sonic and the Black Knight es un videojuego de plataformas de 2009 publicado por Unknown para Wii.",
+  notes: "Fan-made source port of Sonic and the Black Knight. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sonic and the Black Knight. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Sonic%20and%20the%20Black%20Knight%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Sonic and the Black Knight (box art)",
+    credit: "libretro",
+  },
+};

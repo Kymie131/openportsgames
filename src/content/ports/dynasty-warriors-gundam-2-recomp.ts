@@ -14,7 +14,7 @@ export const dynastyWarriorsGundam2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.8.8-alpha", date: "2026-11-27" },
+  release: { version: "0.9.6", date: "2026-12-14" },
   sources: ["https://github.com/Adeelshah001/DWG2Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -27,7 +27,7 @@ export const dynastyWarriorsGundam2Recomp: Port = {
     "Dynasty Warriors: Gundam 2 es un juego de acción de 2008 desarrollado por Omega Force y publicado por Bandai Namco Games. Combina la fórmula Dynasty Warriors con los mechas de Mobile Suit Gundam.",
   notes: "Native Windows recompilation of the Xbox 360 game. Requires your own copy.",
   notesEs: "Recompilación nativa para Windows del juego de Xbox 360. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/af/Dynasty_Warriors_Gundam_2_Cover.jpg",
     alt: "Dynasty Warriors: Gundam 2 (box art)",
     credit: "Wikipedia",

@@ -20,8 +20,8 @@ export const cruisnBlastRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.2",
-    "date": "2026-11-01"
+    "version": "1.4",
+    "date": "2026-11-16"
   },
   "sources": [
     "https://github.com/darkuni/cruisn-blast-recomp"

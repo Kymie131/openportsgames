@@ -14,7 +14,7 @@ export const phobos665Split2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3", date: "2026-10-20" },
+  release: { version: "0.5.2", date: "2026-10-27" },
   sources: ["https://github.com/phobos665/split2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

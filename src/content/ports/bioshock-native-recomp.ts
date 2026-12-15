@@ -14,7 +14,7 @@ export const bioshockNativeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "android"],
   status: "alpha",
-  release: { version: "0.0.8.2-experimental", date: "2026-11-26" },
+  release: { version: "0.0.8.3.4-experimental", date: "2026-12-13" },
   sources: ["https://github.com/EddyGameDev/bioshock1-native-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const bioshockNativeRecomp: Port = {
     "Static recompilation launchers for Windows and Android. Experimental; requires your own copy.",
   notesEs:
     "Launchers de recompilación estática para Windows y Android. Experimental; requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6d/BioShock_cover.jpg",
     alt: "BioShock (box art)",
     credit: "Wikipedia",

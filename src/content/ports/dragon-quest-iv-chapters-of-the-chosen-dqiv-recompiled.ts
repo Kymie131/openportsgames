@@ -26,7 +26,7 @@ export const dragonQuestIvChaptersOfTheChosenDqivRecompiled: Port = {
   summaryEs: "Dragon Quest IV es un videojuego de rol de 2007 publicado por Square Enix para Nintendo DS.",
   notes: "Fan-made recompilation of Dragon Quest IV. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Dragon Quest IV. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/db/Dragon_Quest_IV_cover.jpg",
     alt: "Dragon Quest IV (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const armsRearmed: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.5", date: "2026-11-24" },
+  release: { version: "0.1.6", date: "2026-12-05" },
   sources: ["https://github.com/VirtuaQuest/Arms-Rearmed"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

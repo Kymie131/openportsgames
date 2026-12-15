@@ -14,7 +14,7 @@ export const streetsOfRageRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.7.1", date: "2026-11-06" },
+  release: { version: "0.10.1", date: "2026-12-08" },
   sources: ["https://github.com/RuiNelson/StreetsOfRageProject"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

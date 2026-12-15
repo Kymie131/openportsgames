@@ -19,8 +19,8 @@ export const bleachSoulResurreccionRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.1.1",
-    "date": "2026-11-09"
+    "version": "1.4.1",
+    "date": "2026-12-09"
   },
   "sources": [
     "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp"

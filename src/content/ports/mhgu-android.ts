@@ -14,7 +14,7 @@ export const mhguAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-17" },
+  release: { version: "1.2.1", date: "2026-12-13" },
   sources: ["https://github.com/khorne-hub/gu-native"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

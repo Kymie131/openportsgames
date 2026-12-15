@@ -14,7 +14,7 @@ export const medalOfHonorPsxRecompPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-10-15" },
+  release: { version: "0.1.7", date: "2026-11-09" },
   sources: ["https://github.com/FractalEngineer/Medal-Of-Honor-PSX-Recomp"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

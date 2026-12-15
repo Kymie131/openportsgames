@@ -14,7 +14,7 @@ export const lordOfApocalypseRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-26" },
+  release: { version: "1.2.0", date: "2026-12-09" },
   sources: ["https://github.com/Khagatai/Lord-of-Apocalypse-Recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

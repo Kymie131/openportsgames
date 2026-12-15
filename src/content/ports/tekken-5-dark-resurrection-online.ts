@@ -19,8 +19,8 @@ export const tekken5DarkResurrectionOnline: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.2.1",
-    "date": "2026-11-05"
+    "version": "1.2.5",
+    "date": "2026-12-05"
   },
   "sources": [
     "https://github.com/TheWishin/T5DROnline"

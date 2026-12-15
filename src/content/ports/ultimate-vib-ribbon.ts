@@ -14,7 +14,7 @@ export const ultimateVibRibbon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-12-07" },
+  release: { version: "1.2.0", date: "2026-12-10" },
   sources: ["https://github.com/CorrieDivitt/Ultimate-Vib-Ribbon"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const ultimateVibRibbon: Port = {
   summaryEs: "Vib Ribbon es un videojuego de música de 1999 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Vib Ribbon. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Vib Ribbon. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/ed/Vib-Ribbon.jpg",
     alt: "Vib Ribbon (box art)",
     credit: "Wikipedia",

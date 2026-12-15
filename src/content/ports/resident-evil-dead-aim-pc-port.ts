@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvilDeadAimPcPort: Port = {
+  schema: "port",
+  id: "resident-evil-dead-aim-pc-port",
+  title: "Resident Evil: Dead Aim (PC Port)",
+  game: "Resident Evil: Dead Aim",
+  developers: ["haaisexyz"],
+  publisher: "Capcom",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-12" },
+  sources: ["https://github.com/haaisexyz/dead-aim-pc-port-public"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Resident Evil: Dead Aim is a 2003 shooter video game published by Capcom for PlayStation 2.",
+  summaryEs: "Resident Evil: Dead Aim es un videojuego de disparos de 2003 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made source port of Resident Evil: Dead Aim. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resident Evil: Dead Aim. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Resident%20Evil%20-%20Dead%20Aim%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Resident Evil: Dead Aim (box art)",
+    credit: "libretro",
+  },
+};

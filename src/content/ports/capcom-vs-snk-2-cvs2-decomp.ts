@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const capcomVsSnk2Cvs2Decomp: Port = {
+  schema: "port",
+  id: "capcom-vs-snk-2-cvs2-decomp",
+  title: "Capcom vs. SNK 2 (Cvs2 Decomp)",
+  game: "Capcom vs. SNK 2",
+  developers: ["mrbrainz"],
+  publisher: "Capcom",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-12" },
+  sources: ["https://github.com/mrbrainz/cvs2-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Capcom vs. SNK 2 is a 2001 fighting video game published by Capcom for PlayStation 2.",
+  summaryEs: "Capcom vs. SNK 2 es un videojuego de lucha de 2001 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made source port of Capcom vs. SNK 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Capcom vs. SNK 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/22/Capcom_vs_SNK_2.png",
+    alt: "Capcom vs. SNK 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

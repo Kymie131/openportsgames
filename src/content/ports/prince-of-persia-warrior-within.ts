@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const princeOfPersiaWarriorWithin: Port = {
+  schema: "port",
+  id: "prince-of-persia-warrior-within",
+  title: "Prince of Persia: Warrior Within",
+  game: "Prince of Persia: Warrior Within",
+  developers: ["jeremybris"],
+  publisher: "Ubisoft",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.12", date: "2026-12-13" },
+  sources: ["https://github.com/jeremybris/WarriorWithin-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Prince of Persia: Warrior Within is a 2004 action-adventure video game published by Ubisoft for Xbox.",
+  summaryEs: "Prince of Persia: Warrior Within es un videojuego de acción y aventura de 2004 publicado por Ubisoft para Xbox.",
+  notes: "Fan-made source port of Prince of Persia: Warrior Within. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Prince of Persia: Warrior Within. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Prince%20of%20Persia%20-%20Warrior%20Within%20(USA).png",
+    alt: "Prince of Persia: Warrior Within (box art)",
+    credit: "libretro",
+  },
+};

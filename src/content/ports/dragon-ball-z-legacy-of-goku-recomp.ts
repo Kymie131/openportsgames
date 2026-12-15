@@ -13,7 +13,7 @@ export const dragonBallZLegacyOfGokuRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.0.2", date: "2026-08-03" },
+  release: { version: "0.0.3", date: "2026-10-18" },
   sources: ["https://github.com/mstan/DragonBallZLegacyOfGokuRecomp"],
   license: {
     spdx: "NOASSERTION",

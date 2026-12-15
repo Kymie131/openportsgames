@@ -14,7 +14,7 @@ export const yoshiAndTheMysteriousBookSteeltempleYatmb: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-12-08" },
+  release: { version: "0.5.1", date: "2026-12-14" },
   sources: ["https://github.com/STS78721/YATMB"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const yoshiAndTheMysteriousBookSteeltempleYatmb: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/47/Yoshi_Book.png",
     alt: "Yoshi and the Mysterious Book (box art)",
     credit: "Wikipedia",

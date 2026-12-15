@@ -14,7 +14,7 @@ export const yoKaiWatch4Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "2.3.1", date: "2026-11-28" },
+  release: { version: "2.5.0", date: "2026-12-10" },
   sources: ["https://github.com/ILFforever/YW4Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const yoKaiWatch4Recomp: Port = {
     "Static recompilation of the Switch release (update 2.2.0) for Windows and Linux. It adds 4K, ultrawide, DLSS/FSR/XeSS, frame generation, keyboard and mouse, online play and mod support. Requires your own game dump.",
   notesEs:
     "Recompilación estática de la versión de Switch (actualización 2.2.0) para Windows y Linux. Añade 4K, ultrapanorámico, DLSS/FSR/XeSS, generación de frames, teclado y ratón, juego online y soporte de mods. Requiere tu propio dump del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/87/Yokai_Watch_4.jpg",
     alt: "Yo-kai Watch 4 (box art)",
     credit: "Wikipedia",

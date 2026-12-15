@@ -14,7 +14,7 @@ export const theLegendOfZeldaTearsOfTheKingdomPs5TearsOfTheKingdomRecomp: Port =
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-12-06" },
+  release: { version: "0.1.13", date: "2026-12-14" },
   sources: ["https://github.com/Cloudiny/totk-ps5-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const theLegendOfZeldaTearsOfTheKingdomPs5TearsOfTheKingdomRecomp: Port =
   summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 desarrollado y publicado por Nintendo para Nintendo Switch. Link explora los cielos y las profundidades de Hyrule para detener a Ganondorf.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
     alt: "The Legend of Zelda: Tears of the Kingdom (box art)",
     credit: "Wikipedia",

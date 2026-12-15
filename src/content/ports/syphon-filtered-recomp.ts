@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const syphonFilteredRecomp: Port = {
+  schema: "port",
+  id: "syphon-filtered-recomp",
+  title: "Syphon Filtered Recomp",
+  game: "Syphon Filter",
+  developers: ["MatiasSeb"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-11" },
+  sources: ["https://github.com/MatiasSeb/Syphon-Filtered-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Syphon Filter is a 1999 shooter video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Syphon Filter es un videojuego de disparos de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Syphon Filter. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Syphon Filter. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Syphon%20Filter%20(Europe,%20Australia).png",
+    alt: "Syphon Filter (box art)",
+    credit: "libretro",
+  },
+};

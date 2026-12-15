@@ -14,7 +14,7 @@ export const unchartedWatersNewHorizonsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-03" },
+  release: { version: "1.0.1", date: "2026-11-18" },
   sources: [
     "https://github.com/Junior-Jones/Uncharted-Waters-New-Horizons-SNES-Static-Recomp",
   ],

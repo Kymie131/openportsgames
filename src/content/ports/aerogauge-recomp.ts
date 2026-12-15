@@ -14,7 +14,7 @@ export const aerogaugeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-10-26" },
+  release: { version: "0.8.0", date: "2026-12-10" },
   sources: ["https://github.com/alondero/aerogauge-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

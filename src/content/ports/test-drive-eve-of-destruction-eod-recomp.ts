@@ -25,7 +25,7 @@ export const testDriveEveOfDestructionEodRecomp: Port = {
   summaryEs: "Test Drive: Eve of Destruction es un videojuego de carreras de 2004 publicado por Atari para PlayStation 2.",
   notes: "Fan-made source port of Test Drive: Eve of Destruction. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Test Drive: Eve of Destruction. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fc/Test_Drive_Eve_of_Destruction_cover.jpg",
     alt: "Test Drive: Eve of Destruction (box art)",
     credit: "Wikipedia",

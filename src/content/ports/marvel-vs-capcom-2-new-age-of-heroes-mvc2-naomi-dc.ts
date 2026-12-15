@@ -14,7 +14,7 @@ export const marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.5", date: "2026-12-01" },
+  release: { version: "0.9.7", date: "2026-12-13" },
   sources: ["https://github.com/gibletto/mvc2-naomi-dc"],
   license: { spdx: "AGPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/19/MVC2_Arcade_Flyer.jpg",
     alt: "Marvel vs. Capcom 2: New Age of Heroes (box art)",
     credit: "Wikipedia",

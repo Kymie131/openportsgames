@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonGoldPokegoldPc: Port = {
+  schema: "port",
+  id: "pokemon-gold-pokegold-pc",
+  title: "Pokemon Gold (Pokegold Pc)",
+  game: "Pokemon Gold",
+  developers: ["Pokemon-PC"],
+  publisher: "Nintendo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.08", date: "2026-12-08" },
+  sources: ["https://github.com/Pokemon-PC/pokegold-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Game Boy Color"],
+  summary: "Pokemon Gold is a 1999 role-playing video game published by Nintendo for Game Boy Color.",
+  summaryEs: "Pokemon Gold es un videojuego de rol de 1999 publicado por Nintendo para Game Boy Color.",
+  notes: "Fan-made source port of Pokemon Gold. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Gold. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-gold.svg",
+    alt: "Pokemon Gold (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

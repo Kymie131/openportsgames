@@ -14,7 +14,7 @@ export const cogbox: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.0", date: "2026-11-11" },
+  release: { version: "0.7.5", date: "2026-12-08" },
   sources: ["https://github.com/Shagg88/COGBox"],
   license: { spdx: "MIT" },
   verified: false,

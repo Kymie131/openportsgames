@@ -14,7 +14,7 @@ export const diablo3EternalCollectionSwitchRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.17", date: "2026-12-02" },
+  release: { version: "1.8.0", date: "2026-12-14" },
   sources: ["https://github.com/retrogameworld/Diablo3Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -20,8 +20,8 @@ export const goemonsGreatAdventureRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.0",
-    "date": "2026-11-08"
+    "version": "0.3.0",
+    "date": "2026-11-12"
   },
   "sources": [
     "https://github.com/DreaXer/GGARecomp"

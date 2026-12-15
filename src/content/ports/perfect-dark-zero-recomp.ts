@@ -14,7 +14,7 @@ export const perfectDarkZeroRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0", date: "2026-11-05" },
+  release: { version: "2.5", date: "2026-12-11" },
   sources: ["https://github.com/nikolaygorb/PerfectDarkZeroRecomp"],
   license: { spdx: "MIT" },
   verified: false,

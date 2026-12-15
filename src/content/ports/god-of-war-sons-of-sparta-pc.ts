@@ -28,7 +28,7 @@ export const godOfWarSonsOfSpartaPc: Port = {
   notes: "Native Windows port of the PS5 game. Requires your own decrypted copy of the game.",
   notesEs:
     "Port nativo para Windows del juego de PS5. Requiere tu propia copia desencriptada del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fd/God_of_War_Sons_of_Sparta.webp",
     alt: "God of War: Sons of Sparta (box art)",
     credit: "Wikipedia",

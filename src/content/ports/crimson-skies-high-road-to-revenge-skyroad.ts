@@ -25,7 +25,7 @@ export const crimsonSkiesHighRoadToRevengeSkyroad: Port = {
   summaryEs: "Crimson Skies: High Road to Revenge es un videojuego de disparos de 2003 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Crimson Skies: High Road to Revenge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crimson Skies: High Road to Revenge. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3c/Crimson_Skies_High_Road_to_Revenge_Boxart.jpg",
     alt: "Crimson Skies: High Road to Revenge (box art)",
     credit: "Wikipedia",

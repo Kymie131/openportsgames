@@ -14,7 +14,7 @@ export const majinForsakenKingdomRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.5", date: "2026-11-24" },
+  release: { version: "0.1.6", date: "2026-11-30" },
   sources: ["https://github.com/kelvynzucco/majistic-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -28,7 +28,7 @@ export const majinForsakenKingdomRecomp: Port = {
   notes: "Native Windows recompilation with Vulkan, 60 FPS and 4K support. Requires your own copy.",
   notesEs:
     "Recompilación nativa para Windows con Vulkan, 60 FPS y soporte 4K. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/5a/Majin_and_the_Forsaken_Kingdom.jpg",
     alt: "Majin and the Forsaken Kingdom (box art)",
     credit: "Wikipedia",

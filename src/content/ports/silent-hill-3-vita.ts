@@ -14,7 +14,7 @@ export const silentHill3Vita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "1.1", date: "2026-11-18" },
+  release: { version: "1.2", date: "2026-11-20" },
   sources: ["https://github.com/matfsouza/sh3vita"],
   license: { spdx: "GPL-3.0" },
   verified: false,

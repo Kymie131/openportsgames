@@ -14,7 +14,7 @@ export const modernWarfare3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "0.1.17", date: "2026-11-30" },
+  release: { version: "0.1.22", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/mw3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const modernWarfare3Recomp: Port = {
     "Static recompilation of the Xbox 360 version for Windows, Linux and Android. Requires your own disc.",
   notesEs:
     "Recompilación estática de la versión de Xbox 360 para Windows, Linux y Android. Requiere tu propio disco.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bf/Call_of_Duty_Modern_Warfare_3_box_art.png",
     alt: "Call of Duty: Modern Warfare 3 (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const wiiSportsWuhucompiled: Port = {
   summaryEs: "Wii Sports es un videojuego de deportes de 2006 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Wii Sports. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Wii Sports. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/54/Wii_Sports_Sleeve_Cover_Art.jpg",
     alt: "Wii Sports (box art)",
     credit: "Wikipedia",

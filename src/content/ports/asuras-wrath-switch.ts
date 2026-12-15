@@ -14,7 +14,7 @@ export const asurasWrathSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-22" },
+  release: { version: "1.0.2", date: "2026-11-23" },
   sources: ["https://github.com/BanhMi93P/asura-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

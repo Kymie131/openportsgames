@@ -19,8 +19,8 @@ export const afroSamuraiRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.0",
-    "date": "2026-11-09"
+    "version": "0.3.14",
+    "date": "2026-12-02"
   },
   "sources": [
     "https://github.com/LomoXSoft/AfroSamuraiRecomp"

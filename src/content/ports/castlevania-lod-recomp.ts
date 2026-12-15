@@ -13,7 +13,7 @@ export const castlevaniaLodRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.2.27", date: "2026-09-28" },
+  release: { version: "0.2.29", date: "2026-10-23" },
   sources: ["https://github.com/fliperama86/cvlod_recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

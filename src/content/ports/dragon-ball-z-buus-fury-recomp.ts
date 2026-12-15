@@ -14,7 +14,7 @@ export const dragonBallZBuusFuryRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.4", date: "2026-10-18" },
+  release: { version: "0.0.12", date: "2026-12-05" },
   sources: ["https://github.com/mstan/DragonBallZBuusFuryRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,
@@ -33,9 +33,9 @@ export const dragonBallZBuusFuryRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-ball-z-buu-s-fury.svg",
-    alt: "Dragon Ball Z: Buu's Fury (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Buu's%20Fury%20(USA).png",
+    alt: "Dragon Ball Z: Buu's Fury (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

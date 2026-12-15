@@ -14,7 +14,7 @@ export const marioKartSuperCircuitRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.13", date: "2026-11-01" },
+  release: { version: "0.1.14", date: "2026-11-13" },
   sources: ["https://github.com/mstan/MarioKartSuperCircuitRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

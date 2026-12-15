@@ -30,7 +30,7 @@ export const unofficialcrusaderpatchUnofficialcrusaderpatch: Port = {
       size: "3.8 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Crusadercover.jpg",
     alt: "Stronghold Crusader (box art)",
     credit: "Wikipedia",

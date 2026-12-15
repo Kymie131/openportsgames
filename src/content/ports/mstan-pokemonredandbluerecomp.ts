@@ -14,7 +14,7 @@ export const mstanPokemonredandbluerecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-05-07" },
+  release: { version: "0.2.0", date: "2026-12-06" },
   sources: ["https://github.com/mstan/PokemonRedAndBlueRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

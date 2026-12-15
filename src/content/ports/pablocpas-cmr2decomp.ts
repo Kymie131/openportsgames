@@ -23,9 +23,9 @@ export const pablocpasCmr2decomp: Port = {
   addedAt: "2026-10-23",
   originalSystems: ["Unknown"],
   cover: {
-    src: "https://openportsgames.com/covers/generated/colin-mcrae-rally-2-0.svg",
-    alt: "Colin McRae Rally 2.0 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9e/Colin_McRae_Rally_2_cover.jpg",
+    alt: "Colin McRae Rally 2.0 (box art)",
+    credit: "Wikipedia",
   },
   summary: "Colin McRae Rally 2.0 is a racing video game developed and published by Codemasters for PlayStation, Microsoft Windows and Game Boy Advance.",
   summaryEs: "Colin McRae Rally 2.0 es un videojuego de carreras y el segundo juego de la serie Colin McRae Rally, desarrollado y publicado por Codemasters. Originalmente lanzado en Europa el 7 de julio de 2000 para PlayStation, también fue lanzado para PC y Game Boy Advance incluso en Norte y Latinoamérica.",

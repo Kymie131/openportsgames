@@ -25,7 +25,7 @@ export const pokemonBattleRevolutionPcPort: Port = {
   summaryEs: "Pokemon Battle Revolution es un videojuego de rol de 2006 publicado por Nintendo para Wii.",
   notes: "Fan-made source port of Pokemon Battle Revolution. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Battle Revolution. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/94/Pok%C3%A9mon_Battle_Revolution_Coverart.png",
     alt: "Pokemon Battle Revolution (box art)",
     credit: "Wikipedia",

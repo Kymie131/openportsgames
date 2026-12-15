@@ -14,7 +14,7 @@ export const theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "3.1.0", date: "2026-12-07" },
+  release: { version: "3.3.0-bugfix", date: "2026-12-14" },
   sources: ["https://github.com/rimidalv333/longshot-oberon"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon: Port = {
   summaryEs: "The Legend of Zelda: Ocarina of Time es el clásico de acción y aventura de Nintendo de 1998, recompilado aquí desde la versión de Nintendo Switch 2.",
   notes: "Fan-made native port built from your own Switch 2 copy of the game.",
   notesEs: "Port nativo amateur creado a partir de tu propia copia del juego para Switch 2.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
     alt: "The Legend of Zelda: Ocarina of Time (box art)",
     credit: "Wikipedia",

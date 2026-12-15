@@ -29,7 +29,7 @@ export const heroCoreGba: Port = {
     "GBA port of Hero Core with the original soundtrack by Brother Android. It keeps the exploration and combat but still lacks some cutscenes, two bosses and the harder difficulty modes.",
   notesEs:
     "Port para GBA de Hero Core con la banda sonora original de Brother Android. Mantiene la exploración y el combate, pero aún faltan algunas cinemáticas, dos jefes y los modos de dificultad altos.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Hero_core_title.png",
     alt: "Hero Core (box art)",
     credit: "Wikipedia",

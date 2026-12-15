@@ -14,7 +14,7 @@ export const superSmashBrosUltimateOpensmashUltimateOpensmashUltimate: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.4", date: "2026-11-27" },
+  release: { version: "0.6.0", date: "2026-12-14" },
   sources: ["https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const superSmashBrosUltimateOpensmashUltimateOpensmashUltimate: Port = {
   summaryEs: "Super Smash Bros. Ultimate es un videojuego de lucha desarrollado por Sora Ltd. y Bandai Namco Entertainment y distribuido por Nintendo para la consola Nintendo Switch. Fue lanzado a nivel mundial el 7 de diciembre de 2018 y se trata del quinto título de la serie Super Smash Bros.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/50/Super_Smash_Bros._Ultimate.jpg",
     alt: "Super Smash Bros. Ultimate (box art)",
     credit: "Wikipedia",

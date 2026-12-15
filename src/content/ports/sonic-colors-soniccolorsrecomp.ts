@@ -14,7 +14,7 @@ export const sonicColorsSoniccolorsrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-11-24" },
+  release: { version: "0.5.0", date: "2026-12-13" },
   sources: ["https://github.com/VoltTMC/SonicColorsRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const sonicColorsSoniccolorsrecomp: Port = {
   summaryEs: "Sonic Colors es un videojuego de plataformas de 2010 publicado por Sega para Wii.",
   notes: "Fan-made recompilation of Sonic Colors. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Sonic Colors. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/45/Sonic_Colors_box_artwork.png",
     alt: "Sonic Colors (box art)",
     credit: "Wikipedia",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wiiSportsSportsrecomp: Port = {
+  schema: "port",
+  id: "wii-sports-sportsrecomp",
+  title: "Wii Sports (SportsRecomp)",
+  game: "Wii Sports",
+  developers: ["Hottuck71"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-01" },
+  sources: ["https://github.com/Hottuck71/SportsRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Wii Sports is a 2006 sports video game published by Nintendo for Wii.",
+  summaryEs: "Wii Sports es un videojuego de deportes de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Wii Sports. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wii Sports. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Sports%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "Wii Sports (box art)",
+    credit: "libretro",
+  },
+};

@@ -25,7 +25,7 @@ export const bravelyEmerald: Port = {
   summaryEs: "Pokémon Emerald es un videojuego de rol de 2004 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Pokémon Emerald. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Emerald. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f7/PokemonEmeraldBox.jpg",
     alt: "Pokémon Emerald (box art)",
     credit: "Wikipedia",

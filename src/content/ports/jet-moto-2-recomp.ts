@@ -14,7 +14,7 @@ export const jetMoto2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-10-21" },
+  release: { version: "0.1.6", date: "2026-11-28" },
   sources: ["https://github.com/goodshepherd23/JetMoto2-Recomp"],
   license: { spdx: "MIT" },
   verified: false,

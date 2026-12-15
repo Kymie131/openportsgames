@@ -25,7 +25,7 @@ export const armyOfTwoTheDevilSCartelPcPort: Port = {
   summaryEs: "Army of Two: The Devil's Cartel es un videojuego de disparos de 2013 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Army of Two: The Devil's Cartel. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Army of Two: The Devil's Cartel. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/ArmyOfTwo3.jpg",
     alt: "Army of Two: The Devil's Cartel (box art)",
     credit: "Wikipedia",

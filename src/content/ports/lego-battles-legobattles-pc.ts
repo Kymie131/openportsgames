@@ -25,7 +25,7 @@ export const legoBattlesLegobattlesPc: Port = {
   summaryEs: "LEGO Battles es un videojuego de acción y aventura de 2000 publicado por Unknown para Nintendo DS.",
   notes: "Fan-made source port of LEGO Battles. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de LEGO Battles. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/02/Lego_Battles.jpg",
     alt: "LEGO Battles (box art)",
     credit: "Wikipedia",

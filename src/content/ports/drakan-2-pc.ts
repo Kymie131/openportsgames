@@ -14,7 +14,7 @@ export const drakan2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.80", date: "2026-12-08" },
+  release: { version: "0.1.88", date: "2026-12-12" },
   sources: ["https://github.com/chrisvjrooyen/Drakan2PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const drakan2Pc: Port = {
   summaryEs: "Drakan: The Ancients' Gates es un videojuego de acción y aventura de 2002 publicado por Sony Interactive Entertainment para PlayStation 2.",
   notes: "Fan-made source port of Drakan: The Ancients' Gates. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Drakan: The Ancients' Gates. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/16/Drakan_-_The_Ancients%27_Gates_Coverart.png",
     alt: "Drakan: The Ancients' Gates (box art)",
     credit: "Wikipedia",

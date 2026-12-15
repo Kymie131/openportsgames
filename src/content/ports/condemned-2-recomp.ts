@@ -14,7 +14,7 @@ export const condemned2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-10-27" },
+  release: { version: "0.6.1", date: "2026-11-16" },
   sources: ["https://github.com/psxrestore/Condemned2Recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

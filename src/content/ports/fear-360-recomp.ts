@@ -14,7 +14,7 @@ export const fear360Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-10-24" },
+  release: { version: "1.7.0", date: "2026-11-06" },
   sources: ["https://github.com/Juansolo457/fear360-recomp"],
   license: { spdx: "MIT" },
   verified: false,

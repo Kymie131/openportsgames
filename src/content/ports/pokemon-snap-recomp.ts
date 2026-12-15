@@ -13,7 +13,7 @@ export const pokemonSnapRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux", "macos"],
   status: "stable",
-  release: { version: "1.1.4", date: "2026-10-11" },
+  release: { version: "1.1.9", date: "2026-11-30" },
   sources: ["https://github.com/JackandBeans/Snap64Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

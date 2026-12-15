@@ -14,7 +14,7 @@ export const yoshiNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-10-19" },
+  release: { version: "1.3.0", date: "2026-12-02" },
   sources: ["https://github.com/mstan/YoshiNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

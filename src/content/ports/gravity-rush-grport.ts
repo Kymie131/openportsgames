@@ -26,7 +26,7 @@ export const gravityRushGrport: Port = {
   summaryEs: "Gravity Rush es un videojuego de acción y aventura de 2015 publicado por Sony Interactive Entertainment para PlayStation 4.",
   notes: "Fan-made source port of Gravity Rush. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gravity Rush. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0e/GravityRushPSVitaCover.png",
     alt: "Gravity Rush (box art)",
     credit: "Wikipedia",

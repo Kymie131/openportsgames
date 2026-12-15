@@ -21,8 +21,8 @@ export const castlevaniaHarmonyOfDespairRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.311.0",
-    "date": "2026-11-06"
+    "version": "0.316.7794b47",
+    "date": "2026-12-09"
   },
   "sources": [
     "https://github.com/rashevskyv/cvhd-recomp"

@@ -14,7 +14,7 @@ export const infamousSecondSonPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-22" },
+  release: { version: "2026.12.05-6eeab66", date: "2026-12-05" },
   sources: ["https://github.com/HayatoG/iss_pc"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

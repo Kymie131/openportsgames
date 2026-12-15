@@ -19,8 +19,8 @@ export const maximoGhostsToGloryRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.1",
-    "date": "2026-11-09"
+    "version": "1.0.3",
+    "date": "2026-11-11"
   },
   "sources": [
     "https://github.com/BioRhythmicStudios/Maximo-GTG"

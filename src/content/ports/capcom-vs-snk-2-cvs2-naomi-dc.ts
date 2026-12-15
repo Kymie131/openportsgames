@@ -14,7 +14,7 @@ export const capcomVsSnk2Cvs2NaomiDc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8", date: "2026-12-08" },
+  release: { version: "0.9.6", date: "2026-12-13" },
   sources: ["https://github.com/gibletto/cvs2-naomi-dc"],
   license: { spdx: "AGPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const capcomVsSnk2Cvs2NaomiDc: Port = {
   summaryEs: "Capcom vs. SNK 2 es un videojuego de lucha de 2001 publicado por Capcom para Arcade.",
   notes: "Fan-made decompilation of Capcom vs. SNK 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: descompilación de Capcom vs. SNK 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/22/Capcom_vs_SNK_2.png",
     alt: "Capcom vs. SNK 2 (box art)",
     credit: "Wikipedia",

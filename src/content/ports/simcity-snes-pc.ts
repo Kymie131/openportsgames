@@ -14,7 +14,7 @@ export const simcitySnesPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.1", date: "2026-09-05" },
+  release: { version: "2.0.1", date: "2026-11-24" },
   sources: ["https://github.com/Junior-Jones/SimCity-SNES-Static-Recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const farCryInstinctsPredatorFarCryInstinctsPredatorRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-20" },
+  release: { version: "1.0.2", date: "2026-12-03" },
   sources: ["https://github.com/bugcoder00/FarCryInstinctsPredatorRecomp"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const tekkenTagTournamentTekkenTagTournamentPcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.6", date: "2026-12-01" },
+  release: { version: "0.2.1", date: "2026-12-13" },
   sources: ["https://github.com/adanft/TekkenTagDecomp"],
   license: { spdx: "AGPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const tekkenTagTournamentTekkenTagTournamentPcPort: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/97/Tekken_Tag_Tournament.jpg",
     alt: "Tekken Tag Tournament (box art)",
     credit: "Wikipedia",

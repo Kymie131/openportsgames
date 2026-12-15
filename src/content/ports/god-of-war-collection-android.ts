@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const godOfWarCollectionAndroid: Port = {
+  schema: "port",
+  id: "god-of-war-collection-android",
+  title: "God of War Collection (Android)",
+  game: "God of War Collection",
+  developers: ["luisxl15"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-12-12" },
+  sources: ["https://github.com/luisxl15/GOD-OF-WAR-HD-COLLECTION-ANDROID-PORT"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "God of War Collection is a 2009 action-adventure video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "God of War Collection es un videojuego de acción y aventura de 2009 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of God of War Collection. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de God of War Collection. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/god-of-war-collection.svg",
+    alt: "God of War Collection (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

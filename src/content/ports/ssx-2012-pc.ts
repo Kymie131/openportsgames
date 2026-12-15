@@ -14,7 +14,7 @@ export const ssx2012Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-11-22" },
+  release: { version: "0.4.4", date: "2026-12-13" },
   sources: ["https://github.com/MnkyArts/ProjectAvalanche"],
   license: { spdx: "MIT" },
   verified: false,

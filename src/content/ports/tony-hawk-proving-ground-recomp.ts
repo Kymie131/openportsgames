@@ -14,7 +14,7 @@ export const tonyHawkProvingGroundRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "1.1.1", date: "2026-11-10" },
+  release: { version: "1.1.2", date: "2026-11-11" },
   sources: ["https://github.com/Newbie1337x/ProvingGroundRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const tonyHawkProvingGroundRecomp: Port = {
       size: "39.4 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Tony-hawk-ground.JPG",
     alt: "Tony Hawk's Proving Ground (box art)",
     credit: "Wikipedia",

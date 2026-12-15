@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoSanAndreasPs2Recompiled: Port = {
+  schema: "port",
+  id: "grand-theft-auto-san-andreas-ps2-recompiled",
+  title: "Grand Theft Auto: San Andreas (PS2 Recompiled)",
+  game: "Grand Theft Auto: San Andreas",
+  developers: ["batinium"],
+  publisher: "Rockstar Games",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-11" },
+  sources: ["https://github.com/batinium/gta-sa-ps2-recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Grand Theft Auto: San Andreas is a 2004 action-adventure video game published by Rockstar Games for PlayStation 2.",
+  summaryEs: "Grand Theft Auto: San Andreas es un videojuego de acción y aventura de 2004 publicado por Rockstar Games para PlayStation 2.",
+  notes: "Fan-made recompilation of Grand Theft Auto: San Andreas. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Grand Theft Auto: San Andreas. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20San%20Andreas%20(Europe,%20Australia)%20(En,Fr,De,Es,It)%20(v1.03).png",
+    alt: "Grand Theft Auto: San Andreas (box art)",
+    credit: "libretro",
+  },
+};

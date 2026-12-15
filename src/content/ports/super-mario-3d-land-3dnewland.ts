@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMario3dLand3dnewland: Port = {
+  schema: "port",
+  id: "super-mario-3d-land-3dnewland",
+  title: "Super Mario 3D Land (3DNewLand)",
+  game: "Super Mario 3D Land",
+  developers: ["gminustwo"],
+  publisher: "Nintendo",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-12-14" },
+  sources: ["https://github.com/gminustwo/3DNewLand"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Super Mario 3D Land is a 2011 platformer video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Super Mario 3D Land es un videojuego de plataformas de 2011 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of Super Mario 3D Land. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario 3D Land. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Super%20Mario%203D%20Land%20(Europe)%20(En,Fr,De,Es,It,Nl,Pt,Ru)%20(Rev%201).png",
+    alt: "Super Mario 3D Land (box art)",
+    credit: "libretro",
+  },
+};

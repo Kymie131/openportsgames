@@ -14,7 +14,7 @@ export const buffyTheVampireSlayerHellmouth: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.1", date: "2026-12-02" },
+  release: { version: "0.5.2", date: "2026-12-14" },
   sources: ["https://github.com/djrobson5/Hellmouth-buffy-recomp"],
   license: { spdx: "MIT" },
   verified: false,

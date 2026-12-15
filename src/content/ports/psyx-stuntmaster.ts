@@ -25,7 +25,7 @@ export const psyxStuntmaster: Port = {
   summaryEs: "Jackie Chan Stuntmaster es un videojuego de acción y aventura de 2000 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Jackie Chan Stuntmaster. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Jackie Chan Stuntmaster. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e6/JackieChanStuntmaster.jpg",
     alt: "Jackie Chan Stuntmaster (box art)",
     credit: "Wikipedia",

@@ -20,8 +20,8 @@ export const urbanChaosBurner: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.12",
-    "date": "2026-11-05"
+    "version": "0.4.1",
+    "date": "2026-12-07"
   },
   "sources": [
     "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition"

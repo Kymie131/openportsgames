@@ -14,7 +14,7 @@ export const pokemonMysteryDungeonExplorersOfSkySkypc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.9-3-alpha", date: "2026-12-08" },
+  release: { version: "0.6.9-4-alpha", date: "2026-12-11" },
   sources: ["https://github.com/AiODillen/SkyPC"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const pokemonMysteryDungeonExplorersOfSkySkypc: Port = {
   summaryEs: "Pokémon Mystery Dungeon: Explorers of Sky es un videojuego de rol de 2009 publicado por Nintendo para Nintendo DS.",
   notes: "Fan-made source port of Pokémon Mystery Dungeon: Explorers of Sky. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Mystery Dungeon: Explorers of Sky. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/63/Explorers_of_Sky_Cover_art.jpg",
     alt: "Pokémon Mystery Dungeon: Explorers of Sky (box art)",
     credit: "Wikipedia",

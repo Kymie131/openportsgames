@@ -14,7 +14,7 @@ export const silentHill2Sh2Nx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "stable",
-  release: { version: "1.01", date: "2026-10-19" },
+  release: { version: "1.03", date: "2026-11-09" },
   sources: ["https://github.com/cutarev/sh2-nx"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

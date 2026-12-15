@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const legendOfManaNative: Port = {
+  schema: "port",
+  id: "legend-of-mana-native",
+  title: "Legend of Mana Native",
+  game: "Legend of Mana",
+  developers: ["celophi"],
+  publisher: "Square Enix",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.8.0", date: "2026-12-12" },
+  sources: ["https://github.com/celophi/lom-native"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Legend of Mana is a 1999 role-playing video game published by Square Enix for PlayStation.",
+  summaryEs: "Legend of Mana es un videojuego de rol de 1999 publicado por Square Enix para PlayStation.",
+  notes: "Fan-made source port of Legend of Mana. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Legend of Mana. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Legend%20of%20Mana%20(USA).png",
+    alt: "Legend of Mana (box art)",
+    credit: "libretro",
+  },
+};

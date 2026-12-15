@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halo3Odst: Port = {
+  schema: "port",
+  id: "halo-3-odst",
+  title: "Halo 3: ODST",
+  game: "Halo 3: ODST",
+  developers: ["summers-aaron"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.3", date: "2026-12-14" },
+  sources: ["https://github.com/summers-aaron/halo-3-odst"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Halo 3: ODST is a 2009 shooter video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Halo 3: ODST es un videojuego de disparos de 2009 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Halo 3: ODST. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Halo 3: ODST. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9a/Halo_3_ODST_Box_Art.png",
+    alt: "Halo 3: ODST (box art)",
+    credit: "Wikipedia",
+  },
+};

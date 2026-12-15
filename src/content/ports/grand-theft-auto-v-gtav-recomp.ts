@@ -14,7 +14,7 @@ export const grandTheftAutoVGtavRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-02" },
+  release: { version: "0.5.0", date: "2026-11-28" },
   sources: ["https://github.com/andrewnakas/gtav-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const grandTheftAutoVGtavRecomp: Port = {
   summaryEs: "Grand Theft Auto V es un juego de acción de mundo abierto de 2013 desarrollado por Rockstar North y publicado por Rockstar Games. Sigue a tres criminales en Los Santos mientras planean atracos.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
     alt: "Grand Theft Auto V (box art)",
     credit: "Wikipedia",

@@ -22,7 +22,7 @@ export const TheOregonTrailWindows95: Port = {
   originalSystems: ["Windows"],
   summary: "The Oregon Trail is a 1995 educational simulation game developed and published by MECC for Windows, a remake of the classic trail journey.",
   summaryEs: "The Oregon Trail es un juego de simulación educativa de 1995 desarrollado y publicado por MECC para Windows, una nueva versión del clásico viaje por la ruta de Oregón.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/2013360/header.jpg",
     alt: "The Oregon Trail (box art)",
     credit: "Steam",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wiiPlayWiisportsWiiplayQilinrecomp: Port = {
+  schema: "port",
+  id: "wii-play-wiisports-wiiplay-qilinrecomp",
+  title: "Wii Play (WiiSports WiiPlay QilinRecomp)",
+  game: "Wii Play",
+  developers: ["Qilin1066"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.5", date: "2026-12-13" },
+  sources: ["https://github.com/Qilin1066/WiiSports-WiiPlay--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Wii Play is a 2006 action-adventure video game published by Nintendo for Wii.",
+  summaryEs: "Wii Play es un videojuego de acción y aventura de 2006 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Wii Play. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wii Play. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Play%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "Wii Play (box art)",
+    credit: "libretro",
+  },
+};

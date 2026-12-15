@@ -14,7 +14,7 @@ export const battletanxGlobalAssaultRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.10", date: "2026-11-10" },
+  release: { version: "0.1.13", date: "2026-11-22" },
   sources: ["https://github.com/wootbeer/btgarecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

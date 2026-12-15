@@ -14,7 +14,7 @@ export const warioLand3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.1.1", date: "2026-10-20" },
+  release: { version: "1.8.0", date: "2026-11-04" },
   sources: ["https://github.com/GABRIELNNK/Bigodao"],
   license: { spdx: "MIT" },
   verified: false,

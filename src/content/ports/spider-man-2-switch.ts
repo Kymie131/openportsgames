@@ -14,7 +14,7 @@ export const spiderMan2Switch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.4.1", date: "2026-11-13" },
+  release: { version: "0.5.1", date: "2026-12-05" },
   sources: ["https://github.com/SantiBros/SpiderMan2-2004-NX"],
   license: { spdx: "MIT" },
   verified: false,

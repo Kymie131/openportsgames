@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAliveXtremeBeachVolleyballShizzox: Port = {
+  schema: "port",
+  id: "dead-or-alive-xtreme-beach-volleyball-shizzox",
+  title: "Dead or Alive Xtreme Beach Volleyball (ShizzoX)",
+  game: "Dead or Alive Xtreme Beach Volleyball",
+  developers: ["NoRain211"],
+  publisher: "Tecmo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.8.1", date: "2026-11-28" },
+  sources: ["https://github.com/NoRain211/ShizzoX"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Dead or Alive Xtreme Beach Volleyball is a 2003 sports video game published by Tecmo for Xbox.",
+  summaryEs: "Dead or Alive Xtreme Beach Volleyball es un videojuego de deportes de 2003 publicado por Tecmo para Xbox.",
+  notes: "Fan-made source port of Dead or Alive Xtreme Beach Volleyball. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dead or Alive Xtreme Beach Volleyball. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Dead%20or%20Alive%20Xtreme%20Beach%20Volleyball%20(Japan)%20(En,Ja).png",
+    alt: "Dead or Alive Xtreme Beach Volleyball (box art)",
+    credit: "libretro",
+  },
+};

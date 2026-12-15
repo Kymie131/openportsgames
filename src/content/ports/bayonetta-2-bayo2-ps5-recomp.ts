@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bayonetta2Bayo2Ps5Recomp: Port = {
+  schema: "port",
+  id: "bayonetta-2-bayo2-ps5-recomp",
+  title: "Bayonetta 2 (Bayo2 PS5 Recomp)",
+  game: "Bayonetta 2",
+  developers: ["Cloudiny"],
+  publisher: "Nintendo",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch","ps5"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-08" },
+  sources: ["https://github.com/Cloudiny/bayo2-ps5-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Bayonetta 2 is a 2014 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Bayonetta 2 es un videojuego de acción y aventura de 2014 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Bayonetta 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bayonetta 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b1/Bayonetta_2_box_artwork.png",
+    alt: "Bayonetta 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

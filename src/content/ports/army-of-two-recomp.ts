@@ -14,7 +14,7 @@ export const armyOfTwoRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.5", date: "2026-11-05" },
+  release: { version: "1.7", date: "2026-12-10" },
   sources: ["https://github.com/nikolaygorb/ArmyOfTwoRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

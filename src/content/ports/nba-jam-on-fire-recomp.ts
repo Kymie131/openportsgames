@@ -14,7 +14,7 @@ export const nbaJamOnFireRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1", date: "2026-10-31" },
+  release: { version: "1.2.1", date: "2026-11-22" },
   sources: ["https://github.com/GTTeancum/OpenJam"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

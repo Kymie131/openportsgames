@@ -14,7 +14,7 @@ export const totkAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-05" },
+  release: { version: "1.2.0", date: "2026-12-03" },
   sources: ["https://github.com/AurelioB/totk-android"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const totkAndroid: Port = {
   summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 desarrollado y publicado por Nintendo para Nintendo Switch. Link explora los cielos y las profundidades de Hyrule para detener a Ganondorf.",
   notes: "Native Android port of Tears of the Kingdom, requiring your own game files. No game data is included.",
   notesEs: "Port nativo para Android de Tears of the Kingdom, que requiere tus propios archivos. No incluye datos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
     alt: "The Legend of Zelda: Tears of the Kingdom (box art)",
     credit: "Wikipedia",

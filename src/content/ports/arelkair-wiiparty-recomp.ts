@@ -14,7 +14,7 @@ export const arelkairWiipartyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.18-alpha", date: "2026-10-22" },
+  release: { version: "0.1.30-alpha", date: "2026-12-14" },
   sources: ["https://github.com/arelkair/wiiparty-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

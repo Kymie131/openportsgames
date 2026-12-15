@@ -20,8 +20,8 @@ export const xcxRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.16-fixes-test6",
-    "date": "2026-11-09"
+    "version": "0.1.23",
+    "date": "2026-12-03"
   },
   "sources": [
     "https://github.com/jmars125/xcx-recomp"

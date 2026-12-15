@@ -14,7 +14,7 @@ export const arceuszada: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-11-28" },
+  release: { version: "1.2.4", date: "2026-12-11" },
   sources: ["https://github.com/CarlosExabyte/Arceuszada"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const arceuszada: Port = {
     "Amateur static recompilation of the Switch game for Windows, built from the player's own files. It is an independent learning project; expect missing polish and bring your own dump.",
   notesEs:
     "Recompilación estática amateur del juego de Switch para Windows, construida desde los archivos del propio jugador. Es un proyecto de aprendizaje independiente; no esperes acabado y aporta tu propio dump.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
     alt: "Pokémon Legends: Arceus (box art)",
     credit: "Wikipedia",

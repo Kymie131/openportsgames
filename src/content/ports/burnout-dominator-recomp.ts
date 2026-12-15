@@ -27,7 +27,7 @@ export const burnoutDominatorRecomp: Port = {
     "Burnout Dominator es un juego de carreras de 2007 desarrollado por EA UK y publicado por Electronic Arts. Se centra en la conducción agresiva y el boost.",
   notes: "Native PC recompilation of the PS2 game. Requires your own copy.",
   notesEs: "Recompilación nativa para PC del juego de PS2. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Burnout_Dominator.jpg",
     alt: "Burnout Dominator (box art)",
     credit: "Wikipedia",

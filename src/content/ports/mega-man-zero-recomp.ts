@@ -14,7 +14,7 @@ export const megaManZeroRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.11", date: "2026-11-01" },
+  release: { version: "0.0.14", date: "2026-12-05" },
   sources: ["https://github.com/mstan/MegaManZeroRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

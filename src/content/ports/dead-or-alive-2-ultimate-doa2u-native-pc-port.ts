@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadOrAlive2UltimateDoa2uNativePcPort: Port = {
+  schema: "port",
+  id: "dead-or-alive-2-ultimate-doa2u-native-pc-port",
+  title: "Dead or Alive 2 Ultimate (DOA2U Native PC Port)",
+  game: "Dead or Alive 2 Ultimate",
+  developers: ["NoRain211"],
+  publisher: "Tecmo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-11-14" },
+  sources: ["https://github.com/NoRain211/Shizzo2U"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Dead or Alive 2 Ultimate is a 2004 fighting video game published by Tecmo for Xbox.",
+  summaryEs: "Dead or Alive 2 Ultimate es un videojuego de lucha de 2004 publicado por Tecmo para Xbox.",
+  notes: "Fan-made recompilation of Dead or Alive 2 Ultimate. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Dead or Alive 2 Ultimate. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dead-or-alive-2-ultimate.svg",
+    alt: "Dead or Alive 2 Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

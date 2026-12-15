@@ -14,7 +14,7 @@ export const projectRelink: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.8", date: "2026-11-16" },
+  release: { version: "0.7.9.5", date: "2026-12-07" },
   sources: ["https://github.com/pixl27/ProjectReLink"],
   license: { spdx: "GPL-3.0" },
   verified: false,

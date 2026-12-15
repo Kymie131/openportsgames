@@ -14,7 +14,7 @@ export const vinceipFciRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-10-22" },
+  release: { version: "0.4.0", date: "2026-12-04" },
   sources: ["https://github.com/VinceIP/fci-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -30,7 +30,7 @@ export const vinceipFciRecomp: Port = {
       size: "92.3 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png",
     alt: "Far Cry Instincts (box art)",
     credit: "Wikipedia",

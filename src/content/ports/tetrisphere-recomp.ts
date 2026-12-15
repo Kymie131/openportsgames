@@ -14,7 +14,7 @@ export const tetrisphereRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-10-11" },
+  release: { version: "1.2.2", date: "2026-12-10" },
   sources: ["https://github.com/djultra64/Blocksphere"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

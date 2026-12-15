@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const parappaTheRapper2: Port = {
+  schema: "port",
+  id: "parappa-the-rapper-2",
+  title: "PaRappa the Rapper 2",
+  game: "PaRappa the Rapper 2",
+  developers: ["Vyzroh"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-12-14" },
+  sources: ["https://github.com/Vyzroh/parappa2-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "PaRappa the Rapper 2 is a 2001 music video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "PaRappa the Rapper 2 es un videojuego de música de 2001 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of PaRappa the Rapper 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de PaRappa the Rapper 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/PaRappa%20the%20Rapper%202%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "PaRappa the Rapper 2 (box art)",
+    credit: "libretro",
+  },
+};

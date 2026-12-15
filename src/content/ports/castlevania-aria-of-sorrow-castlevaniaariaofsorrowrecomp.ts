@@ -25,7 +25,7 @@ export const castlevaniaAriaOfSorrowCastlevaniaariaofsorrowrecomp: Port = {
   summaryEs: "Castlevania: Aria of Sorrow es un videojuego de acción y aventura de 2003 publicado por Konami para Game Boy Advance.",
   notes: "Fan-made source port of Castlevania: Aria of Sorrow. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Castlevania: Aria of Sorrow. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ab/AriaofSorrowCover.jpg",
     alt: "Castlevania: Aria of Sorrow (box art)",
     credit: "Wikipedia",

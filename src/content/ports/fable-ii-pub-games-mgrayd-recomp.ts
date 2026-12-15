@@ -25,7 +25,7 @@ export const fableIiPubGamesMgraydRecomp: Port = {
   summaryEs: "Fable II Pub Games es un videojuego de acción y aventura de 2008 publicado por Unknown para Xbox 360.",
   notes: "Fan-made source port of Fable II Pub Games. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Fable II Pub Games. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cf/Fablepubgamescover.jpg",
     alt: "Fable II Pub Games (box art)",
     credit: "Wikipedia",

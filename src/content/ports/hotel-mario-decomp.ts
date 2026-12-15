@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hotelMarioDecomp: Port = {
+  schema: "port",
+  id: "hotel-mario-decomp",
+  title: "Hotel Mario Decomp",
+  game: "Hotel Mario",
+  developers: ["antonretro"],
+  publisher: "Philips Interactive Media",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-15" },
+  sources: ["https://github.com/antonretro/HotelMario-Decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["CD-i"],
+  summary: "Hotel Mario is a 1994 puzzle video game published by Philips Interactive Media for CD-i.",
+  summaryEs: "Hotel Mario es un videojuego de puzles de 1994 publicado por Philips Interactive Media para CD-i.",
+  notes: "Fan-made source port of Hotel Mario. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Hotel Mario. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Philips_-_CD-i/master/Named_Boxarts/Hotel%20Mario%20(Europe).png",
+    alt: "Hotel Mario (box art)",
+    credit: "libretro",
+  },
+};

@@ -20,8 +20,8 @@ export const southParkTowerDefensePc: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.0",
-    "date": "2026-10-17"
+    "version": "2.0.0",
+    "date": "2026-12-03"
   },
   "sources": [
     "https://github.com/TekRantGaming/south-park-tower-defense-recompiled"

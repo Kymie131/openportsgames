@@ -21,7 +21,7 @@ export const StarWarsEpisode1Racer: Port = {
       size: "83.4 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/ae/SWracer.jpg",
     alt: "Star Wars: Episode I - Racer (box art)",
     credit: "Wikipedia",

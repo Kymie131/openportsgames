@@ -20,8 +20,8 @@ export const witchTime: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.8.1",
-    "date": "2026-11-06"
+    "version": "0.25.0",
+    "date": "2026-12-13"
   },
   "sources": [
     "https://github.com/Zexyen/Witch-Time"

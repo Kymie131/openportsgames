@@ -14,7 +14,7 @@ export const bourneConspiracyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.9", date: "2026-12-01" },
+  release: { version: "0.4.0", date: "2026-12-14" },
   sources: ["https://github.com/thegh0sts/bourne-conspiracy-x360-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

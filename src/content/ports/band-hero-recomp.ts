@@ -19,8 +19,8 @@ export const bandHeroRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.0",
-    "date": "2026-11-09"
+    "version": "0.2.0",
+    "date": "2026-11-25"
   },
   "sources": [
     "https://github.com/ElGuslml/BandHRecomp"

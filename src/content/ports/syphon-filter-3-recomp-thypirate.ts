@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const syphonFilter3RecompThypirate: Port = {
+  schema: "port",
+  id: "syphon-filter-3-recomp-thypirate",
+  title: "Syphon Filter 3 Recomp",
+  game: "Syphon Filter 3",
+  developers: ["thypirate"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-13" },
+  sources: ["https://github.com/thypirate/syphon-filter-3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Syphon Filter 3 is a 2001 shooter video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Syphon Filter 3 es un videojuego de disparos de 2001 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Syphon Filter 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Syphon Filter 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Syphon%20Filter%203%20(Europe).png",
+    alt: "Syphon Filter 3 (box art)",
+    credit: "libretro",
+  },
+};

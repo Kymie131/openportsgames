@@ -14,7 +14,7 @@ export const granTurismo4Gt4Revisited: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-12-08" },
+  release: { version: "0.2.1", date: "2026-12-12" },
   sources: ["https://github.com/matt-pulsipher/GT4-revisited"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const granTurismo4Gt4Revisited: Port = {
   summaryEs: "Gran Turismo 4 es un videojuego de carreras de 2004 publicado por Sony Computer Entertainment para PlayStation 2.",
   notes: "Fan-made source port of Gran Turismo 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Gran Turismo 4. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/06/Gran_Turismo_4.jpg",
     alt: "Gran Turismo 4 (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const starcraft64Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-10-13" },
+  release: { version: "0.2.0", date: "2026-11-14" },
   sources: ["https://github.com/n0madic/StarCraft64-recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

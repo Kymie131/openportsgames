@@ -25,7 +25,7 @@ export const battlefield1943Reborn: Port = {
   summaryEs: "Battlefield 1943 es un videojuego de disparos de 2009 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Battlefield 1943. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Battlefield 1943. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/af/Battlefield_1943_Coverart.png",
     alt: "Battlefield 1943 (box art)",
     credit: "Wikipedia",

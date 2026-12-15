@@ -45,7 +45,7 @@ export const Ultima7Decomp: Port = {
       size: "1.1 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Ultima_VII_Black_Gate_box.jpg",
     alt: "Ultima VII: The Black Gate (box art)",
     credit: "Wikipedia",

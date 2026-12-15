@@ -20,8 +20,8 @@ export const midnightClub3DubRemix: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.3.5",
-    "date": "2026-11-09"
+    "version": "0.3.9",
+    "date": "2026-11-17"
   },
   "sources": [
     "https://github.com/SickSartori/mc3port"

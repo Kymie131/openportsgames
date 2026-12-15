@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonCrystalPokecrystalPc: Port = {
+  schema: "port",
+  id: "pokemon-crystal-pokecrystal-pc",
+  title: "Pokemon Crystal (Pokecrystal Pc)",
+  game: "Pokemon Crystal",
+  developers: ["Pokemon-PC"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.08", date: "2026-12-08" },
+  sources: ["https://github.com/Pokemon-PC/pokecrystal-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Game Boy Color"],
+  summary: "Pokemon Crystal is a 2000 role-playing video game published by Nintendo for Game Boy Color.",
+  summaryEs: "Pokemon Crystal es un videojuego de rol de 2000 publicado por Nintendo para Game Boy Color.",
+  notes: "Fan-made source port of Pokemon Crystal. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Crystal. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/84/Pok%C3%A9mon_Crystal_box_art.png",
+    alt: "Pokemon Crystal (box art)",
+    credit: "Wikipedia",
+  },
+};

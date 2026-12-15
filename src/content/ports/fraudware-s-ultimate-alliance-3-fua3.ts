@@ -25,7 +25,7 @@ export const fraudwareSUltimateAlliance3Fua3: Port = {
   summaryEs: "Marvel Ultimate Alliance 3: The Black Order es un videojuego de acción y aventura de 2019 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Marvel Ultimate Alliance 3: The Black Order. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Marvel Ultimate Alliance 3: The Black Order. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6c/Marvelultimate3.jpg",
     alt: "Marvel Ultimate Alliance 3: The Black Order (box art)",
     credit: "Wikipedia",

@@ -13,7 +13,7 @@ export const conkerBadFurDayRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.1.6", date: "2026-10-13" },
+  release: { version: "0.1.7", date: "2026-11-19" },
   sources: ["https://github.com/sciaschi/CBFD-Recompiled"],
   license: { spdx: "MIT" },
   verified: true,
@@ -62,8 +62,8 @@ export const conkerBadFurDayRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/conker-s-bad-fur-day.svg",
-    alt: "Conker's Bad Fur Day (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Conker's%20Bad%20Fur%20Day%20(Europe).png",
+    alt: "Conker's Bad Fur Day (box art)",
+    credit: "libretro",
   },
 };

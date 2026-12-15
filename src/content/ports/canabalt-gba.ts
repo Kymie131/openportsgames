@@ -29,7 +29,7 @@ export const canabaltGba: Port = {
     "GBA recreation of Canabalt built with devkitARM and libgba. It keeps the one-button jump, the procedurally assembled rooftops and the accelerating pace of the original.",
   notesEs:
     "Recreación para GBA de Canabalt hecha con devkitARM y libgba. Conserva el salto de un botón, las azoteas generadas de forma procedural y el ritmo acelerado del original.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/358960/header.jpg",
     alt: "Canabalt (box art)",
     credit: "Steam",

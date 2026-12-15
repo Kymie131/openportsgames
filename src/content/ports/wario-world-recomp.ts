@@ -14,7 +14,7 @@ export const warioWorldRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-27" },
+  release: { version: "1.1", date: "2026-11-30" },
   sources: ["https://github.com/BigSnek9/wario-world-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -33,7 +33,7 @@ export const warioWorldRecomp: Port = {
     source: "https://github.com/BigSnek9/wario-world-recomp",
     quote: "Made entirely by Claude (Anthropic's AI)",
   },
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/4c/Wario_World_game_cover.jpg",
     alt: "Wario World (box art)",
     credit: "Wikipedia",

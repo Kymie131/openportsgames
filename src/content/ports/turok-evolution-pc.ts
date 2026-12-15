@@ -27,7 +27,7 @@ export const turokEvolutionPc: Port = {
     "Turok: Evolution es un shooter en primera persona de 2002 desarrollado por Acclaim Studios Austin y publicado por Acclaim Entertainment. Es una precuela de la serie Turok.",
   notes: "PC port of the Xbox version. Requires your own copy of the game.",
   notesEs: "Port para PC de la versión de Xbox. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Turokevolutionbox.jpg",
     alt: "Turok: Evolution (box art)",
     credit: "Wikipedia",

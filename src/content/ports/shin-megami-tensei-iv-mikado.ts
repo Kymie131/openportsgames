@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shinMegamiTenseiIvMikado: Port = {
+  schema: "port",
+  id: "shin-megami-tensei-iv-mikado",
+  title: "Shin Megami Tensei IV (Mikado)",
+  game: "Shin Megami Tensei IV",
+  developers: ["StarHelel"],
+  publisher: "Unknown",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-09" },
+  sources: ["https://github.com/StarHelel/Shin-Megami-Tensei-IV-PC-Recompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Shin Megami Tensei IV is a 2013 role-playing video game published by Unknown for Nintendo 3DS.",
+  summaryEs: "Shin Megami Tensei IV es un videojuego de rol de 2013 publicado por Unknown para Nintendo 3DS.",
+  notes: "Fan-made source port of Shin Megami Tensei IV. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Shin Megami Tensei IV. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Shin%20Megami%20Tensei%20IV%20(Japan).png",
+    alt: "Shin Megami Tensei IV (box art)",
+    credit: "libretro",
+  },
+};

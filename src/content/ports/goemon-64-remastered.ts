@@ -25,7 +25,7 @@ export const goemon64Remastered: Port = {
   summaryEs: "Mystical Ninja Starring Goemon es un videojuego de acción y aventura de 1997 publicado por Konami para Nintendo 64.",
   notes: "Fan-made source port of Mystical Ninja Starring Goemon. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mystical Ninja Starring Goemon. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9e/MysticalNinjaStarringGoemon.jpg",
     alt: "Mystical Ninja Starring Goemon (box art)",
     credit: "Wikipedia",

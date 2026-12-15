@@ -14,7 +14,7 @@ export const superOdysseyPcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.3.1", date: "2026-11-16" },
+  release: { version: "1.4.6", date: "2026-12-14" },
   sources: ["https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -34,7 +34,7 @@ export const superOdysseyPcRecomp: Port = {
     source: "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
     quote: "The code of this port was written by AI: almost all of it by Claude",
   },
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg",
     alt: "Super Mario Odyssey (box art)",
     credit: "Wikipedia",

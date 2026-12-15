@@ -14,7 +14,7 @@ export const chrissotraidisGoldenpad: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-09-30" },
+  release: { version: "0.3.2", date: "2026-11-15" },
   sources: ["https://github.com/chrissotraidis/goldenpad"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

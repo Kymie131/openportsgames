@@ -30,7 +30,7 @@ export const ultima5Android: Port = {
       size: "66.8 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/89/Ultima5box.jpg",
     alt: "Ultima V: Warriors of Destiny (box art)",
     credit: "Wikipedia",

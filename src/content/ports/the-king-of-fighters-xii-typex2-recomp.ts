@@ -14,7 +14,7 @@ export const theKingOfFightersXiiTypex2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "android", "macos", "linux"],
   status: "beta",
-  release: { version: "0.9.0", date: "2026-12-07" },
+  release: { version: "0.9.4", date: "2026-12-14" },
   sources: ["https://github.com/PabloVSouza/typex2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -26,7 +26,7 @@ export const theKingOfFightersXiiTypex2Recomp: Port = {
   summaryEs: "The King of Fighters XII es un videojuego de lucha de 2009 publicado por SNK Playmore para Arcade.",
   notes: "Fan-made recompilation of The King of Fighters XII. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The King of Fighters XII. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b3/The_King_of_Fighters_XII_%28flyer%29.jpg",
     alt: "The King of Fighters XII (box art)",
     credit: "Wikipedia",

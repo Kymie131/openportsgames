@@ -14,7 +14,7 @@ export const jungleStrikeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-10-17" },
+  release: { version: "1.2.1", date: "2026-11-18" },
   sources: ["https://github.com/Junior-Jones/Jungle-Strike-SNES-Static-Recomp"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,

@@ -14,7 +14,7 @@ export const eternalSonataReprise: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "1.3.9", date: "2026-11-09" },
+  release: { version: "1.4.0", date: "2026-12-03" },
   sources: ["https://github.com/birabittoh/EternalSonataReprise"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

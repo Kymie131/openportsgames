@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2011Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.2.3", date: "2026-11-11" },
+  release: { version: "2.2.7.1", date: "2026-12-08" },
   sources: ["https://github.com/KaikoClanworth1/wwe-svr2011-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

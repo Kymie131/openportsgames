@@ -25,7 +25,7 @@ export const gunvalkyrieRecomp: Port = {
   summaryEs: "GunValkyrie es un videojuego de disparos de 2002 publicado por Sega para Xbox.",
   notes: "Fan-made recompilation of GunValkyrie. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de GunValkyrie. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/22/Gunvalkyriecover.jpg",
     alt: "GunValkyrie (box art)",
     credit: "Wikipedia",

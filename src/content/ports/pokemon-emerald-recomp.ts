@@ -14,7 +14,7 @@ export const pokemonEmeraldRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-11-01" },
+  release: { version: "0.1.9", date: "2026-12-05" },
   sources: ["https://github.com/mstan/EmeraldRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

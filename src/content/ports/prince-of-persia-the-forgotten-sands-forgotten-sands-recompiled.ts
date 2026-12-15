@@ -26,7 +26,7 @@ export const princeOfPersiaTheForgottenSandsForgottenSandsRecompiled: Port = {
   summaryEs: "Prince of Persia: The Forgotten Sands es un videojuego de acción y aventura de 2010 publicado por Ubisoft para Xbox 360.",
   notes: "Fan-made recompilation of Prince of Persia: The Forgotten Sands. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Prince of Persia: The Forgotten Sands. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Prince_Of_Persia_Forgotten_Sands_Box_Artwork.jpg",
     alt: "Prince of Persia: The Forgotten Sands (box art)",
     credit: "Wikipedia",

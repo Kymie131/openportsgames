@@ -14,7 +14,7 @@ export const marioParty3N64hub: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.65", date: "2026-12-08" },
+  release: { version: "0.2.90", date: "2026-12-14" },
   sources: ["https://github.com/n64hub/mario-party-3-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const marioParty3N64hub: Port = {
   summaryEs: "Mario Party 3 es un videojuego de simulación de 2000 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made recompilation of Mario Party 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Mario Party 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/03/Mario_Party_3_Box_Art.png",
     alt: "Mario Party 3 (box art)",
     credit: "Wikipedia",

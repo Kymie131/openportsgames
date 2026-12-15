@@ -20,8 +20,8 @@ export const superHangOnUltimate: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.9.32",
-    "date": "2026-11-09"
+    "version": "0.9.34",
+    "date": "2026-11-14"
   },
   "sources": [
     "https://github.com/chaotix359/Super-Hang-On-Ultimate"

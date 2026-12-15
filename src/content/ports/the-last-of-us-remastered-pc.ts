@@ -14,7 +14,7 @@ export const theLastOfUsRemasteredPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-11-03" },
+  release: { version: "0.6.6", date: "2026-12-10" },
   sources: ["https://github.com/ravencaio/tlou-remastered-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

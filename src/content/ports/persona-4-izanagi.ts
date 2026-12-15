@@ -14,7 +14,7 @@ export const persona4Izanagi: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.6", date: "2026-12-07" },
+  release: { version: "0.1.8.3", date: "2026-12-13" },
   sources: ["https://github.com/Raikaru/Izanagi"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const persona4Izanagi: Port = {
   summaryEs: "Persona 4 es un videojuego de rol de 2008 publicado por Atlus para PlayStation 2.",
   notes: "Fan-made source port of Persona 4. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Persona 4. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/10/Shin_Megami_Tensei_Persona_4.jpg",
     alt: "Persona 4 (box art)",
     credit: "Wikipedia",

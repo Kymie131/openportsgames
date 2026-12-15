@@ -25,7 +25,7 @@ export const syphonFilter3Pc: Port = {
   summaryEs: "Syphon Filter 3 es un videojuego de disparos de 2001 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Syphon Filter 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Syphon Filter 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d9/Syphon_Filter_3.jpg",
     alt: "Syphon Filter 3 (box art)",
     credit: "Wikipedia",

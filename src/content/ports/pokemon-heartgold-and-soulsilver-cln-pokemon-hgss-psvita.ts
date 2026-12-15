@@ -14,7 +14,7 @@ export const pokemonHeartgoldAndSoulsilverClnPokemonHgssPsvita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.2", date: "2026-12-05" },
+  release: { version: "1.0.0", date: "2026-12-14" },
   sources: ["https://github.com/Arfatnaik0/CLN-Pokemon-HGSS-PSvita"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const pokemonHeartgoldAndSoulsilverClnPokemonHgssPsvita: Port = {
   summaryEs: "Pokémon Edición Oro HeartGold & Edición Plata SoulSilver, conocidos en Japón como Pocket Monsters HeartGold & SoulSilver , son los títulos de dos videojuegos para la videoconsola portátil Nintendo DS. Ambos fueron lanzados en septiembre de 2009 en Japón, y en marzo de 2010 en Europa y América. Se trata de unos remakes en conmemoración al décimo aniversario del lanzamiento de las versiones Pokémon Oro y Plata de 1999, que fueron lanzadas para la consola Game Boy Color.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cb/PokemonHGSSBox.jpg",
     alt: "Pokémon HeartGold and SoulSilver (box art)",
     credit: "Wikipedia",

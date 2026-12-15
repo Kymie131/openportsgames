@@ -25,7 +25,7 @@ export const shadowTowerRecomp: Port = {
   summaryEs: "Shadow Tower es un videojuego de rol de 1998 publicado por Agetec para PlayStation.",
   notes: "Fan-made source port of Shadow Tower. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Shadow Tower. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/70/Shadow_tower_box.jpg",
     alt: "Shadow Tower (box art)",
     credit: "Wikipedia",

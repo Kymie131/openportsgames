@@ -14,7 +14,7 @@ export const lancesweatpantsStrikersQuestMr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.13-alpha1", date: "2026-10-21" },
+  release: { version: "0.1.20-alpha1", date: "2026-11-13" },
   sources: ["https://github.com/LanceSweatpants/Strikers-Quest-MR"],
   license: { spdx: "GPL-3.0" },
   verified: false,

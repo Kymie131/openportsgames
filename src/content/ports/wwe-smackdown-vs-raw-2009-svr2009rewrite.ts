@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wweSmackdownVsRaw2009Svr2009rewrite: Port = {
+  schema: "port",
+  id: "wwe-smackdown-vs-raw-2009-svr2009rewrite",
+  title: "WWE SmackDown vs. Raw 2009 (SvR2009Rewrite)",
+  game: "WWE SmackDown vs. Raw 2009",
+  developers: ["GaetanVigner"],
+  publisher: "THQ",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.13", date: "2026-12-13" },
+  sources: ["https://github.com/GaetanVigner/SvR2009Rewrite"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "WWE SmackDown vs. Raw 2009 is a 2008 sports video game published by THQ for Xbox 360.",
+  summaryEs: "WWE SmackDown vs. Raw 2009 es un videojuego de deportes de 2008 publicado por THQ para Xbox 360.",
+  notes: "Fan-made source port of WWE SmackDown vs. Raw 2009. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de WWE SmackDown vs. Raw 2009. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/be/SmackDownvsRaw09.jpg",
+    alt: "WWE SmackDown vs. Raw 2009 (box art)",
+    credit: "Wikipedia",
+  },
+};

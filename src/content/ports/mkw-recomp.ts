@@ -14,7 +14,7 @@ export const mkwRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "0.1.13", date: "2026-11-16" },
+  release: { version: "0.1.25", date: "2026-12-10" },
   sources: ["https://github.com/adriadam10/mkw-recomp"],
   license: { spdx: "MIT" },
   verified: false,

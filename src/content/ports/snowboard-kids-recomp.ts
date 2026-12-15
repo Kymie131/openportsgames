@@ -25,7 +25,7 @@ export const snowboardKidsRecomp: Port = {
   summaryEs: "Snowboard Kids es un videojuego de carreras de 1997 publicado por Atlus para Nintendo 64.",
   notes: "Fan-made recompilation of Snowboard Kids. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Snowboard Kids. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/58/Snowboard_Kids_Box.jpg",
     alt: "Snowboard Kids (box art)",
     credit: "Wikipedia",

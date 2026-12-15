@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const catherineFullBodySaulob: Port = {
+  schema: "port",
+  id: "catherine-full-body-saulob",
+  title: "Catherine: Full Body (saulob)",
+  game: "Catherine: Full Body",
+  developers: ["saulob"],
+  publisher: "Atlus",
+  originalYear: 2019,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","ps4"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-09" },
+  sources: ["https://github.com/saulob/catherine-full-body-pc"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 4"],
+  summary: "Catherine: Full Body is a 2019 puzzle video game published by Atlus for PlayStation 4.",
+  summaryEs: "Catherine: Full Body es un videojuego de puzles de 2019 publicado por Atlus para PlayStation 4.",
+  notes: "Fan-made source port of Catherine: Full Body. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Catherine: Full Body. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/catherine-full-body.svg",
+    alt: "Catherine: Full Body (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

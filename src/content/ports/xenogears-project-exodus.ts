@@ -14,7 +14,7 @@ export const xenogearsProjectExodus: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","android"],
   status: "beta",
-  release: { version: "2026.12.07.2", date: "2026-12-08" },
+  release: { version: "2026.12.14.0", date: "2026-12-14" },
   sources: ["https://github.com/EtherAura/xenogears-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const xenogearsProjectExodus: Port = {
   summaryEs: "Xenogears es un videojuego de rol de 1998 publicado por Square para PlayStation.",
   notes: "Fan-made source port of Xenogears. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Xenogears. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Xenogears_box.jpg",
     alt: "Xenogears (box art)",
     credit: "Wikipedia",

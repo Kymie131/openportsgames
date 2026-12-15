@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZInfiniteWorld: Port = {
+  schema: "port",
+  id: "dragon-ball-z-infinite-world",
+  title: "Dragon Ball Z Infinite World",
+  game: "Dragon Ball Z: Infinite World",
+  developers: ["aynthor-recomps"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-12-09" },
+  sources: ["https://github.com/aynthor-recomps/dragon-ball-z-infinite-world"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Infinite World is a 2008 fighting video game published by Bandai Namco Games for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Infinite World es un videojuego de lucha de 2008 publicado por Bandai Namco Games para PlayStation 2.",
+  notes: "Fan-made source port of Dragon Ball Z: Infinite World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Infinite World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Infinite%20World%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Infinite World (box art)",
+    credit: "libretro",
+  },
+};

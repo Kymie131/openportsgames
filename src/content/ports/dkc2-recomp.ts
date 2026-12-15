@@ -38,9 +38,9 @@ export const dkc2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-country-2-diddy-s-kong-quest.svg",
-    alt: "Donkey Kong Country 2: Diddy's Kong Quest (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Donkey%20Kong%20Country%202%20-%20Diddy's%20Kong%20Quest%20(Europe)%20(En,Fr)%20(Rev%201)%20(Virtual%20Console).png",
+    alt: "Donkey Kong Country 2: Diddy's Kong Quest (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

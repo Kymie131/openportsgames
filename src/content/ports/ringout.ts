@@ -14,7 +14,7 @@ export const ringOut: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.7", date: "2026-10-27" },
+  release: { version: "2.0.3", date: "2026-12-07" },
   sources: ["https://github.com/jackpoison-prog/RingOut"],
   license: { spdx: "GPL-2.0" },
   verified: false,

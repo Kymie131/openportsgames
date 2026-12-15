@@ -14,7 +14,7 @@ export const dantesInfernoRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.8.6-beta-hotfix", date: "2026-11-08" },
+  release: { version: "0.8.8-beta", date: "2026-12-07" },
   sources: ["https://github.com/florinp93/hells-gate-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

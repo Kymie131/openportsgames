@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tenkaichi3TagTeamDecomp: Port = {
+  schema: "port",
+  id: "tenkaichi-3-tag-team-decomp",
+  title: "Tenkaichi 3 Tag Team Decomp",
+  game: "Dragon Ball Z: Budokai Tenkaichi 3",
+  developers: ["sippin42"],
+  publisher: "Bandai Namco",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-09" },
+  sources: ["https://github.com/sippin42/tenkaichi-3-tag-team-decomp"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Budokai Tenkaichi 3 is a 2007 fighting video game published by Bandai Namco for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Budokai Tenkaichi 3 es un videojuego de lucha de 2007 publicado por Bandai Namco para PlayStation 2.",
+  notes: "Fan-made source port of Dragon Ball Z: Budokai Tenkaichi 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai Tenkaichi 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%203%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 3 (box art)",
+    credit: "libretro",
+  },
+};

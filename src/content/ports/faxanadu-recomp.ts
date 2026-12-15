@@ -14,7 +14,7 @@ export const faxanaduRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "2.5.0", date: "2026-10-27" },
+  release: { version: "2.5.1", date: "2026-12-02" },
   sources: ["https://github.com/mstan/FaxanaduRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

@@ -25,7 +25,7 @@ export const froggerSAdventuresTempleOfTheFrogTemplefrog: Port = {
   summaryEs: "Frogger's Adventures: Temple of the Frog es un videojuego de acción y aventura de 2001 publicado por Konami para Game Boy Advance.",
   notes: "Fan-made source port of Frogger's Adventures: Temple of the Frog. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Frogger's Adventures: Temple of the Frog. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/53/Frogger%27s_Adventures_Temple_of_the_Frog_Cover.png",
     alt: "Frogger's Adventures: Temple of the Frog (box art)",
     credit: "Wikipedia",

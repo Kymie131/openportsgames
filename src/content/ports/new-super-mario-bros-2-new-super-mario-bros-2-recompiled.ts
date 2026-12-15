@@ -26,7 +26,7 @@ export const newSuperMarioBros2NewSuperMarioBros2Recompiled: Port = {
   summaryEs: "New Super Mario Bros. 2 es un videojuego de plataformas de 2012 publicado por Nintendo para Nintendo 3DS.",
   notes: "Fan-made recompilation of New Super Mario Bros. 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de New Super Mario Bros. 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/35/New_Super_Mario_Bros._2_box_artwork.png",
     alt: "New Super Mario Bros. 2 (box art)",
     credit: "Wikipedia",

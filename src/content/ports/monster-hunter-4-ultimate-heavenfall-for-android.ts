@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunter4UltimateHeavenfallForAndroid: Port = {
+  schema: "port",
+  id: "monster-hunter-4-ultimate-heavenfall-for-android",
+  title: "Monster Hunter 4 Ultimate (Heavenfall for Android)",
+  game: "Monster Hunter 4 Ultimate",
+  developers: ["popzol"],
+  publisher: "Capcom",
+  originalYear: 2014,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-12-12" },
+  sources: ["https://github.com/popzol/Heavenfall-Ports-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Monster Hunter 4 Ultimate is a 2014 action-adventure video game published by Capcom for Nintendo 3DS.",
+  summaryEs: "Monster Hunter 4 Ultimate es un videojuego de acción y aventura de 2014 publicado por Capcom para Nintendo 3DS.",
+  notes: "Fan-made source port of Monster Hunter 4 Ultimate. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Monster Hunter 4 Ultimate. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Monster%20Hunter%204%20Ultimate%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Monster Hunter 4 Ultimate (box art)",
+    credit: "libretro",
+  },
+};

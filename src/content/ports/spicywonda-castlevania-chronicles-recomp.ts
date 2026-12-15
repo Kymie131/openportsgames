@@ -14,7 +14,7 @@ export const spicywondaCastlevaniaChroniclesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "0.3.10", date: "2026-10-12" },
+  release: { version: "0.3.11", date: "2026-11-24" },
   sources: ["https://github.com/Spicywonda/castlevania-chronicles-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

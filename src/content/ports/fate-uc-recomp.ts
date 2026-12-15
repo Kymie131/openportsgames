@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fateUcRecomp: Port = {
+  schema: "port",
+  id: "fate-uc-recomp",
+  title: "fate UC Recomp",
+  game: "Fate/unlimited codes",
+  developers: ["ohackercego"],
+  publisher: "Capcom",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2", date: "2026-12-12" },
+  sources: ["https://github.com/ohackercego/fate-UC-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Fate/unlimited codes is a 2008 fighting video game published by Capcom for PlayStation 2.",
+  summaryEs: "Fate/unlimited codes es un videojuego de lucha de 2008 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made source port of Fate/unlimited codes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fate/unlimited codes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Fate-Unlimited%20Codes%20(Japan).png",
+    alt: "Fate/unlimited codes (box art)",
+    credit: "libretro",
+  },
+};

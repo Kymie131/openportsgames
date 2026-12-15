@@ -14,7 +14,7 @@ export const nhlLegacyPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.3", date: "2026-11-17" },
+  release: { version: "1.0.7", date: "2026-12-10" },
   sources: ["https://github.com/csrpfivem/PS3NHLLegacyRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

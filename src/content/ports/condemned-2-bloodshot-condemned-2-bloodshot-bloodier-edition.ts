@@ -14,7 +14,7 @@ export const condemned2BloodshotCondemned2BloodshotBloodierEdition: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.1", date: "2026-12-03" },
+  release: { version: "0.4.2", date: "2026-12-11" },
   sources: ["https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const condemned2BloodshotCondemned2BloodshotBloodierEdition: Port = {
   summaryEs: "Condemned 2: Bloodshot es un videojuego de terror desarrollado por Monolith Productions y publicado por Sega para Xbox 360 y PlayStation 3. Es la secuela del videojuego Condemned: Criminal Origins publicado en 2005. Fue lanzado el 11 de marzo de 2008 en Norteamérica y el 4 de abril de ese mismo año en Europa.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/42/Condemned_2_Bloodshot.jpg",
     alt: "Condemned 2: Bloodshot (box art)",
     credit: "Wikipedia",

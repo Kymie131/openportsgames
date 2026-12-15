@@ -14,7 +14,7 @@ export const needForSpeedHotPursuit2Hotpursuit2pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.0", date: "2026-12-01" },
+  release: { version: "0.5.10", date: "2026-12-13" },
   sources: ["https://github.com/awtomi/HotPursuit2PC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const needForSpeedHotPursuit2Hotpursuit2pc: Port = {
   summaryEs: "Need for Speed: Hot Pursuit 2 es un videojuego de carreras de 2002 publicado por Electronic Arts para PlayStation 2.",
   notes: "Fan-made source port of Need for Speed: Hot Pursuit 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Need for Speed: Hot Pursuit 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/30/NFS_Hot_Pursuit_2_box_art.jpg",
     alt: "Need for Speed: Hot Pursuit 2 (box art)",
     credit: "Wikipedia",

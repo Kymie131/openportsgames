@@ -14,7 +14,7 @@ export const justiceLeagueHeroesSpeedForce: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.1.2", date: "2026-11-17" },
+  release: { version: "2.1.3", date: "2026-12-12" },
   sources: [
     "https://github.com/GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation",
   ],
@@ -28,7 +28,7 @@ export const justiceLeagueHeroesSpeedForce: Port = {
   summaryEs: "Justice League Heroes es un videojuego de acción y aventura de 2006 publicado por Warner Bros. Games para Xbox.",
   notes: "Fan-made recompilation of Justice League Heroes. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Justice League Heroes. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8c/JLH_game_covers.jpg",
     alt: "Justice League Heroes (box art)",
     credit: "Wikipedia",

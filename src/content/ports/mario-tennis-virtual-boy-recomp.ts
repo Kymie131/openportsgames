@@ -14,7 +14,7 @@ export const marioTennisVirtualBoyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.3", date: "2026-10-19" },
+  release: { version: "0.2.4", date: "2026-11-13" },
   sources: ["https://github.com/mstan/MarioTennisVirtualBoyRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -33,9 +33,9 @@ export const marioTennisVirtualBoyRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-s-tennis.svg",
-    alt: "Mario's Tennis (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Virtual_Boy/master/Named_Boxarts/Mario's%20Tennis%20(Japan,%20USA)%20(En).png",
+    alt: "Mario's Tennis (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

@@ -14,7 +14,7 @@ export const hk21xPgr2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-10-23" },
+  release: { version: "1.6.4", date: "2026-11-21" },
   sources: ["https://github.com/hk21x/pgr2-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

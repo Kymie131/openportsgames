@@ -14,7 +14,7 @@ export const mechassault2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-12-01" },
+  release: { version: "1.2.6", date: "2026-12-12" },
   sources: ["https://github.com/Mazillion/MechAssault2-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const mechassault2Pc: Port = {
     "Unofficial Windows port of the Xbox game with bot matches and a scenario editor. Requires your own disc.",
   notesEs:
     "Port no oficial para Windows del juego de Xbox con partidas contra bots y editor de escenarios. Requiere tu propio disco.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/27/Mechassaultlonewolfcover.jpg",
     alt: "MechAssault 2: Lone Wolf (box art)",
     credit: "Wikipedia",

@@ -4522,6 +4522,117 @@ import { superMarioWorld2YoshiSIslandRecomp } from "./super-mario-world-2-yoshi-
 import { theKingOfFighters98Kof98Recomp } from "./the-king-of-fighters-98-kof98-recomp";
 import { sonicRidersTurbulence } from "./sonic-riders-turbulence";
 import { yoIslandSnesRecomp } from "./yo-island-snes-recomp";
+import { deadOrAlive3Shizzo3 } from "./dead-or-alive-3-shizzo3";
+import { fifaStreet3PcPort } from "./fifa-street-3-pc-port";
+import { princeOfPersiaTheForgottenSandsForgottensands } from "./prince-of-persia-the-forgotten-sands-forgottensands";
+import { forzaMotorsportRedlineRecompiled } from "./forza-motorsport-redline-recompiled";
+import { port18WheelerAmericanProTruckerQilinRecomp } from "./18-wheeler-american-pro-trucker-qilin-recomp";
+import { grandTheftAutoVGtavNx } from "./grand-theft-auto-v-gtav-nx";
+import { grandTheftAutoSanAndreasPs2Recompiled } from "./grand-theft-auto-san-andreas-ps2-recompiled";
+import { marioKartWorldPortworldPs5 } from "./mario-kart-world-portworld-ps5";
+import { maximoVsArmyOfZinMaximoRex } from "./maximo-vs-army-of-zin-maximo-rex";
+import { deadOrAliveXtremeBeachVolleyballShizzox } from "./dead-or-alive-xtreme-beach-volleyball-shizzox";
+import { godOfWarCollectionAndroid } from "./god-of-war-collection-android";
+import { kingSFieldVerdite2 } from "./king-s-field-verdite2";
+import { kingSFieldIiVerdite3 } from "./king-s-field-ii-verdite3";
+import { ratchetClankGoingCommandoRacRs2 } from "./ratchet-clank-going-commando-rac-rs-2";
+import { residentEvilDeadAimPcPort } from "./resident-evil-dead-aim-pc-port";
+import { donkeyKongCountryReturnsHdCountryBox } from "./donkey-kong-country-returns-hd-country-box";
+import { perfectDarkZeroRestored } from "./perfect-dark-zero-restored";
+import { theLegendOfZeldaALinkBetweenWorldsALinkBetweenScreens } from "./the-legend-of-zelda-a-link-between-worlds-a-link-between-screens";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2Nx2navi2 } from "./the-legend-of-zelda-ocarina-of-time-switch-2-nx2navi-2";
+import { jakAndDaxterThePrecursorLegacyPrecursor } from "./jak-and-daxter-the-precursor-legacy-precursor";
+import { klonoaEmpireOfDreamsDecomp } from "./klonoa-empire-of-dreams-decomp";
+import { superMario3dLand3dnewland } from "./super-mario-3d-land-3dnewland";
+import { alexKiddInMiracleWorldAkmw40 } from "./alex-kidd-in-miracle-world-akmw40";
+import { digimonRumbleArenaAoxzh } from "./digimon-rumble-arena-aoxzh";
+import { armsDesktopAndVr } from "./arms-desktop-and-vr";
+import { bayonetta2Bayo2Ps5Recomp } from "./bayonetta-2-bayo2-ps5-recomp";
+import { bayonetta3Ps5Recomp } from "./bayonetta-3-ps5-recomp";
+import { espRaDeCapslock4284 } from "./esp-ra-de-capslock4284";
+import { catherineFullBodySaulob } from "./catherine-full-body-saulob";
+import { capcomVsSnk2Cvs2Decomp } from "./capcom-vs-snk-2-cvs2-decomp";
+import { dinoCrisisModernEdition } from "./dino-crisis-modern-edition";
+import { dissidia012PcSynvdev } from "./dissidia-012-pc-synvdev";
+import { deadOrAlive2UltimateDoa2uNativePcPort } from "./dead-or-alive-2-ultimate-doa2u-native-pc-port";
+import { donkeyKongArcadePcPort } from "./donkey-kong-arcade-pc-port";
+import { dragonBallZInfiniteWorld } from "./dragon-ball-z-infinite-world";
+import { dreamTeamPc } from "./dream-team-pc";
+import { eatLeadTheReturnOfMattHazardEatleadrecomp } from "./eat-lead-the-return-of-matt-hazard-eatleadrecomp";
+import { engageRecomp } from "./engage-recomp";
+import { fateUcRecomp } from "./fate-uc-recomp";
+import { finalFantasyViiFf73ds } from "./final-fantasy-vii-ff7-3ds";
+import { finalFantasyMysticQuest } from "./final-fantasy-mystic-quest";
+import { fuzionFrenzyFuzionfrenzyNx } from "./fuzion-frenzy-fuzionfrenzy-nx";
+import { gauntletLegendsWindows } from "./gauntlet-legends-windows";
+import { gauntletDarkLegacyArcadeEnhanced } from "./gauntlet-dark-legacy-arcade-enhanced";
+import { geometryWarsRetroEvolved2Online } from "./geometry-wars-retro-evolved-2-online";
+import { godOfWarCollectionPc } from "./god-of-war-collection-pc";
+import { halfLife2Hl2xbe } from "./half-life-2-hl2xbe";
+import { halo3Odst } from "./halo-3-odst";
+import { monsterHunter4UltimateHeavenfallForAndroid } from "./monster-hunter-4-ultimate-heavenfall-for-android";
+import { projectHorizons } from "./project-horizons";
+import { hotelMarioDecomp } from "./hotel-mario-decomp";
+import { internationalSuperstarSoccerDeluxeIssdrecomp } from "./international-superstar-soccer-deluxe-issdrecomp";
+import { jetSetRadioFutureJsrfPcRecomp } from "./jet-set-radio-future-jsrf-pc-recomp";
+import { ridgeRacerVKamata } from "./ridge-racer-v-kamata";
+import { killerRecomped } from "./killer-recomped";
+import { killzoneShadowfallOwl } from "./killzone-shadowfall-owl";
+import { laserLordsStaticRecomp } from "./laser-lords-static-recomp";
+import { finalFantasyViiLifestream } from "./final-fantasy-vii-lifestream";
+import { legendOfManaNative } from "./legend-of-mana-native";
+import { kingSFieldTheAncientCityLuxAntiqua } from "./king-s-field-the-ancient-city-lux-antiqua";
+import { marioParty7Vyzroh } from "./mario-party-7-vyzroh";
+import { exciteTruckNiceCrash } from "./excite-truck-nice-crash";
+import { theLegendOfZeldaOcarina1 } from "./the-legend-of-zelda-ocarina1";
+import { theLegendOfZeldaOcarinaOfTime3dSariaui } from "./the-legend-of-zelda-ocarina-of-time-3d-sariaui";
+import { theOrder1886Lxnis } from "./the-order-1886-lxnis";
+import { persona3Fes } from "./persona-3-fes";
+import { parappaTheRapper2 } from "./parappa-the-rapper-2";
+import { marioParty9Party9recomp } from "./mario-party-9-party9recomp";
+import { theLegendOfZeldaPhantomHourglassPhPcRecomp } from "./the-legend-of-zelda-phantom-hourglass-ph-pc-recomp";
+import { pokemonCrystalPokecrystalPc } from "./pokemon-crystal-pokecrystal-pc";
+import { pokemonEmeraldPokeemeraldPc } from "./pokemon-emerald-pokeemerald-pc";
+import { pokemonGoldPokegoldPc } from "./pokemon-gold-pokegold-pc";
+import { pokemonPlatinumPokeplatinumPc } from "./pokemon-platinum-pokeplatinum-pc";
+import { pokemonRedPokeredPc } from "./pokemon-red-pokered-pc";
+import { pokemonYellowPokeyellowPc } from "./pokemon-yellow-pokeyellow-pc";
+import { princeOfPersiaTheSandsOfTime } from "./prince-of-persia-the-sands-of-time";
+import { medalOfHonorFrontlineXboxRecomp } from "./medal-of-honor-frontline-xbox-recomp";
+import { xenosagaEpisodeIDerWilleZurMachtProjectZohar } from "./xenosaga-episode-i-der-wille-zur-macht-project-zohar";
+import { luigiSMansionPs5Luigismansion } from "./luigi-s-mansion-ps5-luigismansion";
+import { sonicAndTheBlackKnightRecomparch } from "./sonic-and-the-black-knight-recomparch";
+import { ratchetAndClankOnPc } from "./ratchet-and-clank-on-pc";
+import { saintsRowXexRecomp } from "./saints-row-xex-recomp";
+import { sakuraWarsPs4rtWindowsPort } from "./sakura-wars-ps4rt-windows-port";
+import { marioParty8SaltoSRecomps } from "./mario-party-8-salto-s-recomps";
+import { shinMegamiTenseiIvMikado } from "./shin-megami-tensei-iv-mikado";
+import { superMario3dLandSm3dlNx } from "./super-mario-3d-land-sm3dl-nx";
+import { superMarioBros3Smb3 } from "./super-mario-bros-3-smb3";
+import { soulBlazerRecomp } from "./soul-blazer-recomp";
+import { splatoonSplatquest } from "./splatoon-splatquest";
+import { wiiSportsSportsrecomp } from "./wii-sports-sportsrecomp";
+import { spyroYearOfTheDragon } from "./spyro-year-of-the-dragon";
+import { sunsetRidersPcPort } from "./sunset-riders-pc-port";
+import { wweSmackdownVsRaw2009Svr2009rewrite } from "./wwe-smackdown-vs-raw-2009-svr2009rewrite";
+import { syphonFilteredRecomp } from "./syphon-filtered-recomp";
+import { tekken3NativePcPort } from "./tekken-3-native-pc-port";
+import { tekken6XexRecomp } from "./tekken-6-xex-recomp";
+import { tenkaichi3TagTeamDecomp } from "./tenkaichi-3-tag-team-decomp";
+import { pilotwings64Thermic64Recompiled } from "./pilotwings-64-thermic64-recompiled";
+import { raymanAld3baran } from "./rayman-ald3baran";
+import { syphonFilter3RecompThypirate } from "./syphon-filter-3-recomp-thypirate";
+import { tokyoJungleRecomp } from "./tokyo-jungle-recomp";
+import { torchlightRecompiled } from "./torchlight-recompiled";
+import { ultraInstinctTears } from "./ultra-instinct-tears";
+import { virtuaRacingLinkedForPsVita } from "./virtua-racing-linked-for-ps-vita";
+import { virtuaRacingVrComplete } from "./virtua-racing-vr-complete";
+import { princeOfPersiaWarriorWithin } from "./prince-of-persia-warrior-within";
+import { spiderMan2Webbug2 } from "./spider-man-2-webbug-2";
+import { wiiPlayWiisportsWiiplayQilinrecomp } from "./wii-play-wiisports-wiiplay-qilinrecomp";
+import { yakuzaDeadSoulsRecompIvanbarbosafilho } from "./yakuza-dead-souls-recomp-ivanbarbosafilho";
+import { yuGiOhTheDuelistsOfTheRoses } from "./yu-gi-oh-the-duelists-of-the-roses";
+import { xenogearsProjectZenogias } from "./xenogears-project-zenogias";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9043,4 +9154,115 @@ export const portCases: Port[] = [
   theKingOfFighters98Kof98Recomp,
   sonicRidersTurbulence,
   yoIslandSnesRecomp,
+  deadOrAlive3Shizzo3,
+  fifaStreet3PcPort,
+  princeOfPersiaTheForgottenSandsForgottensands,
+  forzaMotorsportRedlineRecompiled,
+  port18WheelerAmericanProTruckerQilinRecomp,
+  grandTheftAutoVGtavNx,
+  grandTheftAutoSanAndreasPs2Recompiled,
+  marioKartWorldPortworldPs5,
+  maximoVsArmyOfZinMaximoRex,
+  deadOrAliveXtremeBeachVolleyballShizzox,
+  godOfWarCollectionAndroid,
+  kingSFieldVerdite2,
+  kingSFieldIiVerdite3,
+  ratchetClankGoingCommandoRacRs2,
+  residentEvilDeadAimPcPort,
+  donkeyKongCountryReturnsHdCountryBox,
+  perfectDarkZeroRestored,
+  theLegendOfZeldaALinkBetweenWorldsALinkBetweenScreens,
+  theLegendOfZeldaOcarinaOfTimeSwitch2Nx2navi2,
+  jakAndDaxterThePrecursorLegacyPrecursor,
+  klonoaEmpireOfDreamsDecomp,
+  superMario3dLand3dnewland,
+  alexKiddInMiracleWorldAkmw40,
+  digimonRumbleArenaAoxzh,
+  armsDesktopAndVr,
+  bayonetta2Bayo2Ps5Recomp,
+  bayonetta3Ps5Recomp,
+  espRaDeCapslock4284,
+  catherineFullBodySaulob,
+  capcomVsSnk2Cvs2Decomp,
+  dinoCrisisModernEdition,
+  dissidia012PcSynvdev,
+  deadOrAlive2UltimateDoa2uNativePcPort,
+  donkeyKongArcadePcPort,
+  dragonBallZInfiniteWorld,
+  dreamTeamPc,
+  eatLeadTheReturnOfMattHazardEatleadrecomp,
+  engageRecomp,
+  fateUcRecomp,
+  finalFantasyViiFf73ds,
+  finalFantasyMysticQuest,
+  fuzionFrenzyFuzionfrenzyNx,
+  gauntletLegendsWindows,
+  gauntletDarkLegacyArcadeEnhanced,
+  geometryWarsRetroEvolved2Online,
+  godOfWarCollectionPc,
+  halfLife2Hl2xbe,
+  halo3Odst,
+  monsterHunter4UltimateHeavenfallForAndroid,
+  projectHorizons,
+  hotelMarioDecomp,
+  internationalSuperstarSoccerDeluxeIssdrecomp,
+  jetSetRadioFutureJsrfPcRecomp,
+  ridgeRacerVKamata,
+  killerRecomped,
+  killzoneShadowfallOwl,
+  laserLordsStaticRecomp,
+  finalFantasyViiLifestream,
+  legendOfManaNative,
+  kingSFieldTheAncientCityLuxAntiqua,
+  marioParty7Vyzroh,
+  exciteTruckNiceCrash,
+  theLegendOfZeldaOcarina1,
+  theLegendOfZeldaOcarinaOfTime3dSariaui,
+  theOrder1886Lxnis,
+  persona3Fes,
+  parappaTheRapper2,
+  marioParty9Party9recomp,
+  theLegendOfZeldaPhantomHourglassPhPcRecomp,
+  pokemonCrystalPokecrystalPc,
+  pokemonEmeraldPokeemeraldPc,
+  pokemonGoldPokegoldPc,
+  pokemonPlatinumPokeplatinumPc,
+  pokemonRedPokeredPc,
+  pokemonYellowPokeyellowPc,
+  princeOfPersiaTheSandsOfTime,
+  medalOfHonorFrontlineXboxRecomp,
+  xenosagaEpisodeIDerWilleZurMachtProjectZohar,
+  luigiSMansionPs5Luigismansion,
+  sonicAndTheBlackKnightRecomparch,
+  ratchetAndClankOnPc,
+  saintsRowXexRecomp,
+  sakuraWarsPs4rtWindowsPort,
+  marioParty8SaltoSRecomps,
+  shinMegamiTenseiIvMikado,
+  superMario3dLandSm3dlNx,
+  superMarioBros3Smb3,
+  soulBlazerRecomp,
+  splatoonSplatquest,
+  wiiSportsSportsrecomp,
+  spyroYearOfTheDragon,
+  sunsetRidersPcPort,
+  wweSmackdownVsRaw2009Svr2009rewrite,
+  syphonFilteredRecomp,
+  tekken3NativePcPort,
+  tekken6XexRecomp,
+  tenkaichi3TagTeamDecomp,
+  pilotwings64Thermic64Recompiled,
+  raymanAld3baran,
+  syphonFilter3RecompThypirate,
+  tokyoJungleRecomp,
+  torchlightRecompiled,
+  ultraInstinctTears,
+  virtuaRacingLinkedForPsVita,
+  virtuaRacingVrComplete,
+  princeOfPersiaWarriorWithin,
+  spiderMan2Webbug2,
+  wiiPlayWiisportsWiiplayQilinrecomp,
+  yakuzaDeadSoulsRecompIvanbarbosafilho,
+  yuGiOhTheDuelistsOfTheRoses,
+  xenogearsProjectZenogias,
 ];

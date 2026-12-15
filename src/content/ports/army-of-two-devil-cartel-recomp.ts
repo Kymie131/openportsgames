@@ -14,7 +14,7 @@ export const armyOfTwoDevilCartelRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.6", date: "2026-11-24" },
+  release: { version: "1.7", date: "2026-12-12" },
   sources: ["https://github.com/BrewSparrow/ArmyOfTwoTDC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const armyOfTwoDevilCartelRecomp: Port = {
     "Static recompilation of the Xbox 360 game for Windows. Requires your own copy of the game.",
   notesEs:
     "Recompilación estática del juego de Xbox 360 para Windows. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c4/ArmyOfTwo3.jpg",
     alt: "Army of Two: The Devil's Cartel (box art)",
     credit: "Wikipedia",

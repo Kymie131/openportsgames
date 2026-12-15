@@ -19,8 +19,8 @@ export const tinyToonAcmeAllStarsNative: Port = {
   ],
   "status": "stable",
   "release": {
-    "version": "1.0.0",
-    "date": "2026-11-04"
+    "version": "1.1.0",
+    "date": "2026-12-02"
   },
   "sources": [
     "https://github.com/rafarvns/Tiny-Toon-Acme-All-Stars---Native"

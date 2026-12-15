@@ -25,7 +25,7 @@ export const magicalTetrisChallengeN64MtcRecompDepressobbq: Port = {
   summaryEs: "Magical Tetris Challenge es un videojuego de puzles de 1998 publicado por Capcom para Nintendo 64.",
   notes: "Fan-made source port of Magical Tetris Challenge. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Magical Tetris Challenge. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bc/Magical_Tetris_Challenge_arcade_flyer.jpg",
     alt: "Magical Tetris Challenge (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const hackInfectionPineyApplesToyz: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-12-06" },
+  release: { version: "0.1.14", date: "2026-12-13" },
   sources: ["https://github.com/Toyz/piney_apples"],
   license: { spdx: "Apache-2.0" },
   verified: false,

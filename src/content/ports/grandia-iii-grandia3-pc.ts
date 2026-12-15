@@ -14,7 +14,7 @@ export const grandiaIiiGrandia3Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.11", date: "2026-12-07" },
+  release: { version: "1.0.12", date: "2026-12-09" },
   sources: ["https://github.com/GranasSabre/Grandia3-OpenSkies"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const grandiaIiiGrandia3Pc: Port = {
   summaryEs: "Grandia III es un videojuego de rol de 2005 publicado por Square Enix para PlayStation 2.",
   notes: "Fan-made source port of Grandia III. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Grandia III. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Grandia_3.jpg",
     alt: "Grandia III (box art)",
     credit: "Wikipedia",

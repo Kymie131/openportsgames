@@ -19,8 +19,8 @@ export const rollAwayPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2.7.0",
-    "date": "2026-10-30"
+    "version": "2.8.0",
+    "date": "2026-11-09"
   },
   "sources": [
     "https://github.com/Bitsandbreakpoints/roll-away-psx-pc-recomp"

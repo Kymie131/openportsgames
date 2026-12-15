@@ -20,8 +20,8 @@ export const resogunRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.6",
-    "date": "2026-11-09"
+    "version": "0.15",
+    "date": "2026-11-17"
   },
   "sources": [
     "https://github.com/rcostanza/resogun-recomp"

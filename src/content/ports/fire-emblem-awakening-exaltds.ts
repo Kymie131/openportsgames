@@ -25,7 +25,7 @@ export const fireEmblemAwakeningExaltds: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/44/Fire_Emblem_Awakening_box_art.png",
     alt: "Fire Emblem Awakening (box art)",
     credit: "Wikipedia",

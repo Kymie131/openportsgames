@@ -26,7 +26,7 @@ export const secretOfEvermoreEvertopia: Port = {
   summaryEs: "Secret of Evermore es un videojuego de rol de 1995 publicado por Square para Super Nintendo.",
   notes: "Fan-made recompilation of Secret of Evermore. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Secret of Evermore. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Secret_of_Evermore.jpg",
     alt: "Secret of Evermore (box art)",
     credit: "Wikipedia",

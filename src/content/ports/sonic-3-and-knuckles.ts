@@ -14,7 +14,7 @@ export const Sonic3AndKnuckles: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.8.1", date: "2026-11-11" },
+  release: { version: "0.8.24", date: "2026-12-05" },
   sources: ["https://github.com/mstan/Sonic3AndKnucklesRecomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

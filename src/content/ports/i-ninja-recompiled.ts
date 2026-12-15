@@ -14,7 +14,7 @@ export const iNinjaRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-12-04" },
+  release: { version: "1.3.0", date: "2026-12-13" },
   sources: ["https://github.com/jeremybris/I-Ninja-Recompiled"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const iNinjaRecompiled: Port = {
   summaryEs: "I-Ninja es un videojuego de plataformas de 2003 publicado por Namco para Xbox.",
   notes: "Fan-made recompilation of I-Ninja. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de I-Ninja. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/53/I-Ninja.jpg",
     alt: "I-Ninja (box art)",
     credit: "Wikipedia",

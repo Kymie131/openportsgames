@@ -14,7 +14,7 @@ export const karpur: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.8", date: "2026-11-15" },
+  release: { version: "0.4.6.10", date: "2026-12-04" },
   sources: ["https://github.com/Grunttanamo/KarPur"],
   license: { spdx: "MIT" },
   verified: false,

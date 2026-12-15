@@ -14,7 +14,7 @@ export const starWarsBattlefrontRenegadeSquadronPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.9.1", date: "2026-10-28" },
+  release: { version: "0.9.2", date: "2026-11-26" },
   sources: ["https://github.com/GTTeancum/StarWars-RenegadeSquadron-PC"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

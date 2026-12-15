@@ -14,7 +14,7 @@ export const sonicRAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.3.1", date: "2026-10-21" },
+  release: { version: "1.3.2", date: "2026-11-21" },
   sources: ["https://github.com/ZinexDa/sonic-r-android"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

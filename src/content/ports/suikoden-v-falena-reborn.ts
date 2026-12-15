@@ -14,7 +14,7 @@ export const suikodenVFalenaReborn: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-05" },
+  release: { version: "0.6.0", date: "2026-12-13" },
   sources: ["https://github.com/Fructose0517/falena-reborn"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const suikodenVFalenaReborn: Port = {
   summaryEs: "Suikoden V es un videojuego de rol de 2006 publicado por Konami para PlayStation 2.",
   notes: "Fan-made source port of Suikoden V. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Suikoden V. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1b/SuikodenV_cover.jpg",
     alt: "Suikoden V (box art)",
     credit: "Wikipedia",

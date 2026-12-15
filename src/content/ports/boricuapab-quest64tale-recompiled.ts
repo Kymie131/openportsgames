@@ -14,7 +14,7 @@ export const boricuapabQuest64taleRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.2", date: "2026-10-19" },
+  release: { version: "1.1.6", date: "2026-11-02" },
   sources: ["https://github.com/boricuapab/quest64tale-recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

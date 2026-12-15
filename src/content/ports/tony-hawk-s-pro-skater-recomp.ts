@@ -14,7 +14,7 @@ export const tonyHawkSProSkaterRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.3", date: "2026-09-30" },
+  release: { version: "0.1.5", date: "2026-11-15" },
   sources: ["https://github.com/alexbeavs-ps1-ports/tony-hawk-s-pro-skater-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -48,9 +48,9 @@ export const tonyHawkSProSkaterRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/tony-hawk-s-pro-skater.svg",
-    alt: "Tony Hawk's Pro Skater (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tony%20Hawk's%20Pro%20Skater%20(Japan).png",
+    alt: "Tony Hawk's Pro Skater (box art)",
+    credit: "libretro",
   },
   screenshots: [
     {

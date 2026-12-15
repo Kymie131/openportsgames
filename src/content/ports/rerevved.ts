@@ -14,7 +14,7 @@ export const rerevved: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.7.1", date: "2026-11-10" },
+  release: { version: "0.8.3", date: "2026-12-08" },
   sources: ["https://github.com/ReRevvedRecomp/rerevved"],
   license: { spdx: "GPL-3.0" },
   verified: false,

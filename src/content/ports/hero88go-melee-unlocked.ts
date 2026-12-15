@@ -14,7 +14,7 @@ export const hero88goMeleeUnlocked: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.17", date: "2026-10-22" },
+  release: { version: "1.0.80", date: "2026-12-14" },
   sources: ["https://github.com/Hero88go/melee-unlocked"],
   license: { spdx: "GPL-3.0" },
   verified: false,

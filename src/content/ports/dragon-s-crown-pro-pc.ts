@@ -14,7 +14,7 @@ export const dragonSCrownProPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.7.0", date: "2026-12-03" },
+  release: { version: "2.0.0", date: "2026-12-12" },
   sources: ["https://github.com/saulob/dragons-crown-pro-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const billyHatcherAndTheGiantEggQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "ios"],
   status: "beta",
-  release: { version: "0.3.4", date: "2026-12-08" },
+  release: { version: "0.4.0", date: "2026-12-10" },
   sources: ["https://github.com/Qilin1066/BillyHatcher--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -26,7 +26,7 @@ export const billyHatcherAndTheGiantEggQilinRecomp: Port = {
   summaryEs: "Billy Hatcher and the Giant Egg es un videojuego de plataformas de 2003 publicado por Sega para GameCube.",
   notes: "Fan-made recompilation of Billy Hatcher and the Giant Egg. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Billy Hatcher and the Giant Egg. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Bill_hatch_GC.png",
     alt: "Billy Hatcher and the Giant Egg (box art)",
     credit: "Wikipedia",

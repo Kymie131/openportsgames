@@ -25,7 +25,7 @@ export const pokemonXAndYReDex: Port = {
   summaryEs: "Pokémon X and Y es un videojuego de rol de 2013 publicado por Nintendo para Nintendo 3DS.",
   notes: "Fan-made source port of Pokémon X and Y. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon X and Y. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Pokemon_X_and_Y_box_art.jpg",
     alt: "Pokémon X and Y (box art)",
     credit: "Wikipedia",

@@ -40,7 +40,7 @@ export const warcraft2Android: Port = {
       size: "77.2 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg",
     alt: "Warcraft II: Tides of Darkness (box art)",
     credit: "Wikipedia",

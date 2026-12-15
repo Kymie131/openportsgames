@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingSFieldIiVerdite3: Port = {
+  schema: "port",
+  id: "king-s-field-ii-verdite3",
+  title: "King's Field II (Verdite3)",
+  game: "King's Field II",
+  developers: ["verdite-project"],
+  publisher: "ASCII",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-11-20" },
+  sources: ["https://github.com/verdite-project/verdite3"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "King's Field II is a 1995 role-playing video game published by ASCII for PlayStation.",
+  summaryEs: "King's Field II es un videojuego de rol de 1995 publicado por ASCII para PlayStation.",
+  notes: "Fan-made source port of King's Field II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de King's Field II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/King's%20Field%20II%20(Japan)%20(PlayStation%20the%20Best)%20(Rev%201).png",
+    alt: "King's Field II (box art)",
+    credit: "libretro",
+  },
+};

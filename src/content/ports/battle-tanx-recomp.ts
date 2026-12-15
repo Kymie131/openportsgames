@@ -14,7 +14,7 @@ export const battleTanxRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.3", date: "2026-11-10" },
+  release: { version: "0.1.6", date: "2026-12-11" },
   sources: ["https://github.com/wootbeer/btrecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

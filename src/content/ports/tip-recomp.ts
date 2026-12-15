@@ -14,7 +14,7 @@ export const tipRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "ios"],
   status: "beta",
-  release: { version: "1.14.0", date: "2026-10-24" },
+  release: { version: "1.15.0", date: "2026-11-10" },
   sources: ["https://github.com/SolarCookies/TiP-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

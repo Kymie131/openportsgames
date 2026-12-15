@@ -14,7 +14,7 @@ export const bodyHarvestAdamSAntFarm: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.11.14", date: "2026-11-12" },
+  release: { version: "0.11.144", date: "2026-12-10" },
   sources: ["https://github.com/LunarLaurus/adams-ant-farm-recomp"],
   license: { spdx: "Apache-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const bodyHarvestAdamSAntFarm: Port = {
   summaryEs: "Body Harvest es un videojuego de acción y aventura de 1998 publicado por Gremlin Interactive para Nintendo 64.",
   notes: "Fan-made recompilation of Body Harvest. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Body Harvest. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Body_Harvest.jpg",
     alt: "Body Harvest (box art)",
     credit: "Wikipedia",

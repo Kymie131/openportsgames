@@ -26,7 +26,7 @@ export const starWarsKnightsOfTheOldRepublicKotorRecomp: Port = {
   summaryEs: "Star Wars: Knights of the Old Republic es un videojuego de rol de 2003 publicado por LucasArts para Xbox.",
   notes: "Fan-made recompilation of Star Wars: Knights of the Old Republic. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Star Wars: Knights of the Old Republic. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/32370/header.jpg",
     alt: "Star Wars: Knights of the Old Republic (box art)",
     credit: "Steam",

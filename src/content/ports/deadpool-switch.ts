@@ -14,7 +14,7 @@ export const deadpoolSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-19" },
+  release: { version: "1.0.3", date: "2026-12-02" },
   sources: ["https://github.com/BanhMi93P/deadpool-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

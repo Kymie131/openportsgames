@@ -26,7 +26,7 @@ export const guitarHeroIiGh2Recomp: Port = {
   summaryEs: "Guitar Hero II es un videojuego de música de 2006 publicado por Activision para PlayStation 2.",
   notes: "Fan-made source port of Guitar Hero II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Guitar Hero II. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/83/Guitar_Hero_II.jpg",
     alt: "Guitar Hero II (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const prototypeSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-10-16" },
+  release: { version: "1.5.0", date: "2026-11-28" },
   sources: ["https://github.com/fungalspores/prototype-switch"],
   license: { spdx: "GPL-3.0" },
   verified: false,

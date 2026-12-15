@@ -25,7 +25,7 @@ export const skate35c8: Port = {
   summaryEs: "Skate 3 es un videojuego de deportes de 2010 publicado por Electronic Arts para Xbox 360.",
   notes: "Fan-made source port of Skate 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Skate 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/84/Skate-3-Boxart.jpg",
     alt: "Skate 3 (box art)",
     credit: "Wikipedia",

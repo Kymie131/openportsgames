@@ -14,7 +14,7 @@ export const hpCosXboxRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-11-05" },
+  release: { version: "0.4.2", date: "2026-11-18" },
   sources: ["https://github.com/MiddleDucky/HP-COS-Xbox-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

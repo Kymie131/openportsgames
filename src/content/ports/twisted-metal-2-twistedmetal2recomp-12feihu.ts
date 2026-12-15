@@ -25,7 +25,7 @@ export const twistedMetal2Twistedmetal2recomp12feihu: Port = {
   summaryEs: "Twisted Metal 2 es un videojuego de acción y aventura de 1996 publicado por Sony Computer Entertainment para PlayStation.",
   notes: "Fan-made source port of Twisted Metal 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Twisted Metal 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/dd/Twisted_Metal_2.jpg",
     alt: "Twisted Metal 2 (box art)",
     credit: "Wikipedia",

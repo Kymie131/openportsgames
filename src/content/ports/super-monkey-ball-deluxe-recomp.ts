@@ -19,8 +19,8 @@ export const superMonkeyBallDeluxeRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.4.0",
-    "date": "2026-11-07"
+    "version": "1.1.0",
+    "date": "2026-12-13"
   },
   "sources": [
     "https://github.com/timftw21/smbd-recompilation"

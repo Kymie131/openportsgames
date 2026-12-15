@@ -14,7 +14,7 @@ export const aegisWingXblaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9", date: "2026-11-10" },
+  release: { version: "0.9.2", date: "2026-12-09" },
   sources: ["https://github.com/CaiusCodes/Aegis-Wing-XBLA-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

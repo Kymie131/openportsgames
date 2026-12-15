@@ -14,7 +14,7 @@ export const diegodediosAlienrerecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.6", date: "2026-10-23" },
+  release: { version: "0.2.2", date: "2026-11-25" },
   sources: ["https://github.com/DiegoDeDios/AlienReRecomp"],
   license: { spdx: "MIT" },
   verified: false,

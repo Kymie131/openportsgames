@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyViiLifestream: Port = {
+  schema: "port",
+  id: "final-fantasy-vii-lifestream",
+  title: "Final Fantasy VII (lifestream)",
+  game: "Final Fantasy VII",
+  developers: ["kozanryusui"],
+  publisher: "Square",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-12-10" },
+  sources: ["https://github.com/kozanryusui/lifestream"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Final Fantasy VII is a 1997 role-playing video game published by Square for PlayStation.",
+  summaryEs: "Final Fantasy VII es un videojuego de rol de 1997 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Final Fantasy VII. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Final Fantasy VII. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Final_Fantasy_VII_Box_Art.jpg",
+    alt: "Final Fantasy VII (box art)",
+    credit: "Wikipedia",
+  },
+};

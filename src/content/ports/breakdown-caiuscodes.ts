@@ -14,7 +14,7 @@ export const breakdownCaiuscodes: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.1", date: "2026-12-07" },
+  release: { version: "0.8.2", date: "2026-12-12" },
   sources: ["https://github.com/CaiusCodes/Breakdown-Xbox-PC-Recomp"],
   license: { spdx: "MIT" },
   verified: false,

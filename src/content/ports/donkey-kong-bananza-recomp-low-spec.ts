@@ -14,7 +14,7 @@ export const donkeyKongBananzaRecompLowSpec: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.3", date: "2026-12-06" },
+  release: { version: "1.3.4", date: "2026-12-10" },
   sources: ["https://github.com/evolis-game/donkey-kong-bananza-pc-lowspec"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const donkeyKongBananzaRecompLowSpec: Port = {
   summaryEs: "Donkey Kong Bananza es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made source port of Donkey Kong Bananza. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Bananza. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/01/Donkey_Kong_Bananza_updated_box_art.png",
     alt: "Donkey Kong Bananza (box art)",
     credit: "Wikipedia",

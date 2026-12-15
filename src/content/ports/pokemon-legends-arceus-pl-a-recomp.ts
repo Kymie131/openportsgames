@@ -25,7 +25,7 @@ export const pokemonLegendsArceusPlARecomp: Port = {
   summaryEs: "Pokémon Legends: Arceus es un videojuego de rol de 2022 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Pokémon Legends: Arceus. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Legends: Arceus. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
     alt: "Pokémon Legends: Arceus (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const castlevaniaHarmonyOfDespairHarmonyrecomp: Port = {
   summaryEs: "Castlevania: Harmony of Despair es un videojuego de acción y aventura de 2010 publicado por Konami para Xbox 360.",
   notes: "Fan-made recompilation of Castlevania: Harmony of Despair. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Castlevania: Harmony of Despair. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/ce/CastlevaniaHarmonyofDespair.png",
     alt: "Castlevania: Harmony of Despair (box art)",
     credit: "Wikipedia",

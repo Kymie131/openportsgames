@@ -25,7 +25,7 @@ export const carsRaceORamaRecompiled: Port = {
   summaryEs: "Cars Race-O-Rama es un videojuego de carreras de 2009 publicado por THQ para Xbox 360.",
   notes: "Fan-made recompilation of Cars Race-O-Rama. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Cars Race-O-Rama. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/44/Cars_Race-O-Rama.jpg",
     alt: "Cars Race-O-Rama (box art)",
     credit: "Wikipedia",

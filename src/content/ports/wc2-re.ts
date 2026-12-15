@@ -46,7 +46,7 @@ export const Wc2Re: Port = {
       size: "7.7 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e3/Warcraft-2-Tides-Of-Darkness-Pc.jpg",
     alt: "Warcraft II: Tides of Darkness (box art)",
     credit: "Wikipedia",

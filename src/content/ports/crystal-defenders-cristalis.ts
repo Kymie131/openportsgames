@@ -14,7 +14,7 @@ export const crystalDefendersCristalis: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.11.2", date: "2026-11-02" },
+  release: { version: "1.11.4", date: "2026-12-02" },
   sources: ["https://github.com/Claudio5702/Cristalis"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

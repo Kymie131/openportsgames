@@ -14,7 +14,7 @@ export const godOfWarIiiRemasteredGow3rehooked: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.3.1-alpha", date: "2026-11-30" },
+  release: { version: "0.4.0-beta", date: "2026-12-11" },
   sources: ["https://github.com/cuesta4/GOW3rehooked"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

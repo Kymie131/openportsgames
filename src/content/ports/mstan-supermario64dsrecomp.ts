@@ -14,7 +14,7 @@ export const mstanSupermario64dsrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.3", date: "2026-08-15" },
+  release: { version: "0.0.5", date: "2026-12-06" },
   sources: ["https://github.com/mstan/supermario64dsrecomp"],
   license: { spdx: "MIT" },
   verified: false,

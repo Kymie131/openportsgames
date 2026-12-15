@@ -20,8 +20,8 @@ export const odinSphereLeifthrasirPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.2.3",
-    "date": "2026-11-04"
+    "version": "0.3.0",
+    "date": "2026-11-19"
   },
   "sources": [
     "https://github.com/saulob/odin-sphere-leifthrasir-pc"

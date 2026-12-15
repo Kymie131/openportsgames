@@ -14,7 +14,7 @@ export const promethendevWwe13Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.5", date: "2026-10-13" },
+  release: { version: "1.7.0", date: "2026-11-23" },
   sources: ["https://github.com/PromethenDev/wwe13-recomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

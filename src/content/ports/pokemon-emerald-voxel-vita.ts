@@ -14,7 +14,7 @@ export const pokemonEmeraldVoxelVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "1.02", date: "2026-11-18" },
+  release: { version: "1.03", date: "2026-11-25" },
   sources: ["https://github.com/Arfatnaik0/CLN-Pokemon-emerald-voxel-psvita"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

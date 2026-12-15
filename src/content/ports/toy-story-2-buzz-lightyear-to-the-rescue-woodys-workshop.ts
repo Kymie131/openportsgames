@@ -25,7 +25,7 @@ export const toyStory2BuzzLightyearToTheRescueWoodysWorkshop: Port = {
   summaryEs: "Toy Story 2: Buzz Lightyear to the Rescue es un videojuego de plataformas de 1999 publicado por Activision para Nintendo 64.",
   notes: "Fan-made recompilation of Toy Story 2: Buzz Lightyear to the Rescue. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Toy Story 2: Buzz Lightyear to the Rescue. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Buzz_Lightyear_to_the_Rescue_art.png",
     alt: "Toy Story 2: Buzz Lightyear to the Rescue (box art)",
     credit: "Wikipedia",

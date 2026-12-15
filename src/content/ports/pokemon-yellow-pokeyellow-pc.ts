@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonYellowPokeyellowPc: Port = {
+  schema: "port",
+  id: "pokemon-yellow-pokeyellow-pc",
+  title: "Pokemon Yellow (Pokeyellow Pc)",
+  game: "Pokemon Yellow",
+  developers: ["Pokemon-PC"],
+  publisher: "Nintendo",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.09", date: "2026-12-09" },
+  sources: ["https://github.com/Pokemon-PC/pokeyellow-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Game Boy Color"],
+  summary: "Pokemon Yellow is a 1998 role-playing video game published by Nintendo for Game Boy Color.",
+  summaryEs: "Pokemon Yellow es un videojuego de rol de 1998 publicado por Nintendo para Game Boy Color.",
+  notes: "Fan-made source port of Pokemon Yellow. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Yellow. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-yellow.svg",
+    alt: "Pokemon Yellow (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

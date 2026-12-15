@@ -14,7 +14,7 @@ export const hyruleWarriorsAgeOfImprisonmentAgeOfDecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-12-06" },
+  release: { version: "0.4.4", date: "2026-12-13" },
   sources: ["https://github.com/iCosiSenpai/age-of-decomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -26,7 +26,7 @@ export const hyruleWarriorsAgeOfImprisonmentAgeOfDecomp: Port = {
   summaryEs: "Hyrule Warriors: Age of Imprisonment es un videojuego de acción y aventura de 2025 publicado por Nintendo para Nintendo Switch 2.",
   notes: "Fan-made recompilation of Hyrule Warriors: Age of Imprisonment. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Hyrule Warriors: Age of Imprisonment. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/82/HyruleWarriors-AgeOfImprisonment-KeyArt.png",
     alt: "Hyrule Warriors: Age of Imprisonment (box art)",
     credit: "Wikipedia",

@@ -25,7 +25,7 @@ export const castlevaniaSymphonyOfTheNightSotnDecomp: Port = {
   summaryEs: "Castlevania: Symphony of the Night es un videojuego de acción y aventura de 1997 publicado por Konami para PlayStation.",
   notes: "Fan-made source port of Castlevania: Symphony of the Night. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Castlevania: Symphony of the Night. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/cf/Castlevania_SOTN_PAL.jpg",
     alt: "Castlevania: Symphony of the Night (box art)",
     credit: "Wikipedia",

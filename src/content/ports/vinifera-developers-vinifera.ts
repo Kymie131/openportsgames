@@ -30,7 +30,7 @@ export const viniferaDevelopersVinifera: Port = {
       size: "24.2 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/be/Cncts-win-cover.jpg",
     alt: "Command & Conquer: Tiberian Sun (box art)",
     credit: "Wikipedia",

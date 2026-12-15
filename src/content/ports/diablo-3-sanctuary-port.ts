@@ -14,7 +14,7 @@ export const diablo3SanctuaryPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.7.7", date: "2026-11-27" },
+  release: { version: "0.7.9", date: "2026-12-09" },
   sources: ["https://github.com/CaduGimenes/SanctuaryPort"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -29,7 +29,7 @@ export const diablo3SanctuaryPort: Port = {
     "Native PC port of the PS4 Ultimate Evil Edition with local co-op for four players. Requires your own copy of the game.",
   notesEs:
     "Port nativo para PC de la Ultimate Evil Edition de PS4 con cooperativo local para cuatro jugadores. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a2/Diablo_III_RoS_Cover.jpg",
     alt: "Diablo III: Reaper of Souls (box art)",
     credit: "Wikipedia",

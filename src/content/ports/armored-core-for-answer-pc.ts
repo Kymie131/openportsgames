@@ -14,7 +14,7 @@ export const armoredCoreForAnswerPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.5", date: "2026-11-04" },
+  release: { version: "0.7.6", date: "2026-11-14" },
   sources: ["https://github.com/SulphurS16/ACFA-Port"],
   license: { spdx: "MIT" },
   verified: false,

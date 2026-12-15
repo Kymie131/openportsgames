@@ -14,7 +14,7 @@ export const f1ChampionshipEditionRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.1", date: "2026-11-29" },
+  release: { version: "0.7", date: "2026-12-13" },
   sources: ["https://github.com/mauricristiano95-hub/F1_CE_PS3"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const f1ChampionshipEditionRecomp: Port = {
     "Static recompilation of the PS3 game for modern Windows systems. Requires your own copy of the game.",
   notesEs:
     "Recompilación estática del juego de PS3 para sistemas Windows modernos. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Formula_One_Championship_Edition.jpg",
     alt: "Formula One Championship Edition (box art)",
     credit: "Wikipedia",

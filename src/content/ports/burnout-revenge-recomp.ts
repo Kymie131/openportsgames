@@ -14,7 +14,7 @@ export const burnoutRevengeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.4.10", date: "2026-11-01" },
+  release: { version: "0.4.19", date: "2026-11-23" },
   sources: ["https://github.com/shipa-2/Xerenge"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

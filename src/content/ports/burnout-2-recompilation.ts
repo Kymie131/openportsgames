@@ -14,7 +14,7 @@ export const burnout2Recompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "stable",
-  release: { version: "1.7", date: "2026-10-19" },
+  release: { version: "1.17.0", date: "2026-12-12" },
   sources: ["https://github.com/timftw21/burnout2-recompilation"],
   license: { spdx: "MIT" },
   verified: false,

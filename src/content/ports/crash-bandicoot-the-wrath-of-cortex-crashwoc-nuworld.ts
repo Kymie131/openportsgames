@@ -14,7 +14,7 @@ export const crashBandicootTheWrathOfCortexCrashwocNuworld: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.11.2", date: "2026-12-06" },
+  release: { version: "0.11.3", date: "2026-12-11" },
   sources: ["https://github.com/denzi-gh/crashwoc-nuworld"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const crashBandicootTheWrathOfCortexCrashwocNuworld: Port = {
   summaryEs: "Crash Bandicoot: The Wrath of Cortex es un videojuego de plataformas de 2001 publicado por Unknown para PlayStation 2.",
   notes: "Fan-made source port of Crash Bandicoot: The Wrath of Cortex. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Crash Bandicoot: The Wrath of Cortex. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/e/e9/Wrathofcortex_boxart.jpg",
     alt: "Crash Bandicoot: The Wrath of Cortex (box art)",
     credit: "Wikipedia",

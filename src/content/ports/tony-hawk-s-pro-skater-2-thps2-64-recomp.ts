@@ -25,7 +25,7 @@ export const tonyHawkSProSkater2Thps264Recomp: Port = {
   summaryEs: "Tony Hawk's Pro Skater 2 es un videojuego de deportes de 2000 publicado por Activision para Nintendo 64.",
   notes: "Fan-made recompilation of Tony Hawk's Pro Skater 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Tony Hawk's Pro Skater 2. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/41/Tony_Hawk%27s_Pro_Skater_2_cover.png",
     alt: "Tony Hawk's Pro Skater 2 (box art)",
     credit: "Wikipedia",

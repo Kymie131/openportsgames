@@ -10,7 +10,7 @@ export const StarfoxRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.3.2", date: "2026-10-18" },
+  release: { version: "0.3.4", date: "2026-12-09" },
   sources: ["https://github.com/mstan/StarFoxSNESRecomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

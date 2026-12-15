@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongCountryReturnsHdCountryBox: Port = {
+  schema: "port",
+  id: "donkey-kong-country-returns-hd-country-box",
+  title: "Donkey Kong Country Returns HD (Country-Box)",
+  game: "Donkey Kong Country Returns HD",
+  developers: ["zWalt01"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "1.0.12", date: "2026-12-12" },
+  sources: ["https://github.com/zWalt01/Country-Box"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Donkey Kong Country Returns HD is a 2025 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Donkey Kong Country Returns HD es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Donkey Kong Country Returns HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country Returns HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country-returns-hd.svg",
+    alt: "Donkey Kong Country Returns HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

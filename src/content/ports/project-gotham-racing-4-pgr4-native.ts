@@ -25,7 +25,7 @@ export const projectGothamRacing4Pgr4Native: Port = {
   summaryEs: "Project Gotham Racing 4 es la secuela del juego lanzado para Xbox 360, Project Gotham Racing 3.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/88/PGR4boxart.jpg",
     alt: "Project Gotham Racing 4 (box art)",
     credit: "Wikipedia",

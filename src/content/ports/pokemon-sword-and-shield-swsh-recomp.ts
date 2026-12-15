@@ -25,7 +25,7 @@ export const pokemonSwordAndShieldSwshRecomp: Port = {
   summaryEs: "Pokémon Sword es un videojuego de rol publicado por Nintendo en 2019.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/fa/Pok%C3%A9mon_Sword_and_Shield.jpg",
     alt: "Pokémon Sword and Shield (box art)",
     credit: "Wikipedia",

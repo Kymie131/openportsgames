@@ -35,7 +35,7 @@ export const wargusWar1gus: Port = {
       size: "41.0 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png",
     alt: "Warcraft: Orcs & Humans (box art)",
     credit: "Wikipedia",

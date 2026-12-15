@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const torchlightRecompiled: Port = {
+  schema: "port",
+  id: "torchlight-recompiled",
+  title: "Torchlight Recompiled",
+  game: "Torchlight",
+  developers: ["retrogameworld"],
+  publisher: "Unknown",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2", date: "2026-11-30" },
+  sources: ["https://github.com/retrogameworld/TorchlightRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Torchlight is a 2009 role-playing video game published by Unknown for Xbox 360.",
+  summaryEs: "Torchlight es un videojuego de rol de 2009 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made source port of Torchlight. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Torchlight. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/41500/header.jpg",
+    alt: "Torchlight (box art)",
+    credit: "Steam",
+  },
+};

@@ -19,8 +19,8 @@ export const nightmareBeforeChristmasOogieRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.3.0-hfr-test4",
-    "date": "2026-11-09"
+    "version": "0.3.1",
+    "date": "2026-11-14"
   },
   "sources": [
     "https://github.com/Pallypots/ProjectOogie"

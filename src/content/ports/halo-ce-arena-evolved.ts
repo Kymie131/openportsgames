@@ -14,7 +14,7 @@ export const haloCeArenaEvolved: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0-rc11.2", date: "2026-12-07" },
+  release: { version: "1.0.0-rc12", date: "2026-12-12" },
   sources: ["https://github.com/PeterRichardsonGolf/Halo-CE-Arena-Evolved"],
   license: { spdx: "AGPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const haloCeArenaEvolved: Port = {
   summaryEs: "Halo: Combat Evolved es un videojuego de disparos de 2001 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of Halo: Combat Evolved. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Halo: Combat Evolved. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/80/Halo_-_Combat_Evolved_%28XBox_version_-_box_art%29.jpg",
     alt: "Halo: Combat Evolved (box art)",
     credit: "Wikipedia",

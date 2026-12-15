@@ -14,7 +14,7 @@ export const starWarsRogueSquadronRoguesquadronrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-27" },
+  release: { version: "1.0.2", date: "2026-12-10" },
   sources: ["https://github.com/Imadynamo/RogueSquadronRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const starWarsRogueSquadronRoguesquadronrecomp: Port = {
   summaryEs: "Star Wars: Rogue Squadron es un videojuego de acción y aventura de 1998 publicado por LucasArts para Nintendo 64.",
   notes: "Fan-made source port of Star Wars: Rogue Squadron. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Star Wars: Rogue Squadron. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Star-wars-rogue-squadron.jpg",
     alt: "Star Wars: Rogue Squadron (box art)",
     credit: "Wikipedia",

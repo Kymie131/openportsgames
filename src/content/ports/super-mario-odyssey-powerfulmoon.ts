@@ -14,7 +14,7 @@ export const superMarioOdysseyPowerfulmoon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1.1", date: "2026-11-20" },
+  release: { version: "1.4.4.1", date: "2026-12-13" },
   sources: ["https://github.com/yngvifreyr1810/PowerfulMoon"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const superMarioOdysseyPowerfulmoon: Port = {
   summaryEs: "Super Mario Odyssey es un videojuego de plataformas de 2017 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made source port of Super Mario Odyssey. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Super Mario Odyssey. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg",
     alt: "Super Mario Odyssey (box art)",
     credit: "Wikipedia",

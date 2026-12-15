@@ -14,7 +14,7 @@ export const hossezFifaWorldCup2014Recompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.8", date: "2026-10-22" },
+  release: { version: "0.3.2", date: "2026-11-25" },
   sources: ["https://github.com/HossEz/fifa-world-cup-2014-recompiled"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

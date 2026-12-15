@@ -14,7 +14,7 @@ export const wetRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.6", date: "2026-11-05" },
+  release: { version: "2.1", date: "2026-12-08" },
   sources: ["https://github.com/nikolaygorb/WetRecomp"],
   license: { spdx: "MIT" },
   verified: false,

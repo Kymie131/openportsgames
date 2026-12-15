@@ -14,7 +14,7 @@ export const dragonBallZBurstLimitRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.3-alpha", date: "2026-10-27" },
+  release: { version: "0.8.4", date: "2026-12-09" },
   sources: ["https://github.com/iExplosiveRage/DBZ-Burst-Limit-Recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKartWorldPortworldPs5: Port = {
+  schema: "port",
+  id: "mario-kart-world-portworld-ps5",
+  title: "Mario Kart World (PortWorld PS5)",
+  game: "Mario Kart World",
+  developers: ["elmonomalvad0"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["ps5"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-12-13" },
+  sources: ["https://github.com/elmonomalvad0/PortWorld-PS5"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Mario Kart World is a 2025 racing video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Mario Kart World es un videojuego de carreras de 2025 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made recompilation of Mario Kart World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Mario Kart World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/65/Mario_Kart_World_Cover_Artwork.png",
+    alt: "Mario Kart World (box art)",
+    credit: "Wikipedia",
+  },
+};

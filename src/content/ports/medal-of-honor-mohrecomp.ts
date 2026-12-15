@@ -25,7 +25,7 @@ export const medalOfHonorMohrecomp: Port = {
   summaryEs: "Medal of Honor es un videojuego de disparos de 1999 publicado por Electronic Arts para PlayStation.",
   notes: "Fan-made source port of Medal of Honor. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Medal of Honor. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/47790/header.jpg",
     alt: "Medal of Honor (box art)",
     credit: "Steam",

@@ -14,7 +14,7 @@ export const starFoxAssaultStarfoxAssaultRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.22", date: "2026-12-07" },
+  release: { version: "0.2.24", date: "2026-12-11" },
   sources: ["https://github.com/Elroy1995/starfox-assault-recomp"],
   license: { spdx: "CC0-1.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const starFoxAssaultStarfoxAssaultRecomp: Port = {
   summaryEs: "Star Fox: Assault es un videojuego de disparos de 2005 publicado por Nintendo para GameCube.",
   notes: "Fan-made recompilation of Star Fox: Assault. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Star Fox: Assault. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Assaultbox.jpg",
     alt: "Star Fox: Assault (box art)",
     credit: "Wikipedia",

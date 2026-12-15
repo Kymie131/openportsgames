@@ -19,8 +19,8 @@ export const hwaoiRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.0-alpha.5",
-    "date": "2026-11-09"
+    "version": "0.1.0-alpha.7",
+    "date": "2026-11-20"
   },
   "sources": [
     "https://github.com/Alano6678/hwaoi-recomp"

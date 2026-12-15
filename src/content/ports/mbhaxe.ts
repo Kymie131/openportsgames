@@ -14,7 +14,7 @@ export const mbhaxe: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android", "web", "ios"],
   status: "beta",
-  release: { version: "1.3.2-mbu", date: "2026-10-18" },
+  release: { version: "1.1.15", date: "2026-11-20" },
   sources: ["https://github.com/RandomityGuy/MBHaxe"],
   license: { spdx: "MIT" },
   verified: false,

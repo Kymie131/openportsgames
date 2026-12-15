@@ -14,7 +14,7 @@ export const fightersMegamixRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-11-22" },
+  release: { version: "0.3.1", date: "2026-12-02" },
   sources: ["https://github.com/tmcleroy/fighters-megamix-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

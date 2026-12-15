@@ -14,7 +14,7 @@ export const ssf2tHdRemixRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-10-18" },
+  release: { version: "0.4.0", date: "2026-11-08" },
   sources: ["https://github.com/saulob/ssf2t-hd-remix-recompiled"],
   license: { spdx: "GPL-2.0" },
   verified: false,

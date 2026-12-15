@@ -19,8 +19,8 @@ export const piratesAtWorldsEndRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.3.0",
-    "date": "2026-10-27"
+    "version": "0.4.0",
+    "date": "2026-11-10"
   },
   "sources": [
     "https://github.com/ElGuslml/PiratesAtWorldsEndRecomp"

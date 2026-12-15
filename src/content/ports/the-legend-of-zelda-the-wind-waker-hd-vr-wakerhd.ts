@@ -14,7 +14,7 @@ export const theLegendOfZeldaTheWindWakerHdVrWakerhd: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.0", date: "2026-12-05" },
+  release: { version: "0.9.0", date: "2026-12-12" },
   sources: ["https://github.com/VR-WakerHD/VR-WakerHD"],
   license: { spdx: "MPL-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const theLegendOfZeldaTheWindWakerHdVrWakerhd: Port = {
   summaryEs: "The Legend of Zelda: The Wind Waker HD es un videojuego de acción y aventura de 2013 publicado por Nintendo para Wii U.",
   notes: "Fan-made source port of The Legend of Zelda: The Wind Waker HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: The Wind Waker HD. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
     alt: "The Legend of Zelda: The Wind Waker HD (box art)",
     credit: "Wikipedia",

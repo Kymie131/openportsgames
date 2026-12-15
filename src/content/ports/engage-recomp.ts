@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const engageRecomp: Port = {
+  schema: "port",
+  id: "engage-recomp",
+  title: "Engage Recomp",
+  game: "Fire Emblem Engage",
+  developers: ["Rio77"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.3.12", date: "2026-12-13" },
+  sources: ["https://github.com/Rio77/engage-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Fire Emblem Engage is a 2023 strategy video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Fire Emblem Engage es un videojuego de estrategia de 2023 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Fire Emblem Engage. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fire Emblem Engage. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Fire_Emblem_Engage.jpg",
+    alt: "Fire Emblem Engage (box art)",
+    credit: "Wikipedia",
+  },
+};

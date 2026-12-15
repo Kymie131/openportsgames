@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaPhantomHourglassPhPcRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-phantom-hourglass-ph-pc-recomp",
+  title: "The Legend of Zelda: Phantom Hourglass (PH PC Recomp)",
+  game: "The Legend of Zelda: Phantom Hourglass",
+  developers: ["LinkFarore"],
+  publisher: "Nintendo",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.5", date: "2026-12-13" },
+  sources: ["https://github.com/LinkFarore/PH-PC-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo DS"],
+  summary: "The Legend of Zelda: Phantom Hourglass is a 2007 action-adventure video game published by Nintendo for Nintendo DS.",
+  summaryEs: "The Legend of Zelda: Phantom Hourglass es un videojuego de acción y aventura de 2007 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of The Legend of Zelda: Phantom Hourglass. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Phantom Hourglass. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/The_Legend_of_Zelda_Phantom_Hourglass_Game_Cover.jpg",
+    alt: "The Legend of Zelda: Phantom Hourglass (box art)",
+    credit: "Wikipedia",
+  },
+};

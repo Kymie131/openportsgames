@@ -14,7 +14,7 @@ export const blinxTheTimeSweeperBlinx1Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.12.4", date: "2026-12-05" },
+  release: { version: "2026.12.5", date: "2026-12-10" },
   sources: ["https://github.com/apexJCL/blinx1-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const blinxTheTimeSweeperBlinx1Recomp: Port = {
   summaryEs: "BLiNX: The Time Sweeper es un videojuego de plataformas de 2002 publicado por Microsoft Game Studios para Xbox.",
   notes: "Fan-made source port of BLiNX: The Time Sweeper. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de BLiNX: The Time Sweeper. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/commons/d/de/Blinx_the_Time_Sweeper.png",
     alt: "BLiNX: The Time Sweeper (box art)",
     credit: "Wikipedia",

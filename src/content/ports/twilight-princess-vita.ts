@@ -14,7 +14,7 @@ export const twilightPrincessVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "0.9.0", date: "2026-11-14" },
+  release: { version: "0.9.1", date: "2026-11-28" },
   sources: ["https://github.com/NathanKneT/DuskOnVita"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const twilightPrincessVita: Port = {
   summaryEs: "The Legend of Zelda: Twilight Princess es un videojuego de acción y aventura de 2006 desarrollado y publicado por Nintendo. Link se transforma en lobo mientras combate al Reino del Crepúsculo.",
   notes: "Independent PS Vita port built on Dusklight, still a work in progress. Bring your own game files.",
   notesEs: "Port independiente para PS Vita basado en Dusklight, aún en desarrollo. Aporta tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
     alt: "The Legend of Zelda: Twilight Princess (box art)",
     credit: "Wikipedia",

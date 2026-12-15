@@ -14,7 +14,7 @@ export const tetrisTetrisgbrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.3", date: "2026-08-17" },
+  release: { version: "0.1.1", date: "2026-12-07" },
   sources: ["https://github.com/mstan/TetrisGBRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

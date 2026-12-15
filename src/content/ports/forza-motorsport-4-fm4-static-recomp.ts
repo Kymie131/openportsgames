@@ -25,7 +25,7 @@ export const forzaMotorsport4Fm4StaticRecomp: Port = {
   summaryEs: "Forza Motorsport 4 es un videojuego de carreras desarrollado por Turn 10 Studios para la Xbox 360.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Forza_Motorsport_4_cover.jpg",
     alt: "Forza Motorsport 4 (box art)",
     credit: "Wikipedia",

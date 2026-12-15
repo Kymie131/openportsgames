@@ -25,7 +25,7 @@ export const halo3Halo3Recomp: Port = {
   summaryEs: "Halo 3 es un videojuego de disparos en primera persona desarrollado por Bungie Studios exclusivamente para la videoconsola Xbox 360 y posteriormente para Xbox One y PC en el recopilatorio Halo: The Master Chief Collection.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Halo_3_final_boxshot.JPG",
     alt: "Halo 3 (box art)",
     credit: "Wikipedia",

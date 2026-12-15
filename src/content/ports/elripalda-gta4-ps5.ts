@@ -14,7 +14,7 @@ export const elripaldaGta4Ps5: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ps5"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-10-22" },
+  release: { version: "1.5", date: "2026-11-09" },
   sources: ["https://github.com/elripalda/gta4-ps5"],
   license: { spdx: "GPL-3.0" },
   verified: false,

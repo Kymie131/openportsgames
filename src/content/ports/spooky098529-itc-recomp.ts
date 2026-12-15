@@ -14,7 +14,7 @@ export const spooky098529ItcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.7.1", date: "2026-10-20" },
+  release: { version: "0.9.7", date: "2026-12-14" },
   sources: ["https://github.com/Spooky098529/ITC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -30,7 +30,7 @@ export const spooky098529ItcRecomp: Port = {
       size: "15.0 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/11/Import_Tuner_Challenge_Coverart.png",
     alt: "Import Tuner Challenge (box art)",
     credit: "Wikipedia",

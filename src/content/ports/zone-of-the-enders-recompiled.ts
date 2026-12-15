@@ -14,7 +14,7 @@ export const zoneOfTheEndersRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.8", date: "2026-12-08" },
+  release: { version: "0.8.9", date: "2026-12-13" },
   sources: ["https://github.com/almost-drowned-rat/ZoneOfTheEnders-Recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

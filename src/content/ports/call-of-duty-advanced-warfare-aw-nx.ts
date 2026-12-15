@@ -14,7 +14,7 @@ export const callOfDutyAdvancedWarfareAwNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-28" },
+  release: { version: "0.3.3", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/aw-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const callOfDutyAdvancedWarfareAwNx: Port = {
   summaryEs: "Call of Duty: Advanced Warfare es un shooter en primera persona de 2014 desarrollado por Sledgehammer Games y publicado por Activision. Se ambienta en una guerra futurista con la corporación militar Atlas.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3b/Advanced_Warfare.jpg",
     alt: "Call of Duty: Advanced Warfare (box art)",
     credit: "Wikipedia",

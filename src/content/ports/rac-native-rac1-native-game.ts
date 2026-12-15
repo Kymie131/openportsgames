@@ -14,7 +14,7 @@ export const racNativeRac1NativeGame: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-10-18" },
+  release: { version: "0.8.3", date: "2026-11-16" },
   sources: ["https://github.com/RAC-Native/rac1-native-game"],
   license: { spdx: "MIT" },
   verified: false,

@@ -19,8 +19,8 @@ export const starOceanIntegrityPs4rt: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.1",
-    "date": "2026-11-09"
+    "version": "1.1.4",
+    "date": "2026-12-09"
   },
   "sources": [
     "https://github.com/Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT"

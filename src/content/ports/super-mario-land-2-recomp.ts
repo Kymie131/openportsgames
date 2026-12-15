@@ -14,7 +14,7 @@ export const superMarioLand2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-10-19" },
+  release: { version: "0.3.0", date: "2026-12-06" },
   sources: ["https://github.com/mstan/SuperMarioLand2Recomp"],
   license: { spdx: "NOASSERTION", note: "no license file in the repository" },
   verified: false,

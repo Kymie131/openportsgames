@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jetSetRadioFutureJsrfPcRecomp: Port = {
+  schema: "port",
+  id: "jet-set-radio-future-jsrf-pc-recomp",
+  title: "Jet Set Radio Future (Jsrf Pc Recomp)",
+  game: "Jet Set Radio Future",
+  developers: ["moff3tt"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-10" },
+  sources: ["https://github.com/moff3tt/jsrf-pc-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Jet Set Radio Future is a 2002 action-adventure video game published by Sega for Xbox.",
+  summaryEs: "Jet Set Radio Future es un videojuego de acción y aventura de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made source port of Jet Set Radio Future. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Jet Set Radio Future. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Jet%20Set%20Radio%20Future%20(USA).png",
+    alt: "Jet Set Radio Future (box art)",
+    credit: "libretro",
+  },
+};

@@ -29,7 +29,7 @@ export const witcher2SwitchRecomp: Port = {
     "Static recompilation of the Definitive Edition for Nintendo Switch. Requires your own copy.",
   notesEs:
     "Recompilación estática de la Definitive Edition para Nintendo Switch. Requiere tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/40/Witcher_2_cover.jpg",
     alt: "The Witcher 2: Assassins of Kings (box art)",
     credit: "Wikipedia",

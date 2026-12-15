@@ -41,7 +41,7 @@ export const superMarioGalaxyWiiu: Port = {
       size: "36.1 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
     alt: "Super Mario Galaxy (box art)",
     credit: "Wikipedia",

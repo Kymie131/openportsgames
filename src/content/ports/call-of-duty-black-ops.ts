@@ -14,7 +14,7 @@ export const callOfDutyBlackOps: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-12-08" },
+  release: { version: "0.1.5", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/bo1-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const callOfDutyBlackOps: Port = {
   summaryEs: "Call of Duty: Black Ops es un shooter en primera persona de 2010 con campaña de la Guerra Fría, modo Zombis y multijugador.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/02/CoD_Black_Ops_cover.png",
     alt: "Call of Duty: Black Ops (box art)",
     credit: "Wikipedia",

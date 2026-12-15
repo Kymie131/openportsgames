@@ -25,7 +25,7 @@ export const dragonBlazeRecomp: Port = {
   summaryEs: "Dragon Blaze es un videojuego de disparos de 2000 publicado por Unknown para Arcade.",
   notes: "Fan-made source port of Dragon Blaze. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon Blaze. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/46/Dragon_Blaze.png",
     alt: "Dragon Blaze (box art)",
     credit: "Wikipedia",

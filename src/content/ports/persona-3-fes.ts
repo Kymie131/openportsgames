@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const persona3Fes: Port = {
+  schema: "port",
+  id: "persona-3-fes",
+  title: "Persona 3 FES",
+  game: "Persona 3 FES",
+  developers: ["Raikaru"],
+  publisher: "Atlus",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.3", date: "2026-12-13" },
+  sources: ["https://github.com/Raikaru/Orpheus"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Persona 3 FES is a 2007 role-playing video game published by Atlus for PlayStation 2.",
+  summaryEs: "Persona 3 FES es un videojuego de rol de 2007 publicado por Atlus para PlayStation 2.",
+  notes: "Fan-made source port of Persona 3 FES. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Persona 3 FES. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Persona%203%20FES%20(Europe).png",
+    alt: "Persona 3 FES (box art)",
+    credit: "libretro",
+  },
+};

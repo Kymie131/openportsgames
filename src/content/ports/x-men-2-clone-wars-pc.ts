@@ -20,8 +20,8 @@ export const xMen2CloneWarsPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.2.0",
-    "date": "2026-10-31"
+    "version": "1.7.0",
+    "date": "2026-12-02"
   },
   "sources": [
     "https://github.com/crabsmack/xmen2-pc"

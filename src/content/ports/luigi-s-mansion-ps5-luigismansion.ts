@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const luigiSMansionPs5Luigismansion: Port = {
+  schema: "port",
+  id: "luigi-s-mansion-ps5-luigismansion",
+  title: "Luigi's Mansion (PS5 LuigisMansion)",
+  game: "Luigi's Mansion",
+  developers: ["leafyjerk"],
+  publisher: "Nintendo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-24" },
+  sources: ["https://github.com/leafyjerk/PS5_LuigisMansion"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["GameCube"],
+  summary: "Luigi's Mansion is a 2001 action-adventure video game published by Nintendo for GameCube.",
+  summaryEs: "Luigi's Mansion es un videojuego de acción y aventura de 2001 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Luigi's Mansion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Luigi's Mansion. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Luigi's%20Mansion%20(Europe)%20(En,Fr,De,Es,It)%20(Rev%201).png",
+    alt: "Luigi's Mansion (box art)",
+    credit: "libretro",
+  },
+};

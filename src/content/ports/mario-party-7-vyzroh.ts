@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioParty7Vyzroh: Port = {
+  schema: "port",
+  id: "mario-party-7-vyzroh",
+  title: "Mario Party 7 (Vyzroh)",
+  game: "Mario Party 7",
+  developers: ["Vyzroh"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.4", date: "2026-12-13" },
+  sources: ["https://github.com/Vyzroh/mp7-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["GameCube"],
+  summary: "Mario Party 7 is a 2005 platformer video game published by Nintendo for GameCube.",
+  summaryEs: "Mario Party 7 es un videojuego de plataformas de 2005 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of Mario Party 7. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Party 7. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Mario%20Party%207%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Mario Party 7 (box art)",
+    credit: "libretro",
+  },
+};

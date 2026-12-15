@@ -14,7 +14,7 @@ export const fireEmblemFatesHaiku: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.3", date: "2026-11-30" },
+  release: { version: "1.4.4", date: "2026-12-05" },
   sources: ["https://github.com/tyle-beep/Haiku"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -29,7 +29,7 @@ export const fireEmblemFatesHaiku: Port = {
     "Native Windows recompilation of Fire Emblem Fates Special Edition, including the US release and the European release in five languages. Built from your own dump.",
   notesEs:
     "Recompilación nativa para Windows de Fire Emblem Fates Special Edition, incluida la versión estadounidense y la europea en cinco idiomas. Se compila desde tu propio dump.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/1c/Fire_Emblem_Fates_special_edition_cover_art.jpg",
     alt: "Fire Emblem Fates (box art)",
     credit: "Wikipedia",

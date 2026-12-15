@@ -14,7 +14,7 @@ export const projectGothamRacing4Pgr4Regpu: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.1", date: "2026-11-30" },
+  release: { version: "0.5.5", date: "2026-12-13" },
   sources: ["https://github.com/zer0ducksgiven/PGR4-ReGPU"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const projectGothamRacing4Pgr4Regpu: Port = {
   summaryEs: "Project Gotham Racing 4 es la secuela del juego lanzado para Xbox 360, Project Gotham Racing 3.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/88/PGR4boxart.jpg",
     alt: "Project Gotham Racing 4 (box art)",
     credit: "Wikipedia",

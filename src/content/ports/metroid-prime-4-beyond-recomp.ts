@@ -19,8 +19,8 @@ export const metroidPrime4BeyondRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2026.11.2",
-    "date": "2026-11-03"
+    "version": "2026.11.23",
+    "date": "2026-11-23"
   },
   "sources": [
     "https://github.com/linuxopt/mp4-recomp"

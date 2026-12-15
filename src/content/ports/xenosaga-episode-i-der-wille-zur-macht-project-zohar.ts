@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenosagaEpisodeIDerWilleZurMachtProjectZohar: Port = {
+  schema: "port",
+  id: "xenosaga-episode-i-der-wille-zur-macht-project-zohar",
+  title: "Xenosaga Episode I: Der Wille zur Macht (Project Zohar)",
+  game: "Xenosaga Episode I: Der Wille zur Macht",
+  developers: ["OpokXeno"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.4", date: "2026-12-13" },
+  sources: ["https://github.com/OpokXeno/project-zohar"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Xenosaga Episode I: Der Wille zur Macht is a 2000 action-adventure video game published by Unknown for PlayStation 2.",
+  summaryEs: "Xenosaga Episode I: Der Wille zur Macht es un videojuego de acción y aventura de 2000 publicado por Unknown para PlayStation 2.",
+  notes: "Fan-made source port of Xenosaga Episode I: Der Wille zur Macht. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Xenosaga Episode I: Der Wille zur Macht. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20(Japan)%20(Premium%20Box).png",
+    alt: "Xenosaga Episode I: Der Wille zur Macht (box art)",
+    credit: "libretro",
+  },
+};

@@ -20,8 +20,8 @@ export const xc2Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.12",
-    "date": "2026-11-09"
+    "version": "0.1.15",
+    "date": "2026-12-02"
   },
   "sources": [
     "https://github.com/AksharDP/xc2-recomp"

@@ -1,4 +1,13 @@
-# Missing ports backlog - 2026-12-09
+# Missing ports backlog - 2026-12-15
+
+## Lote 2026-12-15
+
+- **+21 ports** de awesome-decomp-games y **+90** de RecompBox (juegos ya existentes en el catálogo): total **4.631** fichas.
+- **799 actualizaciones** de versión/fecha de release aplicadas (fuentes awesome-decomp-games y RecompBox).
+- **130 carátulas nuevas** (87 libretro + 43 Wikipedia/Steam); quedan **774** portadas generadas de 4.631 fichas.
+- Corregido el script `fetch-covers.mjs` (doble coma al reemplazar portadas generadas) y normalizada la indentación del bloque `cover`.
+- RecompBox mantiene **1.148** entradas pendientes con juegos sin metadatos en el catálogo.
+
 
 Estado de las dos fuentes principales que faltan por cubrir.
 

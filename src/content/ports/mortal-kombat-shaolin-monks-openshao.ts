@@ -25,7 +25,7 @@ export const mortalKombatShaolinMonksOpenshao: Port = {
   summaryEs: "Mortal Kombat: Shaolin Monks es un videojuego de lucha de 2005 publicado por Midway Games para Xbox.",
   notes: "Fan-made recompilation of Mortal Kombat: Shaolin Monks. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Mortal Kombat: Shaolin Monks. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/29/PS2MKSM.JPG",
     alt: "Mortal Kombat: Shaolin Monks (box art)",
     credit: "Wikipedia",

@@ -26,7 +26,7 @@ export const theFinalFantasyLegendSawgod: Port = {
   summaryEs: "The Final Fantasy Legend es un videojuego de rol de 1989 publicado por Square para Other.",
   notes: "Fan-made recompilation of The Final Fantasy Legend. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de The Final Fantasy Legend. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3a/Final-fantasy-legend-boxart.png",
     alt: "The Final Fantasy Legend (box art)",
     credit: "Wikipedia",

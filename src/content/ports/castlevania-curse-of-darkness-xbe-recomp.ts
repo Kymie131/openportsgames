@@ -14,7 +14,7 @@ export const castlevaniaCurseOfDarknessXbeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.15.0", date: "2026-11-30" },
+  release: { version: "1.16.0", date: "2026-12-14" },
   sources: ["https://github.com/jmafort/CastlevaniaCOD-PC"],
   license: { spdx: "GPL-2.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const castlevaniaCurseOfDarknessXbeRecomp: Port = {
   summaryEs: "Castlevania: Curse of Darkness es un videojuego de acción y aventura de 2005 publicado por Konami para Xbox.",
   notes: "Fan-made recompilation of Castlevania: Curse of Darkness. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Castlevania: Curse of Darkness. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/26/CurseOfDarkness_NA_Cover.webp",
     alt: "Castlevania: Curse of Darkness (box art)",
     credit: "Wikipedia",

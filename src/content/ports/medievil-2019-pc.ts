@@ -14,7 +14,7 @@ export const medievil2019Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.8", date: "2026-10-29" },
+  release: { version: "1.4.0", date: "2026-11-10" },
   sources: ["https://github.com/bc160201983/medievil_2019_pc_port"],
   license: { spdx: "GPL-2.0" },
   verified: false,

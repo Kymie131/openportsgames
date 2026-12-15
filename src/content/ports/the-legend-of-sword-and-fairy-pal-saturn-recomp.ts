@@ -25,7 +25,7 @@ export const theLegendOfSwordAndFairyPalSaturnRecomp: Port = {
   summaryEs: "The Legend of Sword and Fairy es un videojuego de rol de 1995 publicado por Softstar Entertainment para Sega Saturn.",
   notes: "Fan-made source port of The Legend of Sword and Fairy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Legend of Sword and Fairy. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/4/45/The_Legend_of_Sword_and_Fairy_2.jpg",
     alt: "The Legend of Sword and Fairy (box art)",
     credit: "Wikipedia",

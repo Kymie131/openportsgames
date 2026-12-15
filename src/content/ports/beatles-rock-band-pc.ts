@@ -14,7 +14,7 @@ export const beatlesRockBandPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.1", date: "2026-10-24" },
+  release: { version: "0.7.3", date: "2026-11-05" },
   sources: ["https://github.com/mercurialw0rld/thebeatlesrockband-pcport"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

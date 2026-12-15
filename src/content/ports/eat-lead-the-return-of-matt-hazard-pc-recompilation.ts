@@ -26,7 +26,7 @@ export const eatLeadTheReturnOfMattHazardPcRecompilation: Port = {
   summaryEs: "Eat Lead: The Return of Matt Hazard es un videojuego de disparos de 2009 publicado por D3 Publisher para Xbox 360.",
   notes: "Fan-made recompilation of Eat Lead: The Return of Matt Hazard. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Eat Lead: The Return of Matt Hazard. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Eat_Lead.jpg",
     alt: "Eat Lead: The Return of Matt Hazard (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const metroidPrimeVr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.0-beta.8", date: "2026-11-07" },
+  release: { version: "2.0.0-beta.11", date: "2026-12-12" },
   sources: ["https://github.com/iChris4/MetroidPrimePortVR"],
   license: { spdx: "CC0-1.0" },
   verified: false,

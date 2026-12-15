@@ -14,7 +14,7 @@ export const xc3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.16", date: "2026-11-16" },
+  release: { version: "0.2.22", date: "2026-12-01" },
   sources: ["https://github.com/jmars125/xc3-recomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -29,7 +29,7 @@ export const xc3Recomp: Port = {
     "Native Windows recompilation of Xenoblade Chronicles 3 (base game plus 2.2.1 update). Ships no game files: you must supply your own copy.",
   notesEs:
     "Recompilación nativa para Windows de Xenoblade Chronicles 3 (juego base y actualización 2.2.1). No incluye archivos del juego: debes aportar tu propia copia.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png",
     alt: "Xenoblade Chronicles 3 (box art)",
     credit: "Wikipedia",

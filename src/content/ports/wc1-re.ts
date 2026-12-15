@@ -46,7 +46,7 @@ export const Wc1Re: Port = {
       size: "35.8 MB",
     },
   ],
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Warcraft_-_Orcs_%26_Humans_Coverart.png",
     alt: "Warcraft: Orcs & Humans (box art)",
     credit: "Wikipedia",

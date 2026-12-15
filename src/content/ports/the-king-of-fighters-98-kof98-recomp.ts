@@ -25,7 +25,7 @@ export const theKingOfFighters98Kof98Recomp: Port = {
   summaryEs: "The King of Fighters '98 es un videojuego de lucha de 1997 publicado por SNK para Arcade.",
   notes: "Fan-made source port of The King of Fighters '98. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The King of Fighters '98. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/18/The_King_of_Fighters_%2798_arcade_flyer.jpg",
     alt: "The King of Fighters '98 (box art)",
     credit: "Wikipedia",

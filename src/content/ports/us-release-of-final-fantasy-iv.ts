@@ -25,7 +25,7 @@ export const usReleaseOfFinalFantasyIv: Port = {
   summaryEs: "Final Fantasy II es un videojuego de rol de 1988 publicado por Square para Super Nintendo.",
   notes: "Fan-made source port of Final Fantasy II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Final Fantasy II. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/f/f0/Ff2cover.jpg",
     alt: "Final Fantasy II (box art)",
     credit: "Wikipedia",

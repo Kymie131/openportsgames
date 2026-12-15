@@ -25,7 +25,7 @@ export const pokemonScarletAndVioletTeraRecomp: Port = {
   summaryEs: "Pokémon Escarlata y Púrpura son videojuegos de rol de 2022 desarrollados por Game Freak y publicados por Nintendo para Nintendo Switch. Ambientados en la región de Paldea, siguen la Búsqueda del Tesoro de un estudiante por un mundo abierto.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/00/Pok%C3%A9mon_Scarlet_and_Violet_banner.png",
     alt: "Pokémon Scarlet and Violet (box art)",
     credit: "Wikipedia",

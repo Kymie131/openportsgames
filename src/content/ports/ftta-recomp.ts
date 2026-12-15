@@ -14,7 +14,7 @@ export const fttaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "2.1", date: "2026-10-23" },
+  release: { version: "2.3", date: "2026-12-02" },
   sources: ["https://github.com/james2doyle/ffta-recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

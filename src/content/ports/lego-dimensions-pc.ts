@@ -14,7 +14,7 @@ export const legoDimensionsPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "3.0", date: "2026-11-11" },
+  release: { version: "4.5.0", date: "2026-12-05" },
   sources: ["https://github.com/vascon-es/lego-dimensions-pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

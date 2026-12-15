@@ -14,7 +14,7 @@ export const darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.1", date: "2026-12-07" },
+  release: { version: "0.6.3", date: "2026-12-13" },
   sources: ["https://github.com/Lazaer-YZY/ds2-sotfs-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,
@@ -25,7 +25,7 @@ export const darkSoulsIiScholarOfTheFirstSinDs2SotfsRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/335300/header.jpg",
     alt: "Dark Souls II: Scholar of the First Sin (box art)",
     credit: "Steam",

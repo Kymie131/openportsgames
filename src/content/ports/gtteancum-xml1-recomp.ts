@@ -14,7 +14,7 @@ export const gtteancumXml1Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.2", date: "2026-10-22" },
+  release: { version: "1.0.2", date: "2026-11-15" },
   sources: ["https://github.com/GTTeancum/XML1-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

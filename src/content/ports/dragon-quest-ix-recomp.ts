@@ -21,8 +21,8 @@ export const dragonQuestIxRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2.0.542",
-    "date": "2026-11-09"
+    "version": "2.0.557",
+    "date": "2026-12-05"
   },
   "sources": [
     "https://github.com/Ajustor/dq9Recomp-releases"

@@ -14,7 +14,7 @@ export const callOfDutyWorldAtWar: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-12-08" },
+  release: { version: "0.1.5", date: "2026-12-11" },
   sources: ["https://github.com/yassinsolim/waw-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const callOfDutyWorldAtWar: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/69/WAW_Cover_Art.jpg",
     alt: "Call of Duty: World at War (box art)",
     credit: "Wikipedia",

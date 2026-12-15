@@ -25,7 +25,7 @@ export const beachSpikersVirtuaBeachVolleyballBeachRecomp: Port = {
   summaryEs: "Beach Spikers es un videojuego de deportes de 2002 publicado por Sega para GameCube.",
   notes: "Fan-made recompilation of Beach Spikers. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Beach Spikers. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/88/Beach_Spikers_Coverart.png",
     alt: "Beach Spikers (box art)",
     credit: "Wikipedia",

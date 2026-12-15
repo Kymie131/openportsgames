@@ -27,7 +27,7 @@ export const aceCombat6FiresOfLiberationGracemeriarecomp: Port = {
   summaryEs: "Ace Combat 6: Fires of Liberation es un simulador de vuelo de combate de 2007 de Project Aces, con batallas a gran escala sobre la nación ficticia de Emmeria.",
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/16/Ace_Combat_6_Fires_of_Liberation_Game_Cover.jpg",
     alt: "Ace Combat 6: Fires of Liberation (box art)",
     credit: "Wikipedia",

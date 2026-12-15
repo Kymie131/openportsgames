@@ -25,7 +25,7 @@ export const harvestMoonBackToNatureHmbacktonatureRecomp: Port = {
   summaryEs: "Harvest Moon: Back to Nature es un videojuego de simulación de 1999 publicado por Winning Entertainment Group para PlayStation.",
   notes: "Fan-made source port of Harvest Moon: Back to Nature. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Harvest Moon: Back to Nature. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/bf/Harvest_Moon_Back_to_Nature.jpg",
     alt: "Harvest Moon: Back to Nature (box art)",
     credit: "Wikipedia",

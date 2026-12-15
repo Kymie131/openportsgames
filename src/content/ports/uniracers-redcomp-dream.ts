@@ -25,7 +25,7 @@ export const uniracersRedcompDream: Port = {
   summaryEs: "Uniracers es un videojuego de carreras de 1994 publicado por Nintendo para Super Nintendo.",
   notes: "Fan-made recompilation of Uniracers. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Uniracers. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/01/SNES_Uniracers_cover_art.jpg",
     alt: "Uniracers (box art)",
     credit: "Wikipedia",

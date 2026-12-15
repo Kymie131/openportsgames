@@ -14,7 +14,7 @@ export const herculesRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.6", date: "2026-10-23" },
+  release: { version: "0.5.9", date: "2026-12-01" },
   sources: ["https://github.com/obaidr1/hercules-recompiled"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

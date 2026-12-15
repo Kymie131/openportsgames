@@ -14,7 +14,7 @@ export const superCastlevaniaIvSuperCastlevaniaIvRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-11-27" },
+  release: { version: "0.2.0", date: "2026-12-13" },
   sources: ["https://github.com/mpolizel/SCIVRecomp"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const superCastlevaniaIvSuperCastlevaniaIvRecomp: Port = {
   summaryEs: undefined,
   notes: "Imported from awesome-decomp-games and Wikipedia. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games y Wikipedia. Requiere tus propios archivos del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/c/c2/Super_Castlevania_IV_North_American_SNES_box_art.png",
     alt: "Super Castlevania IV (box art)",
     credit: "Wikipedia",

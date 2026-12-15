@@ -14,7 +14,7 @@ export const raymanReRevolution: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-29" },
+  release: { version: "1.1.0", date: "2026-12-10" },
   sources: ["https://github.com/got4n/rayman2-revolution-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,7 +25,7 @@ export const raymanReRevolution: Port = {
   summaryEs: "Rayman 2: The Great Escape es un videojuego de plataformas de 1999 publicado por Ubisoft para PlayStation 2.",
   notes: "Fan-made source port of Rayman 2: The Great Escape. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Rayman 2: The Great Escape. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/61/Rayman_2.jpg",
     alt: "Rayman 2: The Great Escape (box art)",
     credit: "Wikipedia",

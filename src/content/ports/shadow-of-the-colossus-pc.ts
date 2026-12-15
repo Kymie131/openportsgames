@@ -14,7 +14,7 @@ export const shadowOfTheColossusPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.74.1", date: "2026-11-10" },
+  release: { version: "0.80", date: "2026-12-09" },
   sources: ["https://github.com/AjncSystem/ShadowOfTheColossus-PC"],
   license: { spdx: "GPL-2.0" },
   verified: false,

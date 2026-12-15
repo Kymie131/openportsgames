@@ -14,7 +14,7 @@ export const pokemonPlatinumRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-11-07" },
+  release: { version: "0.2.8", date: "2026-12-12" },
   sources: ["https://github.com/cybervisi0n/pokeplatinum"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const mabecGamesIss2000Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.2", date: "2026-10-18" },
+  release: { version: "1.7", date: "2026-12-04" },
   sources: ["https://github.com/Mabec-games/iss2000-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -25,7 +25,7 @@ export const pokemonPinballRubySapphireJvppbport: Port = {
   summaryEs: "Pokémon Pinball: Ruby & Sapphire es un videojuego de rol de 2003 publicado por Nintendo para Game Boy Advance.",
   notes: "Fan-made source port of Pokémon Pinball: Ruby & Sapphire. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokémon Pinball: Ruby & Sapphire. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/8/82/Pokemonpinballrubyandsapphire.png",
     alt: "Pokémon Pinball: Ruby & Sapphire (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const soulcalibur3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-11-30" },
+  release: { version: "0.4.2", date: "2026-12-13" },
   sources: ["https://github.com/TheBozos/SoulCaliburIII_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -28,7 +28,7 @@ export const soulcalibur3Recomp: Port = {
   notes: "Static recompilation of the US PS2 version with PS2Recomp. Requires your own disc.",
   notesEs:
     "Recompilación estática de la versión estadounidense de PS2 con PS2Recomp. Requiere tu propio disco.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/51/ScIIIbox.jpg",
     alt: "Soulcalibur III (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const racing8DxRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.5", date: "2026-11-16" },
+  release: { version: "0.2.8", date: "2026-12-12" },
   sources: ["https://github.com/galarianpikachu2021-hue/Racing-8-DX-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

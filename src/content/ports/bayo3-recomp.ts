@@ -14,7 +14,7 @@ export const bayo3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "0.3.9", date: "2026-11-16" },
+  release: { version: "0.5.1", date: "2026-11-30" },
   sources: ["https://github.com/aoxzh/bayo3-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

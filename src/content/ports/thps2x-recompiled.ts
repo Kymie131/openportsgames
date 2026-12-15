@@ -19,8 +19,8 @@ export const thps2xRecompiled: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.2.6",
-    "date": "2026-11-15"
+    "version": "2.0.2",
+    "date": "2026-11-25"
   },
   "sources": [
     "https://github.com/almost-drowned-rat/THPS2X-Recompiled"

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const raymanAld3baran: Port = {
+  schema: "port",
+  id: "rayman-ald3baran",
+  title: "Rayman (Ald3baran)",
+  game: "Rayman",
+  developers: ["Ald3b4r4n"],
+  publisher: "Ubisoft",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.11", date: "2026-12-10" },
+  sources: ["https://github.com/Ald3b4r4n/ThunderMan"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Sega Saturn"],
+  summary: "Rayman is a 1995 platformer video game published by Ubisoft for Sega Saturn.",
+  summaryEs: "Rayman es un videojuego de plataformas de 1995 publicado por Ubisoft para Sega Saturn.",
+  notes: "Fan-made source port of Rayman. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rayman. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Rayman%20(Europe)%20(En,Fr,De)%20(1S).png",
+    alt: "Rayman (box art)",
+    credit: "libretro",
+  },
+};

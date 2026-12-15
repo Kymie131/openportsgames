@@ -20,8 +20,8 @@ export const donaldDuckGoinQuackersRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.9",
-    "date": "2026-11-07"
+    "version": "0.1.17",
+    "date": "2026-11-29"
   },
   "sources": [
     "https://github.com/n64hub/donald-duck-goin-quackers-recomp"

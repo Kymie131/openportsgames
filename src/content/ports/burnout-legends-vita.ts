@@ -14,7 +14,7 @@ export const burnoutLegendsVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "0.0.3", date: "2026-11-14" },
+  release: { version: "1.0.0", date: "2026-12-07" },
   sources: ["https://github.com/LAB0ULANGE/BurnoutLegends-Vita"],
   license: { spdx: "MIT" },
   verified: false,

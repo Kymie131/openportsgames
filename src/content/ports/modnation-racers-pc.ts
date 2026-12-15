@@ -14,7 +14,7 @@ export const modnationRacersPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.11.25", date: "2026-11-25" },
+  release: { version: "2026.12.14.0934", date: "2026-12-14" },
   sources: ["https://github.com/quackmeansquack/mnr-pc-public"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -27,7 +27,7 @@ export const modnationRacersPc: Port = {
     "ModNation Racers es un juego de carreras de karts de 2010 desarrollado por United Front Games y publicado por Sony Computer Entertainment. Se centra en circuitos y personajes creados por usuarios.",
   notes: "Native Windows recompilation built from your own copy of the game.",
   notesEs: "Recompilación nativa para Windows creada desde tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/64/ModNation_Racers_box.jpg",
     alt: "ModNation Racers (box art)",
     credit: "Wikipedia",

@@ -13,7 +13,7 @@ export const megaManXSnesRecomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "2.2.3-alpha", date: "2026-10-14" },
+  release: { version: "2.4.17", date: "2026-12-09" },
   sources: ["https://github.com/mstan/MegaManXSNESRecomp"],
   discord: "https://discord.gg/Ad9BwSzctP",
   license: {

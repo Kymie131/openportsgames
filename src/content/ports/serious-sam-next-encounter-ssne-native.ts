@@ -25,7 +25,7 @@ export const seriousSamNextEncounterSsneNative: Port = {
   summaryEs: "Serious Sam: Next Encounter es un videojuego de disparos de 2004 publicado por Global Star Software para GameCube.",
   notes: "Fan-made recompilation of Serious Sam: Next Encounter. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Serious Sam: Next Encounter. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/6/64/Serious_Sam_Next_Encounter.jpg",
     alt: "Serious Sam: Next Encounter (box art)",
     credit: "Wikipedia",

@@ -14,7 +14,7 @@ export const residentEvilUmbrellaChroniclesPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-11-03" },
+  release: { version: "0.4.1", date: "2026-11-15" },
   sources: ["https://github.com/solleo95/reuc-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

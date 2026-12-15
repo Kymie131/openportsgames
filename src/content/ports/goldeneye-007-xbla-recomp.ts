@@ -14,7 +14,7 @@ export const goldeneye007XblaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.7a", date: "2026-11-06" },
+  release: { version: "0.9.8d", date: "2026-12-12" },
   sources: ["https://github.com/CaiusCodes/GoldenEye-007-XBLA-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

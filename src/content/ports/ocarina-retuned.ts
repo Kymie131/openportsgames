@@ -24,8 +24,8 @@ export const ocarinaRetuned: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.6.4",
-    "date": "2026-11-10"
+    "version": "0.9.2",
+    "date": "2026-12-07"
   },
   "sources": [
     "https://github.com/OTPR26/Ocarina-ReTuned"

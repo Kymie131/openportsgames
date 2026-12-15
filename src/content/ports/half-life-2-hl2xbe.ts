@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const halfLife2Hl2xbe: Port = {
+  schema: "port",
+  id: "half-life-2-hl2xbe",
+  title: "Half-Life 2 (hl2xbe)",
+  game: "Half-Life 2",
+  developers: ["AlexXT"],
+  publisher: "Valve",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-11-23" },
+  sources: ["https://github.com/AlexXT/Half-Life-2-Xbox-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Half-Life 2 is a 2004 shooter video game published by Valve for Xbox.",
+  summaryEs: "Half-Life 2 es un videojuego de disparos de 2004 publicado por Valve para Xbox.",
+  notes: "Fan-made source port of Half-Life 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Half-Life 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Half-Life%202%20(USA).png",
+    alt: "Half-Life 2 (box art)",
+    credit: "libretro",
+  },
+};

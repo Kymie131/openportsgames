@@ -27,7 +27,7 @@ export const pokemonBrilliantDiamondAndShiningPearlStrahlenderXnu: Port = {
   summaryEs: "Pokémon Brilliant Diamond and Shining Pearl es un videojuego de rol de 2021 publicado por Nintendo para Nintendo Switch.",
   notes: "Fan-made recompilation of Pokémon Brilliant Diamond and Shining Pearl. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Pokémon Brilliant Diamond and Shining Pearl. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/3/3e/Pokemon_Brilliant_Diamond_Shining_Pearl.png",
     alt: "Pokémon Brilliant Diamond and Shining Pearl (box art)",
     credit: "Wikipedia",

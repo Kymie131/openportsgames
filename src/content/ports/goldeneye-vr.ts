@@ -14,7 +14,7 @@ export const goldeneyeVr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.34", date: "2026-12-03" },
+  release: { version: "0.6.2", date: "2026-12-13" },
   sources: ["https://github.com/MrSco/goldeneye-vr"],
   license: { spdx: "MIT" },
   verified: false,
@@ -25,7 +25,7 @@ export const goldeneyeVr: Port = {
   summaryEs: "GoldenEye 007 es un videojuego de disparos de 1997 publicado por Nintendo para Nintendo 64.",
   notes: "Fan-made source port of GoldenEye 007. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de GoldenEye 007. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/13/GoldenEye_007_N64_cover.jpg",
     alt: "GoldenEye 007 (box art)",
     credit: "Wikipedia",

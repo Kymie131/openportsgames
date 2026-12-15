@@ -14,7 +14,7 @@ export const burnout3Takedawn: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.2.0", date: "2026-10-17" },
+  release: { version: "0.3.1", date: "2026-11-06" },
   sources: ["https://github.com/xenophobentx/takedawn"],
   license: { spdx: "MIT" },
   verified: false,

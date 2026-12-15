@@ -14,7 +14,7 @@ export const callOfDuty3Zenit2893Cmyk: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.1", date: "2026-10-29" },
+  release: { version: "2.2", date: "2026-12-14" },
   sources: ["https://github.com/zenit2893-cmyk/Call-of-Duty-3-PC-Editon"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,
@@ -25,7 +25,7 @@ export const callOfDuty3Zenit2893Cmyk: Port = {
   summaryEs: "Call of Duty 3 es un videojuego de disparos de 2006 publicado por Activision para Xbox 360.",
   notes: "Fan-made source port of Call of Duty 3. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Call of Duty 3. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/5/51/Call_of_Duty_3_Game_Cover.jpg",
     alt: "Call of Duty 3 (box art)",
     credit: "Wikipedia",

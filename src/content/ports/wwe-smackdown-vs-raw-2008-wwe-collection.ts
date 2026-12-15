@@ -25,7 +25,7 @@ export const wweSmackdownVsRaw2008WweCollection: Port = {
   summaryEs: "WWE SmackDown vs. Raw 2008 es un videojuego de deportes de 2007 publicado por THQ para Xbox 360.",
   notes: "Fan-made source port of WWE SmackDown vs. Raw 2008. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de WWE SmackDown vs. Raw 2008. Requiere tu propia copia del juego.",
-    cover: {
+  cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/b/b4/SmackDown%21vsRAW2008.jpg",
     alt: "WWE SmackDown vs. Raw 2008 (box art)",
     credit: "Wikipedia",
