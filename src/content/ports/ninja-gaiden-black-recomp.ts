@@ -14,7 +14,7 @@ export const ninjaGaidenBlackRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "1.1.7", date: "2026-12-13" },
+  release: { version: "1.1.9", date: "2026-12-15" },
   sources: ["https://github.com/gamboozino/ngbrecomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,

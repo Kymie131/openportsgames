@@ -14,7 +14,7 @@ export const fireEmblemFortuneSWeaveEmblemweave: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.46", date: "2026-12-03" },
+  release: { version: "0.1.47", date: "2026-12-14" },
   sources: ["https://github.com/XiONDiGiTaL/EmblemWeave"],
   license: { spdx: "GPL-3.0" },
   verified: false,

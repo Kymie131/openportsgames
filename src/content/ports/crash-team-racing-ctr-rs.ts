@@ -14,7 +14,7 @@ export const crashTeamRacingCtrRs: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.8", date: "2026-12-13" },
+  release: { version: "0.3.9", date: "2026-12-15" },
   sources: ["https://github.com/elipp/ctr-rs"],
   license: { spdx: "GPL-3.0" },
   verified: false,

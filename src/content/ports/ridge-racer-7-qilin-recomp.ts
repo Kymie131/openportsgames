@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ridgeRacer7QilinRecomp: Port = {
+  schema: "port",
+  id: "ridge-racer-7-qilin-recomp",
+  title: "Ridge Racer 7 (Qilin Recomp)",
+  game: "Ridge Racer 7",
+  developers: ["Qilin1066"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.16.2", date: "2026-12-14" },
+  sources: ["https://github.com/Qilin1066/RidgeRacer7--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "Ridge Racer 7 is a 2006 racing video game published by Bandai Namco Games for PlayStation 3.",
+  summaryEs: "Ridge Racer 7 es un videojuego de carreras de 2006 publicado por Bandai Namco Games para PlayStation 3.",
+  notes: "Fan-made recompilation of Ridge Racer 7. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Ridge Racer 7. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/Ridge_Racer_7_Coverart.png",
+    alt: "Ridge Racer 7 (box art)",
+    credit: "Wikipedia",
+  },
+};

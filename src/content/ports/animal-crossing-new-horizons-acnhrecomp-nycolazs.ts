@@ -14,7 +14,7 @@ export const animalCrossingNewHorizonsAcnhrecompNycolazs: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.12.1", date: "2026-12-01" },
+  release: { version: "0.13.0", date: "2026-12-15" },
   sources: ["https://github.com/Nycolazs/ProjectDodo"],
   license: { spdx: "MIT" },
   verified: false,

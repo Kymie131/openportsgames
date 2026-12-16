@@ -14,7 +14,7 @@ export const halo3Odst: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.3", date: "2026-12-14" },
+  release: { version: "0.2.7", date: "2026-12-15" },
   sources: ["https://github.com/summers-aaron/halo-3-odst"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

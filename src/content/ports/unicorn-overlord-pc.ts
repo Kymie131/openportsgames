@@ -14,7 +14,7 @@ export const unicornOverlordPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.7.0", date: "2026-12-10" },
+  release: { version: "1.8.0", date: "2026-12-15" },
   sources: ["https://github.com/hachi23/unicorn_overlord_pc"],
   license: { spdx: "GPL-2.0" },
   verified: false,

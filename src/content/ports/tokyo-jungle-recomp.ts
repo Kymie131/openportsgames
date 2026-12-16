@@ -14,7 +14,7 @@ export const tokyoJungleRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-12-09" },
+  release: { version: "0.3.2", date: "2026-12-15" },
   sources: ["https://github.com/sumeriangod/TokyoJungleRecomp"],
   license: { spdx: "MIT" },
   verified: false,

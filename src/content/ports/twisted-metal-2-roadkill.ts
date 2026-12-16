@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const twistedMetal2Roadkill: Port = {
+  schema: "port",
+  id: "twisted-metal-2-roadkill",
+  title: "Twisted Metal 2 (Roadkill)",
+  game: "Twisted Metal 2",
+  developers: ["MrMilenko"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1996,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-12-09" },
+  sources: ["https://github.com/MrMilenko/Roadkill"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation"],
+  summary: "Twisted Metal 2 is a 1996 action-adventure video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Twisted Metal 2 es un videojuego de acción y aventura de 1996 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made decompilation of Twisted Metal 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Twisted Metal 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Twisted%20Metal%202%20(USA).png",
+    alt: "Twisted Metal 2 (box art)",
+    credit: "libretro",
+  },
+};

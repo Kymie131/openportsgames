@@ -14,7 +14,7 @@ export const demonsSoulsRegaliantPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-12-13" },
+  release: { version: "0.2.2", date: "2026-12-15" },
   sources: ["https://github.com/SulphurS16/Regaliant"],
   license: { spdx: "GPL-3.0" },
   verified: false,

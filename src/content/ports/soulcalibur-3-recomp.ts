@@ -14,7 +14,7 @@ export const soulcalibur3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-12-13" },
+  release: { version: "0.5.0", date: "2026-12-14" },
   sources: ["https://github.com/TheBozos/SoulCaliburIII_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

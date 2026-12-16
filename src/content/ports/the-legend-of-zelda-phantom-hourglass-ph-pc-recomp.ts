@@ -14,7 +14,7 @@ export const theLegendOfZeldaPhantomHourglassPhPcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.5", date: "2026-12-13" },
+  release: { version: "0.9.6", date: "2026-12-15" },
   sources: ["https://github.com/LinkFarore/PH-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

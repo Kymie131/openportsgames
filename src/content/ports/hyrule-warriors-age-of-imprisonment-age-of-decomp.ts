@@ -14,7 +14,7 @@ export const hyruleWarriorsAgeOfImprisonmentAgeOfDecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.4.4", date: "2026-12-13" },
+  release: { version: "0.4.5", date: "2026-12-14" },
   sources: ["https://github.com/iCosiSenpai/age-of-decomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

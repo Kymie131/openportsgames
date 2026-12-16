@@ -19,8 +19,8 @@ export const eliteBeatAgentsRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.3.3",
-    "date": "2026-12-07"
+    "version": "1.3.4",
+    "date": "2026-12-14"
   },
   "sources": [
     "https://github.com/BehonArt/ebaouendan_musiclives"

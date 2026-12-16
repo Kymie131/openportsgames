@@ -14,7 +14,7 @@ export const heromachineBurnoutRecompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-12-12" },
+  release: { version: "0.2.0", date: "2026-12-14" },
   sources: ["https://github.com/Heromachine/Burnout-Recompilation"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

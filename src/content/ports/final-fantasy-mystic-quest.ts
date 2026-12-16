@@ -14,7 +14,7 @@ export const finalFantasyMysticQuest: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-12-13" },
+  release: { version: "0.5.4", date: "2026-12-15" },
   sources: ["https://github.com/rages4calm/FinalFantasyMysticQuestSNESRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

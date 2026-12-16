@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHillOriginsPsVita: Port = {
+  schema: "port",
+  id: "silent-hill-origins-ps-vita",
+  title: "Silent Hill: Origins (PS Vita)",
+  game: "Silent Hill: Origins",
+  developers: ["DoroSmasher"],
+  publisher: "Konami",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["psvita"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-15" },
+  sources: ["https://github.com/DoroSmasher/SilentHillOrigins-Vita"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Silent Hill: Origins is a 2007 action-adventure video game published by Konami for PlayStation Portable.",
+  summaryEs: "Silent Hill: Origins es un videojuego de acción y aventura de 2007 publicado por Konami para PlayStation Portable.",
+  notes: "Fan-made source port of Silent Hill: Origins. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Silent Hill: Origins. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Silent%20Hill%20-%20Origins%20(Asia)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill: Origins (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaGrimoireOfSoulsAndroid: Port = {
+  schema: "port",
+  id: "castlevania-grimoire-of-souls-android",
+  title: "Castlevania: Grimoire of Souls (Android)",
+  game: "Castlevania: Grimoire of Souls",
+  developers: ["Tralalerotralala-png"],
+  publisher: "Konami",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "1.1.8", date: "2026-12-16" },
+  sources: ["https://github.com/Tralalerotralala-png/Castlevania-GoS-Android"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Mobile"],
+  summary: "Castlevania: Grimoire of Souls is a 2019 action-adventure video game published by Konami for Mobile.",
+  summaryEs: "Castlevania: Grimoire of Souls es un videojuego de acción y aventura de 2019 publicado por Konami para Mobile.",
+  notes: "Fan-made recompilation of Castlevania: Grimoire of Souls. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Castlevania: Grimoire of Souls. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/castlevania-grimoire-of-souls.svg",
+    alt: "Castlevania: Grimoire of Souls (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

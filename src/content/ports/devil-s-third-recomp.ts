@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const devilSThirdRecomp: Port = {
+  schema: "port",
+  id: "devil-s-third-recomp",
+  title: "Devil's Third (Recomp)",
+  game: "Devil's Third",
+  developers: ["SideKickSpam"],
+  publisher: "Nintendo",
+  originalYear: 2015,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.5", date: "2026-12-15" },
+  sources: ["https://github.com/SideKickSpam/devils-third-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii U"],
+  summary: "Devil's Third is a 2015 action-adventure video game published by Nintendo for Wii U.",
+  summaryEs: "Devil's Third es un videojuego de acción y aventura de 2015 publicado por Nintendo para Wii U.",
+  notes: "Fan-made recompilation of Devil's Third. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Devil's Third. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii_U/master/Named_Boxarts/Devil's%20Third%20(Europe)%20(En,Fr).png",
+    alt: "Devil's Third (box art)",
+    credit: "libretro",
+  },
+};

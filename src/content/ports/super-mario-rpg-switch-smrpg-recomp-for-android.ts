@@ -14,7 +14,7 @@ export const superMarioRpgSwitchSmrpgRecompForAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "0.15.0-alpha", date: "2026-12-14" },
+  release: { version: "0.15.1-alpha", date: "2026-12-15" },
   sources: ["https://github.com/ElKiro1311/smrpg-recompiled-android"],
   license: { spdx: "MIT" },
   verified: false,

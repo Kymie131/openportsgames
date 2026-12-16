@@ -14,7 +14,7 @@ export const bloodborneLapothecary: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.8", date: "2026-12-12" },
+  release: { version: "1.3.0", date: "2026-12-15" },
   sources: ["https://github.com/lapothecary/bloodborne-pc-vulkan"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

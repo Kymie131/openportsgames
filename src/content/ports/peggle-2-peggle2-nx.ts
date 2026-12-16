@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const peggle2Peggle2Nx: Port = {
+  schema: "port",
+  id: "peggle-2-peggle2-nx",
+  title: "Peggle 2 (Peggle2 NX)",
+  game: "Peggle 2",
+  developers: ["ChanseyIsTheBest"],
+  publisher: "Electronic Arts",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-10-22" },
+  sources: ["https://github.com/ChanseyIsTheBest/peggle2-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Peggle 2 is a 2013 puzzle video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Peggle 2 es un videojuego de puzles de 2013 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made recompilation of Peggle 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Peggle 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/peggle-2.svg",
+    alt: "Peggle 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

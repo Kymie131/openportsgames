@@ -14,7 +14,7 @@ export const ultimateVibRibbon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-12-10" },
+  release: { version: "1.3.0", date: "2026-12-15" },
   sources: ["https://github.com/CorrieDivitt/Ultimate-Vib-Ribbon"],
   license: { spdx: "MIT" },
   verified: false,

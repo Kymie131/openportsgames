@@ -14,7 +14,7 @@ export const nierReincarnationReInComp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.4", date: "2026-12-14" },
+  release: { version: "1.0.5", date: "2026-12-15" },
   sources: ["https://github.com/veritr1x/reincomp"],
   license: { spdx: "MIT" },
   verified: false,

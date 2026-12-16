@@ -14,7 +14,7 @@ export const mechassault2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.6", date: "2026-12-12" },
+  release: { version: "1.2.7", date: "2026-12-15" },
   sources: ["https://github.com/Mazillion/MechAssault2-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

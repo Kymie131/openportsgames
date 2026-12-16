@@ -14,7 +14,7 @@ export const tenchuZTenchuzPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-12-12" },
+  release: { version: "0.5.3", date: "2026-12-14" },
   sources: ["https://github.com/8bitninja64/TenchuZ-PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

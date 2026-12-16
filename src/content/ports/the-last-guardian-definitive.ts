@@ -14,7 +14,7 @@ export const theLastGuardianDefinitive: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.21.0-release", date: "2026-12-13" },
+  release: { version: "0.22.0-release", date: "2026-12-14" },
   sources: ["https://github.com/tabnul/the-last-guardian-definitive"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

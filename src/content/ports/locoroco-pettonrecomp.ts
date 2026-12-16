@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const locorocoPettonrecomp: Port = {
+  schema: "port",
+  id: "locoroco-pettonrecomp",
+  title: "LocoRoco (PettonRecomp)",
+  game: "LocoRoco",
+  developers: ["DoubleARepos"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-12-10" },
+  sources: ["https://github.com/DoubleARepos/PettonRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation Portable"],
+  summary: "LocoRoco is a 2006 platformer video game published by Sony Computer Entertainment for PlayStation Portable.",
+  summaryEs: "LocoRoco es un videojuego de plataformas de 2006 publicado por Sony Computer Entertainment para PlayStation Portable.",
+  notes: "Fan-made recompilation of LocoRoco. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de LocoRoco. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/LocoRoco%20(Asia)%20(En,Zh).png",
+    alt: "LocoRoco (box art)",
+    credit: "libretro",
+  },
+};

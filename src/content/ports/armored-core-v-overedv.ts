@@ -14,7 +14,7 @@ export const armoredCoreVOveredv: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.3.6-beta", date: "2026-12-13" },
+  release: { version: "0.3.10-beta", date: "2026-12-15" },
   sources: ["https://github.com/shameless-vibecoder/OveredV"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const fireEmblemAwakeningEmblemds: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.2", date: "2026-12-06" },
+  release: { version: "1.2.0", date: "2026-12-15" },
   sources: ["https://github.com/teton-dev/EmblemDS"],
   license: { spdx: "MIT" },
   verified: false,

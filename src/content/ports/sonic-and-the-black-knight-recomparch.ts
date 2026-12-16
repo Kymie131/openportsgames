@@ -14,7 +14,7 @@ export const sonicAndTheBlackKnightRecomparch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.48", date: "2026-12-14" },
+  release: { version: "0.1.50", date: "2026-12-15" },
   sources: ["https://github.com/Flankrat/RecompArch"],
   license: { spdx: "GPL-2.0" },
   verified: false,

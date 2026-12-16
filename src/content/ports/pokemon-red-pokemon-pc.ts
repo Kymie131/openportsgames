@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonRedPokemonPc: Port = {
+  schema: "port",
+  id: "pokemon-red-pokemon-pc",
+  title: "Pokemon Red (Pokemon-PC)",
+  game: "Pokemon Red",
+  developers: ["Pokemon-PC"],
+  publisher: "Nintendo",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.09", date: "2026-12-09" },
+  sources: ["https://github.com/Ludoport/pokered-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Game Boy"],
+  summary: "Pokemon Red is a 1996 role-playing video game published by Nintendo for Game Boy.",
+  summaryEs: "Pokemon Red es un videojuego de rol de 1996 publicado por Nintendo para Game Boy.",
+  notes: "Fan-made source port of Pokemon Red. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Red. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-red.svg",
+    alt: "Pokemon Red (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

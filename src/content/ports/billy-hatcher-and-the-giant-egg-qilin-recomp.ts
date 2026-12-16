@@ -14,7 +14,7 @@ export const billyHatcherAndTheGiantEggQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "ios"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-10" },
+  release: { version: "0.4.7", date: "2026-12-15" },
   sources: ["https://github.com/Qilin1066/BillyHatcher--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const chaotixRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.16.4", date: "2026-12-13" },
+  release: { version: "0.16.7", date: "2026-12-15" },
   sources: ["https://github.com/YuutaTsubasa/ChaotixRecompiled"],
   license: { spdx: "MIT" },
   verified: false,

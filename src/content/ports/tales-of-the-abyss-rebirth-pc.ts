@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const talesOfTheAbyssRebirthPc: Port = {
+  schema: "port",
+  id: "tales-of-the-abyss-rebirth-pc",
+  title: "Tales of the Abyss (Rebirth PC)",
+  game: "Tales of the Abyss",
+  developers: ["LostTheCodeInside"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-12-15" },
+  sources: ["https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Tales of the Abyss is a 2005 role-playing video game published by Bandai Namco Games for PlayStation 2.",
+  summaryEs: "Tales of the Abyss es un videojuego de rol de 2005 publicado por Bandai Namco Games para PlayStation 2.",
+  notes: "Fan-made recompilation of Tales of the Abyss. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tales of the Abyss. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tales%20of%20the%20Abyss%20(Japan,%20Asia).png",
+    alt: "Tales of the Abyss (box art)",
+    credit: "libretro",
+  },
+};

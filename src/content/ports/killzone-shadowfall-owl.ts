@@ -14,7 +14,7 @@ export const killzoneShadowfallOwl: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","ps4"],
   status: "beta",
-  release: { version: "1.0.4", date: "2026-12-14" },
+  release: { version: "1.1.0", date: "2026-12-15" },
   sources: ["https://github.com/buser2/killzone-shadowfall-owl"],
   license: { spdx: "GPL-2.0" },
   verified: false,

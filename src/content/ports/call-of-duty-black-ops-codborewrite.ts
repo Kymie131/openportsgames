@@ -14,7 +14,7 @@ export const callOfDutyBlackOpsCodborewrite: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.11.27", date: "2026-11-27" },
+  release: { version: "2026.12.14", date: "2026-12-15" },
   sources: ["https://github.com/GaetanVigner/CoDBoRewrite"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

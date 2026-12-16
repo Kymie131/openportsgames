@@ -14,7 +14,7 @@ export const marioParty2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.68", date: "2026-12-13" },
+  release: { version: "0.2.76", date: "2026-12-15" },
   sources: ["https://github.com/n64hub/mario-party-2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

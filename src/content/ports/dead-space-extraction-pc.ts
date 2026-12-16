@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deadSpaceExtractionPc: Port = {
+  schema: "port",
+  id: "dead-space-extraction-pc",
+  title: "Dead Space: Extraction (PC)",
+  game: "Dead Space: Extraction",
+  developers: ["Piscacho"],
+  publisher: "Electronic Arts",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.1", date: "2026-11-18" },
+  sources: ["https://github.com/Piscacho/Dead-Space-Extraction-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Dead Space: Extraction is a 2009 shooter video game published by Electronic Arts for Wii.",
+  summaryEs: "Dead Space: Extraction es un videojuego de disparos de 2009 publicado por Electronic Arts para Wii.",
+  notes: "Fan-made recompilation of Dead Space: Extraction. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Dead Space: Extraction. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Dead%20Space%20-%20Extraction%20(Europe)%20(En,Fr,De,It).png",
+    alt: "Dead Space: Extraction (box art)",
+    credit: "libretro",
+  },
+};

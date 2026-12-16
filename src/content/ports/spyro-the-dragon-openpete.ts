@@ -14,7 +14,7 @@ export const spyroTheDragonOpenpete: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.3", date: "2026-11-20" },
+  release: { version: "0.5.1", date: "2026-12-15" },
   sources: ["https://github.com/tyscorp/openpete"],
   license: { spdx: "MIT" },
   verified: false,

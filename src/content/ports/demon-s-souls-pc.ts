@@ -14,7 +14,7 @@ export const demonSSoulsPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.7", date: "2026-11-27" },
+  release: { version: "0.2.8", date: "2026-12-14" },
   sources: ["https://github.com/Razoc/DemonsSoulsPC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

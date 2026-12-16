@@ -14,7 +14,7 @@ export const gen1recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android", "ios"],
   status: "beta",
-  release: { version: "0.4.12", date: "2026-12-13" },
+  release: { version: "0.4.13", date: "2026-12-14" },
   sources: ["https://github.com/bryanthaboi/gen1recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

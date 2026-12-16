@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fifaStreet2012Recomp: Port = {
+  schema: "port",
+  id: "fifa-street-2012-recomp",
+  title: "FIFA Street (2012 Recomp)",
+  game: "FIFA Street",
+  developers: ["dzakyraf"],
+  publisher: "EA Sports",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-28" },
+  sources: ["https://github.com/dzakyraf/fifastreet2012-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "FIFA Street is a 2012 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "FIFA Street es un videojuego de deportes de 2012 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made recompilation of FIFA Street. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de FIFA Street. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/fifa-street.svg",
+    alt: "FIFA Street (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -4661,6 +4661,56 @@ import { summertimeSagaNextos } from "./summertime-saga-nextos";
 import { suzyCubeNextos } from "./suzy-cube-nextos";
 import { swordigoNextos } from "./swordigo-nextos";
 import { residentEvil4PlatinumIosNextos } from "./resident-evil-4-platinum-ios-nextos";
+import { castlevaniaGrimoireOfSoulsAndroid } from "./castlevania-grimoire-of-souls-android";
+import { burnoutParadiseAndroid } from "./burnout-paradise-android";
+import { buzzQuizWorldNativePort } from "./buzz-quiz-world-native-port";
+import { magMagRecomp } from "./mag-mag-recomp";
+import { metropolisStreetRacerQilinRecomp } from "./metropolis-street-racer-qilin-recomp";
+import { onimushaWarlordsOnimushaRecomp } from "./onimusha-warlords-onimusha-recomp";
+import { phantasyStarOnlineEpisodeIiiCARDRevolutionCaelum } from "./phantasy-star-online-episode-iii-c-a-r-d-revolution-caelum";
+import { phantasyStarZeroPszRecompiled } from "./phantasy-star-zero-psz-recompiled";
+import { pokemonPokopiaPokopiaPs5 } from "./pokemon-pokopia-pokopia-ps5";
+import { residentEvil3NemesisRe3Recomp } from "./resident-evil-3-nemesis-re3-recomp";
+import { ridgeRacer7QilinRecomp } from "./ridge-racer-7-qilin-recomp";
+import { soulcaliburVScvOnline } from "./soulcalibur-v-scv-online";
+import { talesOfTheAbyssRebirthPc } from "./tales-of-the-abyss-rebirth-pc";
+import { theChroniclesOfRiddickEscapeFromButcherBayRiddickRecompiled } from "./the-chronicles-of-riddick-escape-from-butcher-bay-riddick-recompiled";
+import { theLegendOfZeldaOcarinaOfTimeSwitch2LongshotXbox } from "./the-legend-of-zelda-ocarina-of-time-switch-2-longshot-xbox";
+import { tocaRaceDriver3Recomp } from "./toca-race-driver-3-recomp";
+import { toejamEarlIiiMissionToEarthTje3Recomp } from "./toejam-earl-iii-mission-to-earth-tje3-recomp";
+import { traumaCenterSecondOpinionRecompiled } from "./trauma-center-second-opinion-recompiled";
+import { viewtifulJoeRecompfulJoe } from "./viewtiful-joe-recompful-joe";
+import { resistanceFallOfManRecomp } from "./resistance-fall-of-man-recomp";
+import { devilSThirdRecomp } from "./devil-s-third-recomp";
+import { jumpUltimateStarsJusdecomp } from "./jump-ultimate-stars-jusdecomp";
+import { motorstormApocalypseLinuxVulkan } from "./motorstorm-apocalypse-linux-vulkan";
+import { locorocoPettonrecomp } from "./locoroco-pettonrecomp";
+import { peggle2Peggle2Nx } from "./peggle-2-peggle2-nx";
+import { persona2EternalPunishmentPersonarm } from "./persona-2-eternal-punishment-personarm";
+import { umJammerLammyRecomp } from "./um-jammer-lammy-recomp";
+import { phantasyStarPortable2InfinityRecomp } from "./phantasy-star-portable-2-infinity-recomp";
+import { godOfWarIiRecompiled } from "./god-of-war-ii-recompiled";
+import { banjoTooieTooie3d } from "./banjo-tooie-tooie3d";
+import { doritosCrashCourse2Recompiled } from "./doritos-crash-course-2-recompiled";
+import { destroyAllHumans2PsVita } from "./destroy-all-humans-2-ps-vita";
+import { fifaStreet2012Recomp } from "./fifa-street-2012-recomp";
+import { fightNightChampionFightingnx } from "./fight-night-champion-fightingnx";
+import { deadSpaceExtractionPc } from "./dead-space-extraction-pc";
+import { theHouseOfTheDeadOverkillRecomp } from "./the-house-of-the-dead-overkill-recomp";
+import { blackBlackquest } from "./black-blackquest";
+import { silentHill3ds } from "./silent-hill-3ds";
+import { silentHillOriginsPsVita } from "./silent-hill-origins-ps-vita";
+import { assassinSCreedBrotherhoodAndroid } from "./assassin-s-creed-brotherhood-android";
+import { heroesLoreWindOfSoltiaDecomp } from "./heroes-lore-wind-of-soltia-decomp";
+import { twistedMetal2Roadkill } from "./twisted-metal-2-roadkill";
+import { godOfWarCollectionVitart } from "./god-of-war-collection-vitart";
+import { pokemonCrystalPokemonPc } from "./pokemon-crystal-pokemon-pc";
+import { pokemonEmeraldPokemonPc } from "./pokemon-emerald-pokemon-pc";
+import { pokemonGoldPokemonPc } from "./pokemon-gold-pokemon-pc";
+import { pokemonPlatinumPokemonPc } from "./pokemon-platinum-pokemon-pc";
+import { pokemonRedPokemonPc } from "./pokemon-red-pokemon-pc";
+import { pokemonYellowPokemonPc } from "./pokemon-yellow-pokemon-pc";
+import { donkeyKongCountryReturnsHdUnbarreled } from "./donkey-kong-country-returns-hd-unbarreled";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9321,4 +9371,54 @@ export const portCases: Port[] = [
   suzyCubeNextos,
   swordigoNextos,
   residentEvil4PlatinumIosNextos,
+  castlevaniaGrimoireOfSoulsAndroid,
+  burnoutParadiseAndroid,
+  buzzQuizWorldNativePort,
+  magMagRecomp,
+  metropolisStreetRacerQilinRecomp,
+  onimushaWarlordsOnimushaRecomp,
+  phantasyStarOnlineEpisodeIiiCARDRevolutionCaelum,
+  phantasyStarZeroPszRecompiled,
+  pokemonPokopiaPokopiaPs5,
+  residentEvil3NemesisRe3Recomp,
+  ridgeRacer7QilinRecomp,
+  soulcaliburVScvOnline,
+  talesOfTheAbyssRebirthPc,
+  theChroniclesOfRiddickEscapeFromButcherBayRiddickRecompiled,
+  theLegendOfZeldaOcarinaOfTimeSwitch2LongshotXbox,
+  tocaRaceDriver3Recomp,
+  toejamEarlIiiMissionToEarthTje3Recomp,
+  traumaCenterSecondOpinionRecompiled,
+  viewtifulJoeRecompfulJoe,
+  resistanceFallOfManRecomp,
+  devilSThirdRecomp,
+  jumpUltimateStarsJusdecomp,
+  motorstormApocalypseLinuxVulkan,
+  locorocoPettonrecomp,
+  peggle2Peggle2Nx,
+  persona2EternalPunishmentPersonarm,
+  umJammerLammyRecomp,
+  phantasyStarPortable2InfinityRecomp,
+  godOfWarIiRecompiled,
+  banjoTooieTooie3d,
+  doritosCrashCourse2Recompiled,
+  destroyAllHumans2PsVita,
+  fifaStreet2012Recomp,
+  fightNightChampionFightingnx,
+  deadSpaceExtractionPc,
+  theHouseOfTheDeadOverkillRecomp,
+  blackBlackquest,
+  silentHill3ds,
+  silentHillOriginsPsVita,
+  assassinSCreedBrotherhoodAndroid,
+  heroesLoreWindOfSoltiaDecomp,
+  twistedMetal2Roadkill,
+  godOfWarCollectionVitart,
+  pokemonCrystalPokemonPc,
+  pokemonEmeraldPokemonPc,
+  pokemonGoldPokemonPc,
+  pokemonPlatinumPokemonPc,
+  pokemonRedPokemonPc,
+  pokemonYellowPokemonPc,
+  donkeyKongCountryReturnsHdUnbarreled,
 ];

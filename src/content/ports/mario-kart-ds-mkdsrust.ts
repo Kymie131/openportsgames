@@ -14,7 +14,7 @@ export const marioKartDsMkdsrust: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.6.1", date: "2026-12-13" },
+  release: { version: "2.6.4", date: "2026-12-14" },
   sources: ["https://github.com/CameronStorer/MKDSrust"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const digimonWorld4OriginalXboxDigimonWorld4RecompLorransouzaaguiar: Port
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-11-26" },
+  release: { version: "1.2.0", date: "2026-12-15" },
   sources: ["https://github.com/lorransouzaaguiar/Digimon-World-4-Recomp"],
   license: { spdx: "MIT" },
   verified: false,

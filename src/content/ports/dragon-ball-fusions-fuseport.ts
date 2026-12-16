@@ -14,7 +14,7 @@ export const dragonBallFusionsFuseport: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-12-13" },
+  release: { version: "0.5.2", date: "2026-12-14" },
   sources: ["https://github.com/RichardJames571/fuseport"],
   license: { spdx: "GPL-3.0" },
   verified: false,

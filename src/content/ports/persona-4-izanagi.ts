@@ -14,7 +14,7 @@ export const persona4Izanagi: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.8.3", date: "2026-12-13" },
+  release: { version: "0.1.8.6", date: "2026-12-15" },
   sources: ["https://github.com/Raikaru/Izanagi"],
   license: { spdx: "MIT" },
   verified: false,

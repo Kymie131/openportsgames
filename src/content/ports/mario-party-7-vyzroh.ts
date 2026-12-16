@@ -14,7 +14,7 @@ export const marioParty7Vyzroh: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.4", date: "2026-12-13" },
+  release: { version: "0.3.6", date: "2026-12-14" },
   sources: ["https://github.com/Vyzroh/mp7-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

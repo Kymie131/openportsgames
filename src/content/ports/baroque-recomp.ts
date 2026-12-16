@@ -19,8 +19,8 @@ export const baroqueRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.4.0",
-    "date": "2026-12-07"
+    "version": "0.4.2",
+    "date": "2026-12-14"
   },
   "sources": [
     "https://github.com/Arch61s/Baroque-Decomp"

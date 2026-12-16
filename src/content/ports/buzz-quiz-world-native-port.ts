@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const buzzQuizWorldNativePort: Port = {
+  schema: "port",
+  id: "buzz-quiz-world-native-port",
+  title: "Buzz! Quiz World (Native Port)",
+  game: "Buzz! Quiz World",
+  developers: ["mario910"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.27", date: "2026-12-12" },
+  sources: ["https://github.com/mario910/buzz-quizworld-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "Buzz! Quiz World is a 2009 puzzle video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Buzz! Quiz World es un videojuego de puzles de 2009 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of Buzz! Quiz World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Buzz! Quiz World. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e2/Buzz_Quiz_World.jpg",
+    alt: "Buzz! Quiz World (box art)",
+    credit: "Wikipedia",
+  },
+};

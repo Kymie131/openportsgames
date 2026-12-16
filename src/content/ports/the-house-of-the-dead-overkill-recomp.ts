@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theHouseOfTheDeadOverkillRecomp: Port = {
+  schema: "port",
+  id: "the-house-of-the-dead-overkill-recomp",
+  title: "The House of the Dead: Overkill (Recomp)",
+  game: "The House of the Dead: Overkill",
+  developers: ["darkuni"],
+  publisher: "Sega",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-11-08" },
+  sources: ["https://github.com/darkuni/house-of-the-dead-overkill-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "The House of the Dead: Overkill is a 2009 shooter video game published by Sega for Wii.",
+  summaryEs: "The House of the Dead: Overkill es un videojuego de disparos de 2009 publicado por Sega para Wii.",
+  notes: "Fan-made recompilation of The House of the Dead: Overkill. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The House of the Dead: Overkill. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/The%20House%20of%20the%20Dead_%20Overkill%20(USA).png",
+    alt: "The House of the Dead: Overkill (box art)",
+    credit: "libretro",
+  },
+};

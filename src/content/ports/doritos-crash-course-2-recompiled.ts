@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const doritosCrashCourse2Recompiled: Port = {
+  schema: "port",
+  id: "doritos-crash-course-2-recompiled",
+  title: "Doritos Crash Course 2 (Recompiled)",
+  game: "Doritos Crash Course 2",
+  developers: ["panedivitasei"],
+  publisher: "Microsoft Studios",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-23" },
+  sources: ["https://github.com/panedivitasei/CrashCourse2Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Doritos Crash Course 2 is a 2013 platformer video game published by Microsoft Studios for Xbox 360.",
+  summaryEs: "Doritos Crash Course 2 es un videojuego de plataformas de 2013 publicado por Microsoft Studios para Xbox 360.",
+  notes: "Fan-made recompilation of Doritos Crash Course 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Doritos Crash Course 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/doritos-crash-course-2.svg",
+    alt: "Doritos Crash Course 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

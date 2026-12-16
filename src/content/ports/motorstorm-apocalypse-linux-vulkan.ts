@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const motorstormApocalypseLinuxVulkan: Port = {
+  schema: "port",
+  id: "motorstorm-apocalypse-linux-vulkan",
+  title: "MotorStorm: Apocalypse (Linux/Vulkan)",
+  game: "MotorStorm: Apocalypse",
+  developers: ["millennium-h4x0r"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-11-29" },
+  sources: ["https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "MotorStorm: Apocalypse is a 2011 racing video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "MotorStorm: Apocalypse es un videojuego de carreras de 2011 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of MotorStorm: Apocalypse. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de MotorStorm: Apocalypse. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e2/MotorStorm_Apocalypse.png",
+    alt: "MotorStorm: Apocalypse (box art)",
+    credit: "Wikipedia",
+  },
+};

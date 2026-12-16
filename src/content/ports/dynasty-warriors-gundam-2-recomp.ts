@@ -14,7 +14,7 @@ export const dynastyWarriorsGundam2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.9.6", date: "2026-12-14" },
+  release: { version: "0.9.7", date: "2026-12-15" },
   sources: ["https://github.com/Adeelshah001/DWG2Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

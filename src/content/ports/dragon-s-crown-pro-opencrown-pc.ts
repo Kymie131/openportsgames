@@ -14,7 +14,7 @@ export const dragonSCrownProOpencrownPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3", date: "2026-11-26" },
+  release: { version: "1.4", date: "2026-12-15" },
   sources: ["https://github.com/Nezara/OpenCrown-PC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

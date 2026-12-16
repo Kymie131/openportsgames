@@ -14,7 +14,7 @@ export const trueCrimeNewYorkCityRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-12-13" },
+  release: { version: "1.0.3", date: "2026-12-15" },
   sources: ["https://github.com/roz1077/true-crime-new-york-city-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

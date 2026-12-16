@@ -14,7 +14,7 @@ export const parasiteEveIiPe2pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.3", date: "2026-12-05" },
+  release: { version: "0.10.0", date: "2026-12-15" },
   sources: ["https://github.com/Snaity-CORE/pe2-pc-port"],
   license: { spdx: "CC0-1.0" },
   verified: false,

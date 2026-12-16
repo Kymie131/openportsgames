@@ -14,7 +14,7 @@ export const theHouseOfTheDead4Hotd4LocalBuilder: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.29", date: "2026-12-09" },
+  release: { version: "1.3.33", date: "2026-12-15" },
   sources: ["https://github.com/davidptrssvea/HOTD4-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

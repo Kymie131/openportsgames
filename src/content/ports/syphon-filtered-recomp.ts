@@ -14,7 +14,7 @@ export const syphonFilteredRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-12-11" },
+  release: { version: "0.3.2", date: "2026-12-15" },
   sources: ["https://github.com/MatiasSeb/Syphon-Filtered-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const twistedMetal2Opentm2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.22", date: "2026-12-14" },
+  release: { version: "1.1.24", date: "2026-12-15" },
   sources: ["https://github.com/Tokatta007/OpenTM2"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

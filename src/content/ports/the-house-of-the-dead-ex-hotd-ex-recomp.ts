@@ -14,7 +14,7 @@ export const theHouseOfTheDeadExHotdExRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.8", date: "2026-11-25" },
+  release: { version: "1.1.9", date: "2026-12-15" },
   sources: ["https://github.com/davidptrssvea/HOTD-EX-recomp"],
   license: { spdx: "MIT" },
   verified: false,

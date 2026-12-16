@@ -14,7 +14,7 @@ export const twilightPrincessVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "0.9.1", date: "2026-11-28" },
+  release: { version: "0.9.2", date: "2026-12-15" },
   sources: ["https://github.com/NathanKneT/DuskOnVita"],
   license: { spdx: "MIT" },
   verified: false,

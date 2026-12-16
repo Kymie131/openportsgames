@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const donkeyKongCountryReturnsHdUnbarreled: Port = {
+  schema: "port",
+  id: "donkey-kong-country-returns-hd-unbarreled",
+  title: "Donkey Kong Country Returns HD (Unbarreled)",
+  game: "Donkey Kong Country Returns HD",
+  developers: ["williamlavant7-dev"],
+  publisher: "Nintendo",
+  originalYear: 2025,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "1.0.5", date: "2026-12-12" },
+  sources: ["https://github.com/williamlavant7-dev/Unbarreled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Donkey Kong Country Returns HD is a 2025 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Donkey Kong Country Returns HD es un videojuego de plataformas de 2025 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Donkey Kong Country Returns HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country Returns HD. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/donkey-kong-country-returns-hd.svg",
+    alt: "Donkey Kong Country Returns HD (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const barbieHorseAdventuresWildHorseRescueQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "ios"],
   status: "beta",
-  release: { version: "0.19.1", date: "2026-12-13" },
+  release: { version: "0.19.5", date: "2026-12-15" },
   sources: ["https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const magMagRecomp: Port = {
+  schema: "port",
+  id: "mag-mag-recomp",
+  title: "MAG (mag-recomp)",
+  game: "MAG",
+  developers: ["tekulvw"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.18.1", date: "2026-12-15" },
+  sources: ["https://github.com/tekulvw/mag-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 3"],
+  summary: "MAG is a 2010 shooter video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "MAG es un videojuego de disparos de 2010 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of MAG. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de MAG. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/mag.svg",
+    alt: "MAG (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

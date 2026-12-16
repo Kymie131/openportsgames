@@ -14,7 +14,7 @@ export const bloodborneNightwatchcoop: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.4-beta.3", date: "2026-12-06" },
+  release: { version: "0.3.4", date: "2026-12-14" },
   sources: ["https://github.com/vladtepes22/NightwatchCoop"],
   license: { spdx: "GPL-3.0" },
   verified: false,

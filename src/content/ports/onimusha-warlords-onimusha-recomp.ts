@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const onimushaWarlordsOnimushaRecomp: Port = {
+  schema: "port",
+  id: "onimusha-warlords-onimusha-recomp",
+  title: "Onimusha: Warlords (Onimusha Recomp)",
+  game: "Onimusha: Warlords",
+  developers: ["TheBozos"],
+  publisher: "Capcom",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-12-03" },
+  sources: ["https://github.com/TheBozos/Onimusha_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "Onimusha: Warlords is a 2001 action-adventure video game published by Capcom for PlayStation 2.",
+  summaryEs: "Onimusha: Warlords es un videojuego de acción y aventura de 2001 publicado por Capcom para PlayStation 2.",
+  notes: "Fan-made recompilation of Onimusha: Warlords. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Onimusha: Warlords. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Onimusha%20-%20Warlords%20(Europe)%20(En,Fr,De).png",
+    alt: "Onimusha: Warlords (box art)",
+    credit: "libretro",
+  },
+};

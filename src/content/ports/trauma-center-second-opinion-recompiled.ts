@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const traumaCenterSecondOpinionRecompiled: Port = {
+  schema: "port",
+  id: "trauma-center-second-opinion-recompiled",
+  title: "Trauma Center: Second Opinion (Recompiled)",
+  game: "Trauma Center: Second Opinion",
+  developers: ["RodoLy"],
+  publisher: "Atlus",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-09" },
+  sources: ["https://github.com/RodoLy/TraumaCenterSORecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Wii"],
+  summary: "Trauma Center: Second Opinion is a 2006 simulation video game published by Atlus for Wii.",
+  summaryEs: "Trauma Center: Second Opinion es un videojuego de simulación de 2006 publicado por Atlus para Wii.",
+  notes: "Fan-made recompilation of Trauma Center: Second Opinion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Trauma Center: Second Opinion. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Trauma%20Center%20-%20Second%20Opinion%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Trauma Center: Second Opinion (box art)",
+    credit: "libretro",
+  },
+};

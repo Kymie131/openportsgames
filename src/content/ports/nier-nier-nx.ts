@@ -14,7 +14,7 @@ export const nierNierNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.0.3", date: "2026-12-09" },
+  release: { version: "1.0.4", date: "2026-12-15" },
   sources: ["https://github.com/LoLrD/nier-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

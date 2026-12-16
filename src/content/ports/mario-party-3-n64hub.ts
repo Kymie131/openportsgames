@@ -14,7 +14,7 @@ export const marioParty3N64hub: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.90", date: "2026-12-14" },
+  release: { version: "0.2.95", date: "2026-12-15" },
   sources: ["https://github.com/n64hub/mario-party-3-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

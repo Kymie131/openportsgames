@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theChroniclesOfRiddickEscapeFromButcherBayRiddickRecompiled: Port = {
+  schema: "port",
+  id: "the-chronicles-of-riddick-escape-from-butcher-bay-riddick-recompiled",
+  title: "The Chronicles of Riddick: Escape from Butcher Bay (Riddick Recompiled)",
+  game: "The Chronicles of Riddick: Escape from Butcher Bay",
+  developers: ["jeremybris"],
+  publisher: "Vivendi Universal Games",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3.0", date: "2026-12-13" },
+  sources: ["https://github.com/jeremybris/Riddick-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "The Chronicles of Riddick: Escape from Butcher Bay is a 2004 shooter video game published by Vivendi Universal Games for Xbox.",
+  summaryEs: "The Chronicles of Riddick: Escape from Butcher Bay es un videojuego de disparos de 2004 publicado por Vivendi Universal Games para Xbox.",
+  notes: "Fan-made recompilation of The Chronicles of Riddick: Escape from Butcher Bay. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Chronicles of Riddick: Escape from Butcher Bay. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/38/RiddickButcherBay.jpg",
+    alt: "The Chronicles of Riddick: Escape from Butcher Bay (box art)",
+    credit: "Wikipedia",
+  },
+};

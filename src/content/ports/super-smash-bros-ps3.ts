@@ -14,7 +14,7 @@ export const superSmashBrosPs3: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ps3"],
   status: "beta",
-  release: { version: "1.0", date: "2026-11-11" },
+  release: { version: "1.1", date: "2026-11-27" },
   sources: ["https://github.com/stingziz0u/smashps3"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

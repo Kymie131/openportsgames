@@ -14,7 +14,7 @@ export const rayman3HdRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.6.0", date: "2026-12-12" },
+  release: { version: "1.7.1", date: "2026-12-15" },
   sources: ["https://github.com/MysteriousAeon/rayman3-hd-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

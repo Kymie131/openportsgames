@@ -14,7 +14,7 @@ export const playstationAllStarsBattleRoyalePcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.7", date: "2026-12-12" },
+  release: { version: "0.7.8", date: "2026-12-15" },
   sources: ["https://github.com/samuelMadureira23/allstars-port"],
   license: { spdx: "MIT" },
   verified: false,

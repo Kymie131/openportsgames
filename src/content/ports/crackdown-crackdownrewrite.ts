@@ -14,7 +14,7 @@ export const crackdownCrackdownrewrite: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.11.26", date: "2026-11-27" },
+  release: { version: "2026.12.14", date: "2026-12-14" },
   sources: ["https://github.com/GaetanVigner/CrackdownRewrite"],
   license: { spdx: "GPL-2.0" },
   verified: false,

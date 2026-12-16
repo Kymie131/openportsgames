@@ -14,7 +14,7 @@ export const port1080SnowboardingRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.4", date: "2026-12-03" },
+  release: { version: "1.2.5", date: "2026-12-15" },
   sources: ["https://github.com/thebradshaw/1080-Snowboarding-decomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

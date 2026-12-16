@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tocaRaceDriver3Recomp: Port = {
+  schema: "port",
+  id: "toca-race-driver-3-recomp",
+  title: "TOCA Race Driver 3 (Recomp)",
+  game: "TOCA Race Driver 3",
+  developers: ["PipeKnight"],
+  publisher: "Codemasters",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "1.0.8", date: "2026-12-16" },
+  sources: ["https://github.com/PipeKnight/toca-race-driver-3"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["PlayStation 2"],
+  summary: "TOCA Race Driver 3 is a 2006 racing video game published by Codemasters for PlayStation 2.",
+  summaryEs: "TOCA Race Driver 3 es un videojuego de carreras de 2006 publicado por Codemasters para PlayStation 2.",
+  notes: "Fan-made recompilation of TOCA Race Driver 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de TOCA Race Driver 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/TOCA%20Race%20Driver%203%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "TOCA Race Driver 3 (box art)",
+    credit: "libretro",
+  },
+};

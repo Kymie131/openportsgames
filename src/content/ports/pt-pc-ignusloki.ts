@@ -14,7 +14,7 @@ export const ptPcIgnusloki: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.3", date: "2026-11-25" },
+  release: { version: "1.1.4", date: "2026-12-14" },
   sources: ["https://github.com/ignusloki/pt-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,

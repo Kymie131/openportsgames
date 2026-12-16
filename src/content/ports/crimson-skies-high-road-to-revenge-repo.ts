@@ -14,7 +14,7 @@ export const crimsonSkiesHighRoadToRevengeRepo: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.20.0", date: "2026-12-14" },
+  release: { version: "1.23.0", date: "2026-12-15" },
   sources: ["https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo"],
   license: { spdx: "MIT" },
   verified: false,

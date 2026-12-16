@@ -14,7 +14,7 @@ export const persona3Fes: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-12-13" },
+  release: { version: "0.3.6", date: "2026-12-15" },
   sources: ["https://github.com/Raikaru/Orpheus"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const ortaRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.17", date: "2026-12-03" },
+  release: { version: "0.1.18", date: "2026-12-15" },
   sources: ["https://github.com/wootbeer/ortarecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

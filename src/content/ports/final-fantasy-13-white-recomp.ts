@@ -14,7 +14,7 @@ export const finalFantasy13WhiteRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos", "linux", "android"],
   status: "alpha",
-  release: { version: "0.0.39", date: "2026-12-13" },
+  release: { version: "0.0.40", date: "2026-12-15" },
   sources: ["https://github.com/ps4star/WhiteRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

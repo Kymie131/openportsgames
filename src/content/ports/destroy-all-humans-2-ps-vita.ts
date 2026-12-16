@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const destroyAllHumans2PsVita: Port = {
+  schema: "port",
+  id: "destroy-all-humans-2-ps-vita",
+  title: "Destroy All Humans! 2 (PS Vita)",
+  game: "Destroy All Humans! 2",
+  developers: ["arielxflores"],
+  publisher: "THQ",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["psvita"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-12-04" },
+  sources: ["https://github.com/arielxflores/DestroyAllHumans2-Vita"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "Destroy All Humans! 2 is a 2006 action-adventure video game published by THQ for Xbox.",
+  summaryEs: "Destroy All Humans! 2 es un videojuego de acción y aventura de 2006 publicado por THQ para Xbox.",
+  notes: "Fan-made recompilation of Destroy All Humans! 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Destroy All Humans! 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Destroy%20All%20Humans!%202%20(USA).png",
+    alt: "Destroy All Humans! 2 (box art)",
+    credit: "libretro",
+  },
+};

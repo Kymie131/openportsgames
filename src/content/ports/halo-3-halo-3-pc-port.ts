@@ -14,7 +14,7 @@ export const halo3Halo3PcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.11.4", date: "2026-12-13" },
+  release: { version: "0.12.3", date: "2026-12-15" },
   sources: ["https://github.com/summers-aaron/halo-3"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

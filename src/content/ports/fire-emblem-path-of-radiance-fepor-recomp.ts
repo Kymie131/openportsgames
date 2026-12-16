@@ -14,7 +14,7 @@ export const fireEmblemPathOfRadianceFeporRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.4", date: "2026-12-10" },
+  release: { version: "0.3.5", date: "2026-12-14" },
   sources: ["https://github.com/haegemonia76/fepor-recomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,

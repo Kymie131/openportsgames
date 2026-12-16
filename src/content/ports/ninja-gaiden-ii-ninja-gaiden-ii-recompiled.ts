@@ -14,7 +14,7 @@ export const ninjaGaidenIiNinjaGaidenIiRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.11", date: "2026-12-13" },
+  release: { version: "0.9.12", date: "2026-12-15" },
   sources: ["https://github.com/gamboozino/ng2recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const heroesLoreWindOfSoltiaDecomp: Port = {
+  schema: "port",
+  id: "heroes-lore-wind-of-soltia-decomp",
+  title: "Heroes Lore: Wind of Soltia (Decomp)",
+  game: "Heroes Lore: Wind of Soltia",
+  developers: ["Dima353"],
+  publisher: "EA Mobile",
+  originalYear: 2008,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-11-13" },
+  sources: ["https://github.com/Dima353/heroes_lore_decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Mobile"],
+  summary: "Heroes Lore: Wind of Soltia is a 2008 role-playing video game published by EA Mobile for Mobile.",
+  summaryEs: "Heroes Lore: Wind of Soltia es un videojuego de rol de 2008 publicado por EA Mobile para Mobile.",
+  notes: "Fan-made decompilation of Heroes Lore: Wind of Soltia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Heroes Lore: Wind of Soltia. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/heroes-lore-wind-of-soltia.svg",
+    alt: "Heroes Lore: Wind of Soltia (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const gtiClubCorsoItalianoRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.24.7", date: "2026-12-09" },
+  release: { version: "0.24.8", date: "2026-12-15" },
   sources: ["https://github.com/spita90/konami-viper-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const soulcaliburVScvOnline: Port = {
+  schema: "port",
+  id: "soulcalibur-v-scv-online",
+  title: "Soulcalibur V (SCV Online)",
+  game: "Soulcalibur V",
+  developers: ["Jstackzz"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.8", date: "2026-11-26" },
+  sources: ["https://github.com/Jstackzz/scv-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Soulcalibur V is a 2012 fighting video game published by Bandai Namco Games for Xbox 360.",
+  summaryEs: "Soulcalibur V es un videojuego de lucha de 2012 publicado por Bandai Namco Games para Xbox 360.",
+  notes: "Fan-made recompilation of Soulcalibur V. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Soulcalibur V. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a7/SoulcaliburV.png",
+    alt: "Soulcalibur V (box art)",
+    credit: "Wikipedia",
+  },
+};

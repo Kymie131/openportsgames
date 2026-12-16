@@ -15,7 +15,7 @@ export const kingSFieldTheAncientCityHolyland: Port = {
   platforms: ["windows"],
   status: "beta",
   release: { version: "0.4.3", date: "2026-12-11" },
-  sources: ["https://github.com/Voicedrew11/holyland"],
+  sources: ["https://github.com/verdite-project/holyland"],
   license: { spdx: "MIT" },
   verified: false,
   sourceVerified: true,

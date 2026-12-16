@@ -14,7 +14,7 @@ export const castlevaniaHarmonyOfDespairPs3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-12-13" },
+  release: { version: "0.1.7", date: "2026-12-15" },
   sources: ["https://github.com/mpolizel/CHDPS3Recomp"],
   license: { spdx: "MIT" },
   verified: false,

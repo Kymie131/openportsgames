@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2009Svr2009rewrite: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.12.13", date: "2026-12-13" },
+  release: { version: "2026.12.15", date: "2026-12-15" },
   sources: ["https://github.com/GaetanVigner/SvR2009Rewrite"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

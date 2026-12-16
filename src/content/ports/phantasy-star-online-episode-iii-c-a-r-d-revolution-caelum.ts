@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const phantasyStarOnlineEpisodeIiiCARDRevolutionCaelum: Port = {
+  schema: "port",
+  id: "phantasy-star-online-episode-iii-c-a-r-d-revolution-caelum",
+  title: "Phantasy Star Online Episode III: C.A.R.D. Revolution (Caelum)",
+  game: "Phantasy Star Online Episode III: C.A.R.D. Revolution",
+  developers: ["theanine3D"],
+  publisher: "Sega",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-12-16" },
+  sources: ["https://github.com/theanine3D/Caelum"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["GameCube"],
+  summary: "Phantasy Star Online Episode III: C.A.R.D. Revolution is a 2003 role-playing video game published by Sega for GameCube.",
+  summaryEs: "Phantasy Star Online Episode III: C.A.R.D. Revolution es un videojuego de rol de 2003 publicado por Sega para GameCube.",
+  notes: "Fan-made recompilation of Phantasy Star Online Episode III: C.A.R.D. Revolution. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Phantasy Star Online Episode III: C.A.R.D. Revolution. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Phantasy%20Star%20Online%20Episode%20III%20-%20C.A.R.D.%20Revolution%20(Europe)%20(En,Ja,Fr,De,Es).png",
+    alt: "Phantasy Star Online Episode III: C.A.R.D. Revolution (box art)",
+    credit: "libretro",
+  },
+};

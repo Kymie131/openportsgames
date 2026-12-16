@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonPokopiaPokopiaPs5: Port = {
+  schema: "port",
+  id: "pokemon-pokopia-pokopia-ps5",
+  title: "Pokémon Pokopia (Pokopia PS5)",
+  game: "Pokémon Pokopia",
+  developers: ["CallMeBrado"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["ps5"],
+  status: "beta",
+  release: { version: "1.4.0", date: "2026-12-15" },
+  sources: ["https://github.com/CallMeBrado/Pokopia-PS5-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "Pokémon Pokopia is a 2026 simulation video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "Pokémon Pokopia es un videojuego de simulación de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made recompilation of Pokémon Pokopia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Pokémon Pokopia. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png",
+    alt: "Pokémon Pokopia (box art)",
+    credit: "Wikipedia",
+  },
+};

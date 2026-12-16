@@ -14,7 +14,7 @@ export const capcomVsSnk2Cvs2NaomiDc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.6", date: "2026-12-13" },
+  release: { version: "0.9.7", date: "2026-12-15" },
   sources: ["https://github.com/gibletto/cvs2-naomi-dc"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

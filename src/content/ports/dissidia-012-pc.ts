@@ -14,7 +14,7 @@ export const dissidia012Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.10.1", date: "2026-12-13" },
+  release: { version: "0.10.2", date: "2026-12-15" },
   sources: ["https://github.com/VCKing101/Dissidia012-pc"],
   license: { spdx: "MIT" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jumpUltimateStarsJusdecomp: Port = {
+  schema: "port",
+  id: "jump-ultimate-stars-jusdecomp",
+  title: "Jump Ultimate Stars (JUSDecomp)",
+  game: "Jump Ultimate Stars",
+  developers: ["piuzera"],
+  publisher: "Nintendo",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.1", date: "2026-09-02" },
+  sources: ["https://github.com/piuzera/JUSDecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo DS"],
+  summary: "Jump Ultimate Stars is a 2006 fighting video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Jump Ultimate Stars es un videojuego de lucha de 2006 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made recompilation of Jump Ultimate Stars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Jump Ultimate Stars. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Jump%20Ultimate%20Stars%20(Japan).png",
+    alt: "Jump Ultimate Stars (box art)",
+    credit: "libretro",
+  },
+};

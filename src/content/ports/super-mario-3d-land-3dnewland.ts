@@ -14,7 +14,7 @@ export const superMario3dLand3dnewland: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.7", date: "2026-12-14" },
+  release: { version: "0.1.8", date: "2026-12-15" },
   sources: ["https://github.com/gminustwo/3DNewLand"],
   license: { spdx: "GPL-2.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const toejamEarlIiiMissionToEarthTje3Recomp: Port = {
+  schema: "port",
+  id: "toejam-earl-iii-mission-to-earth-tje3-recomp",
+  title: "ToeJam & Earl III: Mission to Earth (tje3-recomp)",
+  game: "ToeJam & Earl III: Mission to Earth",
+  developers: ["orkosoftware"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.1", date: "2026-12-16" },
+  sources: ["https://github.com/orkosoftware/tje3-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox"],
+  summary: "ToeJam & Earl III: Mission to Earth is a 2002 action-adventure video game published by Sega for Xbox.",
+  summaryEs: "ToeJam & Earl III: Mission to Earth es un videojuego de acción y aventura de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made recompilation of ToeJam & Earl III: Mission to Earth. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de ToeJam & Earl III: Mission to Earth. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/ToeJam%20&%20Earl%20III%20-%20Mission%20to%20Earth%20(USA).png",
+    alt: "ToeJam & Earl III: Mission to Earth (box art)",
+    credit: "libretro",
+  },
+};

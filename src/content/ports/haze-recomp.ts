@@ -19,8 +19,8 @@ export const hazeRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.1.22",
-    "date": "2026-12-13"
+    "version": "0.1.23",
+    "date": "2026-12-15"
   },
   "sources": [
     "https://github.com/zdiemer/haze-recomp"

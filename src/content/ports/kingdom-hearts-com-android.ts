@@ -14,7 +14,7 @@ export const kingdomHeartsComAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows"],
   status: "alpha",
-  release: { version: "2.17", date: "2026-12-01" },
+  release: { version: "3.0.0", date: "2026-12-15" },
   sources: ["https://github.com/MatyMeatBoy/ReKHCoM"],
   license: { spdx: "CC0-1.0" },
   verified: false,

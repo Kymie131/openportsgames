@@ -14,7 +14,7 @@ export const theSimpsonsGameThesimpsonsgamerewrite: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.11.26", date: "2026-11-27" },
+  release: { version: "2026.12.14", date: "2026-12-14" },
   sources: ["https://github.com/GaetanVigner/TheSimpsonsGameRewrite"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const phantasyStarZeroPszRecompiled: Port = {
+  schema: "port",
+  id: "phantasy-star-zero-psz-recompiled",
+  title: "Phantasy Star Zero (PSZ Recompiled)",
+  game: "Phantasy Star Zero",
+  developers: ["kion-dgl"],
+  publisher: "Sega",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.2", date: "2026-12-12" },
+  sources: ["https://github.com/kion-dgl/psz-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Nintendo DS"],
+  summary: "Phantasy Star Zero is a 2008 role-playing video game published by Sega for Nintendo DS.",
+  summaryEs: "Phantasy Star Zero es un videojuego de rol de 2008 publicado por Sega para Nintendo DS.",
+  notes: "Fan-made recompilation of Phantasy Star Zero. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Phantasy Star Zero. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/phantasy-star-zero.svg",
+    alt: "Phantasy Star Zero (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

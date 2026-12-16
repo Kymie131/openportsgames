@@ -14,7 +14,7 @@ export const soulcaliburIiSoulcaliburIiRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-12-13" },
+  release: { version: "1.3.0", date: "2026-12-15" },
   sources: ["https://github.com/tmcleroy/soulcalibur2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

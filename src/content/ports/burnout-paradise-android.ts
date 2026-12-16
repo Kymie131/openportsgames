@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnoutParadiseAndroid: Port = {
+  schema: "port",
+  id: "burnout-paradise-android",
+  title: "Burnout Paradise (Android)",
+  game: "Burnout Paradise",
+  developers: ["zwaetschge"],
+  publisher: "EA Games",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.2.15", date: "2026-12-12" },
+  sources: ["https://github.com/zwaetschge/burnout-paradise-android"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Xbox 360"],
+  summary: "Burnout Paradise is a 2008 racing video game published by EA Games for Xbox 360.",
+  summaryEs: "Burnout Paradise es un videojuego de carreras de 2008 publicado por EA Games para Xbox 360.",
+  notes: "Fan-made recompilation of Burnout Paradise. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Burnout Paradise. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Burnout_Paradise_Boxart_2.jpg",
+    alt: "Burnout Paradise (box art)",
+    credit: "Wikipedia",
+  },
+};

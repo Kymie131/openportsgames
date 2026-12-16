@@ -14,7 +14,7 @@ export const godOfWarCollectionPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-12-13" },
+  release: { version: "0.1.9", date: "2026-12-15" },
   sources: ["https://github.com/Supermedo/gowc-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

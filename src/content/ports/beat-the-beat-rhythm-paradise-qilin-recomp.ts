@@ -14,7 +14,7 @@ export const beatTheBeatRhythmParadiseQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "ios"],
   status: "beta",
-  release: { version: "0.21.1", date: "2026-12-13" },
+  release: { version: "0.21.5", date: "2026-12-15" },
   sources: ["https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

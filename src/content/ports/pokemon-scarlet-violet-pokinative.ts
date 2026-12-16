@@ -14,7 +14,7 @@ export const pokemonScarletVioletPokinative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-12-11" },
+  release: { version: "0.7.5", date: "2026-12-15" },
   sources: ["https://github.com/privacymatters42069-del/PokiNative"],
   license: { spdx: "MIT" },
   verified: false,

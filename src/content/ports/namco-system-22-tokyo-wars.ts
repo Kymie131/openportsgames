@@ -13,7 +13,7 @@ export const namcoSystem22TokyoWars: Port = {
   openSource: true,
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.11.1", date: "2026-12-10" },
+  release: { version: "0.12.0", date: "2026-12-15" },
   sources: ["https://github.com/spacestate1/namco22-decompile"],
   license: { spdx: "MIT" },
   verified: true,

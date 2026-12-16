@@ -14,7 +14,7 @@ export const mirrorSEdgeMirrorsedgerewrite: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.11.26", date: "2026-11-26" },
+  release: { version: "2026.12.14", date: "2026-12-15" },
   sources: ["https://github.com/GaetanVigner/MirrorsEdgeRewrite"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

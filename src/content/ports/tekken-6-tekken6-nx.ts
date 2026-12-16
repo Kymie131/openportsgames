@@ -14,7 +14,7 @@ export const tekken6Tekken6Nx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-11-28" },
+  release: { version: "2.0.0", date: "2026-12-15" },
   sources: ["https://github.com/xsaja/tekken6-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

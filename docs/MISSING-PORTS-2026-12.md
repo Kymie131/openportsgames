@@ -1,4 +1,13 @@
-# Missing ports backlog - 2026-12-15
+# Missing ports backlog - 2026-12-16
+
+## Lote 2026-12-16
+
+- Verificado el estado de git: no había commits locales sin subir; `main` estaba sincronizado con `origin/main` (`4405e036`).
+- **+50 ports nuevos**: 42 de awesome-decomp-games (Castlevania: Grimoire of Souls Android, Burnout Paradise Android, MAG, Onimusha, Phantasy Star Online III, Phantasy Star Zero, Resident Evil 3, Ridge Racer 7, Soulcalibur V, Tales of the Abyss, Riddick, TOCA Race Driver 3, Trauma Center, Viewtiful Joe, Resistance, Devil's Third, Banjo-Tooie 3DS, Silent Hill 3DS, etc.) y 8 de RecompBox.
+- **150 actualizaciones** de versión/fecha de release aplicadas.
+- **37 carátulas nuevas** (23 libretro + 14 Wikipedia/Steam): 3.914 portadas reales y 795 placeholders en 4.709 fichas.
+- Repos renombrados actualizados: Xenogears (`EtherAura/xenogears`) y King's Field: The Ancient City (`verdite-project/holyland`).
+
 
 ## Lote 2026-12-15 (competidores)
 

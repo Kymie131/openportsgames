@@ -10,7 +10,7 @@ export const kOnHoukagoLivePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-14" },
+  release: { version: "0.6.0", date: "2026-12-15" },
   sources: ["https://github.com/EDGX73/KOn-Houkago-Live-Recompiled"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

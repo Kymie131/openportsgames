@@ -14,7 +14,7 @@ export const dragonBallZTenkaichiTagTeamTttrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.2-alpha", date: "2026-11-18" },
+  release: { version: "1.1.0", date: "2026-12-03" },
   sources: ["https://github.com/MarquitoK/TTTRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const viewtifulJoeRecompfulJoe: Port = {
+  schema: "port",
+  id: "viewtiful-joe-recompful-joe",
+  title: "Viewtiful Joe (Recompful Joe)",
+  game: "Viewtiful Joe",
+  developers: ["IlluminaeX"],
+  publisher: "Capcom",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.3", date: "2026-12-12" },
+  sources: ["https://github.com/IlluminaeX/Recompful-Joe"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["GameCube"],
+  summary: "Viewtiful Joe is a 2003 action-adventure video game published by Capcom for GameCube.",
+  summaryEs: "Viewtiful Joe es un videojuego de acción y aventura de 2003 publicado por Capcom para GameCube.",
+  notes: "Fan-made recompilation of Viewtiful Joe. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Viewtiful Joe. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Viewtiful%20Joe%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Viewtiful Joe (box art)",
+    credit: "libretro",
+  },
+};

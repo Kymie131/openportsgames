@@ -14,7 +14,7 @@ export const haloCeArenaEvolved: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0-rc12", date: "2026-12-12" },
+  release: { version: "1.0.0-rc12.1", date: "2026-12-14" },
   sources: ["https://github.com/PeterRichardsonGolf/Halo-CE-Arena-Evolved"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

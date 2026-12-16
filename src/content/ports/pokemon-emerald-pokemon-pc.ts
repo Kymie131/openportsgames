@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonEmeraldPokemonPc: Port = {
+  schema: "port",
+  id: "pokemon-emerald-pokemon-pc",
+  title: "Pokemon Emerald (Pokemon-PC)",
+  game: "Pokemon Emerald",
+  developers: ["Pokemon-PC"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.08", date: "2026-12-08" },
+  sources: ["https://github.com/Ludoport/pokeemerald-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-15",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Pokemon Emerald is a 2004 role-playing video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Pokemon Emerald es un videojuego de rol de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made source port of Pokemon Emerald. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokemon Emerald. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f7/PokemonEmeraldBox.jpg",
+    alt: "Pokemon Emerald (box art)",
+    credit: "Wikipedia",
+  },
+};

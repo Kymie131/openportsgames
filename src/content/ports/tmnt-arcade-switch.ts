@@ -14,7 +14,7 @@ export const tmntArcadeSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.1.3", date: "2026-12-10" },
+  release: { version: "1.1.4", date: "2026-12-15" },
   sources: ["https://github.com/cheviman/tmnt-port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
