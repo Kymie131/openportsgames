@@ -3,7 +3,7 @@ import { getGamePorts, getPortCount, getPorts, getToolPorts } from "@/lib/ports"
 import { portKind } from "@/lib/ports/schema";
 
 /** Entries that are system software rather than games. */
-const SYSTEM_IDS = ["wii-menu", "xbox-360-kernel", "forecast-channel", "nxe-dashboard-9199", "ps2-osdsys"];
+const SYSTEM_IDS = ["wii-menu", "xbox-360-kernel", "forecast-channel", "ps2-osdsys"];
 /** Utility / non-game entries classified as tools. */
 const TOOL_IDS = [
   "amethyst-android",
@@ -27,7 +27,6 @@ const TOOL_IDS = [
   "mschange-psp-plugin",
   "missyhud-psp-plugin",
   "gpsemu-psp-plugin",
-  "pspsysmon-psp-plugin",
   "pspwave-xmb-wave-editor",
   "psp5-game-launcher-for-psp",
   "storestation-psp-apps-and-plugins-store",
@@ -74,7 +73,6 @@ const TOOL_IDS = [
   "q2tools-220",
   "idtech4a-harmattan-edition",
   "alexbeavs-ps1-recomps-psxrecomp-ports",
-  "bananza-native",
   "horizon-nx2",
   "barrett",
   "chocolate-quake",
@@ -126,8 +124,7 @@ const TOOL_IDS = [
   "ratchet-clank-rac-rs-multiplayer",
   "ucmr-uncharted-collection-multiplayer-resurrected",
   "mario-kart-wii-service-pack-mkw-sp",
-  "pokemon-fulldex",
-];
+  "pokemon-fulldex"];
 const NON_GAME_IDS = [...SYSTEM_IDS, ...TOOL_IDS].sort();
 
 const byId = (id: string) => getPorts().find((port) => port.id === id);

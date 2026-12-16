@@ -19,8 +19,7 @@ export const tekken3RecompHybrid: Port = {
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,
   sourceVerified: true,
-  originalSystems: ["PlayStation"],
-  related: ["tekken-3-recomp"],
+  originalSystems: ["PlayStation"],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/7d/Tekken_3_flyer.jpg",
     alt: "Tekken 3 (box art)",

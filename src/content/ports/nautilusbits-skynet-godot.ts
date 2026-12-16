@@ -1,32 +1,0 @@
-import type { Port } from "@/lib/ports/schema";
-
-export const nautilusbitsSkynetGodot: Port = {
-  schema: "port",
-  id: "nautilusbits-skynet-godot",
-  title: "The Terminator: SkyNET (skynet-godot)",  game: "The Terminator: SkyNET",
-  developers: ["nautilusbits"],  publisher: "Bethesda Softworks",  originalYear: 1996,
-  portType: "source-port",  genre: "shooter",
-  openSource: true,
-  originalGameLicense: "proprietary",
-  platforms: ["windows"],
-  status: "beta",
-  release: { version: "0.5.0", date: "2026-10-13" },
-  sources: ["https://github.com/nautilusbits/skynet-godot"],
-  license: { spdx: "GPL-3.0" },
-  verified: false,
-  sourceVerified: true,
-  addedAt: "2026-10-23",  originalSystems: ["MS-DOS"],  summary: "The Terminator: SkyNET is a 1996 first-person shooter developed by Bethesda Softworks. A resistance fighter battles Terminators and SkyNET forces in a post-apocalyptic Los Angeles.",  summaryEs: "The Terminator: SkyNET es un shooter en primera persona de 1996 desarrollado por Bethesda Softworks. Un combatiente de la resistencia lucha contra Terminators y las fuerzas de SkyNET en un Los Ángeles postapocalíptico.",  downloads: [
-    {
-      label: "Windows",
-      url: "https://github.com/nautilusbits/skynet-godot/releases/download/v0.5.0/SkyNET.exe",
-      size: "105.4 MB",
-    },
-  ],
-  cover: {
-    src: "https://openportsgames.com/covers/generated/the-terminator-skynet.svg",
-    alt: "The Terminator: SkyNET (generated cover)",
-    credit: "OpenPortsGames",
-  },
-  notes: "The Terminator: SkyNET: source port by nautilusbits for Windows. Bring your own copy of the game.",
-  notesEs: "The Terminator: SkyNET: source port de nautilusbits para Windows. Aporta tu propia copia del juego.",
-};

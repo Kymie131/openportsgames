@@ -17,10 +17,7 @@ export const theLordsOfMidnightGba: Port = {
   release: { version: "1.4", date: "2005-05-28" },
   sources: ["https://www.geocities.ws/quirky_2k1/index.html"],
   license: { spdx: "NOASSERTION", note: "mixed/freeware; no SPDX license in the repository" },
-  verified: false,
-
-  sourceDead: true,
-  sourceVerified: true,
+  verified: false,  sourceVerified: true,
   addedAt: "2026-12-01",
   originalSystems: ["ZX Spectrum"],
   summary:

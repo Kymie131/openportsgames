@@ -71,32 +71,27 @@ describe("catalog ports", () => {
       "https://www.geocities.ws/quirky_2k1/index.html": [
         "doomdarks-revenge-gba",
         "elite-agb",
-        "the-lords-of-midnight-gba",
-      ],
+        "the-lords-of-midnight-gba"],
       // One Wii U port repository ships both Mario Galaxy and Sunshine.
       "https://github.com/utsnik/mario-wiiu-ports": [
         "super-mario-galaxy-wiiu",
-        "super-mario-sunshine-wiiu",
-      ],
+        "super-mario-sunshine-wiiu"],
       // One recompilation repository covers Battlefield 1943 and Bad Company.
       "https://github.com/papand7/Battlefield-1943-BC-Recompilation": [
         "battlefield-1943-recomp",
-        "battlefield-bad-company-battlefield-recompilation-project",
-      ],
+        "battlefield-bad-company-battlefield-recompilation-project"],
       "https://github.com/spacestate1/namco22-decompile": [
         "namco-system-22-dirt-dash",
         "namco-system-22-prop-cycle",
         "namco-system-22-rave-racer",
-        "namco-system-22-tokyo-wars",
-      ],
+        "namco-system-22-tokyo-wars"],
       "https://github.com/dxx-rebirth/dxx-rebirth": ["d1x-rebirth", "dxx-rebirth"],
       "https://github.com/elliotttate/DKC3Recomp": ["dkc-recompiled", "dkc3-recomp"],
       "https://github.com/elliotttate/DKC2Recomp": ["dkc-recompiled", "dkc2-recomp"],
       // Pending fusion: fire-emblem-the-sacred-stones-fireemblem -> fire-emblem-the-sacred-stones.
       "https://github.com/FireEmblemUniverse/fireemblem8u": [
         "fire-emblem-the-sacred-stones",
-        "fire-emblem-the-sacred-stones-fireemblem",
-      ],
+        "fire-emblem-the-sacred-stones-fireemblem"],
       // The upstream repository was renamed, so both entries now point at it.
       "https://github.com/dsda-org/dsda-doom": ["dsda-doom", "dsda-doom-dsda-org"],
       "https://github.com/OpenCommunityEdition/OpenCE": ["halo-ce-universal", "opence"],
@@ -104,18 +99,14 @@ describe("catalog ports", () => {
       // One repository ships both the PC and the reloaded release of Conker's Bad Fur Day.
       "https://github.com/DahSidiAbdallah/ConkerBFDReloaded": [
         "conker-s-bad-fur-day-pc",
-        "conker-s-bad-fur-day-reloaded",
-      ],
+        "conker-s-bad-fur-day-reloaded"],
       // One repository ships both The Two Towers and The Return of the King.
       "https://github.com/Shagg88/Athelas": [
-        "lotr-return-of-the-king-recomp",
-        "lotr-two-towers-recomp",
       ],
       // One repository ships both Prototype games for the Switch.
       "https://github.com/fungalspores/prototype-switch": [
         "prototype-switch",
-        "prototype-2-switch",
-      ],
+        "prototype-2-switch"],
       "https://github.com/sandstranger/com.mobilerpgpack.phone": [
         "chex-quest-classic-core-engines",
         "classic-core-engines",
@@ -136,15 +127,13 @@ describe("catalog ports", () => {
         "quake-ii-classic-core-engines",
         "quake-iii-arena-classic-core-engines",
         "quake-scourge-of-armagon-classic-core-engines",
-        "wolfenstein-rpg-classic-core-engines",
-      ],
+        "wolfenstein-rpg-classic-core-engines"],
       // PortsDR is an index; all its entries share one landing page.
       "https://portsdr.com/": [
         "buck-bumble-recomp",
         "samurai-shodown-warriors-rage-recomp",
         "super-mario-all-stars-recomp",
-        "timesplitters-2-recomp",
-      ],
+        "timesplitters-2-recomp"],
       // NextOS Ports ships all its handheld adapters from one repository.
       "https://github.com/NextOs-Ports/nextos-universal-ports": [
         "door-kickers-action-squad-nextos",
@@ -174,8 +163,7 @@ describe("catalog ports", () => {
         "summertime-saga-nextos",
         "suzy-cube-nextos",
         "swordigo-nextos",
-        "resident-evil-4-platinum-ios-nextos",
-      ],
+        "resident-evil-4-platinum-ios-nextos"],
     };
 
     const owners = new Map<string, string[]>();

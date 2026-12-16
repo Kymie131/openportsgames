@@ -20,7 +20,7 @@ export const superMarioGalaxyIos: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["Wii"],
-  related: ["petari", "super-mario-galaxy-nebula", "super-mario-galaxy-android"],
+  related: ["petari", "super-mario-galaxy-nebula"],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
     alt: "Super Mario Galaxy (box art)",

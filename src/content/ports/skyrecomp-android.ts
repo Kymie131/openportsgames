@@ -28,8 +28,7 @@ export const skyrecompAndroid: Port = {
   notes:
     "Android continuation of Sky Recomp for Skyward Sword HD, with a standalone launcher and an NSP extractor. It requires your own 1.0.0 or 1.0.1 copy of the game and ships no game files.",
   notesEs:
-    "Continuación Android de Sky Recomp para Skyward Sword HD, con launcher autónomo y extractor de NSP. Requiere tu propia copia 1.0.0 o 1.0.1 del juego y no incluye archivos del juego.",
-  related: ["apolinario-coder-skyrecomp"],
+    "Continuación Android de Sky Recomp para Skyward Sword HD, con launcher autónomo y extractor de NSP. Requiere tu propia copia 1.0.0 o 1.0.1 del juego y no incluye archivos del juego.",
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png",
     alt: "The Legend of Zelda: Skyward Sword HD (box art)",

@@ -21,7 +21,6 @@ export const pokemonPokopiaRecomp: Port = {
   sourceVerified: true,
   addedAt: "2026-11-04",
   originalSystems: ["Nintendo Switch 2"],
-  related: ["pokemon-pokopia-native"],
   summary:
     "Pokémon Pokopia is a 2026 social simulation game co-developed by Game Freak and Koei Tecmo's Omega Force and published by Nintendo and The Pokémon Company for the Nintendo Switch 2. A spin-off of the Pokémon series, it stars a Ditto that transforms into a human to cultivate a post-apocalyptic world and help the Pokémon it meets.",
   summaryEs:

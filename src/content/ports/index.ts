@@ -16,7 +16,6 @@ import { twoShip } from "./2ship2harkinian";
 import { p2tieMh1j } from "./2tie-mh1j";
 import { _3dMaze } from "./3d-maze";
 import { _3dPinballSpaceCadetPsp } from "./3d-pinball-space-cadet-psp";
-import { p3dge7161JiggleOrPhysics } from "./3dge7161-jiggle-or-physics";
 import { threeDstris } from "./3dstris";
 import { _3on3NhlArcadeRecomp } from "./3on3-nhl-arcade-recomp";
 import { p4dStuntsRestunts } from "./4d-stunts-restunts";
@@ -36,8 +35,6 @@ import { aceCombat3ElectrosphereRecomp } from "./ace-combat-3-electrosphere-reco
 import { aceCombat3ElectrosphereUsaRecomp } from "./ace-combat-3-electrosphere-usa-recomp";
 import { aceCombat5LinuxRecomp } from "./ace-combat-5-linux-recomp";
 import { aceCombat5Recomp } from "./ace-combat-5-recomp";
-import { aceCombat6Recomp } from "./ace-combat-6-recomp";
-import { aceCombatXRecomp } from "./ace-combat-x-recomp";
 import { acreteamAcDecomp } from "./acreteam-ac-decomp";
 import { acreteamForest } from "./acreteam-forest";
 import { actraiserRecomp } from "./actraiser-recomp";
@@ -54,7 +51,6 @@ import { AgeOfSpeed2 } from "./age-of-speed-2";
 import { agusx1211Newshoes } from "./agusx1211-newshoes";
 import { AidynChroniclesTheFirstMage } from "./aidyn-chronicles-the-first-mage";
 import { aikatoreRecvxEnhancedPort } from "./aikatore-recvx-enhanced-port";
-import { AirTrafficChaos } from "./air-traffic-chaos";
 import { airakiGameBoy } from "./airaki-game-boy";
 import { akari1982QGearsReverse } from "./akari1982-q-gears-reverse";
 import { akiClubVpw2 } from "./aki-club-vpw2";
@@ -103,7 +99,6 @@ import { apeEscapeRecomp } from "./ape-escape-recomp";
 import { apexjclBlinx2Recomp } from "./apexjcl-blinx2-recomp";
 import { apfelteesaftOt6Reconstruction } from "./apfelteesaft-ot6-reconstruction";
 import { apocalypseRecomp } from "./apocalypse-recomp";
-import { apolinarioCoderSkyrecomp } from "./apolinario-coder-skyrecomp";
 import { apotrisAndroid } from "./apotris-android";
 import { apotrisPsp } from "./apotris-psp";
 import { ArTonelicoIiMelodyOfMetafalica } from "./ar-tonelico-ii-melody-of-metafalica";
@@ -207,7 +202,6 @@ import { BloonsTd5 } from "./bloons-td-5";
 import { bluddyRails } from "./bluddy-rails";
 import { blueDroid } from "./blue-droid";
 import { bluewake } from "./bluewake";
-import { bluisbluPvz } from "./bluisblu-pvz";
 import { bnunuHaloCeUniversal } from "./bnunu-halo-ce-universal";
 import { bodyHarvestPc } from "./body-harvest-pc";
 import { bodyHarvestRecomp } from "./body-harvest-recomp";
@@ -262,7 +256,6 @@ import { bushidoBlade2Recomp } from "./bushido-blade-2-recomp";
 import { CDogsSdl } from "./c-dogs-sdl";
 import { cDogsSdlWii } from "./c-dogs-sdl-wii";
 import { caesar2 } from "./caesar-2";
-import { caiiiycukVcmiWasm } from "./caiiiycuk-vcmi-wasm";
 import { callOfDuty15Android } from "./call-of-duty-1-5-android";
 import { callOfDuty3Recomp } from "./call-of-duty-3-recomp";
 import { CallOfDutyFutureWarfare } from "./call-of-duty-future-warfare";
@@ -299,7 +292,6 @@ import { celsowmVf2Decomp } from "./celsowm-vf2-decomp";
 import { chameleonTwist2Recomp } from "./chameleon-twist-2-recomp";
 import { chameleonTwistRecomp } from "./chameleon-twist-recomp";
 import { chameleontwistretChameleontwist2v10Jp } from "./chameleontwistret-chameleontwist2v1-0-jp";
-import { championsOfNorrathRecomp } from "./champions-of-norrath-recomp";
 import { chanseyisthebestSa2Nx } from "./chanseyisthebest-sa2-nx";
 import { chaotixRecompiled } from "./chaotix-recompiled";
 import { charlesaverillSm3ds } from "./charlesaverill-sm-3ds";
@@ -362,7 +354,6 @@ import { cps2Recomp } from "./cps2-recomp";
 import { crabinacrabicBadcompanyrecomp } from "./crabinacrabic-badcompanyrecomp";
 import { crabscrab650SketchArmyoftwo40thdayRecomp } from "./crabscrab650-sketch-armyoftwo40thday-recomp";
 import { crackdown2Recomp } from "./crackdown-2-recomp";
-import { crackdownPc } from "./crackdown-pc";
 import { crackdownRecomp } from "./crackdown-recomp";
 import { craftusReloaded } from "./craftus-reloaded";
 import { craigshawFzerorecomp } from "./craigshaw-fzerorecomp";
@@ -377,7 +368,6 @@ import { crashTwinsanityPc } from "./crash-twinsanity-pc";
 import { crashTwinsanityRecomp } from "./crash-twinsanity-recomp";
 import { crash2Recomp } from "./crash2-recomp";
 import { crazyTaxiClassicSwitch } from "./crazy-taxi-classic-switch";
-import { Creatures2 } from "./creatures-2";
 import { Crimsonland } from "./crimsonland";
 import { crispyDoom } from "./crispy-doom";
 import { crossconnectGameBoyColor } from "./crossconnect-game-boy-color";
@@ -403,7 +393,6 @@ import { DanceCentral3 } from "./dance-central-3";
 import { DanceDanceRevolution1stMix } from "./dance-dance-revolution-1st-mix";
 import { danielgomesvieira2000Burnout3Pc } from "./danielgomesvieira2000-burnout3-pc";
 import { dannyePokeredGbc } from "./dannye-pokered-gbc";
-import { dantesInfernoAndroid } from "./dantes-inferno-android";
 import { dantesInfernoRecomp } from "./dantes-inferno-recomp";
 import { darkCloud2Recomp } from "./dark-cloud-2-recomp";
 import { DarkRift } from "./dark-rift";
@@ -454,7 +443,6 @@ import { diabloRecomp } from "./diablo-recomp";
 import { DiamondRush } from "./diamond-rush";
 import { diasurgicalDevilution } from "./diasurgical-devilution";
 import { diddyKongRacingGoldenballoon } from "./diddy-kong-racing-goldenballoon";
-import { diddyKongRacingPcCyscott } from "./diddy-kong-racing-pc-cyscott";
 import { diddyKongRacingWii } from "./diddy-kong-racing-wii";
 import { dieHardTrilogyRecomp } from "./die-hard-trilogy-recomp";
 import { diegodediosAlienrerecomp } from "./diegodedios-alienrerecomp";
@@ -470,7 +458,6 @@ import { dinoCrisis2Recomp } from "./dino-crisis-2-recomp";
 import { dinoCrisisRecomp } from "./dino-crisis-recomp";
 import { dinosaurPlanetRecomp } from "./dinosaur-planet-recomp";
 import { dinoTale } from "./dinotale";
-import { dishsoap } from "./dishsoap";
 import { DisneyPigletsBigGame } from "./disney-piglets-big-game";
 import { djultra64Clayfighter64 } from "./djultra64-clayfighter64";
 import { dk64RecompAndroid } from "./dk64-recomp-android";
@@ -584,7 +571,6 @@ import { EdgeClassic } from "./edge-classic";
 import { eduke32 } from "./eduke32";
 import { edw590F1dp } from "./edw590-f1dp";
 import { einhanderRecomp } from "./einhander";
-import { ekspymTekken6NativeOnline } from "./ekspym-tekken6-native-online";
 import { elfenLiedFightingAndroid } from "./elfen-lied-fighting-android";
 import { elforeignNfsMostWantedMac } from "./elforeign-nfs-most-wanted-mac";
 import { elliSHouse3dsPspGba } from "./elli-s-house-3ds-psp-gba";
@@ -615,7 +601,6 @@ import { eternalSonataReprise } from "./eternal-sonata-reprise";
 import { eternityEngine } from "./eternity-engine";
 import { etLegacy } from "./etlegacy";
 import { eucThrillsSnes } from "./euc-thrills-snes";
-import { euspring1Blackdefinitivehdpc } from "./euspring1-blackdefinitivehdpc";
 import { everlastingSummer3ds } from "./everlasting-summer-3ds";
 import { evolandGbDemake } from "./evoland-gb-demake";
 import { EvosSpaceAdventures } from "./evos-space-adventures";
@@ -641,10 +626,8 @@ import { faligameParasiteEve2HdRemaster } from "./faligame-parasite-eve-2-hd-rem
 import { falloutPs3 } from "./fallout-ps3";
 import { fallout1Ce } from "./fallout1-ce";
 import { fallout2Ce } from "./fallout2-ce";
-import { farCryNearChuckle } from "./far-cry-nearchuckle";
 import { fatalFrameRecomp } from "./fatal-frame-recomp";
 import { FateExtella } from "./fate-extella";
-import { fateUnlimitedCodesRecomp } from "./fate-unlimited-codes-recomp";
 import { faxanaduRecomp } from "./faxanadu-recomp";
 import { fearAndHungerAndroid } from "./fear-and-hunger-android";
 import { fearAndHungerTerminaAndroid } from "./fear-and-hunger-termina-android";
@@ -742,7 +725,6 @@ import { Generalsgamecode } from "./generalsgamecode";
 import { generalszhAndroidPort } from "./generalszh-android-port";
 import { genesis5500ArmyoftwoRecomp } from "./genesis5500-armyoftwo-recomp";
 import { geno55Wg3dRecomp } from "./geno55-wg3d-recomp";
-import { genrythefox0ProjectIron6 } from "./genrythefox0-project-iron-6";
 import { GeometryDash } from "./geometry-dash";
 import { GeometryWarsRetroEvolved2 } from "./geometry-wars-retro-evolved-2";
 import { GeorgeOfTheJungleAndTheSearchForTheSecret } from "./george-of-the-jungle-and-the-search-for-the-secret";
@@ -794,7 +776,6 @@ import { gr544pPsVitaPlugin } from "./gr544p-ps-vita-plugin";
 import { graememccMicropolisjs } from "./graememcc-micropolisjs";
 import { GranTurismo4 } from "./gran-turismo-4";
 import { granTurismo4Pc } from "./gran-turismo-4-pc";
-import { granTurismoSportRygtPc } from "./gran-turismo-sport-rygt-pc";
 import { gravityRush2Pc } from "./gravity-rush-2-pc";
 import { gravityRushRemasteredGrr } from "./gravity-rush-remastered-grr";
 import { gravityRushRemasteredPc } from "./gravity-rush-remastered-pc";
@@ -813,7 +794,6 @@ import { gtaReversedGtaReversed } from "./gta-reversed-gta-reversed";
 import { gtaViceCityWeb } from "./gta-vice-city-web";
 import { gta2Re } from "./gta2-re";
 import { gtasaPsp } from "./gtasa-psp";
-import { gtteancumTimesplitters } from "./gtteancum-timesplitters";
 import { gtteancumXml1Recomp } from "./gtteancum-xml1-recomp";
 import { guardaConLasGbcGameBoyColor } from "./guarda-con-las-gbc-game-boy-color";
 import { guiltyGearRecomp } from "./guilty-gear-recomp";
@@ -826,7 +806,6 @@ import { gundamBattleMaster2Recomp } from "./gundam-battle-master-2-recomp";
 import { gundamBattleMasterRecomp } from "./gundam-battle-master-recomp";
 import { gxcraft } from "./gxcraft";
 import { gzdoom } from "./gzdoom";
-import { gzh0821PvzgeWeb } from "./gzh0821-pvzge-web";
 import { gzselacoAndroidDualScreen } from "./gzselaco-android-dual-screen";
 import { hacxClassicCoreEngines } from "./hacx-classic-core-engines";
 import { hagi } from "./hagi";
@@ -895,7 +874,6 @@ import { hydraCastleLabyrinthPsp } from "./hydra-castle-labyrinth-psp";
 import { hydroThunderHurricaneRecomp } from "./hydro-thunder-hurricane-recomp";
 import { iWannaReachTheUnityPsVita } from "./i-wanna-reach-the-unity-ps-vita";
 import { ianitskyGt2Multiplayer } from "./ianitsky-gt2-multiplayer";
-import { ibrahimpuriInfamousPcEnhanced } from "./ibrahimpuri-infamous-pc-enhanced";
 import { icoPc } from "./ico-pc";
 import { IdleOfficeTycoon } from "./idle-office-tycoon";
 import { Idtech4aHarmattanEdition } from "./idtech4a-harmattan-edition";
@@ -967,7 +945,6 @@ import { jnmartin84Mk64Dc } from "./jnmartin84-mk64-dc";
 import { jnmartin84OotDc } from "./jnmartin84-oot-dc";
 import { jnmartin84Sf64Dc } from "./jnmartin84-sf64-dc";
 import { jnmartin84WipeoutDc } from "./jnmartin84-wipeout-dc";
-import { JohnnyHerbertsGrandPrixChampionship1998 } from "./johnny-herberts-grand-prix-championship-1998";
 import { jokerPokerPsp } from "./joker-poker-psp";
 import { jonZuShroom95Decomp } from "./jon-zu-shroom95-decomp";
 import { jonathandc64Demonssoulsrecomp } from "./jonathandc64-demonssoulsrecomp";
@@ -1100,8 +1077,6 @@ import { lookingGlassAlice } from "./looking-glass-alice";
 import { LooneyTunesCarrotCrazy } from "./looney-tunes-carrot-crazy";
 import { lostOdysseyHdRemaster } from "./lost-odyssey-hd-remaster";
 import { lostOdysseyRecomp } from "./lost-odyssey-recomp";
-import { lotrReturnOfTheKingRecomp } from "./lotr-return-of-the-king-recomp";
-import { lotrTwoTowersRecomp } from "./lotr-two-towers-recomp";
 import { lsdDecomp } from "./lsd-decomp";
 import { lsdRevampedPsVita } from "./lsd-revamped-ps-vita";
 import { lugaruDreamcast } from "./lugaru-dreamcast";
@@ -1117,14 +1092,12 @@ import { Machines } from "./machines";
 import { madStalkerRecomp } from "./mad-stalker-recomp";
 import { Madnesspatch } from "./madnesspatch";
 import { MafiaTheCityOfLostHeaven } from "./mafia-the-city-of-lost-heaven";
-import { mahmoudMessTekken6Recomp } from "./mahmoud-mess-tekken6-recomp";
 import { majorasMaskDecomp } from "./majoras-mask-decomp";
 import { mango77xMhforever } from "./mango77x-mhforever";
 import { ManiacMansion } from "./maniac-mansion";
 import { ManicMiner } from "./manic-miner";
 import { marathonAndroid } from "./marathon-android";
 import { marathonRecomp } from "./marathon-recomp";
-import { marathonRecompiled } from "./marathon-recompiled";
 import { marioAndLuigi3dsRDMilli4c } from "./mario-and-luigi-3ds-r-d-milli4c";
 import { MarioAndLuigiBowsersInsideStory } from "./mario-and-luigi-bowsers-inside-story";
 import { MarioAndLuigiPartnersInTime } from "./mario-and-luigi-partners-in-time";
@@ -1222,9 +1195,7 @@ import { metalSlugXRecompTechnically } from "./metal-slug-x-recomp-technically";
 import { metalSlugXxRecomp } from "./metal-slug-xx-recomp";
 import { metavertIoLofp } from "./metavert-io-lofp";
 import { metroidNesRecomp } from "./metroid-nes-recomp";
-import { metroidPrimeDecomp } from "./metroid-prime-decomp";
 import { metroidPrimeHuntersRecompiled } from "./metroid-prime-hunters-recompiled";
-import { metroidPrimePort } from "./metroid-prime-port";
 import { metroidZeroMissionDecomp } from "./metroid-zero-mission-decomp";
 import { metroidretMf } from "./metroidret-mf";
 import { mewnojsPlantsvszombiesNet } from "./mewnojs-plantsvszombies-net";
@@ -1253,9 +1224,7 @@ import { mirrorSEdgeAndroid } from "./mirror-s-edge-android";
 import { misadev4Bo1ZombiesDecompiled } from "./misadev4-bo1-zombies-decompiled";
 import { misadventuresOfTronBonneRecomp } from "./misadventures-of-tron-bonne-recomp";
 import { mischiefMakersRecomp } from "./mischief-makers-recomp";
-import { missingthepixelMtrPgr4 } from "./missingthepixel-mtr-pgr4";
 import { missyhudPspPlugin } from "./missyhud-psp-plugin";
-import { MixelsRush } from "./mixels-rush";
 import { mk64Portable } from "./mk64-portable";
 import { mkdd } from "./mkdd";
 import { mkstSssv } from "./mkst-sssv";
@@ -1330,7 +1299,6 @@ import { nathsouSmb } from "./nathsou-smb";
 import { naughtyBearPanicInParadiseRecomp } from "./naughty-bear-panic-in-paradise-recomp";
 import { naughtyBearRestuff } from "./naughty-bear-restuff";
 import { naughtyBearRestuffAndroidPort } from "./naughty-bear-restuff-android-port";
-import { nautilusbitsSkynetGodot } from "./nautilusbits-skynet-godot";
 import { Navyfield2000Pc } from "./navyfield-2000-pc";
 import { nbaJamOnFireRecomp } from "./nba-jam-on-fire-recomp";
 import { nBlood } from "./nblood";
@@ -1342,7 +1310,6 @@ import { NeedForSpeedCarbonCodepdbh } from "./need-for-speed-carbon-codepdbh";
 import { needForSpeedCarbonSwitch } from "./need-for-speed-carbon-switch";
 import { NeedForSpeedHighStakesPs1 } from "./need-for-speed-high-stakes-ps1";
 import { needForSpeedMostWanted2012Switch } from "./need-for-speed-most-wanted-2012-switch";
-import { needForSpeedUnderground2Gamecube } from "./need-for-speed-underground-2-gamecube";
 import { needForSpeedUnderground2Switch } from "./need-for-speed-underground-2-switch";
 import { needForSpeedUndergroundSwitch } from "./need-for-speed-underground-switch";
 import { nelumbo } from "./nelumbo";
@@ -1372,7 +1339,6 @@ import { nickmassLibsm64Rust } from "./nickmass-libsm64-rust";
 import { nightmareCreaturesIiRecomp } from "./nightmare-creatures-ii-recomp";
 import { nightmareCreaturesRecomp } from "./nightmare-creatures-recomp";
 import { nikolaygorbGoldeneye007reloadedrecomp } from "./nikolaygorb-goldeneye007reloadedrecomp";
-import { ninjaGaiden2Recomp } from "./ninja-gaiden-2-recomp";
 import { ninjaGaidenBlackRecomp } from "./ninja-gaiden-black-recomp";
 import { Nocturne } from "./nocturne";
 import { notan127Sm64PcPortWebgl } from "./notan127-sm64-pc-port-webgl";
@@ -1385,7 +1351,6 @@ import { nvdemuApeescaperecompMacwindowslinux } from "./nvdemu-apeescaperecomp-m
 import { nwnxeeUnified } from "./nwnxee-unified";
 import { nxGamehideSwitchSysmodule } from "./nx-gamehide-switch-sysmodule";
 import { nxScreenuploaderSwitchSysmodule } from "./nx-screenuploader-switch-sysmodule";
-import { nxeDashboard9199 } from "./nxe-dashboard-9199";
 import { nxEngine } from "./nxengine-evo";
 import { nycolazsAcnhrecomp } from "./nycolazs-acnhrecomp";
 import { O21 } from "./o21";
@@ -1522,7 +1487,6 @@ import { perfectDarkZeroRecomp } from "./perfect-dark-zero-recomp";
 import { PermafrostEngine } from "./permafrost-engine";
 import { persona3FesRecompiled } from "./persona-3-fes-recompiled";
 import { persona3Portable3ds } from "./persona-3-portable-3ds";
-import { persona4Psp } from "./persona-4-psp";
 import { pes2013Switch } from "./pes-2013-switch";
 import { petTheCat3ds } from "./pet-the-cat-3ds";
 import { petari } from "./petari";
@@ -1546,7 +1510,6 @@ import { PizzaTower } from "./pizza-tower";
 import { planetBlupiWiiU } from "./planet-blupi-wii-u";
 import { plantsVsZombies2Switch } from "./plants-vs-zombies-2-switch";
 import { platformShooterPsp } from "./platform-shooter-psp";
-import { player124413SonicGenerationsRecompAndroidAndPcEdition } from "./player124413-sonic-generations-recomp-android-and-pc-edition";
 import { playopenzOpenz } from "./playopenz-openz";
 import { playstationAllStarsRecomp } from "./playstation-all-stars-recomp";
 import { Playstunts } from "./playstunts";
@@ -1584,7 +1547,6 @@ import { PokemonPinballRubyAndSapphire } from "./pokemon-pinball-ruby-and-sapphi
 import { PokemonPlatinum } from "./pokemon-platinum";
 import { pokemonPlatinumRecomp } from "./pokemon-platinum-recomp";
 import { pokemonPlatinumSoulsilverPsp } from "./pokemon-platinum-soulsilver-psp";
-import { pokemonPokopiaNative } from "./pokemon-pokopia-native";
 import { pokemonPokopiaRecomp } from "./pokemon-pokopia-recomp";
 import { PokemonPuzzleChallenge } from "./pokemon-puzzle-challenge";
 import { PokemonPuzzleLeague } from "./pokemon-puzzle-league";
@@ -1592,7 +1554,6 @@ import { pokemonRedBlue3dsGen1recomp } from "./pokemon-red-blue-3ds-gen1recomp";
 import { pokemonReloadedEnAndroid } from "./pokemon-reloaded-en-android";
 import { PokemonRuby } from "./pokemon-ruby";
 import { pokemonRubyRecomp } from "./pokemon-ruby-recomp";
-import { PokemonSnap } from "./pokemon-snap";
 import { pokemonSnapRecomp } from "./pokemon-snap-recomp";
 import { PokemonStadium1 } from "./pokemon-stadium-1";
 import { PokemonStadium2 } from "./pokemon-stadium-2";
@@ -1649,7 +1610,6 @@ import { psp5GameLauncherForPsp } from "./psp5-game-launcher-for-psp";
 import { pspRecomp } from "./psprecomp";
 import { psprecompLibertyCityStories } from "./psprecomp-liberty-city-stories";
 import { psprecompViceCityStories } from "./psprecomp-vice-city-stories";
-import { pspsysmonPspPlugin } from "./pspsysmon-psp-plugin";
 import { pspwaveXmbWaveEditor } from "./pspwave-xmb-wave-editor";
 import { psvitaStoragemgrPlugin } from "./psvita-storagemgr-plugin";
 import { psyQDecomp } from "./psy-q-decomp";
@@ -1687,7 +1647,6 @@ import { raccoonrecompResidenteviloutbreakrecompiled } from "./raccoonrecomp-res
 import { RaceIntoSpace } from "./race-into-space";
 import { raceWave46 } from "./race-wave-46";
 import { RadioHelicopter } from "./radio-helicopter";
-import { rageRacerPc } from "./rage-racer-pc";
 import { ragnaroekIronWolf } from "./ragnaroek-iron-wolf";
 import { rainchusQuest64Decomp } from "./rainchus-quest64-decomp";
 import { ral1009Nsmbwiicompiled } from "./ral1009-nsmbwiicompiled";
@@ -1703,12 +1662,10 @@ import { RatchetAndClankUsa } from "./ratchet-and-clank-usa";
 import { ratchetClankPc } from "./ratchet-clank-pc";
 import { RatchetDeadlocked } from "./ratchet-deadlocked";
 import { rayanhtFzgx } from "./rayanht-fzgx";
-import { rayman2N64Recomp } from "./rayman-2-n64-recomp";
 import { rayman3PcGbaVersion } from "./rayman-3-pc-gba-version";
 import { raymanOriginsRecomp } from "./rayman-origins-recomp";
 import { raze } from "./raze";
 import { rbDoom3Bfg } from "./rbdoom-3-bfg";
-import { reCherry } from "./re-cherry";
 import { reLcs } from "./re-lcs";
 import { reRacRerac } from "./re-rac-rerac";
 import { re3AndroidEvolved } from "./re3-android-evolved";
@@ -1757,7 +1714,6 @@ import { ridgeRacerPs1Decomp } from "./ridge-racer-ps1-decomp";
 import { ridgeRacerPs1Recomp } from "./ridge-racer-ps1-recomp";
 import { ridgeRacerRevolutionRecomp } from "./ridge-racer-revolution-recomp";
 import { ridgeRacerType4Recomp } from "./ridge-racer-type-4-recomp";
-import { ridgeRacerVFukami } from "./ridge-racer-v-fukami";
 import { rigelEngine } from "./rigel-engine";
 import { riiablo } from "./riiablo";
 import { riibootmiiWiiUAromaPlugin } from "./riibootmii-wii-u-aroma-plugin";
@@ -1939,7 +1895,6 @@ import { projectPyrrhus } from "./project-pyrrhus";
 import { mortalKombatTrilogyN64Recomp } from "./mortal-kombat-trilogy-n64-recomp";
 import { eccoDotfRecomp } from "./ecco-dotf-recomp";
 import { talesOfLegendiaRecomp } from "./tales-of-legendia-recomp";
-import { yuGiOhDuelistsRosesRecomp } from "./yu-gi-oh-duelists-roses-recomp";
 import { drakengardRecomp } from "./drakengard-recomp";
 import { shadowHeartsRecomp } from "./shadow-hearts-recomp";
 import { devilMayCryPs2Recomp } from "./devil-may-cry-ps2-recomp";
@@ -1976,7 +1931,6 @@ import { ghostReconFutureSoldierMacos } from "./ghost-recon-future-soldier-macos
 import { ben10CosmicDestructionRecomp } from "./ben-10-cosmic-destruction-recomp";
 import { fuseRecomp } from "./fuse-recomp";
 import { tonyHawkProvingGroundRecomp } from "./tony-hawk-proving-ground-recomp";
-import { tekkenTagTournament2RecompTeam } from "./tekken-tag-tournament-2-recomp-team";
 import { worldDriverChampionshipRecomp } from "./world-driver-championship-recomp";
 import { rush2049Recomp } from "./rush-2049-recomp";
 import { gta2N64Recomp } from "./gta-2-n64-recomp";
@@ -2006,7 +1960,6 @@ import { socom2Recomp } from "./socom-2-recomp";
 import { solarGuardGameBoyAdvance } from "./solar-guard-game-boy-advance";
 import { Sonic06Demo } from "./sonic-06-demo";
 import { sonic12 } from "./sonic-1-2-2013";
-import { sonic1Forever } from "./sonic-1-forever";
 import { sonic1GenesisRecomp } from "./sonic-1-genesis-recomp";
 import { sonic3Air } from "./sonic-3-air";
 import { Sonic3AndKnuckles } from "./sonic-3-and-knuckles";
@@ -2021,7 +1974,6 @@ import { SonicBattle } from "./sonic-battle";
 import { sonicCdDecompilation } from "./sonic-cd-decompilation";
 import { sonicCdPsp } from "./sonic-cd-psp";
 import { sonicFreeRidersRecomp } from "./sonic-free-riders-recomp";
-import { sonicGenerationsRecomp } from "./sonic-generations-recomp";
 import { SonicHeroes } from "./sonic-heroes";
 import { sonicMania } from "./sonic-mania-decomp";
 import { sonicManiaDecompilationAndroid } from "./sonic-mania-decompilation-android";
@@ -2034,11 +1986,9 @@ import { sonicTheHedgehog4EpisodeIiSwitch } from "./sonic-the-hedgehog-4-episode
 import { sonicTimeTwistedPsVita } from "./sonic-time-twisted-ps-vita";
 import { sonicUnleashedWiiPc } from "./sonic-unleashed-wii-pc";
 import { sonicdcerSf64 } from "./sonicdcer-sf64";
-import { sonsegajpHwder } from "./sonsegajp-hwder";
 import { SopwithSdlSopwith } from "./sopwith-sdl-sopwith";
 import { sopwithWii } from "./sopwith-wii";
 import { sotc } from "./sotc";
-import { soulbladeRecomp } from "./soulblade-recomp";
 import { soulcaliburIiHdRecomp } from "./soulcalibur-ii-hd-recomp";
 import { soulcaliburIiResearchGroupSciiRe } from "./soulcalibur-ii-research-group-scii-re";
 import { soulcaliburIvRecomp } from "./soulcalibur-iv-recomp";
@@ -2074,7 +2024,6 @@ import { spiderMan2000Decomp } from "./spider-man-2000-decomp";
 import { spiderManEdgeOfTimeProject2099 } from "./spider-man-edge-of-time-project-2099";
 import { spiderManEdgeOfTimeRecomp } from "./spider-man-edge-of-time-recomp";
 import { spiderManRecomp } from "./spider-man-recomp";
-import { spiderManWebOfShadowsPc } from "./spider-man-web-of-shadows-pc";
 import { Splatoon } from "./splatoon";
 import { splatoon3ds } from "./splatoon-3ds";
 import { Splatterhouse } from "./splatterhouse";
@@ -2143,8 +2092,6 @@ import { sudokulWii } from "./sudokul-wii";
 import { suijingfengVkquake3 } from "./suijingfeng-vkquake3";
 import { suikodenIiRecomp } from "./suikoden-ii-recomp";
 import { suikodenRecomp } from "./suikoden-recomp";
-import { summonNightSwordcraft3Recomp } from "./summon-night-swordcraft-3-recomp";
-import { Summoner } from "./summoner";
 import { SummonerAGoddessReborn } from "./summoner-a-goddess-reborn";
 import { sunlitspace542Ultrastarfox } from "./sunlitspace542-ultrastarfox";
 import { sunpad } from "./sunpad";
@@ -2154,7 +2101,6 @@ import { superDodgeBallPc } from "./super-dodge-ball-pc";
 import { SuperGhoulsNGhosts } from "./super-ghouls-n-ghosts";
 import { superKawaiBreakupSim3ds } from "./super-kawai-breakup-sim-3ds";
 import { SuperMario3dLand } from "./super-mario-3d-land";
-import { SuperMario3dWorldBowsersFury } from "./super-mario-3d-world-bowsers-fury";
 import { superMario64Ds3ds } from "./super-mario-64-ds-3ds";
 import { superMario64DsDecomp } from "./super-mario-64-ds-decomp";
 import { superMario64Web } from "./super-mario-64-web";
@@ -2166,8 +2112,6 @@ import { superMarioBrosRemastered } from "./super-mario-bros-remastered";
 import { superMarioBrosRemasteredAndroid } from "./super-mario-bros-remastered-android";
 import { superMarioBrosRemasteredSwitch } from "./super-mario-bros-remastered-switch";
 import { superMarioBrosSwitch } from "./super-mario-bros-switch";
-import { superMarioBrosWonderRecomp } from "./super-mario-bros-wonder-recomp";
-import { superMarioGalaxyAndroid } from "./super-mario-galaxy-android";
 import { superMarioGalaxyIos } from "./super-mario-galaxy-ios";
 import { superMarioGalaxyNebula } from "./super-mario-galaxy-nebula";
 import { superMarioLand2Recomp } from "./super-mario-land-2-recomp";
@@ -2176,13 +2120,11 @@ import { SuperMarioOdyssey } from "./super-mario-odyssey";
 import { superMarioStrikersDecomp } from "./super-mario-strikers-decomp";
 import { superMarioStrikersRecomp } from "./super-mario-strikers-recomp";
 import { superMarioSunshineAndroid } from "./super-mario-sunshine-android";
-import { superMarioSunshinePc } from "./super-mario-sunshine-pc";
 import { superMarioSunshinePs5 } from "./super-mario-sunshine-ps5";
 import { superMarioUnimakerPsVita } from "./super-mario-unimaker-ps-vita";
 import { superMarioWarWii } from "./super-mario-war-wii";
 import { superMarioWorldRecomp } from "./super-mario-world-recomp";
 import { superMarioWorldRemasteredPlusSwitch } from "./super-mario-world-remastered-plus-switch";
-import { superMetroidDs } from "./super-metroid-ds";
 import { superMetroidDualScreen } from "./super-metroid-dual-screen";
 import { superMetroidSnesRecomp } from "./super-metroid-snes-recomp";
 import { superPaperMarioPc } from "./super-paper-mario-pc";
@@ -2192,7 +2134,6 @@ import { superSmashBrosPsp } from "./super-smash-bros-psp";
 import { superSmashBrosXbox } from "./super-smash-bros-xbox";
 import { superTennisPc } from "./super-tennis-pc";
 import { superbounce64Nintendo64 } from "./superbounce-64-nintendo-64";
-import { superman64Recomp } from "./superman-64-recomp";
 import { supermanReturnsRecomp } from "./superman-returns-recomp";
 import { supertuxDs } from "./supertux-ds";
 import { supertuxMilestone2VitaSwitchPs3 } from "./supertux-milestone-2-vita-switch-ps3";
@@ -2234,10 +2175,8 @@ import { teamBeefStudiosRtcwquest } from "./team-beef-studios-rtcwquest";
 import { teamBuddiesRecomp } from "./team-buddies-recomp";
 import { techprogabeMeleeX } from "./techprogabe-melee-x";
 import { tekken3Expanded } from "./tekken-3-expanded";
-import { tekken3Recomp } from "./tekken-3-recomp";
 import { tekken3RecompHybrid } from "./tekken-3-recomp-hybrid";
 import { tekken6Android } from "./tekken-6-android";
-import { tekkenPc } from "./tekken-pc";
 import { tekkenTagTournament2LinuxWiiUEdition } from "./tekken-tag-tournament-2-linux-wii-u-edition";
 import { tekkenTagTournament2Pc } from "./tekken-tag-tournament-2-pc";
 import { tenchuStealthAssassinsRecomp } from "./tenchu-stealth-assassins-recomp";
@@ -2533,7 +2472,6 @@ import { wweSmackdownVsRaw2009Pc } from "./wwe-smackdown-vs-raw-2009-pc";
 import { wweSmackdownVsRaw2010Pc } from "./wwe-smackdown-vs-raw-2010-pc";
 import { wweSmackdownVsRaw2011Recomp } from "./wwe-smackdown-vs-raw-2011-recomp";
 import { wwfNoMercyRecomp } from "./wwf-no-mercy-recomp";
-import { wwfSmackdown2KnowYourRolePc } from "./wwf-smackdown-2-know-your-role-pc";
 import { wwfWrestlemania2000Recomp } from "./wwf-wrestlemania-2000-recomp";
 import { wyreladeDw2Pc } from "./wyrelade-dw2-pc";
 import { xMenDestinyRecomp } from "./x-men-destiny-recomp";
@@ -2552,7 +2490,6 @@ import { Xoreos } from "./xoreos";
 import { xripUoClient } from "./xrip-uo-client";
 import { yakumo } from "./yakumo";
 import { Yakuza } from "./yakuza";
-import { yakuzaDeadSoulsRecomp } from "./yakuza-dead-souls-recomp";
 import { yamagiQuake2 } from "./yamagi-quake2";
 import { yanis002St } from "./yanis002-st";
 import { yannicksuterMschargedDecomp } from "./yannicksuter-mscharged-decomp";
@@ -2615,7 +2552,6 @@ import { ZoneOfTheEnders1 } from "./zone-of-the-enders-1";
 import { ZoneOfTheEnders2 } from "./zone-of-the-enders-2";
 import { ZoneOfTheEnders3GuySavageFromMetalGearSolid3 } from "./zone-of-the-enders-3-guy-savage-from-metal-gear-solid-3";
 import { zumaDeluxeAndroid } from "./zuma-deluxe-android";
-import { zumaDeluxePortable } from "./zuma-deluxe-portable";
 import { theLastOfUsRemasteredPc } from "./the-last-of-us-remastered-pc";
 import { residentEvilCodeVeronicaXHdPc } from "./resident-evil-code-veronica-x-hd-pc";
 import { residentEvilUmbrellaChroniclesPc } from "./resident-evil-umbrella-chronicles-pc";
@@ -2639,7 +2575,6 @@ import { grandia3Pc } from "./grandia-3-pc";
 import { aceCombat04Pc } from "./ace-combat-04-pc";
 import { gunstarHeroesRecomp } from "./gunstar-heroes-recomp";
 
-import { metroidPrime2Echoes } from "./metroid-prime-2-echoes";
 import { chronoTriggerBelthasar } from "./chrono-trigger-belthasar";
 import { majorasMask3dRemasked } from "./majoras-mask-3d-remasked";
 import { sakuraWarsPs4rt } from "./sakura-wars-ps4rt";
@@ -2754,7 +2689,6 @@ import { themeParkWorldRecomp } from "./theme-park-world-recomp";
 import { transformersArmadaRecomp } from "./transformers-armada-recomp";
 import { tsukihimeNativePc } from "./tsukihime-native-pc";
 import { virtuaTennisRecomp } from "./virtua-tennis-recomp";
-import { streetFighterAlpha3MaxRecomp } from "./street-fighter-alpha-3-max-recomp";
 import { streetFighterIii3rdStrikeOe } from "./street-fighter-iii-3rd-strike-oe";
 import { testDriveEveOfDestructionRecomp } from "./test-drive-eve-of-destruction-recomp";
 import { thps2xRecompiled } from "./thps2x-recompiled";
@@ -2815,7 +2749,6 @@ import { clashOfNinjaRecomp } from "./clash-of-ninja-recomp";
 import { openh3m } from "./openh3m";
 import { perfectDarkXblaPcRecomp } from "./perfect-dark-xbla-pc-recomp";
 import { unchartedWatersNewHorizonsRecomp } from "./uncharted-waters-new-horizons-recomp";
-import { cogbox } from "./cogbox";
 import { gears2Nx } from "./gears2-nx";
 import { gearsOfWar3Recomp } from "./gears-of-war-3-recomp";
 import { gears3RecompAndroid } from "./gears3-recomp-android";
@@ -2843,7 +2776,6 @@ import { karpur } from "./karpur";
 import { swshRecomp } from "./swsh-recomp";
 import { sprRecomp } from "./spr-recomp";
 import { ootPcRecomp } from "./oot-pc-recomp";
-import { shadowRecomp } from "./shadow-recomp";
 import { warioWorldRecomp } from "./wario-world-recomp";
 import { kirbyAirRideRecomp } from "./kirby-air-ride-recomp";
 import { fzerogxRecomp } from "./fzerogx-recomp";
@@ -2861,7 +2793,6 @@ import { bayo3Recomp } from "./bayo3-recomp";
 import { mzmRecomp } from "./mzm-recomp";
 import { superMarioKartRecomp } from "./super-mario-kart-recomp";
 import { kirbyTripleDeluxeRecomp } from "./kirby-triple-deluxe-recomp";
-import { bananzaNative } from "./bananza-native";
 import { horizonNx2 } from "./horizon-nx2";
 import { persona5RoyalAndroid } from "./persona-5-royal-android";
 import { gtaVAndroid } from "./gta-v-android";
@@ -2910,7 +2841,6 @@ import { twilightPrincessPs5Griches } from "./twilight-princess-ps5-griches";
 import { morrowind3ds } from "./morrowind-3ds";
 import { pokemonFirered3ds } from "./pokemon-firered-3ds";
 import { superMarioSunshine3ds } from "./super-mario-sunshine-3ds";
-import { sm64dsEnhanced3ds } from "./sm64ds-enhanced-3ds";
 import { realRacing3Vita } from "./real-racing-3-vita";
 import { nfsUnderground2Vita } from "./nfs-underground-2-vita";
 import { theSimsVita } from "./the-sims-vita";
@@ -2981,7 +2911,6 @@ import { oot3dTriseumPs4 } from "./oot3d-triseum-ps4";
 import { windWakerPs4 } from "./wind-waker-ps4";
 import { halfLifePs4 } from "./half-life-ps4";
 import { jak2Switch } from "./jak-2-switch";
-import { simgolf3ds } from "./simgolf-3ds";
 import { marioKart64Ps3 } from "./mario-kart-64-ps3";
 import { eduke32Ps3 } from "./eduke32-ps3";
 import { shipOfGadeguionPs3 } from "./ship-of-gadeguion-ps3";
@@ -3017,7 +2946,6 @@ import { pokemonEmeraldVoxelVita } from "./pokemon-emerald-voxel-vita";
 import { zenonia5Vita } from "./zenonia-5-vita";
 import { katanaZeroVita } from "./katana-zero-vita";
 import { clanbomberPs5 } from "./clanbomber-ps5";
-import { metroidPrimePs5 } from "./metroid-prime-ps5";
 import { initialDArcadeStage4Ps5 } from "./initial-d-arcade-stage-4-ps5";
 import { katawaShoujoPs5 } from "./katawa-shoujo-ps5";
 import { bounceTalesPs5 } from "./bounce-tales-ps5";
@@ -3034,7 +2962,6 @@ import { projectIgiAndroid } from "./project-igi-android";
 import { midnightClubLaSwitch } from "./midnight-club-la-switch";
 import { pes6Vita } from "./pes-6-vita";
 import { devilMayCry3Psp } from "./devil-may-cry-3-psp";
-import { ikarugaPsp } from "./ikaruga-psp";
 import { nfsMostWanted20123ds } from "./nfs-most-wanted-2012-3ds";
 import { starWarsEpisode13ds } from "./star-wars-episode-1-3ds";
 import { projectDiva3ds } from "./project-diva-3ds";
@@ -3253,7 +3180,6 @@ import { killerInstinctSwitch } from "./killer-instinct-switch";
 import { killerInstinct2Switch } from "./killer-instinct-2-switch";
 import { segasonicSwitch } from "./segasonic-switch";
 import { tmntArcadeSwitch } from "./tmnt-arcade-switch";
-import { virtualOnSwitch } from "./virtual-on-switch";
 import { blackSwitch } from "./black-switch";
 import { bloodyRoarExtremeSwitch } from "./bloody-roar-extreme-switch";
 import { buffySwitch } from "./buffy-switch";
@@ -3281,10 +3207,7 @@ import { manhuntSwitch } from "./manhunt-switch";
 import { iceAge2Switch } from "./ice-age-2-switch";
 import { gtaIvEflcAndroid } from "./gta-iv-eflc-android";
 import { gtaVVulkanAndroid } from "./gta-v-vulkan-android";
-import { gta6LeonidaPc } from "./gta-6-leonida-pc";
 import { gta6VictoryPc } from "./gta-6-victory-pc";
-import { gta6FiveStarRecompPc } from "./gta-6-five-star-recomp-pc";
-import { gta6StellarProjectPc } from "./gta-6-stellar-project-pc";
 import { demonsSoulsPs3RecompTimboat } from "./demons-souls-ps3-recomp-timboat";
 import { demonsSoulsRegaliantPc } from "./demons-souls-regaliant-pc";
 import { demonsSoulsPs3RecompTroler } from "./demons-souls-ps3-recomp-troler";
@@ -3315,7 +3238,6 @@ import { theLordsOfMidnightGba } from "./the-lords-of-midnight-gba";
 import { sonicTheHedgehogGba } from "./sonic-the-hedgehog-gba";
 import { superCrateBoxGba } from "./super-crate-box-gba";
 import { gbafreedoom } from "./gbafreedoom";
-import { chexQuestGba } from "./chex-quest-gba";
 import { yoKaiWatch4Recomp } from "./yo-kai-watch-4-recomp";
 import { deadSpaceMobilePc } from "./dead-space-mobile-pc";
 import { superMarioGalaxyWiiu } from "./super-mario-galaxy-wiiu";
@@ -3364,7 +3286,6 @@ import { grandTheftAutoVGtavRecomp } from "./grand-theft-auto-v-gtav-recomp";
 import { yuGiOhForbiddenMemoriesYuGiOhForbiddenMemoriesRecompiled } from "./yu-gi-oh-forbidden-memories-yu-gi-oh-forbidden-memories-recompiled";
 import { jetForceGeminiJetForceGeminiRecompiled } from "./jet-force-gemini-jet-force-gemini-recompiled";
 import { trialsHdTrialsHdRecomp } from "./trials-hd-trials-hd-recomp";
-import { aceCombat6FiresOfLiberationGracemeriarecomp } from "./ace-combat-6-fires-of-liberation-gracemeriarecomp";
 import { astralChainAstralChainRecomp } from "./astral-chain-astral-chain-recomp";
 import { asuraSWrath } from "./asura-s-wrath";
 import { battlefieldBadCompanyBattlefieldRecompilationProject } from "./battlefield-bad-company-battlefield-recompilation-project";
@@ -3461,7 +3382,6 @@ import { godOfWarIiHdGow2hdWindows } from "./god-of-war-ii-hd-gow2hd-windows";
 import { luigiSMansionLmNx } from "./luigi-s-mansion-lm-nx";
 import { metalGearRisingRevengeanceMgrPs4 } from "./metal-gear-rising-revengeance-mgr-ps4";
 import { metalGearSolidTheTwinSnakesTwinSnakesRecomp } from "./metal-gear-solid-the-twin-snakes-twin-snakes-recomp";
-import { pokemonLegendsArceusArceusRecompForAndroid } from "./pokemon-legends-arceus-arceus-recomp-for-android";
 import { pokemonLegendsArceusPlaRecomp } from "./pokemon-legends-arceus-pla-recomp";
 import { skate3Skate3Switch } from "./skate-3-skate3-switch";
 import { skate3Skate3recompNx } from "./skate-3-skate3recomp-nx";
@@ -3712,7 +3632,6 @@ import { aceCombatXiSkiesOfIncursionWindowsNativeRecompilation } from "./ace-com
 import { backstabHdBackstabrecomp } from "./backstab-hd-backstabrecomp";
 import { cyberpunk2077CyportAndroid } from "./cyberpunk-2077-cyport-android";
 import { pokemonLetSGoPikachuCerulean } from "./pokemon-let-s-go-pikachu-cerulean";
-import { princeOfPersiaTheForgottenSandsForgottenSandsAndroidRecomp } from "./prince-of-persia-the-forgotten-sands-forgotten-sands-android-recomp";
 import { princeOfPersiaWarriorWithinAndroid } from "./prince-of-persia-warrior-within-android";
 import { nierReincarnationReInComp } from "./nier-reincarnation-re-in-comp";
 import { shadowFight2Sf2recomp } from "./shadow-fight-2-sf2recomp";
@@ -4123,7 +4042,6 @@ import { metroidPrimeRemasteredDrakolordx7 } from "./metroid-prime-remastered-dr
 import { metroidZeroMissionMetroidzeromissionrecomp } from "./metroid-zero-mission-metroidzeromissionrecomp";
 import { goldeneye007Mgb64 } from "./goldeneye-007-mgb64";
 import { monsterHunterMh1Xbox } from "./monster-hunter-mh1-xbox";
-import { monsterHunterGenerationsUltimateMhguRelink } from "./monster-hunter-generations-ultimate-mhgu-relink";
 import { crashMindOverMutantWiicompiled } from "./crash-mind-over-mutant-wiicompiled";
 import { minecraftXbox360EditionTu24PcPort } from "./minecraft-xbox-360-edition-tu24-pc-port";
 import { theLegendOfZeldaOcarinaOfTimeMiojoRecomp } from "./the-legend-of-zelda-ocarina-of-time-miojo-recomp";
@@ -4152,7 +4070,6 @@ import { mvpBaseball2005XbeRecomp } from "./mvp-baseball-2005-xbe-recomp";
 import { mvpBaseball2005Mvp05Plus } from "./mvp-baseball-2005-mvp05-plus";
 import { narutoRiseOfANinjaPcPort } from "./naruto-rise-of-a-ninja-pc-port";
 import { narutoTheBrokenBondAuremana666 } from "./naruto-the-broken-bond-auremana666";
-import { naughtyBearNaughtybearRestuffRexglueOstentation } from "./naughty-bear-naughtybear-restuff-rexglue-ostentation";
 import { dragonBallZBudokaiTenkaichi3Tenkaichi3decomp } from "./dragon-ball-z-budokai-tenkaichi-3-tenkaichi3decomp";
 import { nbaJamOnFireEditionNbaJamOfe } from "./nba-jam-on-fire-edition-nba-jam-ofe";
 import { needForSpeedIiiHotPursuitRecomp } from "./need-for-speed-iii-hot-pursuit-recomp";
@@ -4194,9 +4111,7 @@ import { parasiteEvePcPort } from "./parasite-eve-pc-port";
 import { maxPayne } from "./max-payne";
 import { pokemonBattleRevolutionPcPort } from "./pokemon-battle-revolution-pc-port";
 import { customRoboPcCustomrobo } from "./custom-robo-pc-customrobo";
-import { splatterhousePcesplatterhouseRecomp } from "./splatterhouse-pcesplatterhouse-recomp";
 import { perfectDarkFriendsOfJoanna } from "./perfect-dark-friends-of-joanna";
-import { perfectDark2 } from "./perfect-dark-2";
 import { perfectDarkRecompiled } from "./perfect-dark-recompiled";
 import { perfectDarkZeroReworked } from "./perfect-dark-zero-reworked";
 import { persona2InnocentSinFanTranslation } from "./persona-2-innocent-sin-fan-translation";
@@ -4414,7 +4329,6 @@ import { warzone2100Recomp } from "./warzone-2100-recomp";
 import { wiiPlayWiindowsplay } from "./wii-play-wiindowsplay";
 import { pokepark2WondersBeyondWonderpark } from "./pokepark-2-wonders-beyond-wonderpark";
 import { wiiSportsWuhucompiled } from "./wii-sports-wuhucompiled";
-import { wweSmackdownVsRaw2007RecompRexglue } from "./wwe-smackdown-vs-raw-2007-recomp-rexglue";
 import { wweSmackdownVsRaw2008WweCollection } from "./wwe-smackdown-vs-raw-2008-wwe-collection";
 import { theLegendOfZeldaTheWindWakerHdWwhdRecompMods } from "./the-legend-of-zelda-the-wind-waker-hd-wwhd-recomp-mods";
 import { xComUfoDefenseRecomp } from "./x-com-ufo-defense-recomp";
@@ -4498,7 +4412,6 @@ import { grandiaIiiGrandia3Pc } from "./grandia-iii-grandia3-pc";
 import { hailToTheKingPc } from "./hail-to-the-king-pc";
 import { hellnightRecomp } from "./hellnight-recomp";
 import { infamousFirstLightPcEdition } from "./infamous-first-light-pc-edition";
-import { jojoEohPcPoc } from "./jojo-eoh-pc-poc";
 import { jojoEohPcPort } from "./jojo-eoh-pc-port";
 import { peterJacksonSKingKongTekrantgaming } from "./peter-jackson-s-king-kong-tekrantgaming";
 import { kirbySReturnToDreamLandDeluxeKrtdlrecomp } from "./kirby-s-return-to-dream-land-deluxe-krtdlrecomp";
@@ -4511,12 +4424,9 @@ import { ortaRecomp } from "./orta-recomp";
 import { outrunOnlineArcadeXblaPcRecomp } from "./outrun-online-arcade-xbla-pc-recomp";
 import { parappaTheRapperRecomp } from "./parappa-the-rapper-recomp";
 import { testDriveEveOfDestructionEodRecomp } from "./test-drive-eve-of-destruction-eod-recomp";
-import { aceCombat04ShatteredSkiesProjectStonehenge } from "./ace-combat-04-shattered-skies-project-stonehenge";
 import { redDeadRecompilation } from "./red-dead-recompilation";
 import { redDeadRevolverPc } from "./red-dead-revolver-pc";
 import { resogunDarkuni } from "./resogun-darkuni";
-import { crimsonSkiesHighRoadToRevengeSkyroad } from "./crimson-skies-high-road-to-revenge-skyroad";
-import { superSmashBrosForWiiUSmashrecomp } from "./super-smash-bros-for-wii-u-smashrecomp";
 import { superHangOn } from "./super-hang-on";
 import { superMarioWorld2YoshiSIslandRecomp } from "./super-mario-world-2-yoshi-s-island-recomp";
 import { theKingOfFighters98Kof98Recomp } from "./the-king-of-fighters-98-kof98-recomp";
@@ -4728,7 +4638,6 @@ export const portCases: Port[] = [
   p2tieMh1j,
   _3dMaze,
   _3dPinballSpaceCadetPsp,
-  p3dge7161JiggleOrPhysics,
   threeDstris,
   _3on3NhlArcadeRecomp,
   p4dStuntsRestunts,
@@ -4748,8 +4657,6 @@ export const portCases: Port[] = [
   aceCombat3ElectrosphereUsaRecomp,
   aceCombat5LinuxRecomp,
   aceCombat5Recomp,
-  aceCombat6Recomp,
-  aceCombatXRecomp,
   acreteamAcDecomp,
   acreteamForest,
   actraiserRecomp,
@@ -4766,7 +4673,6 @@ export const portCases: Port[] = [
   agusx1211Newshoes,
   AidynChroniclesTheFirstMage,
   aikatoreRecvxEnhancedPort,
-  AirTrafficChaos,
   airakiGameBoy,
   akari1982QGearsReverse,
   akiClubVpw2,
@@ -4815,7 +4721,6 @@ export const portCases: Port[] = [
   apexjclBlinx2Recomp,
   apfelteesaftOt6Reconstruction,
   apocalypseRecomp,
-  apolinarioCoderSkyrecomp,
   apotrisAndroid,
   apotrisPsp,
   ArTonelicoIiMelodyOfMetafalica,
@@ -4919,7 +4824,6 @@ export const portCases: Port[] = [
   bluddyRails,
   blueDroid,
   bluewake,
-  bluisbluPvz,
   bnunuHaloCeUniversal,
   bodyHarvestPc,
   bodyHarvestRecomp,
@@ -4974,7 +4878,6 @@ export const portCases: Port[] = [
   CDogsSdl,
   cDogsSdlWii,
   caesar2,
-  caiiiycukVcmiWasm,
   callOfDuty15Android,
   callOfDuty3Recomp,
   CallOfDutyFutureWarfare,
@@ -5011,7 +4914,6 @@ export const portCases: Port[] = [
   chameleonTwist2Recomp,
   chameleonTwistRecomp,
   chameleontwistretChameleontwist2v10Jp,
-  championsOfNorrathRecomp,
   chanseyisthebestSa2Nx,
   chaotixRecompiled,
   charlesaverillSm3ds,
@@ -5074,7 +4976,6 @@ export const portCases: Port[] = [
   crabinacrabicBadcompanyrecomp,
   crabscrab650SketchArmyoftwo40thdayRecomp,
   crackdown2Recomp,
-  crackdownPc,
   crackdownRecomp,
   craftusReloaded,
   craigshawFzerorecomp,
@@ -5089,7 +4990,6 @@ export const portCases: Port[] = [
   crashTwinsanityRecomp,
   crash2Recomp,
   crazyTaxiClassicSwitch,
-  Creatures2,
   Crimsonland,
   crispyDoom,
   crossconnectGameBoyColor,
@@ -5115,7 +5015,6 @@ export const portCases: Port[] = [
   DanceDanceRevolution1stMix,
   danielgomesvieira2000Burnout3Pc,
   dannyePokeredGbc,
-  dantesInfernoAndroid,
   dantesInfernoRecomp,
   darkCloud2Recomp,
   DarkRift,
@@ -5166,7 +5065,6 @@ export const portCases: Port[] = [
   DiamondRush,
   diasurgicalDevilution,
   diddyKongRacingGoldenballoon,
-  diddyKongRacingPcCyscott,
   diddyKongRacingWii,
   dieHardTrilogyRecomp,
   diegodediosAlienrerecomp,
@@ -5182,7 +5080,6 @@ export const portCases: Port[] = [
   dinoCrisisRecomp,
   dinosaurPlanetRecomp,
   dinoTale,
-  dishsoap,
   DisneyPigletsBigGame,
   djultra64Clayfighter64,
   dk64RecompAndroid,
@@ -5296,7 +5193,6 @@ export const portCases: Port[] = [
   eduke32,
   edw590F1dp,
   einhanderRecomp,
-  ekspymTekken6NativeOnline,
   elfenLiedFightingAndroid,
   elforeignNfsMostWantedMac,
   elliSHouse3dsPspGba,
@@ -5327,7 +5223,6 @@ export const portCases: Port[] = [
   eternityEngine,
   etLegacy,
   eucThrillsSnes,
-  euspring1Blackdefinitivehdpc,
   everlastingSummer3ds,
   evolandGbDemake,
   EvosSpaceAdventures,
@@ -5353,10 +5248,8 @@ export const portCases: Port[] = [
   falloutPs3,
   fallout1Ce,
   fallout2Ce,
-  farCryNearChuckle,
   fatalFrameRecomp,
   FateExtella,
-  fateUnlimitedCodesRecomp,
   faxanaduRecomp,
   fearAndHungerAndroid,
   fearAndHungerTerminaAndroid,
@@ -5454,7 +5347,6 @@ export const portCases: Port[] = [
   generalszhAndroidPort,
   genesis5500ArmyoftwoRecomp,
   geno55Wg3dRecomp,
-  genrythefox0ProjectIron6,
   GeometryDash,
   GeometryWarsRetroEvolved2,
   GeorgeOfTheJungleAndTheSearchForTheSecret,
@@ -5506,7 +5398,6 @@ export const portCases: Port[] = [
   graememccMicropolisjs,
   GranTurismo4,
   granTurismo4Pc,
-  granTurismoSportRygtPc,
   gravityRush2Pc,
   gravityRushRemasteredGrr,
   gravityRushRemasteredPc,
@@ -5525,7 +5416,6 @@ export const portCases: Port[] = [
   gtaViceCityWeb,
   gta2Re,
   gtasaPsp,
-  gtteancumTimesplitters,
   gtteancumXml1Recomp,
   guardaConLasGbcGameBoyColor,
   guiltyGearRecomp,
@@ -5538,7 +5428,6 @@ export const portCases: Port[] = [
   gundamBattleMasterRecomp,
   gxcraft,
   gzdoom,
-  gzh0821PvzgeWeb,
   gzselacoAndroidDualScreen,
   hacxClassicCoreEngines,
   hagi,
@@ -5607,7 +5496,6 @@ export const portCases: Port[] = [
   hydroThunderHurricaneRecomp,
   iWannaReachTheUnityPsVita,
   ianitskyGt2Multiplayer,
-  ibrahimpuriInfamousPcEnhanced,
   icoPc,
   IdleOfficeTycoon,
   Idtech4aHarmattanEdition,
@@ -5679,7 +5567,6 @@ export const portCases: Port[] = [
   jnmartin84OotDc,
   jnmartin84Sf64Dc,
   jnmartin84WipeoutDc,
-  JohnnyHerbertsGrandPrixChampionship1998,
   jokerPokerPsp,
   jonZuShroom95Decomp,
   jonathandc64Demonssoulsrecomp,
@@ -5812,8 +5699,6 @@ export const portCases: Port[] = [
   LooneyTunesCarrotCrazy,
   lostOdysseyHdRemaster,
   lostOdysseyRecomp,
-  lotrReturnOfTheKingRecomp,
-  lotrTwoTowersRecomp,
   lsdDecomp,
   lsdRevampedPsVita,
   lugaruDreamcast,
@@ -5829,14 +5714,12 @@ export const portCases: Port[] = [
   madStalkerRecomp,
   Madnesspatch,
   MafiaTheCityOfLostHeaven,
-  mahmoudMessTekken6Recomp,
   majorasMaskDecomp,
   mango77xMhforever,
   ManiacMansion,
   ManicMiner,
   marathonAndroid,
   marathonRecomp,
-  marathonRecompiled,
   marioAndLuigi3dsRDMilli4c,
   MarioAndLuigiBowsersInsideStory,
   MarioAndLuigiPartnersInTime,
@@ -5934,9 +5817,7 @@ export const portCases: Port[] = [
   metalSlugXxRecomp,
   metavertIoLofp,
   metroidNesRecomp,
-  metroidPrimeDecomp,
   metroidPrimeHuntersRecompiled,
-  metroidPrimePort,
   metroidZeroMissionDecomp,
   metroidretMf,
   mewnojsPlantsvszombiesNet,
@@ -5965,9 +5846,7 @@ export const portCases: Port[] = [
   misadev4Bo1ZombiesDecompiled,
   misadventuresOfTronBonneRecomp,
   mischiefMakersRecomp,
-  missingthepixelMtrPgr4,
   missyhudPspPlugin,
-  MixelsRush,
   mk64Portable,
   mkdd,
   mkstSssv,
@@ -6042,7 +5921,6 @@ export const portCases: Port[] = [
   naughtyBearPanicInParadiseRecomp,
   naughtyBearRestuff,
   naughtyBearRestuffAndroidPort,
-  nautilusbitsSkynetGodot,
   Navyfield2000Pc,
   nbaJamOnFireRecomp,
   nBlood,
@@ -6054,7 +5932,6 @@ export const portCases: Port[] = [
   needForSpeedCarbonSwitch,
   NeedForSpeedHighStakesPs1,
   needForSpeedMostWanted2012Switch,
-  needForSpeedUnderground2Gamecube,
   needForSpeedUnderground2Switch,
   needForSpeedUndergroundSwitch,
   nelumbo,
@@ -6084,7 +5961,6 @@ export const portCases: Port[] = [
   nightmareCreaturesIiRecomp,
   nightmareCreaturesRecomp,
   nikolaygorbGoldeneye007reloadedrecomp,
-  ninjaGaiden2Recomp,
   ninjaGaidenBlackRecomp,
   Nocturne,
   notan127Sm64PcPortWebgl,
@@ -6097,7 +5973,6 @@ export const portCases: Port[] = [
   nwnxeeUnified,
   nxGamehideSwitchSysmodule,
   nxScreenuploaderSwitchSysmodule,
-  nxeDashboard9199,
   nxEngine,
   nycolazsAcnhrecomp,
   O21,
@@ -6234,7 +6109,6 @@ export const portCases: Port[] = [
   PermafrostEngine,
   persona3FesRecompiled,
   persona3Portable3ds,
-  persona4Psp,
   pes2013Switch,
   petTheCat3ds,
   petari,
@@ -6258,7 +6132,6 @@ export const portCases: Port[] = [
   planetBlupiWiiU,
   plantsVsZombies2Switch,
   platformShooterPsp,
-  player124413SonicGenerationsRecompAndroidAndPcEdition,
   playopenzOpenz,
   playstationAllStarsRecomp,
   Playstunts,
@@ -6296,7 +6169,6 @@ export const portCases: Port[] = [
   PokemonPlatinum,
   pokemonPlatinumRecomp,
   pokemonPlatinumSoulsilverPsp,
-  pokemonPokopiaNative,
   pokemonPokopiaRecomp,
   PokemonPuzzleChallenge,
   PokemonPuzzleLeague,
@@ -6304,7 +6176,6 @@ export const portCases: Port[] = [
   pokemonReloadedEnAndroid,
   PokemonRuby,
   pokemonRubyRecomp,
-  PokemonSnap,
   pokemonSnapRecomp,
   PokemonStadium1,
   PokemonStadium2,
@@ -6361,7 +6232,6 @@ export const portCases: Port[] = [
   pspRecomp,
   psprecompLibertyCityStories,
   psprecompViceCityStories,
-  pspsysmonPspPlugin,
   pspwaveXmbWaveEditor,
   psvitaStoragemgrPlugin,
   psyQDecomp,
@@ -6399,7 +6269,6 @@ export const portCases: Port[] = [
   RaceIntoSpace,
   raceWave46,
   RadioHelicopter,
-  rageRacerPc,
   ragnaroekIronWolf,
   rainchusQuest64Decomp,
   ral1009Nsmbwiicompiled,
@@ -6415,12 +6284,10 @@ export const portCases: Port[] = [
   ratchetClankPc,
   RatchetDeadlocked,
   rayanhtFzgx,
-  rayman2N64Recomp,
   rayman3PcGbaVersion,
   raymanOriginsRecomp,
   raze,
   rbDoom3Bfg,
-  reCherry,
   reLcs,
   reRacRerac,
   re3AndroidEvolved,
@@ -6469,7 +6336,6 @@ export const portCases: Port[] = [
   ridgeRacerPs1Recomp,
   ridgeRacerRevolutionRecomp,
   ridgeRacerType4Recomp,
-  ridgeRacerVFukami,
   rigelEngine,
   riiablo,
   riibootmiiWiiUAromaPlugin,
@@ -6664,7 +6530,6 @@ export const portCases: Port[] = [
   solarGuardGameBoyAdvance,
   Sonic06Demo,
   sonic12,
-  sonic1Forever,
   sonic1GenesisRecomp,
   sonic3Air,
   Sonic3AndKnuckles,
@@ -6679,7 +6544,6 @@ export const portCases: Port[] = [
   sonicCdDecompilation,
   sonicCdPsp,
   sonicFreeRidersRecomp,
-  sonicGenerationsRecomp,
   SonicHeroes,
   sonicMania,
   sonicManiaDecompilationAndroid,
@@ -6692,11 +6556,9 @@ export const portCases: Port[] = [
   sonicTimeTwistedPsVita,
   sonicUnleashedWiiPc,
   sonicdcerSf64,
-  sonsegajpHwder,
   SopwithSdlSopwith,
   sopwithWii,
   sotc,
-  soulbladeRecomp,
   soulcaliburIiHdRecomp,
   soulcaliburIiResearchGroupSciiRe,
   soulcaliburIvRecomp,
@@ -6732,7 +6594,6 @@ export const portCases: Port[] = [
   spiderManEdgeOfTimeProject2099,
   spiderManEdgeOfTimeRecomp,
   spiderManRecomp,
-  spiderManWebOfShadowsPc,
   Splatoon,
   splatoon3ds,
   Splatterhouse,
@@ -6801,8 +6662,6 @@ export const portCases: Port[] = [
   suijingfengVkquake3,
   suikodenIiRecomp,
   suikodenRecomp,
-  summonNightSwordcraft3Recomp,
-  Summoner,
   SummonerAGoddessReborn,
   sunlitspace542Ultrastarfox,
   sunpad,
@@ -6812,7 +6671,6 @@ export const portCases: Port[] = [
   SuperGhoulsNGhosts,
   superKawaiBreakupSim3ds,
   SuperMario3dLand,
-  SuperMario3dWorldBowsersFury,
   superMario64Ds3ds,
   superMario64DsDecomp,
   superMario64Web,
@@ -6824,8 +6682,6 @@ export const portCases: Port[] = [
   superMarioBrosRemasteredAndroid,
   superMarioBrosRemasteredSwitch,
   superMarioBrosSwitch,
-  superMarioBrosWonderRecomp,
-  superMarioGalaxyAndroid,
   superMarioGalaxyIos,
   superMarioGalaxyNebula,
   superMarioLand2Recomp,
@@ -6834,13 +6690,11 @@ export const portCases: Port[] = [
   superMarioStrikersDecomp,
   superMarioStrikersRecomp,
   superMarioSunshineAndroid,
-  superMarioSunshinePc,
   superMarioSunshinePs5,
   superMarioUnimakerPsVita,
   superMarioWarWii,
   superMarioWorldRecomp,
   superMarioWorldRemasteredPlusSwitch,
-  superMetroidDs,
   superMetroidDualScreen,
   superMetroidSnesRecomp,
   superPaperMarioPc,
@@ -6850,7 +6704,6 @@ export const portCases: Port[] = [
   superSmashBrosXbox,
   superTennisPc,
   superbounce64Nintendo64,
-  superman64Recomp,
   supermanReturnsRecomp,
   supertuxDs,
   supertuxMilestone2VitaSwitchPs3,
@@ -6892,10 +6745,8 @@ export const portCases: Port[] = [
   teamBuddiesRecomp,
   techprogabeMeleeX,
   tekken3Expanded,
-  tekken3Recomp,
   tekken3RecompHybrid,
   tekken6Android,
-  tekkenPc,
   tekkenTagTournament2LinuxWiiUEdition,
   tekkenTagTournament2Pc,
   tenchuStealthAssassinsRecomp,
@@ -7191,7 +7042,6 @@ export const portCases: Port[] = [
   wweSmackdownVsRaw2010Pc,
   wweSmackdownVsRaw2011Recomp,
   wwfNoMercyRecomp,
-  wwfSmackdown2KnowYourRolePc,
   wwfWrestlemania2000Recomp,
   wyreladeDw2Pc,
   xMenDestinyRecomp,
@@ -7210,7 +7060,6 @@ export const portCases: Port[] = [
   xripUoClient,
   yakumo,
   Yakuza,
-  yakuzaDeadSoulsRecomp,
   yamagiQuake2,
   yanis002St,
   yannicksuterMschargedDecomp,
@@ -7273,7 +7122,6 @@ export const portCases: Port[] = [
   ZoneOfTheEnders2,
   ZoneOfTheEnders3GuySavageFromMetalGearSolid3,
   zumaDeluxeAndroid,
-  zumaDeluxePortable,
   chavoKartRecomp,
   chavoKartAndroid,
   splatterhouse2010Recomp,
@@ -7287,12 +7135,10 @@ export const portCases: Port[] = [
   ben10CosmicDestructionRecomp,
   fuseRecomp,
   tonyHawkProvingGroundRecomp,
-  tekkenTagTournament2RecompTeam,
   worldDriverChampionshipRecomp,
   rush2049Recomp,
   gta2N64Recomp,
   talesOfLegendiaRecomp,
-  yuGiOhDuelistsRosesRecomp,
   drakengardRecomp,
   shadowHeartsRecomp,
   devilMayCryPs2Recomp,
@@ -7349,7 +7195,6 @@ export const portCases: Port[] = [
   grandia3Pc,
   aceCombat04Pc,
   gunstarHeroesRecomp,
-  metroidPrime2Echoes,
   chronoTriggerBelthasar,
   majorasMask3dRemasked,
   sakuraWarsPs4rt,
@@ -7465,7 +7310,6 @@ export const portCases: Port[] = [
   transformersArmadaRecomp,
   tsukihimeNativePc,
   virtuaTennisRecomp,
-  streetFighterAlpha3MaxRecomp,
   streetFighterIii3rdStrikeOe,
   testDriveEveOfDestructionRecomp,
   thps2xRecompiled,
@@ -7526,7 +7370,6 @@ export const portCases: Port[] = [
   openh3m,
   perfectDarkXblaPcRecomp,
   unchartedWatersNewHorizonsRecomp,
-  cogbox,
   gears2Nx,
   gearsOfWar3Recomp,
   gears3RecompAndroid,
@@ -7554,7 +7397,6 @@ export const portCases: Port[] = [
   swshRecomp,
   sprRecomp,
   ootPcRecomp,
-  shadowRecomp,
   warioWorldRecomp,
   kirbyAirRideRecomp,
   fzerogxRecomp,
@@ -7572,7 +7414,6 @@ export const portCases: Port[] = [
   mzmRecomp,
   superMarioKartRecomp,
   kirbyTripleDeluxeRecomp,
-  bananzaNative,
   horizonNx2,
   persona5RoyalAndroid,
   gtaVAndroid,
@@ -7621,7 +7462,6 @@ export const portCases: Port[] = [
   morrowind3ds,
   pokemonFirered3ds,
   superMarioSunshine3ds,
-  sm64dsEnhanced3ds,
   realRacing3Vita,
   nfsUnderground2Vita,
   theSimsVita,
@@ -7692,7 +7532,6 @@ export const portCases: Port[] = [
   windWakerPs4,
   halfLifePs4,
   jak2Switch,
-  simgolf3ds,
   marioKart64Ps3,
   eduke32Ps3,
   shipOfGadeguionPs3,
@@ -7728,7 +7567,6 @@ export const portCases: Port[] = [
   zenonia5Vita,
   katanaZeroVita,
   clanbomberPs5,
-  metroidPrimePs5,
   initialDArcadeStage4Ps5,
   katawaShoujoPs5,
   bounceTalesPs5,
@@ -7745,7 +7583,6 @@ export const portCases: Port[] = [
   midnightClubLaSwitch,
   pes6Vita,
   devilMayCry3Psp,
-  ikarugaPsp,
   nfsMostWanted20123ds,
   starWarsEpisode13ds,
   projectDiva3ds,
@@ -7964,7 +7801,6 @@ export const portCases: Port[] = [
   killerInstinct2Switch,
   segasonicSwitch,
   tmntArcadeSwitch,
-  virtualOnSwitch,
   blackSwitch,
   bloodyRoarExtremeSwitch,
   buffySwitch,
@@ -7992,10 +7828,7 @@ export const portCases: Port[] = [
   iceAge2Switch,
   gtaIvEflcAndroid,
   gtaVVulkanAndroid,
-  gta6LeonidaPc,
   gta6VictoryPc,
-  gta6FiveStarRecompPc,
-  gta6StellarProjectPc,
   demonsSoulsPs3RecompTimboat,
   demonsSoulsRegaliantPc,
   demonsSoulsPs3RecompTroler,
@@ -8026,7 +7859,6 @@ export const portCases: Port[] = [
   sonicTheHedgehogGba,
   superCrateBoxGba,
   gbafreedoom,
-  chexQuestGba,
   yoKaiWatch4Recomp,
   deadSpaceMobilePc,
   superMarioGalaxyWiiu,
@@ -8075,7 +7907,6 @@ export const portCases: Port[] = [
   yuGiOhForbiddenMemoriesYuGiOhForbiddenMemoriesRecompiled,
   jetForceGeminiJetForceGeminiRecompiled,
   trialsHdTrialsHdRecomp,
-  aceCombat6FiresOfLiberationGracemeriarecomp,
   astralChainAstralChainRecomp,
   asuraSWrath,
   battlefieldBadCompanyBattlefieldRecompilationProject,
@@ -8172,7 +8003,6 @@ export const portCases: Port[] = [
   luigiSMansionLmNx,
   metalGearRisingRevengeanceMgrPs4,
   metalGearSolidTheTwinSnakesTwinSnakesRecomp,
-  pokemonLegendsArceusArceusRecompForAndroid,
   pokemonLegendsArceusPlaRecomp,
   skate3Skate3Switch,
   skate3Skate3recompNx,
@@ -8422,7 +8252,6 @@ export const portCases: Port[] = [
   backstabHdBackstabrecomp,
   cyberpunk2077CyportAndroid,
   pokemonLetSGoPikachuCerulean,
-  princeOfPersiaTheForgottenSandsForgottenSandsAndroidRecomp,
   princeOfPersiaWarriorWithinAndroid,
   nierReincarnationReInComp,
   shadowFight2Sf2recomp,
@@ -8833,7 +8662,6 @@ export const portCases: Port[] = [
   metroidZeroMissionMetroidzeromissionrecomp,
   goldeneye007Mgb64,
   monsterHunterMh1Xbox,
-  monsterHunterGenerationsUltimateMhguRelink,
   crashMindOverMutantWiicompiled,
   minecraftXbox360EditionTu24PcPort,
   theLegendOfZeldaOcarinaOfTimeMiojoRecomp,
@@ -8862,7 +8690,6 @@ export const portCases: Port[] = [
   mvpBaseball2005Mvp05Plus,
   narutoRiseOfANinjaPcPort,
   narutoTheBrokenBondAuremana666,
-  naughtyBearNaughtybearRestuffRexglueOstentation,
   dragonBallZBudokaiTenkaichi3Tenkaichi3decomp,
   nbaJamOnFireEditionNbaJamOfe,
   needForSpeedIiiHotPursuitRecomp,
@@ -8904,9 +8731,7 @@ export const portCases: Port[] = [
   maxPayne,
   pokemonBattleRevolutionPcPort,
   customRoboPcCustomrobo,
-  splatterhousePcesplatterhouseRecomp,
   perfectDarkFriendsOfJoanna,
-  perfectDark2,
   perfectDarkRecompiled,
   perfectDarkZeroReworked,
   persona2InnocentSinFanTranslation,
@@ -9124,7 +8949,6 @@ export const portCases: Port[] = [
   wiiPlayWiindowsplay,
   pokepark2WondersBeyondWonderpark,
   wiiSportsWuhucompiled,
-  wweSmackdownVsRaw2007RecompRexglue,
   wweSmackdownVsRaw2008WweCollection,
   theLegendOfZeldaTheWindWakerHdWwhdRecompMods,
   xComUfoDefenseRecomp,
@@ -9208,7 +9032,6 @@ export const portCases: Port[] = [
   hailToTheKingPc,
   hellnightRecomp,
   infamousFirstLightPcEdition,
-  jojoEohPcPoc,
   jojoEohPcPort,
   peterJacksonSKingKongTekrantgaming,
   kirbySReturnToDreamLandDeluxeKrtdlrecomp,
@@ -9221,12 +9044,9 @@ export const portCases: Port[] = [
   outrunOnlineArcadeXblaPcRecomp,
   parappaTheRapperRecomp,
   testDriveEveOfDestructionEodRecomp,
-  aceCombat04ShatteredSkiesProjectStonehenge,
   redDeadRecompilation,
   redDeadRevolverPc,
   resogunDarkuni,
-  crimsonSkiesHighRoadToRevengeSkyroad,
-  superSmashBrosForWiiUSmashrecomp,
   superHangOn,
   superMarioWorld2YoshiSIslandRecomp,
   theKingOfFighters98Kof98Recomp,

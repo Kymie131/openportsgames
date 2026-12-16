@@ -20,7 +20,7 @@ export const tekken6Android: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["PlayStation Portable"],
-  related: ["tekken-3-recomp","tekken-3-recomp-hybrid"],
+  related: ["tekken-3-recomp-hybrid"],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Tekken_6_Box_Art.jpg",
     alt: "Tekken 6 (box art)",

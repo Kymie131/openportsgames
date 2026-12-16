@@ -1,5 +1,12 @@
 # Missing ports backlog - 2026-12-16
 
+## Retirada de fichas con enlace caído (2026-12-16)
+
+- Revisadas las **4.709** fichas contra GitHub (`gh api`) y las fuentes externas (32 URLs no-GitHub): **90 entradas** tenían todos sus enlaces caídos (404/451) y fueron retiradas del catálogo.
+- De ellas, 75 ya estaban marcadas con `sourceDead` y 15 se detectaron en esta revisión; 5 fichas marcadas anteriormente tenían el repo activo de nuevo y se les quitó la marca.
+- Limpiadas las referencias `related` a fichas retiradas (7 archivos), las listas de pruebas (`kinds.test.ts`) y regenerados los redirects (4.630 filas). Catálogo actual: **4.619 fichas**.
+
+
 ## Lote 2026-12-16
 
 - Verificado el estado de git: no había commits locales sin subir; `main` estaba sincronizado con `origin/main` (`4405e036`).

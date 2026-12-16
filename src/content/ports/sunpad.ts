@@ -20,7 +20,7 @@ export const sunpad: Port = {
   verified: false,
   sourceVerified: true,
   originalSystems: ["GameCube"],
-  related: ["super-mario-sunshine-pc","super-mario-sunshine-android"],
+  related: ["super-mario-sunshine-android"],
   downloads: [
     {
       label: "iOS",
