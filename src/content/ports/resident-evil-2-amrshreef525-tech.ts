@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvil2Amrshreef525Tech: Port = {
+  schema: "port",
+  id: "resident-evil-2-amrshreef525-tech",
+  title: "Resident Evil 2 (amrshreef525-tech)",
+  game: "Resident Evil 2",
+  developers: ["amrshreef525-tech"],
+  publisher: "Capcom",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-12-19" },
+  sources: ["https://github.com/amrshreef525-tech/RE2-USA-Recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Resident Evil 2 is a 1998 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Resident Evil 2 es un videojuego de acción y aventura de 1998 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Resident Evil 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Resident Evil 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%202%20(Europe)%20(Disc%201).png",
+    alt: "Resident Evil 2 (box art)",
+    credit: "libretro",
+  },
+};

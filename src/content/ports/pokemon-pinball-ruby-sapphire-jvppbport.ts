@@ -14,7 +14,7 @@ export const pokemonPinballRubySapphireJvppbport: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-07" },
+  release: { version: "0.5.0", date: "2026-12-20" },
   sources: ["https://github.com/jonnisvibes/jvppbport"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

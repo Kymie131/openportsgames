@@ -14,7 +14,7 @@ export const skate2Skate2RustPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.7", date: "2026-12-06" },
+  release: { version: "0.3.8", date: "2026-12-17" },
   sources: ["https://github.com/skate6743/skate2-rust-port"],
   license: { spdx: "GPL-3.0" },
   verified: false,

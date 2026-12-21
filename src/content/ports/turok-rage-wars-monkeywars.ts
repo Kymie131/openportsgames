@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const turokRageWarsMonkeywars: Port = {
+  schema: "port",
+  id: "turok-rage-wars-monkeywars",
+  title: "Turok: Rage Wars (MonkeyWars)",
+  game: "Turok: Rage Wars",
+  developers: ["MoAttic"],
+  publisher: "Acclaim Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.40", date: "2026-12-19" },
+  sources: ["https://github.com/MoAttic/MonkeyWars"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Turok: Rage Wars is a 1999 shooter video game published by Acclaim Entertainment for Nintendo 64.",
+  summaryEs: "Turok: Rage Wars es un videojuego de disparos de 1999 publicado por Acclaim Entertainment para Nintendo 64.",
+  notes: "Fan-made source port of Turok: Rage Wars. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Turok: Rage Wars. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Ragewarsbox.jpg",
+    alt: "Turok: Rage Wars (box art)",
+    credit: "Wikipedia",
+  },
+};

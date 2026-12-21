@@ -1,4 +1,12 @@
-# Missing ports backlog - 2026-12-16
+# Missing ports backlog - 2026-12-21
+
+## Lote 2026-12-20/21
+
+- **Issues de GitHub**: revisados los 31 abiertos. Atendidos 27 (cerrados 24 + comentados 3): propuestas añadidas (Forgotten Sands on Mali, 8 recompilaciones PS2 de PipeKnight, UA Reforged, DiRT 3 Launcher para Apple Silicon, DRIG y OpenSGolf), enlaces y versiones corregidos (NieR:Automata Android, GTA IV iOS, GTA V Android, Liberty Recompiled, Black Ops Zombies, Beat Banger, Angry Birds Trilogy, TOCA Race Driver 3) y retirada `assassin-s-creed-brotherhood-android` (repo 404).
+- **+126 ports nuevos**: 116 de RecompBox y 12 de awesome-decomp-games (BioShock Android, Batman: Arkham City Android, Fire Emblem Engage PC, Super Mario Galaxy 2 Faceship, Dark Souls Bonfire, Fallout: New Vegas Android, GTA 2 reG2, Bomberman 64 Fuse64, Blast Corps DozerEncore, etc.).
+- **351 actualizaciones** de versión/fecha aplicadas y **111 carátulas nuevas** (71 libretro + 40 Wikipedia/Steam).
+- Restaurada la fuente del port de Xenogears a `EtherAura/xenogears-pc` y eliminados duplicados de fuente compartida (Xenogears y Fire Emblem Engage).
+
 
 ## Retirada de fichas con enlace caído (2026-12-16)
 

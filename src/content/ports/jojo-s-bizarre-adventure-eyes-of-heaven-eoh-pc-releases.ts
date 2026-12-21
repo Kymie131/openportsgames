@@ -14,7 +14,7 @@ export const jojoSBizarreAdventureEyesOfHeavenEohPcReleases: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0-beta.4", date: "2026-12-03" },
+  release: { version: "0.1.0-beta.5", date: "2026-12-17" },
   sources: ["https://github.com/screambl00dyg0re/eoh-pc-releases"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

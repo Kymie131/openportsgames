@@ -14,7 +14,7 @@ export const finalFantasyIiiOpenff3Enhanced: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.7", date: "2026-12-13" },
+  release: { version: "1.1.8", date: "2026-12-16" },
   sources: ["https://github.com/ausnick2001/OpenFF3-Enhanced"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

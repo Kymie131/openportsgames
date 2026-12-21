@@ -14,7 +14,7 @@ export const fireEmblemFortuneSWeaveObeliskchamber: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-10" },
+  release: { version: "0.5.0", date: "2026-12-19" },
   sources: ["https://github.com/xinthefreefallxai/ObeliskChamber"],
   license: { spdx: "GPL-3.0" },
   verified: false,

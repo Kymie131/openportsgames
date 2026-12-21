@@ -14,7 +14,7 @@ export const c12FinalResistanceRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.8", date: "2026-12-14" },
+  release: { version: "1.9", date: "2026-12-20" },
   sources: ["https://github.com/spartaque12/c12-recomp"],
   license: { spdx: "MIT" },
   verified: false,

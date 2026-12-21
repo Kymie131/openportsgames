@@ -14,7 +14,7 @@ export const darkEmblem: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-12-08" },
+  release: { version: "1.2.2", date: "2026-12-16" },
   sources: ["https://github.com/chivien99999/Dark-Emblem"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

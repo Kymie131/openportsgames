@@ -14,7 +14,7 @@ export const monadoReborn: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "21.0.0", date: "2026-12-14" },
+  release: { version: "21.0.1", date: "2026-12-16" },
   sources: ["https://github.com/Ivanprestef2/Monado-Reborn"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

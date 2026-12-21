@@ -14,7 +14,7 @@ export const freedomUnbound: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.6-alpha", date: "2026-10-31" },
+  release: { version: "0.1.7-alpha", date: "2026-12-19" },
   sources: ["https://github.com/Dudux42/FreedomUnbound"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

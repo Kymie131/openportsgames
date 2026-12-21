@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const chronoTriggerEggOfTimeVita: Port = {
+  schema: "port",
+  id: "chrono-trigger-egg-of-time-vita",
+  title: "Chrono Trigger (Egg of Time Vita)",
+  game: "Chrono Trigger",
+  developers: ["HctrRB"],
+  publisher: "Square",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","psvita"],
+  status: "beta",
+  release: { version: "0.5.1", date: "2026-12-15" },
+  sources: ["https://github.com/HctrRB/egg-of-time-vita"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo DS"],
+  summary: "Chrono Trigger is a 1995 role-playing video game published by Square for Nintendo DS.",
+  summaryEs: "Chrono Trigger es un videojuego de rol de 1995 publicado por Square para Nintendo DS.",
+  notes: "Fan-made source port of Chrono Trigger. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Chrono Trigger. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Chrono%20Trigger%20(Europe)%20(En,Fr).png",
+    alt: "Chrono Trigger (box art)",
+    credit: "libretro",
+  },
+};

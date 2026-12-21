@@ -14,7 +14,7 @@ export const drakan2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.88", date: "2026-12-12" },
+  release: { version: "0.1.97", date: "2026-12-18" },
   sources: ["https://github.com/chrisvjrooyen/Drakan2PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

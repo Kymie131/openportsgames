@@ -14,7 +14,7 @@ export const ufcUndisputed3Ufc3mons: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.17-UFC3MONS", date: "2026-12-13" },
+  release: { version: "1.0.20-UFC3MONS", date: "2026-12-19" },
   sources: ["https://github.com/monscriser/UFC3MONS"],
   license: { spdx: "MIT" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const beautifulKatamariPc: Port = {
+  schema: "port",
+  id: "beautiful-katamari-pc",
+  title: "Beautiful Katamari PC",
+  game: "Beautiful Katamari",
+  developers: ["AmPulaMica"],
+  publisher: "Bandai Namco",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.11.0-alpha", date: "2026-12-16" },
+  sources: ["https://github.com/AmPulaMica/Beautiful-Katamari-PC"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Beautiful Katamari is a 2007 action-adventure video game published by Bandai Namco for Xbox 360.",
+  summaryEs: "Beautiful Katamari es un videojuego de acción y aventura de 2007 publicado por Bandai Namco para Xbox 360.",
+  notes: "Fan-made source port of Beautiful Katamari. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Beautiful Katamari. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/64/Beautiful_katamari_cover.jpg",
+    alt: "Beautiful Katamari (box art)",
+    credit: "Wikipedia",
+  },
+};

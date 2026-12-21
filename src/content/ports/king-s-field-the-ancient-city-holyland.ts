@@ -14,7 +14,7 @@ export const kingSFieldTheAncientCityHolyland: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.3", date: "2026-12-11" },
+  release: { version: "0.4.4", date: "2026-12-19" },
   sources: ["https://github.com/verdite-project/holyland"],
   license: { spdx: "MIT" },
   verified: false,

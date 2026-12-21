@@ -14,7 +14,7 @@ export const motorstormApocalypseRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-12-02" },
+  release: { version: "0.7.2", date: "2026-12-17" },
   sources: ["https://github.com/nynjardin/motorstorm-apocalypse-recomp"],
   license: { spdx: "MIT" },
   verified: false,

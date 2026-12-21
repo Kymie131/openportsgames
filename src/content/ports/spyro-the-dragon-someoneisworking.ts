@@ -14,7 +14,7 @@ export const spyroTheDragonSomeoneisworking: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-12-15" },
+  release: { version: "0.2.2", date: "2026-12-18" },
   sources: ["https://github.com/SomeoneIsWorking/psx-spyro"],
   license: { spdx: "MIT" },
   verified: false,

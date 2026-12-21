@@ -14,7 +14,7 @@ export const tomClancySSplinterCellDoubleAgentScdaV1Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.22", date: "2026-12-06" },
+  release: { version: "0.1.24", date: "2026-12-20" },
   sources: ["https://github.com/760hdz-creator/SCDA360pcport"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const nfsUnderground2Recompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "android"],
   status: "beta",
-  release: { version: "0.14.19", date: "2026-12-07" },
+  release: { version: "0.14.21", date: "2026-12-18" },
   sources: ["https://github.com/codepdbh/nfsu2-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

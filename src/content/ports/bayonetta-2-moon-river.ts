@@ -14,7 +14,7 @@ export const bayonetta2MoonRiver: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.14.2", date: "2026-12-15" },
+  release: { version: "0.17.0", date: "2026-12-19" },
   sources: ["https://github.com/Zexyen/Moon-River"],
   license: { spdx: "GPL-3.0" },
   verified: false,

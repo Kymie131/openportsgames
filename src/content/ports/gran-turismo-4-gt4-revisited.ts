@@ -14,7 +14,7 @@ export const granTurismo4Gt4Revisited: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-12-12" },
+  release: { version: "0.2.2", date: "2026-12-19" },
   sources: ["https://github.com/matt-pulsipher/GT4-revisited"],
   license: { spdx: "MIT" },
   verified: false,

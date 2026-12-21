@@ -14,7 +14,7 @@ export const stuntRaceFxRemastered: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-12-01" },
+  release: { version: "1.2", date: "2026-12-19" },
   sources: ["https://github.com/jeff-strutb/stuntracefx"],
   license: { spdx: "CC0-1.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wetRecompTwelvehourstime: Port = {
+  schema: "port",
+  id: "wet-recomp-twelvehourstime",
+  title: "Wet Recomp",
+  game: "Wet",
+  developers: ["twelvehourstime"],
+  publisher: "Bethesda Softworks",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-03" },
+  sources: ["https://github.com/twelvehourstime/wet-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Wet is a 2009 shooter video game published by Bethesda Softworks for Xbox 360.",
+  summaryEs: "Wet es un videojuego de disparos de 2009 publicado por Bethesda Softworks para Xbox 360.",
+  notes: "Fan-made source port of Wet. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wet. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/wet.svg",
+    alt: "Wet (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

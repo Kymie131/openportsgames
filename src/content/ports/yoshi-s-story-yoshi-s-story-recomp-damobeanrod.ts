@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const yoshiSStoryYoshiSStoryRecompDamobeanrod: Port = {
+  schema: "port",
+  id: "yoshi-s-story-yoshi-s-story-recomp-damobeanrod",
+  title: "Yoshi's Story / Yoshi's Story recomp (damobeanrod)",
+  game: "Yoshi's Story",
+  developers: ["damobeanrod"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-12-16" },
+  sources: ["https://github.com/damobeanrod/yoshis-story-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Yoshi's Story is a 1997 platformer video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Yoshi's Story es un videojuego de plataformas de 1997 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Yoshi's Story. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Yoshi's Story. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Yoshi's%20Story%20(Europe)%20(En,Fr,De).png",
+    alt: "Yoshi's Story (box art)",
+    credit: "libretro",
+  },
+};

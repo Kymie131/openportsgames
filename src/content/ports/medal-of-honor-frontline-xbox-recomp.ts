@@ -14,7 +14,7 @@ export const medalOfHonorFrontlineXboxRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.1", date: "2026-12-15" },
+  release: { version: "0.6.2", date: "2026-12-16" },
   sources: ["https://github.com/MrBaldyMod/project-golden-lion"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

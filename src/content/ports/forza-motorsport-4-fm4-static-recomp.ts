@@ -14,7 +14,7 @@ export const forzaMotorsport4Fm4StaticRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-11-15" },
+  release: { version: "0.4.0", date: "2026-12-20" },
   sources: ["https://github.com/i2kiselev/fm4-static-recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

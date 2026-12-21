@@ -14,7 +14,7 @@ export const fireEmblemFortuneSWeaveCrest: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.2", date: "2026-12-08" },
+  release: { version: "0.1.3", date: "2026-12-17" },
   sources: ["https://github.com/Dittobyte/Crest"],
   license: { spdx: "GPL-3.0" },
   verified: false,

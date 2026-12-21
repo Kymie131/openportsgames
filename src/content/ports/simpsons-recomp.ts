@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const simpsonsRecomp: Port = {
+  schema: "port",
+  id: "simpsons-recomp",
+  title: "Simpsons Recomp",
+  game: "The Simpsons Game",
+  developers: ["Jous99"],
+  publisher: "Electronic Arts",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4", date: "2026-12-15" },
+  sources: ["https://github.com/Jous99/simpsons-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 3"],
+  summary: "The Simpsons Game is a 2007 action-adventure video game published by Electronic Arts for PlayStation 3.",
+  summaryEs: "The Simpsons Game es un videojuego de acción y aventura de 2007 publicado por Electronic Arts para PlayStation 3.",
+  notes: "Fan-made source port of The Simpsons Game. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Simpsons Game. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Simpsons_Game_XBOX_360_Cover.jpg",
+    alt: "The Simpsons Game (box art)",
+    credit: "Wikipedia",
+  },
+};

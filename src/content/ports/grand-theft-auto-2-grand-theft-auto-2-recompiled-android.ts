@@ -14,7 +14,7 @@ export const grandTheftAuto2GrandTheftAuto2RecompiledAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.4", date: "2026-12-08" },
+  release: { version: "1.0.0", date: "2026-12-18" },
   sources: ["https://github.com/almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android"],
   license: { spdx: "MIT" },
   verified: false,

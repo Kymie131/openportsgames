@@ -14,7 +14,7 @@ export const castlevaniaGrimoireOfSoulsAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.1.8", date: "2026-12-16" },
+  release: { version: "1.1.10", date: "2026-12-20" },
   sources: ["https://github.com/Tralalerotralala-png/Castlevania-GoS-Android"],
   license: { spdx: "MIT" },
   verified: false,

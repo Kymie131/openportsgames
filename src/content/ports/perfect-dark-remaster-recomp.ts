@@ -14,7 +14,7 @@ export const perfectDarkRemasterRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.8", date: "2026-12-06" },
+  release: { version: "1.9", date: "2026-12-17" },
   sources: ["https://github.com/nikolaygorb/PerfectDarkRemasterRecomp"],
   license: { spdx: "MIT" },
   verified: false,

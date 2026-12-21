@@ -14,7 +14,7 @@ export const renutAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.5.0", date: "2026-10-24" },
+  release: { version: "0.7.1", date: "2026-12-16" },
   sources: ["https://github.com/Innersargento/Renut-Android"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

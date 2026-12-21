@@ -14,7 +14,7 @@ export const twistedMetalBlackPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.0", date: "2026-12-13" },
+  release: { version: "0.11.0", date: "2026-12-16" },
   sources: ["https://github.com/TheBozos/TMB_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

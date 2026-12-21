@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blackBlackvr: Port = {
+  schema: "port",
+  id: "black-blackvr",
+  title: "Black (BlackVR)",
+  game: "Black",
+  developers: ["dpusceddu"],
+  publisher: "Electronic Arts",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6", date: "2026-12-19" },
+  sources: ["https://github.com/dpusceddu/BlackVR"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Black is a 2006 shooter video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "Black es un videojuego de disparos de 2006 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made source port of Black. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Black. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Black%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Black (box art)",
+    credit: "libretro",
+  },
+};

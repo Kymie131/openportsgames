@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const galaxyRecomp: Port = {
+  schema: "port",
+  id: "galaxy-recomp",
+  title: "Galaxy Recomp",
+  game: "Super Mario Galaxy 2",
+  developers: ["Lucas-blip-png"],
+  publisher: "Nintendo",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-17" },
+  sources: ["https://github.com/Lucas-blip-png/smg2-pc-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Mario Galaxy 2 is a 2010 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Super Mario Galaxy 2 es un videojuego de plataformas de 2010 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Super Mario Galaxy 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Galaxy 2. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/65/Super_Mario_Galaxy_2_Box_Art.jpg",
+    alt: "Super Mario Galaxy 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

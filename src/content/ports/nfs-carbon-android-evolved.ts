@@ -14,7 +14,7 @@ export const nfsCarbonAndroidEvolved: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.1.16", date: "2026-12-09" },
+  release: { version: "0.1.17", date: "2026-12-18" },
   sources: ["https://github.com/codepdbh/nfscarbonpc-androidevolved"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

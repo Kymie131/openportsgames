@@ -14,7 +14,7 @@ export const traumaCenterSecondOpinionRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-12-09" },
+  release: { version: "0.2.4", date: "2026-12-20" },
   sources: ["https://github.com/RodoLy/TraumaCenterSORecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

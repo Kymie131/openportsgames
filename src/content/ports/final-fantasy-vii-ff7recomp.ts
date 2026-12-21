@@ -14,7 +14,7 @@ export const finalFantasyViiFf7recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.43", date: "2026-12-14" },
+  release: { version: "2.0.60", date: "2026-12-20" },
   sources: ["https://github.com/bhuiyah/ff7-recomp-android"],
   license: { spdx: "GPL-3.0" },
   verified: false,

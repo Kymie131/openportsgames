@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fatalProjectStaticRecompilationPortWindowsX64Android10Arm64: Port = {
+  schema: "port",
+  id: "fatal-project-static-recompilation-port-windows-x64-android-10-arm64",
+  title: "Fatal Project — Static Recompilation Port (Windows x64 & Android 10+ ARM64)",
+  game: "Fatal Frame",
+  developers: ["Kiridor123"],
+  publisher: "Tecmo",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-21" },
+  sources: ["https://github.com/Kiridor123/Fatal-Project"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "Fatal Frame is a 2001 action-adventure video game published by Tecmo for Xbox.",
+  summaryEs: "Fatal Frame es un videojuego de acción y aventura de 2001 publicado por Tecmo para Xbox.",
+  notes: "Fan-made source port of Fatal Frame. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fatal Frame. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Fatal%20Frame%20(USA).png",
+    alt: "Fatal Frame (box art)",
+    credit: "libretro",
+  },
+};

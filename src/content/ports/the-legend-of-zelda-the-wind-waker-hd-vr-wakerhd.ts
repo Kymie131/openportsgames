@@ -14,7 +14,7 @@ export const theLegendOfZeldaTheWindWakerHdVrWakerhd: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.0", date: "2026-12-12" },
+  release: { version: "1.0.0", date: "2026-12-19" },
   sources: ["https://github.com/VR-WakerHD/VR-WakerHD"],
   license: { spdx: "MPL-2.0" },
   verified: false,

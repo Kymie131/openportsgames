@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const darkSoulsBonfireAndroid: Port = {
+  schema: "port",
+  id: "dark-souls-bonfire-android",
+  title: "Dark Souls (Bonfire Android)",
+  game: "Dark Souls",
+  developers: ["dfdx047"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.6.2", date: "2026-12-17" },
+  sources: ["https://github.com/dfdx047/Bonfire"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Dark Souls is a 2011 role-playing video game published by Bandai Namco Games for Xbox 360.",
+  summaryEs: "Dark Souls es un videojuego de rol de 2011 publicado por Bandai Namco Games para Xbox 360.",
+  notes: "Fan-made recompilation of Dark Souls. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Dark Souls. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/dark-souls.svg",
+    alt: "Dark Souls (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

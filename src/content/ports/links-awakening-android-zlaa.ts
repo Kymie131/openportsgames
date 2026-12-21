@@ -14,7 +14,7 @@ export const linksAwakeningAndroidZlaa: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "alpha",
-  release: { version: "0.5.0", date: "2026-12-12" },
+  release: { version: "0.6.0", date: "2026-12-19" },
   sources: ["https://github.com/timbo722/ZLAA"],
   license: { spdx: "MIT" },
   verified: false,

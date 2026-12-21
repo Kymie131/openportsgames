@@ -14,7 +14,7 @@ export const vagrantStoryPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-12-10" },
+  release: { version: "0.5.4", date: "2026-12-19" },
   sources: ["https://github.com/AliGothenburg/VagrantStory-Port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

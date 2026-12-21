@@ -4633,6 +4633,132 @@ import { uaReforged } from "./ua-reforged";
 import { dirt3LauncherForAppleSilicon } from "./dirt-3-launcher-for-apple-silicon";
 import { drigRaceDriverGrid } from "./drig-race-driver-grid";
 import { opensgolf } from "./opensgolf";
+import { aceCombat3ElectrosphereAcecombat3 } from "./ace-combat-3-electrosphere-acecombat3";
+import { theLegendOfZeldaALinkBetweenWorldsAlbw } from "./the-legend-of-zelda-a-link-between-worlds-albw";
+import { theLegendOfZeldaALinkBetweenWorldsAlbwPc } from "./the-legend-of-zelda-a-link-between-worlds-albw-pc";
+import { animalParadeRemarched } from "./animal-parade-remarched";
+import { pokemonLetSGoEeveeAnotherletsgorecomp } from "./pokemon-let-s-go-eevee-anotherletsgorecomp";
+import { beautifulKatamariPc } from "./beautiful-katamari-pc";
+import { ben10ProtectorOfEarth } from "./ben-10-protector-of-earth";
+import { blackBlackvr } from "./black-blackvr";
+import { manhuntCarcerProject } from "./manhunt-carcer-project";
+import { crackdownTheAgencyEdition } from "./crackdown-the-agency-edition";
+import { dbzInfiniteRecomp } from "./dbz-infinite-recomp";
+import { pokemonStadium2Diaulos } from "./pokemon-stadium-2-diaulos";
+import { donkeyKongNesPcPort } from "./donkey-kong-nes-pc-port";
+import { rogueGalaxyDorgenark } from "./rogue-galaxy-dorgenark";
+import { doritoSCrashCourseDecomp } from "./dorito-s-crash-course-decomp";
+import { doubleDragonDoubledragonPc } from "./double-dragon-doubledragon-pc";
+import { digimonWorld4Pc } from "./digimon-world-4-pc";
+import { eggIsland } from "./egg-island";
+import { chronoTriggerEggOfTimeVita } from "./chrono-trigger-egg-of-time-vita";
+import { fableIiPubGamesRecompiled } from "./fable-ii-pub-games-recompiled";
+import { superMarioGalaxy2Faceship } from "./super-mario-galaxy-2-faceship";
+import { fatalProjectStaticRecompilationPortWindowsX64Android10Arm64 } from "./fatal-project-static-recompilation-port-windows-x64-android-10-arm64";
+import { fireEmblemFortuneSWeaveFefwPs5Recomp } from "./fire-emblem-fortune-s-weave-fefw-ps5-recomp";
+import { finalFantasyIvTheAfterYears } from "./final-fantasy-iv-the-after-years";
+import { forzaMotorsport3Fm3Regpu } from "./forza-motorsport-3-fm3-regpu";
+import { illusionOfGaiaFreedanReborn } from "./illusion-of-gaia-freedan-reborn";
+import { guitarHeroWarriorsOfRockElguslml } from "./guitar-hero-warriors-of-rock-elguslml";
+import { giantsRecomp } from "./giants-recomp";
+import { godHandGodhandPs2recomp } from "./god-hand-godhand-ps2recomp";
+import { ben10ProtectorOfEarthEliasm108 } from "./ben-10-protector-of-earth-eliasm108";
+import { kirby64TheCrystalShardsHalberd } from "./kirby-64-the-crystal-shards-halberd";
+import { haloCombatEvolvedMoistman42069 } from "./halo-combat-evolved-moistman42069";
+import { hdRemixEnhanced } from "./hd-remix-enhanced";
+import { grandTheftAutoIiiHezGtaRe3 } from "./grand-theft-auto-iii-hez-gta-re3";
+import { theSimpsonsHitRunHitandrunrecomp } from "./the-simpsons-hit-run-hitandrunrecomp";
+import { theLegendOfZeldaTearsOfTheKingdomHorimist } from "./the-legend-of-zelda-tears-of-the-kingdom-horimist";
+import { daytonaUsaHornet } from "./daytona-usa-hornet";
+import { infamousSecondSonInfamoussecondsonPc } from "./infamous-second-son-infamoussecondson-pc";
+import { gunvalkyrieIronwing } from "./gunvalkyrie-ironwing";
+import { issDeluxeRecomp } from "./iss-deluxe-recomp";
+import { jakAndDaxterThePrecursorLegacyJakanddaxterQuestVr } from "./jak-and-daxter-the-precursor-legacy-jakanddaxter-quest-vr";
+import { jetSetRadioFutureJet2 } from "./jet-set-radio-future-jet2";
+import { killzone2K2xpc } from "./killzone-2-k2xpc";
+import { kingdomRecomp } from "./kingdom-recomp";
+import { koudelkaPc } from "./koudelka-pc";
+import { manhuntPc } from "./manhunt-pc";
+import { shinMegamiTenseiIvMasakado } from "./shin-megami-tensei-iv-masakado";
+import { megaManLegends1Decompiled } from "./mega-man-legends-1-decompiled";
+import { metropolisStreetRacerHdPcPort } from "./metropolis-street-racer-hd-pc-port";
+import { monsterHunterGenerationsUltimateMhgurecompPs5 } from "./monster-hunter-generations-ultimate-mhgurecomp-ps5";
+import { miamiStoriesRecompiled } from "./miami-stories-recompiled";
+import { marioKartWiiMkwiirecomp } from "./mario-kart-wii-mkwiirecomp";
+import { turokRageWarsMonkeywars } from "./turok-rage-wars-monkeywars";
+import { monsterRancher2Mr23ds } from "./monster-rancher-2-mr23ds";
+import { castlevaniaLegacyOfDarknessGolemPcPort } from "./castlevania-legacy-of-darkness-golem-pc-port";
+import { indianaJonesAndTheInfernalMachineN64IjimDecomp } from "./indiana-jones-and-the-infernal-machine-n64-ijim-decomp";
+import { twistedMetalNativetm } from "./twisted-metal-nativetm";
+import { naughtyBearNaughtybearRestuffRexglueOstentation } from "./naughty-bear-naughtybear-restuff-rexglue-ostentation";
+import { naughtyBearNaughtybearrecomp } from "./naughty-bear-naughtybearrecomp";
+import { needForSpeedHotPursuit2 } from "./need-for-speed-hot-pursuit-2";
+import { starWarsMastersOfTerasKasiOpenteraskasi } from "./star-wars-masters-of-teras-kasi-openteraskasi";
+import { peggle2Recomp } from "./peggle-2-recomp";
+import { peggle2Tacitts } from "./peggle-2-tacitts";
+import { persona2EternalPunishmentRecomp } from "./persona-2-eternal-punishment-recomp";
+import { pokemonLegendsArceusPokelaVictor } from "./pokemon-legends-arceus-pokela-victor";
+import { theIncredibleHulkProjectGamma } from "./the-incredible-hulk-project-gamma";
+import { projectZero } from "./project-zero";
+import { ratchetClankQuestVr } from "./ratchet-clank-quest-vr";
+import { rayman2N64RecompHd } from "./rayman-2-n64-recomp-hd";
+import { lollipopChainsawReCherry } from "./lollipop-chainsaw-re-cherry";
+import { residentEvil2Amrshreef525Tech } from "./resident-evil-2-amrshreef525-tech";
+import { ratchetClankRecasted } from "./ratchet-clank-recasted";
+import { redSkies } from "./red-skies";
+import { theLegendOfZeldaOcarinaOfTimeRekarina } from "./the-legend-of-zelda-ocarina-of-time-rekarina";
+import { resistanceFallOfManMiroslavdanutalexandruAlt } from "./resistance-fall-of-man-miroslavdanutalexandru-alt";
+import { dragonBallZBudokaiTenkaichi2Rexxcolder } from "./dragon-ball-z-budokai-tenkaichi-2-rexxcolder";
+import { roadRashJailbreakDecomp } from "./road-rash-jailbreak-decomp";
+import { sengokuBasara2HeroesPcPort } from "./sengoku-basara-2-heroes-pc-port";
+import { silentHill3Ryujiforreal } from "./silent-hill-3-ryujiforreal";
+import { silentHillOriginsPcPort } from "./silent-hill-origins-pc-port";
+import { silentHillOriginsPs2SilentHillOriginsRecompSirbraga } from "./silent-hill-origins-ps2-silent-hill-origins-recomp-sirbraga";
+import { simpsonsRecomp } from "./simpsons-recomp";
+import { skiesOfArcadiaEternal } from "./skies-of-arcadia-eternal";
+import { rockBand3Slopband3 } from "./rock-band-3-slopband3";
+import { galaxyRecomp } from "./galaxy-recomp";
+import { sonicGenerations3ds } from "./sonic-generations-3ds";
+import { sonicUnleashedIosBuild } from "./sonic-unleashed-ios-build";
+import { shadowOfTheColossusSotcRecomps2 } from "./shadow-of-the-colossus-sotc-recomps2";
+import { goldeneye007Goldeneyemp } from "./goldeneye-007-goldeneyemp";
+import { theLegendOfZeldaSpiritTracksStPcRecomp } from "./the-legend-of-zelda-spirit-tracks-st-pc-recomp";
+import { segaRallyChampionshipStratos } from "./sega-rally-championship-stratos";
+import { superMarioGalaxySupernova1 } from "./super-mario-galaxy-supernova1";
+import { superMarioGalaxy2Supernova2 } from "./super-mario-galaxy-2-supernova2";
+import { syphonFilterThypirate } from "./syphon-filter-thypirate";
+import { syphonFilterMatiasseb } from "./syphon-filter-matiasseb";
+import { superMarioGalaxy2Starship } from "./super-mario-galaxy-2-starship";
+import { theGodfather } from "./the-godfather";
+import { theLastStoryRecomp } from "./the-last-story-recomp";
+import { theDarknessThedarknessreborn } from "./the-darkness-thedarknessreborn";
+import { pilotwings64Thermic64 } from "./pilotwings-64-thermic64";
+import { bustinAgain } from "./bustin-again";
+import { trialsHdForWindowsStaticRecompilation } from "./trials-hd-for-windows-static-recompilation";
+import { theSimpsonsGameTsgogPc } from "./the-simpsons-game-tsgog-pc";
+import { tekkenTagTournament2 } from "./tekken-tag-tournament-2";
+import { wetRecompTwelvehourstime } from "./wet-recomp-twelvehourstime";
+import { umJammerLammyUmjamlamrecompNjh1001 } from "./um-jammer-lammy-umjamlamrecomp-njh-1001";
+import { unrealTournamentDcRecomp } from "./unreal-tournament-dc-recomp";
+import { unicornOverlordImalti0r } from "./unicorn-overlord-imalti0r";
+import { vagrantStoryReimagined } from "./vagrant-story-reimagined";
+import { cyberTroopersVirtualOnVoctrecomp } from "./cyber-troopers-virtual-on-voctrecomp";
+import { wiiPartyWiipartyQilinrecomp } from "./wii-party-wiiparty-qilinrecomp";
+import { wildWorldRecomped } from "./wild-world-recomped";
+import { theLegendOfZeldaTheWindWakerHdWindfall } from "./the-legend-of-zelda-the-wind-waker-hd-windfall";
+import { yoshiSStoryYoshiSStoryRecompDamobeanrod } from "./yoshi-s-story-yoshi-s-story-recomp-damobeanrod";
+import { bioshockAndroidClassicPort } from "./bioshock-android-classic-port";
+import { bleachHeatTheSoul7TnrpRecomp } from "./bleach-heat-the-soul-7-tnrp-recomp";
+import { batmanArkhamCityAndroidRecomp } from "./batman-arkham-city-android-recomp";
+import { fireEmblemEngageRengagePcRecomp } from "./fire-emblem-engage-rengage-pc-recomp";
+import { silentHill3QuestVr } from "./silent-hill-3-quest-vr";
+import { bullyScholarshipEditionAndroid } from "./bully-scholarship-edition-android";
+import { darkSoulsBonfireAndroid } from "./dark-souls-bonfire-android";
+import { falloutNewVegasAndroid } from "./fallout-new-vegas-android";
+import { godOfWarCollectionXbox360 } from "./god-of-war-collection-xbox-360";
+import { grandTheftAuto2Reg2 } from "./grand-theft-auto-2-reg2";
+import { bomberman64Fuse64 } from "./bomberman-64-fuse64";
+import { blastCorpsDozerencore } from "./blast-corps-dozerencore";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9265,4 +9391,130 @@ export const portCases: Port[] = [
   dirt3LauncherForAppleSilicon,
   drigRaceDriverGrid,
   opensgolf,
+  aceCombat3ElectrosphereAcecombat3,
+  theLegendOfZeldaALinkBetweenWorldsAlbw,
+  theLegendOfZeldaALinkBetweenWorldsAlbwPc,
+  animalParadeRemarched,
+  pokemonLetSGoEeveeAnotherletsgorecomp,
+  beautifulKatamariPc,
+  ben10ProtectorOfEarth,
+  blackBlackvr,
+  manhuntCarcerProject,
+  crackdownTheAgencyEdition,
+  dbzInfiniteRecomp,
+  pokemonStadium2Diaulos,
+  donkeyKongNesPcPort,
+  rogueGalaxyDorgenark,
+  doritoSCrashCourseDecomp,
+  doubleDragonDoubledragonPc,
+  digimonWorld4Pc,
+  eggIsland,
+  chronoTriggerEggOfTimeVita,
+  fableIiPubGamesRecompiled,
+  superMarioGalaxy2Faceship,
+  fatalProjectStaticRecompilationPortWindowsX64Android10Arm64,
+  fireEmblemFortuneSWeaveFefwPs5Recomp,
+  finalFantasyIvTheAfterYears,
+  forzaMotorsport3Fm3Regpu,
+  illusionOfGaiaFreedanReborn,
+  guitarHeroWarriorsOfRockElguslml,
+  giantsRecomp,
+  godHandGodhandPs2recomp,
+  ben10ProtectorOfEarthEliasm108,
+  kirby64TheCrystalShardsHalberd,
+  haloCombatEvolvedMoistman42069,
+  hdRemixEnhanced,
+  grandTheftAutoIiiHezGtaRe3,
+  theSimpsonsHitRunHitandrunrecomp,
+  theLegendOfZeldaTearsOfTheKingdomHorimist,
+  daytonaUsaHornet,
+  infamousSecondSonInfamoussecondsonPc,
+  gunvalkyrieIronwing,
+  issDeluxeRecomp,
+  jakAndDaxterThePrecursorLegacyJakanddaxterQuestVr,
+  jetSetRadioFutureJet2,
+  killzone2K2xpc,
+  kingdomRecomp,
+  koudelkaPc,
+  manhuntPc,
+  shinMegamiTenseiIvMasakado,
+  megaManLegends1Decompiled,
+  metropolisStreetRacerHdPcPort,
+  monsterHunterGenerationsUltimateMhgurecompPs5,
+  miamiStoriesRecompiled,
+  marioKartWiiMkwiirecomp,
+  turokRageWarsMonkeywars,
+  monsterRancher2Mr23ds,
+  castlevaniaLegacyOfDarknessGolemPcPort,
+  indianaJonesAndTheInfernalMachineN64IjimDecomp,
+  twistedMetalNativetm,
+  naughtyBearNaughtybearRestuffRexglueOstentation,
+  naughtyBearNaughtybearrecomp,
+  needForSpeedHotPursuit2,
+  starWarsMastersOfTerasKasiOpenteraskasi,
+  peggle2Recomp,
+  peggle2Tacitts,
+  persona2EternalPunishmentRecomp,
+  pokemonLegendsArceusPokelaVictor,
+  theIncredibleHulkProjectGamma,
+  projectZero,
+  ratchetClankQuestVr,
+  rayman2N64RecompHd,
+  lollipopChainsawReCherry,
+  residentEvil2Amrshreef525Tech,
+  ratchetClankRecasted,
+  redSkies,
+  theLegendOfZeldaOcarinaOfTimeRekarina,
+  resistanceFallOfManMiroslavdanutalexandruAlt,
+  dragonBallZBudokaiTenkaichi2Rexxcolder,
+  roadRashJailbreakDecomp,
+  sengokuBasara2HeroesPcPort,
+  silentHill3Ryujiforreal,
+  silentHillOriginsPcPort,
+  silentHillOriginsPs2SilentHillOriginsRecompSirbraga,
+  simpsonsRecomp,
+  skiesOfArcadiaEternal,
+  rockBand3Slopband3,
+  galaxyRecomp,
+  sonicGenerations3ds,
+  sonicUnleashedIosBuild,
+  shadowOfTheColossusSotcRecomps2,
+  goldeneye007Goldeneyemp,
+  theLegendOfZeldaSpiritTracksStPcRecomp,
+  segaRallyChampionshipStratos,
+  superMarioGalaxySupernova1,
+  superMarioGalaxy2Supernova2,
+  syphonFilterThypirate,
+  syphonFilterMatiasseb,
+  superMarioGalaxy2Starship,
+  theGodfather,
+  theLastStoryRecomp,
+  theDarknessThedarknessreborn,
+  pilotwings64Thermic64,
+  bustinAgain,
+  trialsHdForWindowsStaticRecompilation,
+  theSimpsonsGameTsgogPc,
+  tekkenTagTournament2,
+  wetRecompTwelvehourstime,
+  umJammerLammyUmjamlamrecompNjh1001,
+  unrealTournamentDcRecomp,
+  unicornOverlordImalti0r,
+  vagrantStoryReimagined,
+  cyberTroopersVirtualOnVoctrecomp,
+  wiiPartyWiipartyQilinrecomp,
+  wildWorldRecomped,
+  theLegendOfZeldaTheWindWakerHdWindfall,
+  yoshiSStoryYoshiSStoryRecompDamobeanrod,
+  bioshockAndroidClassicPort,
+  bleachHeatTheSoul7TnrpRecomp,
+  batmanArkhamCityAndroidRecomp,
+  fireEmblemEngageRengagePcRecomp,
+  silentHill3QuestVr,
+  bullyScholarshipEditionAndroid,
+  darkSoulsBonfireAndroid,
+  falloutNewVegasAndroid,
+  godOfWarCollectionXbox360,
+  grandTheftAuto2Reg2,
+  bomberman64Fuse64,
+  blastCorpsDozerencore,
 ];

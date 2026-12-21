@@ -14,7 +14,7 @@ export const desertStrikeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-12-04" },
+  release: { version: "0.2.1", date: "2026-12-19" },
   sources: ["https://github.com/mpolizel/DSSNESRecomp"],
   license: { spdx: "MIT" },
   verified: false,

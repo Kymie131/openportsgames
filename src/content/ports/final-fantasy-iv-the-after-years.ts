@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const finalFantasyIvTheAfterYears: Port = {
+  schema: "port",
+  id: "final-fantasy-iv-the-after-years",
+  title: "Final Fantasy IV: The After Years",
+  game: "Final Fantasy IV: The After Years",
+  developers: ["ff4tay-pixel"],
+  publisher: "Square Enix",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.18", date: "2026-12-18" },
+  sources: ["https://github.com/ff4tay-pixel/ff4tay-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "Final Fantasy IV: The After Years is a 2008 role-playing video game published by Square Enix for Wii.",
+  summaryEs: "Final Fantasy IV: The After Years es un videojuego de rol de 2008 publicado por Square Enix para Wii.",
+  notes: "Fan-made recompilation of Final Fantasy IV: The After Years. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Final Fantasy IV: The After Years. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Final%20Fantasy%20IV%20-%20The%20After%20Years%20(Europe)%20(WiiWare)%20(DLC).png",
+    alt: "Final Fantasy IV: The After Years (box art)",
+    credit: "libretro",
+  },
+};

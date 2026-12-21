@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const naughtyBearNaughtybearrecomp: Port = {
+  schema: "port",
+  id: "naughty-bear-naughtybearrecomp",
+  title: "Naughty Bear (NaughtyBearRecomp)",
+  game: "Naughty Bear",
+  developers: ["MegaCadeDev"],
+  publisher: "505 Games",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-10-26" },
+  sources: ["https://github.com/MegaCadeDev/NaughtyBearRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Naughty Bear is a 2009 action-adventure video game published by 505 Games for Xbox 360.",
+  summaryEs: "Naughty Bear es un videojuego de acción y aventura de 2009 publicado por 505 Games para Xbox 360.",
+  notes: "Fan-made source port of Naughty Bear. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Naughty Bear. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0f/Naughty_Bear.jpg",
+    alt: "Naughty Bear (box art)",
+    credit: "Wikipedia",
+  },
+};

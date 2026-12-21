@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fireEmblemEngageRengagePcRecomp: Port = {
+  schema: "port",
+  id: "fire-emblem-engage-rengage-pc-recomp",
+  title: "Fire Emblem Engage (Rengage PC Recomp)",
+  game: "Fire Emblem Engage",
+  developers: ["imalti0r"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "recompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-18" },
+  sources: ["https://github.com/imalti0r/Rengage"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Fire Emblem Engage is a 2023 strategy video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Fire Emblem Engage es un videojuego de estrategia de 2023 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made recompilation of Fire Emblem Engage. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Fire Emblem Engage. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/Fire_Emblem_Engage.jpg",
+    alt: "Fire Emblem Engage (box art)",
+    credit: "Wikipedia",
+  },
+};

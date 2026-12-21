@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaALinkBetweenWorldsAlbw: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-a-link-between-worlds-albw",
+  title: "The Legend of Zelda: A Link Between Worlds (ALBW)",
+  game: "The Legend of Zelda: A Link Between Worlds",
+  developers: ["Benjifilly"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.4", date: "2026-12-18" },
+  sources: ["https://github.com/Benjifilly/ALBW"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "The Legend of Zelda: A Link Between Worlds is a 2013 action-adventure video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "The Legend of Zelda: A Link Between Worlds es un videojuego de acción y aventura de 2013 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of The Legend of Zelda: A Link Between Worlds. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: A Link Between Worlds. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1b/The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg",
+    alt: "The Legend of Zelda: A Link Between Worlds (box art)",
+    credit: "Wikipedia",
+  },
+};

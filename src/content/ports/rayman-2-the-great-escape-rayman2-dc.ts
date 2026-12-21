@@ -14,7 +14,7 @@ export const rayman2TheGreatEscapeRayman2Dc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.26", date: "2026-12-11" },
+  release: { version: "0.27", date: "2026-12-18" },
   sources: ["https://github.com/LoptrGit/rayman2-dc-port"],
   license: { spdx: "GPL-2.0" },
   verified: false,

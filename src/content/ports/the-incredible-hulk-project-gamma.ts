@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theIncredibleHulkProjectGamma: Port = {
+  schema: "port",
+  id: "the-incredible-hulk-project-gamma",
+  title: "The Incredible Hulk (Project Gamma)",
+  game: "The Incredible Hulk",
+  developers: ["GenryTheFox0"],
+  publisher: "Sega",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-15" },
+  sources: ["https://github.com/GenryTheFox0/Project-Gamma"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "The Incredible Hulk is a 2008 action-adventure video game published by Sega for Xbox 360.",
+  summaryEs: "The Incredible Hulk es un videojuego de acción y aventura de 2008 publicado por Sega para Xbox 360.",
+  notes: "Fan-made source port of The Incredible Hulk. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Incredible Hulk. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-incredible-hulk.svg",
+    alt: "The Incredible Hulk (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const defJamFightForNyFfnyOnline: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.13.0-remaster.116", date: "2026-12-15" },
+  release: { version: "0.13.0-remaster.121", date: "2026-12-19" },
   sources: ["https://github.com/sweeax-exe/ffny-online"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

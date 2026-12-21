@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetClankQuestVr: Port = {
+  schema: "port",
+  id: "ratchet-clank-quest-vr",
+  title: "Ratchet & Clank (Quest VR)",
+  game: "Ratchet & Clank",
+  developers: ["moistman42069"],
+  publisher: "Insomniac Games",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.26", date: "2026-11-19" },
+  sources: ["https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ratchet & Clank is a 2002 platformer video game published by Insomniac Games for PlayStation 2.",
+  summaryEs: "Ratchet & Clank es un videojuego de plataformas de 2002 publicado por Insomniac Games para PlayStation 2.",
+  notes: "Fan-made source port of Ratchet & Clank. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ratchet & Clank. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ratchet-clank.svg",
+    alt: "Ratchet & Clank (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

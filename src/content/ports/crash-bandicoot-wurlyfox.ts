@@ -14,7 +14,7 @@ export const crashBandicootWurlyfox: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-11-20" },
+  release: { version: "1.3.0", date: "2026-12-19" },
   sources: ["https://github.com/wurlyfox/c1"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

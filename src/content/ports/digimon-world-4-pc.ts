@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const digimonWorld4Pc: Port = {
+  schema: "port",
+  id: "digimon-world-4-pc",
+  title: "Digimon World 4 PC",
+  game: "Digimon World 4",
+  developers: ["Dekirai"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.7", date: "2026-12-20" },
+  sources: ["https://github.com/Dekirai/DW4_PC"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["GameCube"],
+  summary: "Digimon World 4 is a 2005 role-playing video game published by Bandai Namco Entertainment for GameCube.",
+  summaryEs: "Digimon World 4 es un videojuego de rol de 2005 publicado por Bandai Namco Entertainment para GameCube.",
+  notes: "Fan-made source port of Digimon World 4. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Digimon World 4. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Digimon%20World%204%20(USA).png",
+    alt: "Digimon World 4 (box art)",
+    credit: "libretro",
+  },
+};

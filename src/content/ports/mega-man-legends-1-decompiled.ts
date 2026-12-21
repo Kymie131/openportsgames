@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const megaManLegends1Decompiled: Port = {
+  schema: "port",
+  id: "mega-man-legends-1-decompiled",
+  title: "Mega Man Legends 1 Decompiled",
+  game: "Mega Man Legends",
+  developers: ["ch3mic4l"],
+  publisher: "Capcom",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0-windows", date: "2026-12-06" },
+  sources: ["https://github.com/ch3mic4l/mega_man_legends_1_decompiled"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man Legends is a 1997 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Mega Man Legends es un videojuego de acción y aventura de 1997 publicado por Capcom para PlayStation.",
+  notes: "Fan-made source port of Mega Man Legends. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mega Man Legends. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mega%20Man%20Legends%20(Europe).png",
+    alt: "Mega Man Legends (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const wwe2k15Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.0-beta", date: "2026-11-23" },
+  release: { version: "0.6.0-beta", date: "2026-12-19" },
   sources: ["https://github.com/iMrBurn/wwe2k15-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tekkenTagTournament2: Port = {
+  schema: "port",
+  id: "tekken-tag-tournament-2",
+  title: "Tekken Tag Tournament 2",
+  game: "Tekken Tag Tournament 2",
+  developers: ["760hdz-creator"],
+  publisher: "Bandai Namco",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.25", date: "2026-12-19" },
+  sources: ["https://github.com/760hdz-creator/TTT2-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Tekken Tag Tournament 2 is a 2012 fighting video game published by Bandai Namco for Xbox 360.",
+  summaryEs: "Tekken Tag Tournament 2 es un videojuego de lucha de 2012 publicado por Bandai Namco para Xbox 360.",
+  notes: "Fan-made source port of Tekken Tag Tournament 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Tekken Tag Tournament 2. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5c/Tekken_TT2_console.png",
+    alt: "Tekken Tag Tournament 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

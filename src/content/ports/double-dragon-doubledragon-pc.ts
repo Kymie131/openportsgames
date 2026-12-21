@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const doubleDragonDoubledragonPc: Port = {
+  schema: "port",
+  id: "double-dragon-doubledragon-pc",
+  title: "Double Dragon (DoubleDragon PC)",
+  game: "Double Dragon",
+  developers: ["NeroJin"],
+  publisher: "Taito",
+  originalYear: 1987,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-10-31" },
+  sources: ["https://github.com/NeroJin/DoubleDragon-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Double Dragon is a 1987 action-adventure video game published by Taito for Xbox 360.",
+  summaryEs: "Double Dragon es un videojuego de acción y aventura de 1987 publicado por Taito para Xbox 360.",
+  notes: "Fan-made source port of Double Dragon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Double Dragon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/double-dragon.svg",
+    alt: "Double Dragon (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const harvestMoonAnimalParadePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-12-09" },
+  release: { version: "0.3.4", date: "2026-12-19" },
   sources: ["https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

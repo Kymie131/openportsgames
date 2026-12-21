@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ratchetClankRecasted: Port = {
+  schema: "port",
+  id: "ratchet-clank-recasted",
+  title: "Ratchet & Clank (ReCasted)",
+  game: "Ratchet & Clank",
+  developers: ["All-ENN"],
+  publisher: "Insomniac Games",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","ps4"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-20" },
+  sources: ["https://github.com/All-ENN/ReCasted"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 4"],
+  summary: "Ratchet & Clank is a 2002 platformer video game published by Insomniac Games for PlayStation 4.",
+  summaryEs: "Ratchet & Clank es un videojuego de plataformas de 2002 publicado por Insomniac Games para PlayStation 4.",
+  notes: "Fan-made source port of Ratchet & Clank. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ratchet & Clank. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/ratchet-clank.svg",
+    alt: "Ratchet & Clank (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

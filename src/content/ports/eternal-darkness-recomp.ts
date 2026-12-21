@@ -14,7 +14,7 @@ export const eternalDarknessRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","macos","linux"],
   status: "beta",
-  release: { version: "0.9.6", date: "2026-10-24" },
+  release: { version: "0.10.0", date: "2026-12-18" },
   sources: ["https://github.com/griches/EternalDarknessRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

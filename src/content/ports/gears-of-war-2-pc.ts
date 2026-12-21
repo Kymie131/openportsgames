@@ -14,7 +14,7 @@ export const gearsOfWar2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.17", date: "2026-12-12" },
+  release: { version: "0.4.21", date: "2026-12-16" },
   sources: ["https://github.com/santiquiroz/gears-of-war-2-pc-port"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

@@ -14,7 +14,7 @@ export const toejamEarlIiiMissionToEarthTje3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.1", date: "2026-12-16" },
+  release: { version: "2.1.1", date: "2026-12-20" },
   sources: ["https://github.com/orkosoftware/tje3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

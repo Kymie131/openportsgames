@@ -13,7 +13,7 @@ export const wiiCompiled: Port = {
   openSource: true,
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.11", date: "2026-12-14" },
+  release: { version: "0.9.12", date: "2026-12-17" },
   sources: ["https://github.com/patchzyy/Wiicompiled"],
   license: { spdx: "GPL-3.0" },
   verified: true,

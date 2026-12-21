@@ -14,7 +14,7 @@ export const scoobyDooMysteryMachine: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-12-14" },
+  release: { version: "0.6.2", date: "2026-12-17" },
   sources: ["https://github.com/Etopia122/ProjectMysteryMachine"],
   license: { spdx: "CC0-1.0" },
   verified: false,

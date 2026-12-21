@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hdRemixEnhanced: Port = {
+  schema: "port",
+  id: "hd-remix-enhanced",
+  title: "HD Remix Enhanced",
+  game: "Super Street Fighter II Turbo HD Remix",
+  developers: ["BTr-RJ"],
+  publisher: "Capcom",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.62.0", date: "2026-12-20" },
+  sources: ["https://github.com/BTr-RJ/HDRemixEnhanced"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Super Street Fighter II Turbo HD Remix is a 2008 fighting video game published by Capcom for Xbox 360.",
+  summaryEs: "Super Street Fighter II Turbo HD Remix es un videojuego de lucha de 2008 publicado por Capcom para Xbox 360.",
+  notes: "Fan-made source port of Super Street Fighter II Turbo HD Remix. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Street Fighter II Turbo HD Remix. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9b/SSF_HD_Remix_Boxart.jpg",
+    alt: "Super Street Fighter II Turbo HD Remix (box art)",
+    credit: "Wikipedia",
+  },
+};

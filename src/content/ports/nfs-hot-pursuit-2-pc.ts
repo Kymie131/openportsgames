@@ -14,7 +14,7 @@ export const nfsHotPursuit2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.17", date: "2026-11-28" },
+  release: { version: "0.18", date: "2026-12-18" },
   sources: ["https://github.com/ZloiKILLER/nfshp2-port-win"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const fightingVipersRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.1", date: "2026-12-02" },
+  release: { version: "0.4.0", date: "2026-12-16" },
   sources: ["https://github.com/tmcleroy/fighting-vipers-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const linkssy2Darkwatchdarkeredition: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.4", date: "2026-12-10" },
+  release: { version: "0.8.7", date: "2026-12-19" },
   sources: ["https://github.com/linkssy2/DarkwatchDarkerEdition"],
   license: { spdx: "NOASSERTION" },
   verified: false,

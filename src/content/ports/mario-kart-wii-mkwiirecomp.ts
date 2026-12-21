@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const marioKartWiiMkwiirecomp: Port = {
+  schema: "port",
+  id: "mario-kart-wii-mkwiirecomp",
+  title: "Mario Kart Wii (MKWiiRecomp)",
+  game: "Mario Kart Wii",
+  developers: ["nhawkp"],
+  publisher: "Nintendo",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.2", date: "2026-12-21" },
+  sources: ["https://github.com/nhawkp/MKWiiRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "Mario Kart Wii is a 2008 racing video game published by Nintendo for Wii.",
+  summaryEs: "Mario Kart Wii es un videojuego de carreras de 2008 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Mario Kart Wii. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mario Kart Wii. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Mario%20Kart%20Wii%20(Europe).png",
+    alt: "Mario Kart Wii (box art)",
+    credit: "libretro",
+  },
+};

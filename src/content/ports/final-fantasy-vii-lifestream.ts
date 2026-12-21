@@ -14,7 +14,7 @@ export const finalFantasyViiLifestream: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.3", date: "2026-12-10" },
+  release: { version: "0.2.0", date: "2026-12-18" },
   sources: ["https://github.com/kozanryusui/lifestream"],
   license: { spdx: "MIT" },
   verified: false,

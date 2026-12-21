@@ -14,7 +14,7 @@ export const phantasyStarZeroPszRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.2", date: "2026-12-12" },
+  release: { version: "0.9.4", date: "2026-12-20" },
   sources: ["https://github.com/kion-dgl/psz-decomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

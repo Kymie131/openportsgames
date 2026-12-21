@@ -14,7 +14,7 @@ export const bayonettaOriginsCerezaAndTheLostDemonStorybook: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.6", date: "2026-12-10" },
+  release: { version: "0.1.7", date: "2026-12-16" },
   sources: ["https://github.com/Zexyen/storybook"],
   license: { spdx: "GPL-3.0" },
   verified: false,

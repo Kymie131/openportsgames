@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHill3QuestVr: Port = {
+  schema: "port",
+  id: "silent-hill-3-quest-vr",
+  title: "Silent Hill 3 (Quest VR)",
+  game: "Silent Hill 3",
+  developers: ["MeWhenINameMyself"],
+  publisher: "Konami",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.1.18", date: "2026-12-06" },
+  sources: ["https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Silent Hill 3 is a 2003 action-adventure video game published by Konami for PlayStation 2.",
+  summaryEs: "Silent Hill 3 es un videojuego de acción y aventura de 2003 publicado por Konami para PlayStation 2.",
+  notes: "Fan-made recompilation of Silent Hill 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Silent Hill 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Silent%20Hill%203%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill 3 (box art)",
+    credit: "libretro",
+  },
+};

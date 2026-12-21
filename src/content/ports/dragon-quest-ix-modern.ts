@@ -14,7 +14,7 @@ export const dragonQuestIxModern: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "4.9", date: "2026-12-05" },
+  release: { version: "4.11", date: "2026-12-19" },
   sources: ["https://github.com/recompsmith/Dragon-Quest-IX-Modern"],
   license: { spdx: "GPL-3.0" },
   verified: false,

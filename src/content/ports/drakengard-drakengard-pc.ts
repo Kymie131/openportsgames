@@ -14,7 +14,7 @@ export const drakengardDrakengardPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.0", date: "2026-12-14" },
+  release: { version: "1.5.2", date: "2026-12-18" },
   sources: ["https://github.com/Berry-Wilson/Drakengard-PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

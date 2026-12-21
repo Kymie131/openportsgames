@@ -14,7 +14,7 @@ export const aidynRechronicled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.5", date: "2026-12-10" },
+  release: { version: "1.2.0", date: "2026-12-18" },
   sources: ["https://github.com/spitzdano/AidynReChronicled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const recompia: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.25.5", date: "2026-12-15" },
+  release: { version: "0.25.9", date: "2026-12-20" },
   sources: ["https://github.com/Dittobyte/Recompia"],
   license: { spdx: "GPL-3.0" },
   verified: false,

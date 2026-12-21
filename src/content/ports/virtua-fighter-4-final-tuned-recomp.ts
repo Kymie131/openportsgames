@@ -14,7 +14,7 @@ export const virtuaFighter4FinalTunedRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.51", date: "2026-12-14" },
+  release: { version: "0.5.66", date: "2026-12-20" },
   sources: ["https://github.com/djanice1980/VF4-Final-Tuned-Rev-B-Recomp"],
   license: { spdx: "MIT" },
   verified: false,

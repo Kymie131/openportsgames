@@ -14,7 +14,7 @@ export const majinRecompile: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0-alpha.4", date: "2026-11-30" },
+  release: { version: "0.1.0-alpha.5", date: "2026-12-18" },
   sources: ["https://github.com/GM-0856/majin-recompile"],
   license: { spdx: "GPL-3.0" },
   verified: false,

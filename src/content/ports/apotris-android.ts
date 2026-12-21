@@ -24,9 +24,9 @@ export const apotrisAndroid: Port = {
   summary: "Apotris is a 2022 homebrew falling-block puzzle game developed by Akouzoukos for the Game Boy Advance. It follows modern Tetris rules with holds, ghost pieces and 7-bag randomization.",
   summaryEs: "Apotris es un juego de puzles de bloques de 2022 creado por Akouzoukos para Game Boy Advance. Sigue las reglas modernas de Tetris con reserva, pieza fantasma y aleatorización de bolsa de 7.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/apotris.svg",
-    alt: "Apotris (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Apotris%20(World)%20(v3.4.5).png",
+    alt: "Apotris (box art)",
+    credit: "libretro",
   },
   notes: "Unofficial native Android port of Apotris, built from the arm64 Linux version, with touch controls and the original block-stacking rules.",
   notesEs: "Port nativo no oficial para Android de Apotris, construido desde la versión Linux arm64, con controles táctiles y las reglas originales de bloques.",

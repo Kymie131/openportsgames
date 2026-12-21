@@ -14,7 +14,7 @@ export const theLegendOfZeldaALinkBetweenWorldsALinkBetweenScreens: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.6", date: "2026-12-14" },
+  release: { version: "0.1.0", date: "2026-12-19" },
   sources: ["https://github.com/gminustwo/albs"],
   license: { spdx: "GPL-2.0" },
   verified: false,

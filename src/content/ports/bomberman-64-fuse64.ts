@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bomberman64Fuse64: Port = {
+  schema: "port",
+  id: "bomberman-64-fuse64",
+  title: "Bomberman 64 (Fuse64)",
+  game: "Bomberman 64",
+  developers: ["Doridian"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-19" },
+  sources: ["https://github.com/Doridian/Fuse64"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Bomberman 64 is a 1997 action-adventure video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Bomberman 64 es un videojuego de acción y aventura de 1997 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made decompilation of Bomberman 64. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Bomberman 64. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Bomberman%2064%20(Europe).png",
+    alt: "Bomberman 64 (box art)",
+    credit: "libretro",
+  },
+};

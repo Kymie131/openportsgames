@@ -14,7 +14,7 @@ export const paperMarioTheOrigamiKingOrigamirecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.7", date: "2026-12-15" },
+  release: { version: "0.1.8", date: "2026-12-20" },
   sources: ["https://github.com/gminustwo/origamirecomp"],
   license: { spdx: "MIT" },
   verified: false,

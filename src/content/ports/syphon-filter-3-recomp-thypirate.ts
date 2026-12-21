@@ -14,7 +14,7 @@ export const syphonFilter3RecompThypirate: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.1", date: "2026-12-15" },
+  release: { version: "1.0.2", date: "2026-12-19" },
   sources: ["https://github.com/thypirate/syphon-filter-3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

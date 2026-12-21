@@ -14,7 +14,7 @@ export const catherineFullBodyPcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.4", date: "2026-12-14" },
+  release: { version: "2.0.5.1", date: "2026-12-17" },
   sources: ["https://github.com/ThreeToucansInATrenchcoat/catherinefullbody"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

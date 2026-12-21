@@ -14,7 +14,7 @@ export const parasiteEveParasiteEvePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.17.2", date: "2026-12-06" },
+  release: { version: "0.17.3", date: "2026-12-16" },
   sources: ["https://github.com/khasinski/parasite-eve-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

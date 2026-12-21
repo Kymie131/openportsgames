@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const castlevaniaLegacyOfDarknessGolemPcPort: Port = {
+  schema: "port",
+  id: "castlevania-legacy-of-darkness-golem-pc-port",
+  title: "Castlevania: Legacy of Darkness (Golem PC Port)",
+  game: "Castlevania: Legacy of Darkness",
+  developers: ["golem-and-kiln"],
+  publisher: "Konami",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.34", date: "2026-12-20" },
+  sources: ["https://github.com/golem-and-kiln/N64-castlevania-legacy-of-darkness"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Castlevania: Legacy of Darkness is a 1999 action-adventure video game published by Konami for Nintendo 64.",
+  summaryEs: "Castlevania: Legacy of Darkness es un videojuego de acción y aventura de 1999 publicado por Konami para Nintendo 64.",
+  notes: "Fan-made source port of Castlevania: Legacy of Darkness. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Castlevania: Legacy of Darkness. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Castlevania%20-%20Legacy%20of%20Darkness%20(Europe)%20(En,Fr,De).png",
+    alt: "Castlevania: Legacy of Darkness (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const finalFantasyViAtmarecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-14" },
+  release: { version: "0.5.3", date: "2026-12-20" },
   sources: ["https://github.com/GeigeeTech/AtmaRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

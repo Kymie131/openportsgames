@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const segaRallyChampionshipStratos: Port = {
+  schema: "port",
+  id: "sega-rally-championship-stratos",
+  title: "Sega Rally Championship (Stratos)",
+  game: "Sega Rally Championship",
+  developers: ["danisandoval"],
+  publisher: "Sega",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-12-18" },
+  sources: ["https://github.com/danisandoval/Stratos"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Sega Saturn"],
+  summary: "Sega Rally Championship is a 1995 racing video game published by Sega for Sega Saturn.",
+  summaryEs: "Sega Rally Championship es un videojuego de carreras de 1995 publicado por Sega para Sega Saturn.",
+  notes: "Fan-made source port of Sega Rally Championship. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sega Rally Championship. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Sega%20Rally%20Championship%20(Europe)%20(Made%20in%20EU).png",
+    alt: "Sega Rally Championship (box art)",
+    credit: "libretro",
+  },
+};

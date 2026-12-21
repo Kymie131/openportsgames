@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const giantsRecomp: Port = {
+  schema: "port",
+  id: "giants-recomp",
+  title: "Giants Recomp",
+  game: "Skylanders: Giants",
+  developers: ["TheBiemGamer"],
+  publisher: "Activision",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-18" },
+  sources: ["https://github.com/TheBiemGamer/GiantsRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Skylanders: Giants is a 2012 action-adventure video game published by Activision for Xbox 360.",
+  summaryEs: "Skylanders: Giants es un videojuego de acción y aventura de 2012 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Skylanders: Giants. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Skylanders: Giants. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0d/Skylanders_Giants_cover.png",
+    alt: "Skylanders: Giants (box art)",
+    credit: "Wikipedia",
+  },
+};

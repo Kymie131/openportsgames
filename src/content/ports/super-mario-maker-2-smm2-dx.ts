@@ -14,7 +14,7 @@ export const superMarioMaker2Smm2Dx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.17", date: "2026-12-09" },
+  release: { version: "0.9.1", date: "2026-12-19" },
   sources: ["https://github.com/sometimes-steve/smm2-dx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

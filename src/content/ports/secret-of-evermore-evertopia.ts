@@ -14,7 +14,7 @@ export const secretOfEvermoreEvertopia: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-12-07" },
+  release: { version: "1.2.4", date: "2026-12-20" },
   sources: ["https://github.com/PoultryTumor/Evertopia"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

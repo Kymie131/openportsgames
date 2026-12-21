@@ -14,7 +14,7 @@ export const callOfDutyMw2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.9.10", date: "2026-12-15" },
+  release: { version: "0.10.0", date: "2026-12-19" },
   sources: ["https://github.com/PaulCombal/mw2-recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

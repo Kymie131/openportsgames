@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioGalaxy2Faceship: Port = {
+  schema: "port",
+  id: "super-mario-galaxy-2-faceship",
+  title: "Super Mario Galaxy 2 (Faceship)",
+  game: "Super Mario Galaxy 2",
+  developers: ["meandmydawgcoco-collab"],
+  publisher: "Nintendo",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-12-18" },
+  sources: ["https://github.com/meandmydawgcoco-collab/Faceship"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "Super Mario Galaxy 2 is a 2010 platformer video game published by Nintendo for Wii.",
+  summaryEs: "Super Mario Galaxy 2 es un videojuego de plataformas de 2010 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Super Mario Galaxy 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Galaxy 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Super%20Mario%20Galaxy%202%20(Asia).png",
+    alt: "Super Mario Galaxy 2 (box art)",
+    credit: "libretro",
+  },
+};

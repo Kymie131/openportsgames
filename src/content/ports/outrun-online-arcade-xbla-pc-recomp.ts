@@ -14,7 +14,7 @@ export const outrunOnlineArcadeXblaPcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.3a", date: "2026-12-13" },
+  release: { version: "0.9.3b", date: "2026-12-20" },
   sources: ["https://github.com/CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const killzone2K2xpc: Port = {
+  schema: "port",
+  id: "killzone-2-k2xpc",
+  title: "Killzone 2 (K2XPC)",
+  game: "Killzone 2",
+  developers: ["dodoflump"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-20" },
+  sources: ["https://github.com/dodoflump/K2XPC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 3"],
+  summary: "Killzone 2 is a 2009 shooter video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Killzone 2 es un videojuego de disparos de 2009 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made source port of Killzone 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Killzone 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_3/master/Named_Boxarts/Killzone%202%20(USA).png",
+    alt: "Killzone 2 (box art)",
+    credit: "libretro",
+  },
+};

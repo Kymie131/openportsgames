@@ -20,8 +20,8 @@ export const knackPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.1.18",
-    "date": "2026-12-07"
+    "version": "0.1.19",
+    "date": "2026-12-19"
   },
   "sources": [
     "https://github.com/AbdelmoumenDeghbouche/knack_pc"

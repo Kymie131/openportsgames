@@ -14,7 +14,7 @@ export const granTurismo5ProjectTourline5: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-12-13" },
+  release: { version: "0.7.2", date: "2026-12-20" },
   sources: ["https://github.com/mathewdouglas/Project-Tourline-5"],
   license: { spdx: "MIT" },
   verified: false,

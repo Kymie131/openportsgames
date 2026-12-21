@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theSimpsonsHitRunHitandrunrecomp: Port = {
+  schema: "port",
+  id: "the-simpsons-hit-run-hitandrunrecomp",
+  title: "The Simpsons: Hit & Run (HitAndRunRecomp)",
+  game: "The Simpsons: Hit & Run",
+  developers: ["nvd123-YT"],
+  publisher: "Electronic Arts",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5", date: "2026-12-15" },
+  sources: ["https://github.com/nvd123-YT/HitAndRunRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "The Simpsons: Hit & Run is a 2003 action-adventure video game published by Electronic Arts for Xbox.",
+  summaryEs: "The Simpsons: Hit & Run es un videojuego de acción y aventura de 2003 publicado por Electronic Arts para Xbox.",
+  notes: "Fan-made source port of The Simpsons: Hit & Run. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Simpsons: Hit & Run. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-simpsons-hit-run.svg",
+    alt: "The Simpsons: Hit & Run (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

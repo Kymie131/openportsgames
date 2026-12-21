@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const animalParadeRemarched: Port = {
+  schema: "port",
+  id: "animal-parade-remarched",
+  title: "Animal Parade Remarched",
+  game: "Harvest Moon: Animal Parade",
+  developers: ["appectedies"],
+  publisher: "Natsume",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-19" },
+  sources: ["https://github.com/appectedies/animal-parade-remarched"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "Harvest Moon: Animal Parade is a 2008 simulation video game published by Natsume for Wii.",
+  summaryEs: "Harvest Moon: Animal Parade es un videojuego de simulación de 2008 publicado por Natsume para Wii.",
+  notes: "Fan-made source port of Harvest Moon: Animal Parade. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Harvest Moon: Animal Parade. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Harvest%20Moon%20-%20Animal%20Parade%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Harvest Moon: Animal Parade (box art)",
+    credit: "libretro",
+  },
+};

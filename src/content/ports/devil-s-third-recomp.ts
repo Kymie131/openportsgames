@@ -14,7 +14,7 @@ export const devilSThirdRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.5", date: "2026-12-15" },
+  release: { version: "0.2.6", date: "2026-12-20" },
   sources: ["https://github.com/SideKickSpam/devils-third-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

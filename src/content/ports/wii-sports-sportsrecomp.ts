@@ -14,7 +14,7 @@ export const wiiSportsSportsrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-12-01" },
+  release: { version: "0.2.1", date: "2026-12-19" },
   sources: ["https://github.com/Hottuck71/SportsRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

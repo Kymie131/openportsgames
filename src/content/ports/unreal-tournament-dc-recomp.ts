@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const unrealTournamentDcRecomp: Port = {
+  schema: "port",
+  id: "unreal-tournament-dc-recomp",
+  title: "Unreal Tournament DC Recomp",
+  game: "Unreal Tournament",
+  developers: ["djultra64"],
+  publisher: "Epic Games",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.1", date: "2026-12-16" },
+  sources: ["https://github.com/djultra64/Unreal-Tournament-DC-Recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Dreamcast"],
+  summary: "Unreal Tournament is a 1999 shooter video game published by Epic Games for Dreamcast.",
+  summaryEs: "Unreal Tournament es un videojuego de disparos de 1999 publicado por Epic Games para Dreamcast.",
+  notes: "Fan-made source port of Unreal Tournament. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Unreal Tournament. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Unreal%20Tournament%20(Europe).png",
+    alt: "Unreal Tournament (box art)",
+    credit: "libretro",
+  },
+};

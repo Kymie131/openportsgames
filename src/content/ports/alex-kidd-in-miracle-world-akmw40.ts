@@ -14,7 +14,7 @@ export const alexKiddInMiracleWorldAkmw40: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-12-14" },
+  release: { version: "1.3.0", date: "2026-12-20" },
   sources: ["https://github.com/mr-finster/akmw40"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

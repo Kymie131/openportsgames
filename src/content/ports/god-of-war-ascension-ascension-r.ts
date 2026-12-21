@@ -14,7 +14,7 @@ export const godOfWarAscensionAscensionR: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.4", date: "2026-12-10" },
+  release: { version: "0.4.5", date: "2026-12-20" },
   sources: ["https://github.com/rigaz29/Ascension-R"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

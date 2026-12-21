@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const starWarsMastersOfTerasKasiOpenteraskasi: Port = {
+  schema: "port",
+  id: "star-wars-masters-of-teras-kasi-openteraskasi",
+  title: "Star Wars: Masters of Teras Kasi (OpenTerasKasi)",
+  game: "Star Wars: Masters of Teras Kasi",
+  developers: ["CodaLilitari"],
+  publisher: "LucasArts",
+  originalYear: 1997,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-19" },
+  sources: ["https://github.com/CodaLilitari/OpenTerasKasi"],
+  license: { spdx: "Apache-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Star Wars: Masters of Teras Kasi is a 1997 fighting video game published by LucasArts for PlayStation.",
+  summaryEs: "Star Wars: Masters of Teras Kasi es un videojuego de lucha de 1997 publicado por LucasArts para PlayStation.",
+  notes: "Fan-made source port of Star Wars: Masters of Teras Kasi. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Star Wars: Masters of Teras Kasi. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20(Europe).png",
+    alt: "Star Wars: Masters of Teras Kasi (box art)",
+    credit: "libretro",
+  },
+};

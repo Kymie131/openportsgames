@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const eggIsland: Port = {
+  schema: "port",
+  id: "egg-island",
+  title: "Egg Island",
+  game: "Adventure Island II",
+  developers: ["DavLink"],
+  publisher: "Hudson Soft",
+  originalYear: 1991,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-20" },
+  sources: ["https://github.com/DavLink/egg-island"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Entertainment System"],
+  summary: "Adventure Island II is a 1991 action-adventure video game published by Hudson Soft for Nintendo Entertainment System.",
+  summaryEs: "Adventure Island II es un videojuego de acción y aventura de 1991 publicado por Hudson Soft para Nintendo Entertainment System.",
+  notes: "Fan-made source port of Adventure Island II. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Adventure Island II. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Adventure%20Island%20II%20(1991-02)(Hudson)(US)%5Bb%5D.png",
+    alt: "Adventure Island II (box art)",
+    credit: "libretro",
+  },
+};

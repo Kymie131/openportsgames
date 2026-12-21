@@ -14,7 +14,7 @@ export const wiiPlayWiisportsWiiplayQilinrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.12", date: "2026-12-15" },
+  release: { version: "0.3.4", date: "2026-12-19" },
   sources: ["https://github.com/Qilin1066/WiiSports-WiiPlay--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

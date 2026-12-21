@@ -14,7 +14,7 @@ export const ssxTrickyOpentricky: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.7", date: "2026-12-15" },
+  release: { version: "0.1.9", date: "2026-12-19" },
   sources: ["https://github.com/GiZcesi/OpenTricky"],
   license: { spdx: "GPL-3.0" },
   verified: false,

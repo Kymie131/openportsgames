@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLastStoryRecomp: Port = {
+  schema: "port",
+  id: "the-last-story-recomp",
+  title: "The Last Story Recomp",
+  game: "The Last Story",
+  developers: ["mjuarbe23"],
+  publisher: "Nintendo",
+  originalYear: 2011,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-12" },
+  sources: ["https://github.com/mjuarbe23/The-Last-Story-Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "The Last Story is a 2011 role-playing video game published by Nintendo for Wii.",
+  summaryEs: "The Last Story es un videojuego de rol de 2011 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of The Last Story. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Last Story. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/The%20Last%20Story%20(USA).png",
+    alt: "The Last Story (box art)",
+    credit: "libretro",
+  },
+};

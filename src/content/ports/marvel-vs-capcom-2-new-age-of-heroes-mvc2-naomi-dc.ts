@@ -14,7 +14,7 @@ export const marvelVsCapcom2NewAgeOfHeroesMvc2NaomiDc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.8", date: "2026-12-15" },
+  release: { version: "0.9.12", date: "2026-12-19" },
   sources: ["https://github.com/gibletto/mvc2-naomi-dc"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cyberTroopersVirtualOnVoctrecomp: Port = {
+  schema: "port",
+  id: "cyber-troopers-virtual-on-voctrecomp",
+  title: "Cyber Troopers Virtual-On (VOCTRecomp)",
+  game: "Cyber Troopers Virtual-On",
+  developers: ["desmou"],
+  publisher: "Sega",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-18" },
+  sources: ["https://github.com/desmou/VOCTRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Sega Saturn"],
+  summary: "Cyber Troopers Virtual-On is a 1995 fighting video game published by Sega for Sega Saturn.",
+  summaryEs: "Cyber Troopers Virtual-On es un videojuego de lucha de 1995 publicado por Sega para Sega Saturn.",
+  notes: "Fan-made source port of Cyber Troopers Virtual-On. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Cyber Troopers Virtual-On. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/cyber-troopers-virtual-on.svg",
+    alt: "Cyber Troopers Virtual-On (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

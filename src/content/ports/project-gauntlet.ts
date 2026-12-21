@@ -14,7 +14,7 @@ export const projectGauntlet: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.16", date: "2026-12-15" },
+  release: { version: "0.2.20", date: "2026-12-20" },
   sources: ["https://github.com/760hdz-creator/Project-Gauntlet"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

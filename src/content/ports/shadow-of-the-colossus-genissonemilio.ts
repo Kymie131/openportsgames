@@ -14,7 +14,7 @@ export const shadowOfTheColossusGenissonemilio: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.35", date: "2026-12-15" },
+  release: { version: "1.2.40", date: "2026-12-20" },
   sources: ["https://github.com/GenissonEmilio/ShadowOfTheColossusPC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

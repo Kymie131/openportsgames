@@ -14,7 +14,7 @@ export const theLegendOfZeldaMajoraSMask3dDekui: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.0", date: "2026-12-13" },
+  release: { version: "2.0.1", date: "2026-12-20" },
   sources: ["https://github.com/tgacquin/mm3d-dekui"],
   license: { spdx: "GPL-2.0" },
   verified: false,

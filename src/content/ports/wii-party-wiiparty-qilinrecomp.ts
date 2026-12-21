@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wiiPartyWiipartyQilinrecomp: Port = {
+  schema: "port",
+  id: "wii-party-wiiparty-qilinrecomp",
+  title: "Wii Party (WiiParty QilinRecomp)",
+  game: "Wii Party",
+  developers: ["Qilin1066"],
+  publisher: "Nintendo",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.6", date: "2026-12-19" },
+  sources: ["https://github.com/Qilin1066/WiiParty--QilinRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii"],
+  summary: "Wii Party is a 2010 action-adventure video game published by Nintendo for Wii.",
+  summaryEs: "Wii Party es un videojuego de acción y aventura de 2010 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Wii Party. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Wii Party. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Wii%20Party%20(Europe)%20(En,Fr,De,Es,It,Nl).png",
+    alt: "Wii Party (box art)",
+    credit: "libretro",
+  },
+};

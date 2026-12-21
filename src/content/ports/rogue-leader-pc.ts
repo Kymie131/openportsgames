@@ -14,7 +14,7 @@ export const rogueLeaderPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.4", date: "2026-12-13" },
+  release: { version: "1.5.5", date: "2026-12-20" },
   sources: ["https://github.com/gminustwo/red_two"],
   license: { spdx: "MIT" },
   verified: false,

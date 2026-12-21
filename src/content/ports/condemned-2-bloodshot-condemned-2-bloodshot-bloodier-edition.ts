@@ -14,7 +14,7 @@ export const condemned2BloodshotCondemned2BloodshotBloodierEdition: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.2", date: "2026-12-11" },
+  release: { version: "0.4.4", date: "2026-12-19" },
   sources: ["https://github.com/linkssy2/Condemned-2-Bloodshot-Bloodier-Edition"],
   license: { spdx: "MIT" },
   verified: false,

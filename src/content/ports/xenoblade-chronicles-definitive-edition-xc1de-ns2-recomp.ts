@@ -14,7 +14,7 @@ export const xenobladeChroniclesDefinitiveEditionXc1deNs2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.3", date: "2026-12-12" },
+  release: { version: "0.0.4", date: "2026-12-19" },
   sources: ["https://github.com/MorpheusCode117/xc1de-ns2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

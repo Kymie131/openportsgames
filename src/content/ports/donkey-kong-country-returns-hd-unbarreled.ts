@@ -14,7 +14,7 @@ export const donkeyKongCountryReturnsHdUnbarreled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","switch"],
   status: "beta",
-  release: { version: "1.0.5", date: "2026-12-12" },
+  release: { version: "1.0.6", date: "2026-12-19" },
   sources: ["https://github.com/williamlavant7-dev/Unbarreled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

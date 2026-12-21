@@ -14,7 +14,7 @@ export const armyMenSargeSHeroesRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.7", date: "2026-11-05" },
+  release: { version: "0.1.8", date: "2026-12-16" },
   sources: ["https://github.com/theurbanninja1993-sketch/army-men-sarges-heroes-recomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,

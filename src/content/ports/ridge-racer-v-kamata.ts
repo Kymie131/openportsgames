@@ -14,7 +14,7 @@ export const ridgeRacerVKamata: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.1", date: "2026-12-10" },
+  release: { version: "1.4.0", date: "2026-12-18" },
   sources: ["https://github.com/danisandoval/Kamata"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

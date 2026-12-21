@@ -14,7 +14,7 @@ export const witcher2SwitchRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-11-20" },
+  release: { version: "0.3.0", date: "2026-12-19" },
   sources: ["https://github.com/recomp-nx/tw2de_nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

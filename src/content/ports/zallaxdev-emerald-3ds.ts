@@ -14,7 +14,7 @@ export const zallaxdevEmerald3ds: Port = {
   originalGameLicense: "proprietary",
   platforms: ["3ds"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-12-14" },
+  release: { version: "0.6.1", date: "2026-12-19" },
   sources: ["https://github.com/ZallaxDev/emerald-3ds"],
   license: { spdx: "NOASSERTION" },
   verified: false,

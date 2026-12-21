@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rogueGalaxyDorgenark: Port = {
+  schema: "port",
+  id: "rogue-galaxy-dorgenark",
+  title: "Rogue Galaxy (Dorgenark)",
+  game: "Rogue Galaxy",
+  developers: ["DahSidiAbdallah"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.0", date: "2026-12-18" },
+  sources: ["https://github.com/DahSidiAbdallah/dorgenark"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Rogue Galaxy is a 2005 role-playing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Rogue Galaxy es un videojuego de rol de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Rogue Galaxy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Rogue Galaxy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Rogue%20Galaxy%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Rogue Galaxy (box art)",
+    credit: "libretro",
+  },
+};

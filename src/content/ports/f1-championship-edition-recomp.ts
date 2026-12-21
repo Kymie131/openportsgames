@@ -14,7 +14,7 @@ export const f1ChampionshipEditionRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7", date: "2026-12-13" },
+  release: { version: "0.7.2", date: "2026-12-17" },
   sources: ["https://github.com/mauricristiano95-hub/F1_CE_PS3"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

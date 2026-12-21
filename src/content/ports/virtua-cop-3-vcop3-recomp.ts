@@ -14,7 +14,7 @@ export const virtuaCop3Vcop3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.1.28", date: "2026-12-12" },
+  release: { version: "0.1.32", date: "2026-12-16" },
   sources: ["https://github.com/KG2G/vcop3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

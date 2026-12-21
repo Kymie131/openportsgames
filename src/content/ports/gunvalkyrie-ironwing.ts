@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const gunvalkyrieIronwing: Port = {
+  schema: "port",
+  id: "gunvalkyrie-ironwing",
+  title: "GunValkyrie (IronWing)",
+  game: "GunValkyrie",
+  developers: ["AsukaNeo"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.0-beta", date: "2026-12-15" },
+  sources: ["https://github.com/AsukaNeo/ironwing"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "GunValkyrie is a 2002 shooter video game published by Sega for Xbox.",
+  summaryEs: "GunValkyrie es un videojuego de disparos de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made recompilation of GunValkyrie. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de GunValkyrie. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Gunvalkyrie%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "GunValkyrie (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const halo2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-12-12" },
+  release: { version: "1.2.4", date: "2026-12-19" },
   sources: ["https://github.com/dalves408/halo2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

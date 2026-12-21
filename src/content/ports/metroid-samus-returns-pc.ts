@@ -22,8 +22,8 @@ export const metroidSamusReturnsPc: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "2.5.8",
-    "date": "2026-12-12"
+    "version": "2.6.0",
+    "date": "2026-12-19"
   },
   "sources": [
     "https://github.com/gminustwo/msr2ds"

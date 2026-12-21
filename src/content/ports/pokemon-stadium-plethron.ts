@@ -14,7 +14,7 @@ export const pokemonStadiumPlethron: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-13" },
+  release: { version: "1.0.1", date: "2026-12-17" },
   sources: ["https://github.com/team-hippodrome/plethron"],
   license: { spdx: "MIT" },
   verified: false,

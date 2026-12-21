@@ -14,7 +14,7 @@ export const saulobCrackdownXbox360Recompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-12" },
+  release: { version: "1.1.0", date: "2026-12-20" },
   sources: ["https://github.com/saulob/crackdown-xbox360-recompiled"],
   license: { spdx: "GPL-2.0" },
   verified: false,

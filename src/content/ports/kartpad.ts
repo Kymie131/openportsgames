@@ -14,7 +14,7 @@ export const kartpad: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ios","android","macos"],
   status: "beta",
-  release: { version: "0.8.14", date: "2026-12-13" },
+  release: { version: "0.8.15", date: "2026-12-18" },
   sources: ["https://github.com/chrissotraidis/kartpad"],
   license: { spdx: "GPL-3.0" },
   verified: false,

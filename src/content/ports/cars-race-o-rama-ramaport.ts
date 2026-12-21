@@ -14,7 +14,7 @@ export const carsRaceORamaRamaport: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.9", date: "2026-12-15" },
+  release: { version: "1.0.13", date: "2026-12-19" },
   sources: ["https://github.com/afkarxyz/RamaPort"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

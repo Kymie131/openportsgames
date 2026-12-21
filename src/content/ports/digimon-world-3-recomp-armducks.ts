@@ -14,7 +14,7 @@ export const digimonWorld3RecompArmducks: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.1", date: "2026-10-22" },
+  release: { version: "0.0.3", date: "2026-12-18" },
   sources: ["https://github.com/ArmDucks/DigimonWorld3-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const kirbyAndTheForgottenLandInhale: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.2", date: "2026-12-04" },
+  release: { version: "0.9.1", date: "2026-12-19" },
   sources: ["https://github.com/mario-ttide/Inhale"],
   license: { spdx: "GPL-3.0" },
   verified: false,

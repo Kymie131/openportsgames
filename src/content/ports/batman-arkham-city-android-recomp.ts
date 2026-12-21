@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const batmanArkhamCityAndroidRecomp: Port = {
+  schema: "port",
+  id: "batman-arkham-city-android-recomp",
+  title: "Batman: Arkham City (Android Recomp)",
+  game: "Batman: Arkham City",
+  developers: ["Plastiquewind"],
+  publisher: "Warner Bros. Interactive Entertainment",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.1.11", date: "2026-12-16" },
+  sources: ["https://github.com/Plastiquewind/BatmanArkhamCityRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows","PlayStation 3","Xbox 360"],
+  summary: "Batman: Arkham City is a 2011 action-adventure video game published by Warner Bros. Interactive Entertainment for Windows, PlayStation 3, Xbox 360.",
+  summaryEs: "Batman: Arkham City es un videojuego de acción y aventura de 2011 publicado por Warner Bros. Interactive Entertainment para Windows, PlayStation 3, Xbox 360.",
+  notes: "Fan-made recompilation of Batman: Arkham City. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Batman: Arkham City. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/00/Batman_Arkham_City_Game_Cover.jpg",
+    alt: "Batman: Arkham City (box art)",
+    credit: "Wikipedia",
+  },
+};

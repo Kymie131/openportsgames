@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kirby64TheCrystalShardsHalberd: Port = {
+  schema: "port",
+  id: "kirby-64-the-crystal-shards-halberd",
+  title: "Kirby 64: The Crystal Shards (HALBERD)",
+  game: "Kirby 64: The Crystal Shards",
+  developers: ["JR3DFUL"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-12-21" },
+  sources: ["https://github.com/JR3DFUL/HALBERD"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Kirby 64: The Crystal Shards is a 2000 platformer video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Kirby 64: The Crystal Shards es un videojuego de plataformas de 2000 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Kirby 64: The Crystal Shards. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Kirby 64: The Crystal Shards. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Kirby%2064%20-%20The%20Crystal%20Shards%20(Europe).png",
+    alt: "Kirby 64: The Crystal Shards (box art)",
+    credit: "libretro",
+  },
+};

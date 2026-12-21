@@ -14,7 +14,7 @@ export const yoshiAndTheMysteriousBookSteeltempleYatmb: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.2", date: "2026-12-15" },
+  release: { version: "0.6.4", date: "2026-12-19" },
   sources: ["https://github.com/STS78721/YATMB"],
   license: { spdx: "GPL-3.0" },
   verified: false,

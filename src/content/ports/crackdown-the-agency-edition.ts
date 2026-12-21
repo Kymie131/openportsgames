@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crackdownTheAgencyEdition: Port = {
+  schema: "port",
+  id: "crackdown-the-agency-edition",
+  title: "Crackdown The Agency Edition",
+  game: "Crackdown",
+  developers: ["linkssy2"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-20" },
+  sources: ["https://github.com/linkssy2/Crackdown-The-Agency-Edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Crackdown is a 2007 open-world video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Crackdown es un videojuego de mundo abierto de 2007 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Crackdown. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crackdown. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/crackdown.svg",
+    alt: "Crackdown (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

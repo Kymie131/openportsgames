@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const illusionOfGaiaFreedanReborn: Port = {
+  schema: "port",
+  id: "illusion-of-gaia-freedan-reborn",
+  title: "Illusion of Gaia (Freedan Reborn)",
+  game: "Illusion of Gaia",
+  developers: ["freedan-reborn"],
+  publisher: "Enix",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-15" },
+  sources: ["https://github.com/freedan-reborn/freedan-reborn"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Super Nintendo"],
+  summary: "Illusion of Gaia is a 1993 action-adventure video game published by Enix for Super Nintendo.",
+  summaryEs: "Illusion of Gaia es un videojuego de acción y aventura de 1993 publicado por Enix para Super Nintendo.",
+  notes: "Fan-made source port of Illusion of Gaia. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Illusion of Gaia. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1a/Iogbox.jpg",
+    alt: "Illusion of Gaia (box art)",
+    credit: "Wikipedia",
+  },
+};

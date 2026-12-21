@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const umJammerLammyUmjamlamrecompNjh1001: Port = {
+  schema: "port",
+  id: "um-jammer-lammy-umjamlamrecomp-njh-1001",
+  title: "Um Jammer Lammy — UmJamLamRecomp (NJH-1001)",
+  game: "Um Jammer Lammy",
+  developers: ["NJH-1001"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1-playtest", date: "2026-09-26" },
+  sources: ["https://github.com/NJH-1001/UmJamLamRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Um Jammer Lammy is a 1999 music video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Um Jammer Lammy es un videojuego de música de 1999 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Um Jammer Lammy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Um Jammer Lammy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Um%20Jammer%20Lammy%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Um Jammer Lammy (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const forzaMotorsport3Fm3Regpu: Port = {
+  schema: "port",
+  id: "forza-motorsport-3-fm3-regpu",
+  title: "Forza Motorsport 3 (FM3 ReGPU)",
+  game: "Forza Motorsport 3",
+  developers: ["braaap-stututu"],
+  publisher: "Xbox Game Studios",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.46.6-beta", date: "2026-12-18" },
+  sources: ["https://github.com/braaap-stututu/FM3-ReGPU"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Forza Motorsport 3 is a 2009 racing video game published by Xbox Game Studios for Xbox 360.",
+  summaryEs: "Forza Motorsport 3 es un videojuego de carreras de 2009 publicado por Xbox Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Forza Motorsport 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Forza Motorsport 3. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/06/Forza3cover.jpg",
+    alt: "Forza Motorsport 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

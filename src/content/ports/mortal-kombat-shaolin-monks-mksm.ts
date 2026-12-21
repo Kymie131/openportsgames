@@ -14,7 +14,7 @@ export const mortalKombatShaolinMonksMksm: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9", date: "2026-12-15" },
+  release: { version: "2.0", date: "2026-12-17" },
   sources: ["https://github.com/lagando/MKSM"],
   license: { spdx: "GPL-3.0" },
   verified: false,

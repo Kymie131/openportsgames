@@ -14,7 +14,7 @@ export const nsmbuRecompNsmbuRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.15.1", date: "2026-12-15" },
+  release: { version: "0.16.1", date: "2026-12-19" },
   sources: ["https://github.com/nsmbu-recomp/nsmbu-recomp"],
   license: { spdx: "MPL-2.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metropolisStreetRacerHdPcPort: Port = {
+  schema: "port",
+  id: "metropolis-street-racer-hd-pc-port",
+  title: "Metropolis Street Racer HD PC Port",
+  game: "Metropolis Street Racer",
+  developers: ["edremix"],
+  publisher: "Sega",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.1", date: "2026-12-19" },
+  sources: ["https://github.com/edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Dreamcast"],
+  summary: "Metropolis Street Racer is a 2000 racing video game published by Sega for Dreamcast.",
+  summaryEs: "Metropolis Street Racer es un videojuego de carreras de 2000 publicado por Sega para Dreamcast.",
+  notes: "Fan-made source port of Metropolis Street Racer. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Metropolis Street Racer. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/MetropolisStreetRacerBox.jpg",
+    alt: "Metropolis Street Racer (box art)",
+    credit: "Wikipedia",
+  },
+};

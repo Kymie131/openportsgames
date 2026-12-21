@@ -14,7 +14,7 @@ export const rob646464LuigisMansionRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.7", date: "2026-12-02" },
+  release: { version: "1.1.8", date: "2026-12-17" },
   sources: ["https://github.com/rob646464/luigis-mansion-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

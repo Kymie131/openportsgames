@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHillOriginsPs2SilentHillOriginsRecompSirbraga: Port = {
+  schema: "port",
+  id: "silent-hill-origins-ps2-silent-hill-origins-recomp-sirbraga",
+  title: "Silent Hill: Origins (PS2) — silent-hill-origins-recomp (SirBraga)",
+  game: "Silent Hill: Origins",
+  developers: ["SirBraga"],
+  publisher: "Konami",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0-windows", date: "2026-10-17" },
+  sources: ["https://github.com/SirBraga/silent-hill-origins-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Silent Hill: Origins is a 2007 action-adventure video game published by Konami for PlayStation Portable.",
+  summaryEs: "Silent Hill: Origins es un videojuego de acción y aventura de 2007 publicado por Konami para PlayStation Portable.",
+  notes: "Fan-made source port of Silent Hill: Origins. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Silent Hill: Origins. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Silent%20Hill%20-%20Origins%20(Asia)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill: Origins (box art)",
+    credit: "libretro",
+  },
+};

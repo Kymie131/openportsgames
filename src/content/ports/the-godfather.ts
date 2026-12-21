@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theGodfather: Port = {
+  schema: "port",
+  id: "the-godfather",
+  title: "The Godfather",
+  game: "The Godfather",
+  developers: ["Neo-Recomp"],
+  publisher: "Electronic Arts",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0-alpha.2", date: "2026-12-14" },
+  sources: ["https://github.com/Neo-Recomp/The-Godfather-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "The Godfather is a 2006 action-adventure video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "The Godfather es un videojuego de acción y aventura de 2006 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made source port of The Godfather. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Godfather. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-godfather.svg",
+    alt: "The Godfather (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

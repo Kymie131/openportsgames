@@ -14,7 +14,7 @@ export const lostParadiseNative: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9.2", date: "2026-12-12" },
+  release: { version: "1.9.3", date: "2026-12-18" },
   sources: ["https://github.com/Fwha/Lost-Paradise"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const lollipopChainsawRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.25", date: "2026-12-11" },
+  release: { version: "0.1.26", date: "2026-12-19" },
   sources: ["https://github.com/kxrxh/lollipop-chainsaw-recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

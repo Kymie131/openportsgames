@@ -19,8 +19,8 @@ export const conkerLiveRecompiled: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.0",
-    "date": "2026-12-10"
+    "version": "1.1.0",
+    "date": "2026-12-18"
   },
   "sources": [
     "https://github.com/cdetv/conker-live-recompiled"

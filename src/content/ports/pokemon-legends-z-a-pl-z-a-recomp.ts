@@ -14,7 +14,7 @@ export const pokemonLegendsZAPlZARecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.1", date: "2026-11-22" },
+  release: { version: "1.4.0", date: "2026-12-19" },
   sources: ["https://github.com/MrWifi1143/ZA-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

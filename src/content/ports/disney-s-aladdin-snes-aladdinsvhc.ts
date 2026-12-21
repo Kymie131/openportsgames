@@ -14,7 +14,7 @@ export const disneySAladdinSnesAladdinsvhc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.04", date: "2026-12-01" },
+  release: { version: "1.06", date: "2026-12-16" },
   sources: ["https://github.com/jeff-strutb/aladdinsvhc"],
   license: { spdx: "CC0-1.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const donkeyKongCountry3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-12-04" },
+  release: { version: "0.2.4", date: "2026-12-19" },
   sources: ["https://github.com/mpolizel/DK3SNESRecomp"],
   license: { spdx: "MIT" },
   verified: false,

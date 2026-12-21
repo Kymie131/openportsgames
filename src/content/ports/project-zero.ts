@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectZero: Port = {
+  schema: "port",
+  id: "project-zero",
+  title: "Project Zero",
+  game: "F-Zero GX",
+  developers: ["FZGX-Project"],
+  publisher: "Nintendo",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-16" },
+  sources: ["https://github.com/FZGX-Project/Project-Zero"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["GameCube"],
+  summary: "F-Zero GX is a 2003 racing video game published by Nintendo for GameCube.",
+  summaryEs: "F-Zero GX es un videojuego de carreras de 2003 publicado por Nintendo para GameCube.",
+  notes: "Fan-made source port of F-Zero GX. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de F-Zero GX. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/F-Zero%20GX%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "F-Zero GX (box art)",
+    credit: "libretro",
+  },
+};

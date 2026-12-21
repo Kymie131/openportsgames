@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theDarknessThedarknessreborn: Port = {
+  schema: "port",
+  id: "the-darkness-thedarknessreborn",
+  title: "The Darkness (TheDarknessReborn)",
+  game: "The Darkness",
+  developers: ["birabittoh"],
+  publisher: "2K Games",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-07-30" },
+  sources: ["https://github.com/birabittoh/TheDarknessReborn"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "The Darkness is a 2007 shooter video game published by 2K Games for Xbox 360.",
+  summaryEs: "The Darkness es un videojuego de disparos de 2007 publicado por 2K Games para Xbox 360.",
+  notes: "Fan-made source port of The Darkness. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Darkness. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/the-darkness.svg",
+    alt: "The Darkness (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

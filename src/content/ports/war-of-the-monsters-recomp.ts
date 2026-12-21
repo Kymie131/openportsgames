@@ -14,7 +14,7 @@ export const warOfTheMonstersRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.3.0", date: "2026-11-17" },
+  release: { version: "0.4.1", date: "2026-12-19" },
   sources: ["https://github.com/yanm1103/War_of_the_Monsters_recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

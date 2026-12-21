@@ -14,7 +14,7 @@ export const marioPartySuperstarsSuperstarsrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.3", date: "2026-12-14" },
+  release: { version: "0.7.0", date: "2026-12-20" },
   sources: ["https://github.com/Buguinha0202/SuperstarsRecomp"],
   license: { spdx: "MIT" },
   verified: false,

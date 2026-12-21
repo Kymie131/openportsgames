@@ -14,7 +14,7 @@ export const daytonaUsaDaytonaUsaRexglueRecompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.7", date: "2026-12-13" },
+  release: { version: "1.2.15", date: "2026-12-20" },
   sources: ["https://github.com/springah/daytona_recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

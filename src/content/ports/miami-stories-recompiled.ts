@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const miamiStoriesRecompiled: Port = {
+  schema: "port",
+  id: "miami-stories-recompiled",
+  title: "Miami Stories Recompiled",
+  game: "Grand Theft Auto: Vice City Stories",
+  developers: ["Minty1804"],
+  publisher: "Rockstar Games",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "open-world",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.0", date: "2026-12-14" },
+  sources: ["https://github.com/Minty1804/miami-stories-recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Grand Theft Auto: Vice City Stories is a 2006 open-world video game published by Rockstar Games for PlayStation 2.",
+  summaryEs: "Grand Theft Auto: Vice City Stories es un videojuego de mundo abierto de 2006 publicado por Rockstar Games para PlayStation 2.",
+  notes: "Fan-made source port of Grand Theft Auto: Vice City Stories. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto: Vice City Stories. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Vice%20City%20Stories%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Grand Theft Auto: Vice City Stories (box art)",
+    credit: "libretro",
+  },
+};

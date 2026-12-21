@@ -14,7 +14,7 @@ export const finalFantasyViiiFf8recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.21", date: "2026-12-14" },
+  release: { version: "0.4.28", date: "2026-12-20" },
   sources: ["https://github.com/bhuiyah/ff8-recomp-android"],
   license: { spdx: "GPL-3.0" },
   verified: false,

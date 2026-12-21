@@ -14,7 +14,7 @@ export const castlevaniaCurseOfDarknessXbeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.16.0", date: "2026-12-14" },
+  release: { version: "1.19.1", date: "2026-12-18" },
   sources: ["https://github.com/jmafort/CastlevaniaCOD-PC"],
   license: { spdx: "GPL-2.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const marvelUltimateAlliance3TheBlackOrderMua3Native: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.8", date: "2026-12-13" },
+  release: { version: "0.4.12", date: "2026-12-17" },
   sources: ["https://github.com/KaikoClanworth1/mua3-native"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

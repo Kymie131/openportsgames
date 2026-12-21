@@ -14,7 +14,7 @@ export const orbitalsOrbitalsPs5Port: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ps5"],
   status: "beta",
-  release: { version: "0.2.6-ps5", date: "2026-12-13" },
+  release: { version: "0.3.1-ps5", date: "2026-12-19" },
   sources: ["https://github.com/Cloudiny/orb-ps5-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

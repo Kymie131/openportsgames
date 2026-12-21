@@ -14,7 +14,7 @@ export const superMario3dWorldBowserSFury3dnewworld: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.5", date: "2026-12-13" },
+  release: { version: "1.4.0", date: "2026-12-19" },
   sources: ["https://github.com/gminustwo/3dnew-world"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const newSuperPaperBrosSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.5.4", date: "2026-12-10" },
+  release: { version: "0.5.5", date: "2026-12-16" },
   sources: ["https://github.com/Eladerino/spm-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

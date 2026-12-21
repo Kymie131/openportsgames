@@ -14,7 +14,7 @@ export const smm2recompSmm2recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.24", date: "2026-12-15" },
+  release: { version: "0.8.1", date: "2026-12-20" },
   sources: ["https://github.com/smm2recomp/smm2recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

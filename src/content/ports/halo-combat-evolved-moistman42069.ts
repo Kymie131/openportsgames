@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const haloCombatEvolvedMoistman42069: Port = {
+  schema: "port",
+  id: "halo-combat-evolved-moistman42069",
+  title: "Halo: Combat Evolved (moistman42069)",
+  game: "Halo: Combat Evolved",
+  developers: ["moistman42069"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","android"],
+  status: "beta",
+  release: { version: "1.0.41", date: "2026-10-23" },
+  sources: ["https://github.com/MeWhenINameMyself/HaloCE-DecompRemix-VR-PC-Android"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "Halo: Combat Evolved is a 2001 shooter video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Halo: Combat Evolved es un videojuego de disparos de 2001 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Halo: Combat Evolved. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Halo: Combat Evolved. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Halo%20-%20Combat%20Evolved%20(Asia)%20(En,Zh).png",
+    alt: "Halo: Combat Evolved (box art)",
+    credit: "libretro",
+  },
+};

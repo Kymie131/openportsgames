@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sengokuBasara2HeroesPcPort: Port = {
+  schema: "port",
+  id: "sengoku-basara-2-heroes-pc-port",
+  title: "Sengoku Basara 2 Heroes PC Port",
+  game: "Sengoku Basara 2 Heroes",
+  developers: ["krixsan"],
+  publisher: "Nintendo",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.2", date: "2026-12-20" },
+  sources: ["https://github.com/krixsan/Sengoku-Basara-2-Heroes-Port-PC"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Sengoku Basara 2 Heroes is a 2007 action-adventure video game published by Nintendo for PlayStation 2.",
+  summaryEs: "Sengoku Basara 2 Heroes es un videojuego de acción y aventura de 2007 publicado por Nintendo para PlayStation 2.",
+  notes: "Fan-made source port of Sengoku Basara 2 Heroes. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sengoku Basara 2 Heroes. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sengoku%20Basara%202%20-%20Heroes%20(Japan).png",
+    alt: "Sengoku Basara 2 Heroes (box art)",
+    credit: "libretro",
+  },
+};

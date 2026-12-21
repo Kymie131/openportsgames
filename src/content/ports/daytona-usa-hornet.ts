@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const daytonaUsaHornet: Port = {
+  schema: "port",
+  id: "daytona-usa-hornet",
+  title: "Daytona USA (Hornet)",
+  game: "Daytona USA",
+  developers: ["danisandoval"],
+  publisher: "Sega",
+  originalYear: 1994,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.2", date: "2026-12-18" },
+  sources: ["https://github.com/danisandoval/Hornet"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Sega Saturn"],
+  summary: "Daytona USA is a 1994 racing video game published by Sega for Sega Saturn.",
+  summaryEs: "Daytona USA es un videojuego de carreras de 1994 publicado por Sega para Sega Saturn.",
+  notes: "Fan-made source port of Daytona USA. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Daytona USA. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Boxarts/Daytona%20USA%20(Europe)%20(1S).png",
+    alt: "Daytona USA (box art)",
+    credit: "libretro",
+  },
+};

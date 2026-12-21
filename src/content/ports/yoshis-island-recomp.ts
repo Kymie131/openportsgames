@@ -19,8 +19,8 @@ export const yoshisIslandRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.2.6",
-    "date": "2026-12-14"
+    "version": "0.2.8",
+    "date": "2026-12-19"
   },
   "sources": [
     "https://github.com/mpolizel/SMW2Recomp"

@@ -14,7 +14,7 @@ export const ridgeRacer7QilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.16.2", date: "2026-12-14" },
+  release: { version: "0.17.6", date: "2026-12-20" },
   sources: ["https://github.com/Qilin1066/RidgeRacer7--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

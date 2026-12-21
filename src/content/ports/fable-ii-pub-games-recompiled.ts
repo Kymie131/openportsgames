@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fableIiPubGamesRecompiled: Port = {
+  schema: "port",
+  id: "fable-ii-pub-games-recompiled",
+  title: "Fable II Pub Games Recompiled",
+  game: "Fable II Pub Games",
+  developers: ["Uplinkpro"],
+  publisher: "Unknown",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-18" },
+  sources: ["https://github.com/Uplinkpro/fable2-pub-games-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Fable II Pub Games is a 2008 action-adventure video game published by Unknown for Xbox 360.",
+  summaryEs: "Fable II Pub Games es un videojuego de acción y aventura de 2008 publicado por Unknown para Xbox 360.",
+  notes: "Fan-made source port of Fable II Pub Games. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Fable II Pub Games. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cf/Fablepubgamescover.jpg",
+    alt: "Fable II Pub Games (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -14,7 +14,7 @@ export const metalGearSolidTheTwinSnakesTwinSnakesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.3", date: "2026-12-13" },
+  release: { version: "1.1.4", date: "2026-12-19" },
   sources: ["https://github.com/gminustwo/mgs-snakes"],
   license: { spdx: "MIT" },
   verified: false,

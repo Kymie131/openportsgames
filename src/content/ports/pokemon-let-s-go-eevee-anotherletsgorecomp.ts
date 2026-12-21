@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonLetSGoEeveeAnotherletsgorecomp: Port = {
+  schema: "port",
+  id: "pokemon-let-s-go-eevee-anotherletsgorecomp",
+  title: "Pokémon: Let's Go, Eevee! (AnotherLetsGoRecomp)",
+  game: "Pokémon: Let's Go, Eevee!",
+  developers: ["WeslieDE"],
+  publisher: "The Pokémon Company",
+  originalYear: 2018,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.8.0", date: "2026-12-18" },
+  sources: ["https://github.com/WeslieDE/AnotherLetsGoRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon: Let's Go, Eevee! is a 2018 role-playing video game published by The Pokémon Company for Nintendo Switch.",
+  summaryEs: "Pokémon: Let's Go, Eevee! es un videojuego de rol de 2018 publicado por The Pokémon Company para Nintendo Switch.",
+  notes: "Fan-made source port of Pokémon: Let's Go, Eevee!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon: Let's Go, Eevee!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/pokemon-let-s-go-eevee.svg",
+    alt: "Pokémon: Let's Go, Eevee! (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

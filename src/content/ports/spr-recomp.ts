@@ -14,7 +14,7 @@ export const sprRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.3.0", date: "2026-12-11" },
+  release: { version: "0.3.1", date: "2026-12-17" },
   sources: ["https://github.com/Elie-0066/SPR-Recomp-Project"],
   license: { spdx: "GPL-3.0" },
   verified: false,

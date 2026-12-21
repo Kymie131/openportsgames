@@ -14,7 +14,7 @@ export const theKingOfFightersXiiTypex2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "android", "macos", "linux"],
   status: "beta",
-  release: { version: "0.9.4", date: "2026-12-14" },
+  release: { version: "0.10.1", date: "2026-12-19" },
   sources: ["https://github.com/PabloVSouza/typex2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

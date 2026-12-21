@@ -14,7 +14,7 @@ export const theLegendOfZeldaEchoesOfWisdomTrirod: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-12-02" },
+  release: { version: "0.5.3", date: "2026-12-18" },
   sources: ["https://github.com/Azrapha3l/trirod"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

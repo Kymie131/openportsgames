@@ -14,7 +14,7 @@ export const dragonBallRagingBlast2PcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.15", date: "2026-12-05" },
+  release: { version: "1.0.17", date: "2026-12-18" },
   sources: ["https://github.com/Castlesea/rb2-pc-port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

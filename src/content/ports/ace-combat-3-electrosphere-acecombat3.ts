@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aceCombat3ElectrosphereAcecombat3: Port = {
+  schema: "port",
+  id: "ace-combat-3-electrosphere-acecombat3",
+  title: "Ace Combat 3: Electrosphere (AceCombat3)",
+  game: "Ace Combat 3: Electrosphere",
+  developers: ["TheRealityBin"],
+  publisher: "Namco",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.1-beta1.1", date: "2026-12-13" },
+  sources: ["https://github.com/TheRealityBin/AceCombat3"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Ace Combat 3: Electrosphere is a 1999 shooter video game published by Namco for PlayStation.",
+  summaryEs: "Ace Combat 3: Electrosphere es un videojuego de disparos de 1999 publicado por Namco para PlayStation.",
+  notes: "Fan-made source port of Ace Combat 3: Electrosphere. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ace Combat 3: Electrosphere. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Ace%20Combat%203%20-%20Electrosphere%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Ace Combat 3: Electrosphere (box art)",
+    credit: "libretro",
+  },
+};

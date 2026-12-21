@@ -14,7 +14,7 @@ export const spooky098529ItcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.7", date: "2026-12-14" },
+  release: { version: "0.9.10", date: "2026-12-19" },
   sources: ["https://github.com/Spooky098529/ITC-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const peggle2Tacitts: Port = {
+  schema: "port",
+  id: "peggle-2-tacitts",
+  title: "Peggle 2 (Tacitts)",
+  game: "Peggle 2",
+  developers: ["Tacitts"],
+  publisher: "Electronic Arts",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.1", date: "2026-12-20" },
+  sources: ["https://github.com/Tacitts/Peggle2Recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Peggle 2 is a 2013 puzzle video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Peggle 2 es un videojuego de puzles de 2013 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made source port of Peggle 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Peggle 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/peggle-2.svg",
+    alt: "Peggle 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

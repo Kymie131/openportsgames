@@ -14,7 +14,7 @@ export const tatsunokoVsCapcomUltimateAllStarsTvcStars: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.1", date: "2026-12-15" },
+  release: { version: "0.5.2", date: "2026-12-16" },
   sources: ["https://github.com/kensaiken/TvC-Stars"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

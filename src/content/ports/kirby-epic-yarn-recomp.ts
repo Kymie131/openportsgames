@@ -14,7 +14,7 @@ export const kirbyEpicYarnRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["linux", "windows"],
   status: "alpha",
-  release: { version: "0.2.8", date: "2026-12-02" },
+  release: { version: "0.2.9", date: "2026-12-17" },
   sources: ["https://github.com/RivierGrullon/kirby-epic-yarn-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

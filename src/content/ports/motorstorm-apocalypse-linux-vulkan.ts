@@ -14,7 +14,7 @@ export const motorstormApocalypseLinuxVulkan: Port = {
   originalGameLicense: "proprietary",
   platforms: ["linux"],
   status: "beta",
-  release: { version: "0.3.1", date: "2026-11-29" },
+  release: { version: "0.3.3", date: "2026-12-17" },
   sources: ["https://github.com/millennium-h4x0r/motorstorm-apocalypse-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

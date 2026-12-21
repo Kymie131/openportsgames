@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shadowOfTheColossusSotcRecomps2: Port = {
+  schema: "port",
+  id: "shadow-of-the-colossus-sotc-recomps2",
+  title: "Shadow of the Colossus (SOTC Recomps2)",
+  game: "Shadow of the Colossus",
+  developers: ["iamchuck504"],
+  publisher: "Sony Interactive Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.12", date: "2026-12-13" },
+  sources: ["https://github.com/iamchuck504/SOTC-Recomps2"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Shadow of the Colossus is a 2005 action-adventure video game published by Sony Interactive Entertainment for PlayStation 2.",
+  summaryEs: "Shadow of the Colossus es un videojuego de acción y aventura de 2005 publicado por Sony Interactive Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Shadow of the Colossus. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Shadow of the Colossus. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shadow%20of%20the%20Colossus%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Shadow of the Colossus (box art)",
+    credit: "libretro",
+  },
+};

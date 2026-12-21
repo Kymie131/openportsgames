@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jetSetRadioFutureJet2: Port = {
+  schema: "port",
+  id: "jet-set-radio-future-jet2",
+  title: "Jet Set Radio Future (Jet2)",
+  game: "Jet Set Radio Future",
+  developers: ["2Jet2Set"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.18", date: "2026-12-21" },
+  sources: ["https://github.com/2Jet2Set/Jet2"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "Jet Set Radio Future is a 2002 action-adventure video game published by Sega for Xbox.",
+  summaryEs: "Jet Set Radio Future es un videojuego de acción y aventura de 2002 publicado por Sega para Xbox.",
+  notes: "Fan-made source port of Jet Set Radio Future. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Jet Set Radio Future. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7a/JetSetRadioFuturebox.jpg",
+    alt: "Jet Set Radio Future (box art)",
+    credit: "Wikipedia",
+  },
+};

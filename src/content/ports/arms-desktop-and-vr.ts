@@ -14,7 +14,7 @@ export const armsDesktopAndVr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","switch"],
   status: "beta",
-  release: { version: "1.1.1", date: "2026-12-10" },
+  release: { version: "1.2.0", date: "2026-12-19" },
   sources: ["https://github.com/ShawnGengar/arms-vr"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

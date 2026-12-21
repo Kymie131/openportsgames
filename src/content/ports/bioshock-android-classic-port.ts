@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bioshockAndroidClassicPort: Port = {
+  schema: "port",
+  id: "bioshock-android-classic-port",
+  title: "BioShock (Android Classic Port)",
+  game: "BioShock",
+  developers: ["phys-winner"],
+  publisher: "2K Games",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "alpha",
+  release: { version: "1.0-release", date: "2026-12-13" },
+  sources: ["https://github.com/phys-winner/pc_decomp_bs1"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360","PlayStation 3","Windows"],
+  summary: "BioShock is a 2007 shooter video game published by 2K Games for Xbox 360, PlayStation 3, Windows.",
+  summaryEs: "BioShock es un videojuego de disparos de 2007 publicado por 2K Games para Xbox 360, PlayStation 3, Windows.",
+  notes: "Fan-made recompilation of BioShock. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de BioShock. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6d/BioShock_cover.jpg",
+    alt: "BioShock (box art)",
+    credit: "Wikipedia",
+  },
+};

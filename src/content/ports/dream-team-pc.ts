@@ -14,7 +14,7 @@ export const dreamTeamPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-12-13" },
+  release: { version: "0.5.3", date: "2026-12-19" },
   sources: ["https://github.com/meandmydawgcoco-collab/dream-team-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const godHandNativeAndroidRecompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "2.3", date: "2026-11-27" },
+  release: { version: "2.3.1", date: "2026-12-18" },
   sources: ["https://github.com/owaissseeee/godhand-android-port"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

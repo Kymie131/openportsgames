@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const manhuntPc: Port = {
+  schema: "port",
+  id: "manhunt-pc",
+  title: "Manhunt PC",
+  game: "Manhunt",
+  developers: ["meandmydawgcoco-collab"],
+  publisher: "Rockstar Games",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-19" },
+  sources: ["https://github.com/meandmydawgcoco-collab/manhunt-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "Manhunt is a 2003 action-adventure video game published by Rockstar Games for Xbox.",
+  summaryEs: "Manhunt es un videojuego de acción y aventura de 2003 publicado por Rockstar Games para Xbox.",
+  notes: "Fan-made source port of Manhunt. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Manhunt. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Manhunt%20(USA).png",
+    alt: "Manhunt (box art)",
+    credit: "libretro",
+  },
+};

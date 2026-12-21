@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const twistedMetalNativetm: Port = {
+  schema: "port",
+  id: "twisted-metal-nativetm",
+  title: "Twisted Metal (NativeTM)",
+  game: "Twisted Metal",
+  developers: ["7v0biscuit"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3", date: "2026-12-21" },
+  sources: ["https://github.com/7v0biscuit/NativeTM"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Twisted Metal is a 1995 action-adventure video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Twisted Metal es un videojuego de acción y aventura de 1995 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made source port of Twisted Metal. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Twisted Metal. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Twisted%20Metal%20(Europe).png",
+    alt: "Twisted Metal (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const roadRashJailbreakDecomp: Port = {
+  schema: "port",
+  id: "road-rash-jailbreak-decomp",
+  title: "Road Rash Jailbreak Decomp",
+  game: "Road Rash: Jailbreak",
+  developers: ["toxicUnicorn"],
+  publisher: "Electronic Arts",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.6.1-beta", date: "2026-12-20" },
+  sources: ["https://github.com/toxicUnicorn/roadrash-jailbreak-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Road Rash: Jailbreak is a 2000 racing video game published by Electronic Arts for PlayStation.",
+  summaryEs: "Road Rash: Jailbreak es un videojuego de carreras de 2000 publicado por Electronic Arts para PlayStation.",
+  notes: "Fan-made source port of Road Rash: Jailbreak. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Road Rash: Jailbreak. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Road%20Rash%20-%20Jailbreak%20(Europe)%20(En,Fr,De).png",
+    alt: "Road Rash: Jailbreak (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const yakuzaDeadSoulsRecompIvanbarbosafilho: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-12-09" },
+  release: { version: "0.3.3", date: "2026-12-19" },
   sources: ["https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

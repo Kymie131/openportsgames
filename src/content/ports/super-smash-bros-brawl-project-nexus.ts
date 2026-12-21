@@ -14,7 +14,7 @@ export const superSmashBrosBrawlProjectNexus: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.22", date: "2026-12-02" },
+  release: { version: "0.1.24", date: "2026-12-19" },
   sources: ["https://github.com/760hdz-creator/Project-Nexus"],
   license: { spdx: "GPL-3.0" },
   verified: false,

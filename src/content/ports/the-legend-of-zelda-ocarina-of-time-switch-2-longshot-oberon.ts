@@ -14,7 +14,7 @@ export const theLegendOfZeldaOcarinaOfTimeSwitch2LongshotOberon: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "3.3.0-bugfix", date: "2026-12-14" },
+  release: { version: "4.0.0", date: "2026-12-17" },
   sources: ["https://github.com/rimidalv333/longshot-oberon"],
   license: { spdx: "GPL-3.0" },
   verified: false,

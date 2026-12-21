@@ -14,7 +14,7 @@ export const fable3: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.3", date: "2026-12-08" },
+  release: { version: "0.8.6", date: "2026-12-17" },
   sources: ["https://github.com/Damprelli/Fabula-III"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

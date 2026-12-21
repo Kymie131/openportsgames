@@ -14,7 +14,7 @@ export const gravityRush2Gr2port: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.23", date: "2026-12-15" },
+  release: { version: "1.24", date: "2026-12-20" },
   sources: ["https://github.com/junminlee2004/GR2port"],
   license: { spdx: "GPL-2.0" },
   verified: false,

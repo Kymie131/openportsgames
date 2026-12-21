@@ -14,7 +14,7 @@ export const ssx2012Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.2.0", date: "2026-12-15" },
+  release: { version: "2.2.2", date: "2026-12-19" },
   sources: ["https://github.com/AmarilloNL/ssx-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

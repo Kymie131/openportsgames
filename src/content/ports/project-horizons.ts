@@ -14,7 +14,7 @@ export const projectHorizons: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","switch"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-12-11" },
+  release: { version: "1.2.0", date: "2026-12-20" },
   sources: ["https://github.com/ProjectHorizons/Horizons"],
   license: { spdx: "MIT" },
   verified: false,

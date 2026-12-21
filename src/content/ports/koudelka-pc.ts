@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const koudelkaPc: Port = {
+  schema: "port",
+  id: "koudelka-pc",
+  title: "Koudelka PC",
+  game: "Koudelka",
+  developers: ["Cho1409"],
+  publisher: "Infogrames",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-16" },
+  sources: ["https://github.com/Cho1409/koudelka-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Koudelka is a 1999 role-playing video game published by Infogrames for PlayStation.",
+  summaryEs: "Koudelka es un videojuego de rol de 1999 publicado por Infogrames para PlayStation.",
+  notes: "Fan-made source port of Koudelka. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Koudelka. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Koudelka%20(Europe)%20(Disc%201).png",
+    alt: "Koudelka (box art)",
+    credit: "libretro",
+  },
+};

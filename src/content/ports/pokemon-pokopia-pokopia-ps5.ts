@@ -14,7 +14,7 @@ export const pokemonPokopiaPokopiaPs5: Port = {
   originalGameLicense: "proprietary",
   platforms: ["ps5"],
   status: "beta",
-  release: { version: "1.4.0", date: "2026-12-15" },
+  release: { version: "1.4.1", date: "2026-12-17" },
   sources: ["https://github.com/CallMeBrado/Pokopia-PS5-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

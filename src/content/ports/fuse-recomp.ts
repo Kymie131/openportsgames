@@ -14,7 +14,7 @@ export const fuseRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.8", date: "2026-12-08" },
+  release: { version: "1.9", date: "2026-12-16" },
   sources: ["https://github.com/nikolaygorb/FuseRecomp"],
   license: { spdx: "MIT" },
   verified: false,

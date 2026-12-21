@@ -13,7 +13,7 @@ export const shipOfHarkinian: Port = {
   openSource: true,
   platforms: ["windows", "linux", "macos", "android"],
   status: "stable",
-  release: { version: "9.3.2", date: "2026-12-07" },
+  release: { version: "9.3.3", date: "2026-12-19" },
   sources: ["https://github.com/HarbourMasters/Shipwright"],
   website: "https://www.harbourmasters.org/game/ship-of-harkinian",
   docs: "https://www.shipofharkinian.com/",

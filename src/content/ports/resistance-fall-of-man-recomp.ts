@@ -14,7 +14,7 @@ export const resistanceFallOfManRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.98", date: "2026-12-16" },
+  release: { version: "0.99", date: "2026-12-17" },
   sources: ["https://github.com/Psyykosis/Resistance-Fall-of-Man-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

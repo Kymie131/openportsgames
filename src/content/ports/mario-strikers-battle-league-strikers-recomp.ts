@@ -14,7 +14,7 @@ export const marioStrikersBattleLeagueStrikersRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.3", date: "2026-11-26" },
+  release: { version: "0.3.0", date: "2026-12-16" },
   sources: ["https://github.com/MTG9T4/strikers-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

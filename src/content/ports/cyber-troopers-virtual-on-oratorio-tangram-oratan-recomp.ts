@@ -14,7 +14,7 @@ export const cyberTroopersVirtualOnOratorioTangramOratanRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.1", date: "2026-11-15" },
+  release: { version: "0.4.2", date: "2026-12-18" },
   sources: ["https://github.com/kitaaaaaa/Oratan-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

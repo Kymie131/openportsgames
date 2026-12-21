@@ -21,8 +21,8 @@ export const phantasyStarIvRecomp: Port = {
   ],
   "status": "alpha",
   "release": {
-    "version": "0.9.0-beta",
-    "date": "2026-12-05"
+    "version": "0.9.1-beta",
+    "date": "2026-12-20"
   },
   "sources": [
     "https://github.com/MotaviaWorks/PSIVRecomp"

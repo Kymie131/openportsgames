@@ -14,7 +14,7 @@ export const dragonBallZInfiniteWorld: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1", date: "2026-12-09" },
+  release: { version: "1.2", date: "2026-12-16" },
   sources: ["https://github.com/aynthor-recomps/dragon-ball-z-infinite-world"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

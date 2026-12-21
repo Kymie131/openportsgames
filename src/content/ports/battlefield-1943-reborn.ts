@@ -14,7 +14,7 @@ export const battlefield1943Reborn: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.8.11", date: "2026-12-15" },
+  release: { version: "0.4.8.12", date: "2026-12-18" },
   sources: ["https://github.com/TekRantGaming/Battlefield-1943-Reborn"],
   license: { spdx: "GPL-3.0" },
   verified: false,

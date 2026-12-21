@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaSpiritTracksStPcRecomp: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-spirit-tracks-st-pc-recomp",
+  title: "The Legend of Zelda: Spirit Tracks (ST PC Recomp)",
+  game: "The Legend of Zelda: Spirit Tracks",
+  developers: ["LinkFarore"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.6", date: "2026-12-20" },
+  sources: ["https://github.com/LinkFarore/ST-PC-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo DS"],
+  summary: "The Legend of Zelda: Spirit Tracks is a 2009 action-adventure video game published by Nintendo for Nintendo DS.",
+  summaryEs: "The Legend of Zelda: Spirit Tracks es un videojuego de acción y aventura de 2009 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of The Legend of Zelda: Spirit Tracks. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Spirit Tracks. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/91/The_Legend_of_Zelda_Spirit_Tracks_box_art.jpg",
+    alt: "The Legend of Zelda: Spirit Tracks (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -14,7 +14,7 @@ export const residentEvil3NemesisRe3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.0", date: "2026-12-15" },
+  release: { version: "1.4.1", date: "2026-12-18" },
   sources: ["https://github.com/RetroWave64/re3-recomp"],
   license: { spdx: "MIT" },
   verified: false,

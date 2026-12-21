@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const resistanceFallOfManMiroslavdanutalexandruAlt: Port = {
+  schema: "port",
+  id: "resistance-fall-of-man-miroslavdanutalexandru-alt",
+  title: "Resistance: Fall of Man (miroslavdanutalexandru-alt)",
+  game: "Resistance: Fall of Man",
+  developers: ["miroslavdanutalexandru-alt"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.4-beta", date: "2026-12-15" },
+  sources: ["https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 3"],
+  summary: "Resistance: Fall of Man is a 2006 shooter video game published by Sony Computer Entertainment for PlayStation 3.",
+  summaryEs: "Resistance: Fall of Man es un videojuego de disparos de 2006 publicado por Sony Computer Entertainment para PlayStation 3.",
+  notes: "Fan-made recompilation of Resistance: Fall of Man. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Resistance: Fall of Man. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/resistance-fall-of-man.svg",
+    alt: "Resistance: Fall of Man (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

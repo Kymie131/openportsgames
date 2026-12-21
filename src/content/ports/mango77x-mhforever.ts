@@ -14,7 +14,7 @@ export const mango77xMhforever: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.17.1", date: "2026-12-14" },
+  release: { version: "0.19.0", date: "2026-12-20" },
   sources: ["https://github.com/Mango77x/MHForever"],
   license: { spdx: "GPL-3.0" },
   verified: false,

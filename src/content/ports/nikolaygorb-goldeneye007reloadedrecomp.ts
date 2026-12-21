@@ -14,7 +14,7 @@ export const nikolaygorbGoldeneye007reloadedrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.9", date: "2026-12-08" },
+  release: { version: "2.0", date: "2026-12-17" },
   sources: ["https://github.com/nikolaygorb/GoldenEye007ReloadedRecomp"],
   license: { spdx: "MIT" },
   verified: false,

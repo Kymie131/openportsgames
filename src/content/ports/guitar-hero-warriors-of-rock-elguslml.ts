@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guitarHeroWarriorsOfRockElguslml: Port = {
+  schema: "port",
+  id: "guitar-hero-warriors-of-rock-elguslml",
+  title: "Guitar Hero: Warriors of Rock (ElGuslml)",
+  game: "Guitar Hero: Warriors of Rock",
+  developers: ["ElGuslml"],
+  publisher: "Activision",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.0", date: "2026-12-18" },
+  sources: ["https://github.com/ElGuslml/GHWoR-Ultimate-Edition"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Guitar Hero: Warriors of Rock is a 2010 music video game published by Activision for Xbox 360.",
+  summaryEs: "Guitar Hero: Warriors of Rock es un videojuego de música de 2010 publicado por Activision para Xbox 360.",
+  notes: "Fan-made source port of Guitar Hero: Warriors of Rock. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Guitar Hero: Warriors of Rock. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bb/Guitar_Hero_Warriors_of_Rock_Game_Cover.jpg",
+    alt: "Guitar Hero: Warriors of Rock (box art)",
+    credit: "Wikipedia",
+  },
+};

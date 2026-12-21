@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterRancher2Mr23ds: Port = {
+  schema: "port",
+  id: "monster-rancher-2-mr23ds",
+  title: "Monster Rancher 2 (mr23ds)",
+  game: "Monster Rancher 2",
+  developers: ["randygil"],
+  publisher: "Tecmo",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-11" },
+  sources: ["https://github.com/randygil/mr23ds"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Monster Rancher 2 is a 1999 simulation video game published by Tecmo for PlayStation.",
+  summaryEs: "Monster Rancher 2 es un videojuego de simulación de 1999 publicado por Tecmo para PlayStation.",
+  notes: "Fan-made source port of Monster Rancher 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Monster Rancher 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Monster%20Rancher%202%20(USA).png",
+    alt: "Monster Rancher 2 (box art)",
+    credit: "libretro",
+  },
+};

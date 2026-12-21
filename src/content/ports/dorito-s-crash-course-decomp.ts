@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const doritoSCrashCourseDecomp: Port = {
+  schema: "port",
+  id: "dorito-s-crash-course-decomp",
+  title: "Dorito S Crash Course Decomp",
+  game: "Doritos Crash Course 2",
+  developers: ["trev82usa"],
+  publisher: "Microsoft Studios",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-01" },
+  sources: ["https://github.com/trev82usa/Dorito-s-Crash-Course-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Doritos Crash Course 2 is a 2013 platformer video game published by Microsoft Studios for Xbox 360.",
+  summaryEs: "Doritos Crash Course 2 es un videojuego de plataformas de 2013 publicado por Microsoft Studios para Xbox 360.",
+  notes: "Fan-made source port of Doritos Crash Course 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Doritos Crash Course 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/doritos-crash-course-2.svg",
+    alt: "Doritos Crash Course 2 (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

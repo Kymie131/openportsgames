@@ -14,7 +14,7 @@ export const dissidia012FinalFantasyDissidia012Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-12-13" },
+  release: { version: "1.2.3", date: "2026-12-19" },
   sources: ["https://github.com/LiinkPK/Dissidia012-PC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

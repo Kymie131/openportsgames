@@ -13,7 +13,7 @@ export const ogreBattle64Recomp: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.9.1", date: "2026-11-03" },
+  release: { version: "0.10.0", date: "2026-12-19" },
   sources: ["https://github.com/lfarroco/ogre-battle-64-recomp"],
   license: {
     spdx: "NOASSERTION",

@@ -14,7 +14,7 @@ export const mushihimesamaFutariRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "1.5.14", date: "2026-11-29" },
+  release: { version: "1.5.15", date: "2026-12-16" },
   sources: ["https://github.com/springah/futari_recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

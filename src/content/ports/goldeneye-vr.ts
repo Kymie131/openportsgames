@@ -14,7 +14,7 @@ export const goldeneyeVr: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.2", date: "2026-12-13" },
+  release: { version: "0.6.4", date: "2026-12-18" },
   sources: ["https://github.com/MrSco/goldeneye-vr"],
   license: { spdx: "MIT" },
   verified: false,

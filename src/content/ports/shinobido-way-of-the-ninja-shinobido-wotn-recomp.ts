@@ -14,7 +14,7 @@ export const shinobidoWayOfTheNinjaShinobidoWotnRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.7", date: "2026-12-07" },
+  release: { version: "0.1.10", date: "2026-12-18" },
   sources: ["https://github.com/TheBozos/Shinobido_WOTN_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

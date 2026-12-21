@@ -14,7 +14,7 @@ export const pokemonMysteryDungeonExplorersOfSkySkyrecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0-alpha", date: "2026-12-15" },
+  release: { version: "0.3.3-alpha", date: "2026-12-17" },
   sources: ["https://github.com/DarthMDev/pmd-sky-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

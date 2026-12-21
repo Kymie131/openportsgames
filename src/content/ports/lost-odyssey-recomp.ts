@@ -14,7 +14,7 @@ export const lostOdysseyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-11-25" },
+  release: { version: "1.2.3", date: "2026-12-20" },
   sources: ["https://github.com/freefrank/LostOdysseyRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

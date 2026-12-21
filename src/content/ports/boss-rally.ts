@@ -14,7 +14,7 @@ export const BossRally: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.02", date: "2026-12-04" },
+  release: { version: "1.04", date: "2026-12-19" },
   sources: ["https://github.com/jeff-strutb/brally"],
   license: { spdx: "NOASSERTION" },
   verified: false,

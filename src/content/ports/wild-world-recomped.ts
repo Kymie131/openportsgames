@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wildWorldRecomped: Port = {
+  schema: "port",
+  id: "wild-world-recomped",
+  title: "Wild World Recomped",
+  game: "Animal Crossing: Wild World",
+  developers: ["iAMstasiak"],
+  publisher: "Nintendo",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1", date: "2026-10-18" },
+  sources: ["https://github.com/iAMstasiak/Wild-World-Recomped"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo DS"],
+  summary: "Animal Crossing: Wild World is a 2005 simulation video game published by Nintendo for Nintendo DS.",
+  summaryEs: "Animal Crossing: Wild World es un videojuego de simulación de 2005 publicado por Nintendo para Nintendo DS.",
+  notes: "Fan-made source port of Animal Crossing: Wild World. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Animal Crossing: Wild World. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Animal%20Crossing%20-%20Wild%20World%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Animal Crossing: Wild World (box art)",
+    credit: "libretro",
+  },
+};

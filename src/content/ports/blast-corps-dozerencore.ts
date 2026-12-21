@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const blastCorpsDozerencore: Port = {
+  schema: "port",
+  id: "blast-corps-dozerencore",
+  title: "Blast Corps (DozerEncore)",
+  game: "Blast Corps",
+  developers: ["Doridian"],
+  publisher: "Nintendo",
+  originalYear: 1997,
+  portType: "decompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.12.0", date: "2026-12-19" },
+  sources: ["https://github.com/Doridian/DozerEncore"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Blast Corps is a 1997 action-adventure video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Blast Corps es un videojuego de acción y aventura de 1997 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made decompilation of Blast Corps. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Blast Corps. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Blast%20Corps%20(Europe)%20(En,De).png",
+    alt: "Blast Corps (box art)",
+    credit: "libretro",
+  },
+};

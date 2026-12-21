@@ -20,8 +20,8 @@ export const fightNightRound3Recomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.0.8",
-    "date": "2026-12-13"
+    "version": "1.0.9",
+    "date": "2026-12-16"
   },
   "sources": [
     "https://github.com/djultra64/Fight-Night-Round-3-Recomp"

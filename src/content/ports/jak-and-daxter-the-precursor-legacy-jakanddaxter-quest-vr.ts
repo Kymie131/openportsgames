@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jakAndDaxterThePrecursorLegacyJakanddaxterQuestVr: Port = {
+  schema: "port",
+  id: "jak-and-daxter-the-precursor-legacy-jakanddaxter-quest-vr",
+  title: "Jak and Daxter: The Precursor Legacy (JakAndDaxter Quest VR)",
+  game: "Jak and Daxter: The Precursor Legacy",
+  developers: ["moistman42069"],
+  publisher: "Naughty Dog",
+  originalYear: 2001,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-11-23" },
+  sources: ["https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Jak and Daxter: The Precursor Legacy is a 2001 platformer video game published by Naughty Dog for PlayStation 2.",
+  summaryEs: "Jak and Daxter: The Precursor Legacy es un videojuego de plataformas de 2001 publicado por Naughty Dog para PlayStation 2.",
+  notes: "Fan-made source port of Jak and Daxter: The Precursor Legacy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Jak and Daxter: The Precursor Legacy. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Jak%20and%20Daxter%20-%20The%20Precursor%20Legacy%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Jak and Daxter: The Precursor Legacy (box art)",
+    credit: "libretro",
+  },
+};

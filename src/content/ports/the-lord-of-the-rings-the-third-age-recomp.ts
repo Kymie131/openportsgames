@@ -14,7 +14,7 @@ export const theLordOfTheRingsTheThirdAgeRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.11", date: "2026-12-14" },
+  release: { version: "0.1.12", date: "2026-12-16" },
   sources: ["https://github.com/TheBozos/TLOTR_TTA_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const theLegendOfZeldaOcarinaOfTime3dSariaui: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-11-24" },
+  release: { version: "1.1.0", date: "2026-12-19" },
   sources: ["https://github.com/tgacquin/oot3d-sariaui"],
   license: { spdx: "GPL-2.0" },
   verified: false,

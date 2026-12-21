@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const falloutNewVegasAndroid: Port = {
+  schema: "port",
+  id: "fallout-new-vegas-android",
+  title: "Fallout: New Vegas (Android)",
+  game: "Fallout: New Vegas",
+  developers: ["ttom795"],
+  publisher: "Bethesda Softworks",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.10.7", date: "2026-12-19" },
+  sources: ["https://github.com/ttom795/Fallout_Android"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows","PlayStation 3","Xbox 360"],
+  summary: "Fallout: New Vegas is a 2010 role-playing video game published by Bethesda Softworks for Windows, PlayStation 3, Xbox 360.",
+  summaryEs: "Fallout: New Vegas es un videojuego de rol de 2010 publicado por Bethesda Softworks para Windows, PlayStation 3, Xbox 360.",
+  notes: "Fan-made recompilation of Fallout: New Vegas. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Fallout: New Vegas. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/commons/4/43/Free_depiction_of_the_Fallout_New_Vegas_Xbox_360_box_art_%28cropped%29.png",
+    alt: "Fallout: New Vegas (box art)",
+    credit: "Wikipedia",
+  },
+};

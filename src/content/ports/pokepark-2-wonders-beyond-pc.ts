@@ -14,7 +14,7 @@ export const pokepark2WondersBeyondPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "alpha",
-  release: { version: "0.8.0-alpha", date: "2026-12-13" },
+  release: { version: "0.8.1-alpha", date: "2026-12-19" },
   sources: ["https://github.com/eliasm4r/WondersBeyondRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

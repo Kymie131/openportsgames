@@ -14,7 +14,7 @@ export const harvestMoonBackToNatureHmbtnRefarmed: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.20", date: "2026-12-12" },
+  release: { version: "1.21", date: "2026-12-20" },
   sources: ["https://github.com/d4rksp4rt4n/HMBTN-ReFarmed"],
   license: { spdx: "MIT" },
   verified: false,

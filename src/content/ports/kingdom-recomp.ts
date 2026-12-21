@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kingdomRecomp: Port = {
+  schema: "port",
+  id: "kingdom-recomp",
+  title: "Kingdom Recomp",
+  game: "The Legend of Zelda: Tears of the Kingdom",
+  developers: ["aismor"],
+  publisher: "Nintendo",
+  originalYear: 2023,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.3.3-aismor", date: "2026-12-15" },
+  sources: ["https://github.com/aismor/kingdom-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Tears of the Kingdom is a 2023 action-adventure video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "The Legend of Zelda: Tears of the Kingdom es un videojuego de acción y aventura de 2023 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of The Legend of Zelda: Tears of the Kingdom. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Tears of the Kingdom. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+    alt: "The Legend of Zelda: Tears of the Kingdom (box art)",
+    credit: "Wikipedia",
+  },
+};

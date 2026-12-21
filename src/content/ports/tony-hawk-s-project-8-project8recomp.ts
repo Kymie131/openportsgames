@@ -14,7 +14,7 @@ export const tonyHawkSProject8Project8recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0-beta4", date: "2026-12-12" },
+  release: { version: "1.0.1", date: "2026-12-18" },
   sources: ["https://github.com/theokyr/Project8Native"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const theLegendOfZeldaTearsOfTheKingdomZonith: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-12-08" },
+  release: { version: "0.8.0", date: "2026-12-17" },
   sources: ["https://github.com/Dittobyte/Zonith"],
   license: { spdx: "MIT" },
   verified: false,

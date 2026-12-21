@@ -14,7 +14,7 @@ export const liftoffOrbitalsPcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.7.5", date: "2026-12-11" },
+  release: { version: "0.2.0", date: "2026-12-18" },
   sources: ["https://github.com/Dimi-Sama/OrbitalsPCRecomp"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const issDeluxeRecomp: Port = {
+  schema: "port",
+  id: "iss-deluxe-recomp",
+  title: "ISS Deluxe Recomp",
+  game: "International Superstar Soccer Deluxe",
+  developers: ["issdrecomp"],
+  publisher: "Konami",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.2", date: "2026-12-20" },
+  sources: ["https://github.com/issdrecomp/issdrecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "International Superstar Soccer Deluxe is a 1995 sports video game published by Konami for PlayStation.",
+  summaryEs: "International Superstar Soccer Deluxe es un videojuego de deportes de 1995 publicado por Konami para PlayStation.",
+  notes: "Fan-made source port of International Superstar Soccer Deluxe. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de International Superstar Soccer Deluxe. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/International%20Superstar%20Soccer%20Deluxe%20(Europe).png",
+    alt: "International Superstar Soccer Deluxe (box art)",
+    credit: "libretro",
+  },
+};

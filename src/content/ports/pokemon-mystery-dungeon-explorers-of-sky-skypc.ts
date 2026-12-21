@@ -14,7 +14,7 @@ export const pokemonMysteryDungeonExplorersOfSkySkypc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.9-4-alpha", date: "2026-12-11" },
+  release: { version: "0.6.9-5-alpha", date: "2026-12-17" },
   sources: ["https://github.com/AiODillen/SkyPC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

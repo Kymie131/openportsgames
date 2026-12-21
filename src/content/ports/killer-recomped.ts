@@ -14,7 +14,7 @@ export const killerRecomped: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-12-10" },
+  release: { version: "0.3.2", date: "2026-12-16" },
   sources: ["https://github.com/MatiasSeb/Killer-Recomped-Arcade"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

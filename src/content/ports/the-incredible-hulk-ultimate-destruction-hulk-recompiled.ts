@@ -14,7 +14,7 @@ export const theIncredibleHulkUltimateDestructionHulkRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.8", date: "2026-12-07" },
+  release: { version: "0.5.9", date: "2026-12-16" },
   sources: ["https://github.com/lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-"],
   license: { spdx: "MIT" },
   verified: false,

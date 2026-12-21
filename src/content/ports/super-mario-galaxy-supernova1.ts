@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const superMarioGalaxySupernova1: Port = {
+  schema: "port",
+  id: "super-mario-galaxy-supernova1",
+  title: "Super Mario Galaxy (SuperNova1)",
+  game: "Super Mario Galaxy",
+  developers: ["gminustwo"],
+  publisher: "Nintendo",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "0.0.3", date: "2026-12-17" },
+  sources: ["https://github.com/gminustwo/SuperNova1"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Super Mario Galaxy is a 2007 platformer video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Super Mario Galaxy es un videojuego de plataformas de 2007 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Super Mario Galaxy. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Super Mario Galaxy. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
+    alt: "Super Mario Galaxy (box art)",
+    credit: "Wikipedia",
+  },
+};

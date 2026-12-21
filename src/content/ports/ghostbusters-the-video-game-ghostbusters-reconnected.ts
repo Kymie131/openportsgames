@@ -14,7 +14,7 @@ export const ghostbustersTheVideoGameGhostbustersReconnected: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.7", date: "2026-12-13" },
+  release: { version: "1.1.8", date: "2026-12-16" },
   sources: ["https://github.com/mrnecromancer247/ghostbusters-reconnected"],
   license: { spdx: "GPL-3.0" },
   verified: false,

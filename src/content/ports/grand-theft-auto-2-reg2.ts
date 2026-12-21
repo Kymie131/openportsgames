@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAuto2Reg2: Port = {
+  schema: "port",
+  id: "grand-theft-auto-2-reg2",
+  title: "Grand Theft Auto 2 (reG2)",
+  game: "Grand Theft Auto 2",
+  developers: ["reG2-project"],
+  publisher: "Rockstar Games",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android","web"],
+  status: "beta",
+  release: { version: "0.10.0", date: "2026-12-13" },
+  sources: ["https://github.com/reG2-project/reG2"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation","Windows","Dreamcast"],
+  summary: "Grand Theft Auto 2 is a 1999 action-adventure video game published by Rockstar Games for PlayStation, Windows, Dreamcast.",
+  summaryEs: "Grand Theft Auto 2 es un videojuego de acción y aventura de 1999 publicado por Rockstar Games para PlayStation, Windows, Dreamcast.",
+  notes: "Fan-made source port of Grand Theft Auto 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Grand Theft Auto 2. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2e/GTA2_Box_art.jpg",
+    alt: "Grand Theft Auto 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

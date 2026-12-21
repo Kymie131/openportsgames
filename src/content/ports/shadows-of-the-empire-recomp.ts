@@ -14,7 +14,7 @@ export const shadowsOfTheEmpireRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.9", date: "2026-12-01" },
+  release: { version: "0.9.10", date: "2026-12-16" },
   sources: ["https://github.com/GTTeancum/SotE-Recomp"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,

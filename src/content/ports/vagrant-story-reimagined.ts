@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const vagrantStoryReimagined: Port = {
+  schema: "port",
+  id: "vagrant-story-reimagined",
+  title: "Vagrant Story Reimagined",
+  game: "Vagrant Story",
+  developers: ["HDRcade-TylerFreeman"],
+  publisher: "Square",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.3", date: "2026-12-16" },
+  sources: ["https://github.com/HDRcade-TylerFreeman/vagrant-story-reimagined"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Vagrant Story is a 2000 action-adventure video game published by Square for PlayStation.",
+  summaryEs: "Vagrant Story es un videojuego de acción y aventura de 2000 publicado por Square para PlayStation.",
+  notes: "Fan-made source port of Vagrant Story. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Vagrant Story. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Vagrant%20Story%20(Europe).png",
+    alt: "Vagrant Story (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaTheWindWakerHdWindfall: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-the-wind-waker-hd-windfall",
+  title: "The Legend of Zelda: The Wind Waker HD (Windfall)",
+  game: "The Legend of Zelda: The Wind Waker HD",
+  developers: ["odinong"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.1", date: "2026-10-30" },
+  sources: ["https://github.com/odinong/windfall"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Wii U"],
+  summary: "The Legend of Zelda: The Wind Waker HD is a 2013 action-adventure video game published by Nintendo for Wii U.",
+  summaryEs: "The Legend of Zelda: The Wind Waker HD es un videojuego de acción y aventura de 2013 publicado por Nintendo para Wii U.",
+  notes: "Fan-made source port of The Legend of Zelda: The Wind Waker HD. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: The Wind Waker HD. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/79/The_Legend_of_Zelda_The_Wind_Waker.jpg",
+    alt: "The Legend of Zelda: The Wind Waker HD (box art)",
+    credit: "Wikipedia",
+  },
+};

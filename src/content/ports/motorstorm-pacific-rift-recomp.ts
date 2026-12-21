@@ -14,7 +14,7 @@ export const motorstormPacificRiftRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.11", date: "2026-12-14" },
+  release: { version: "0.1.15", date: "2026-12-20" },
   sources: ["https://github.com/OddTrie/MotorstormPCificRift"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

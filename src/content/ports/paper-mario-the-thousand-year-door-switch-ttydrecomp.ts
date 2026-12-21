@@ -14,7 +14,7 @@ export const paperMarioTheThousandYearDoorSwitchTtydrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.6", date: "2026-12-15" },
+  release: { version: "0.0.7", date: "2026-12-20" },
   sources: ["https://github.com/gminustwo/ttydrecomp"],
   license: { spdx: "MIT" },
   verified: false,

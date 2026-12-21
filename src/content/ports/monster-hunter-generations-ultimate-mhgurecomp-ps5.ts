@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const monsterHunterGenerationsUltimateMhgurecompPs5: Port = {
+  schema: "port",
+  id: "monster-hunter-generations-ultimate-mhgurecomp-ps5",
+  title: "Monster Hunter Generations Ultimate (MHGURecomp PS5)",
+  game: "Monster Hunter Generations Ultimate",
+  developers: ["Fiqiri-Arifi"],
+  publisher: "Capcom",
+  originalYear: 2018,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch","ps5"],
+  status: "beta",
+  release: { version: "0.1.6", date: "2026-12-21" },
+  sources: ["https://github.com/Fiqiri-Arifi/MHGURecomp-PS5"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Monster Hunter Generations Ultimate is a 2018 action-adventure video game published by Capcom for Nintendo Switch.",
+  summaryEs: "Monster Hunter Generations Ultimate es un videojuego de acción y aventura de 2018 publicado por Capcom para Nintendo Switch.",
+  notes: "Fan-made source port of Monster Hunter Generations Ultimate. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Monster Hunter Generations Ultimate. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/monster-hunter-generations-ultimate.svg",
+    alt: "Monster Hunter Generations Ultimate (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -13,7 +13,7 @@ export const namcoSystem22DirtDash: Port = {
   openSource: true,
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.9.3", date: "2026-10-25" },
+  release: { version: "0.12.1", date: "2026-12-18" },
   sources: ["https://github.com/spacestate1/namco22-decompile"],
   license: { spdx: "MIT" },
   verified: true,

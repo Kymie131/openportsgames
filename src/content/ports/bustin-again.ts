@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bustinAgain: Port = {
+  schema: "port",
+  id: "bustin-again",
+  title: "Bustin' Again",
+  game: "The Sims: Bustin' Out",
+  developers: ["Knakvocht"],
+  publisher: "Unknown",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0-alpha.2", date: "2026-12-20" },
+  sources: ["https://github.com/Knakvocht/TheSims-BustinAgain"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Game Boy Advance"],
+  summary: "The Sims: Bustin' Out is a 2000 simulation video game published by Unknown for Game Boy Advance.",
+  summaryEs: "The Sims: Bustin' Out es un videojuego de simulación de 2000 publicado por Unknown para Game Boy Advance.",
+  notes: "Fan-made source port of The Sims: Bustin' Out. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Sims: Bustin' Out. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/37/Bustingoutbox.jpg",
+    alt: "The Sims: Bustin' Out (box art)",
+    credit: "Wikipedia",
+  },
+};

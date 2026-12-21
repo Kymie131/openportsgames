@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonLegendsArceusPokelaVictor: Port = {
+  schema: "port",
+  id: "pokemon-legends-arceus-pokela-victor",
+  title: "Pokémon Legends: Arceus (PokeLA Victor)",
+  game: "Pokémon Legends: Arceus",
+  developers: ["retropcp"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-14" },
+  sources: ["https://github.com/retropcp/PokeLA-Victor"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Legends: Arceus is a 2022 role-playing video game published by Nintendo for Nintendo Switch.",
+  summaryEs: "Pokémon Legends: Arceus es un videojuego de rol de 2022 publicado por Nintendo para Nintendo Switch.",
+  notes: "Fan-made source port of Pokémon Legends: Arceus. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Legends: Arceus. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
+    alt: "Pokémon Legends: Arceus (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -14,7 +14,7 @@ export const metroidOtherMOtherMRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.5", date: "2026-12-13" },
+  release: { version: "1.0.7", date: "2026-12-19" },
   sources: ["https://github.com/gminustwo/otherm-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

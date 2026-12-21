@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const redSkies: Port = {
+  schema: "port",
+  id: "red-skies",
+  title: "Red Skies",
+  game: "Crimson Skies: High Road to Revenge",
+  developers: ["ZENJWG"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.25.1", date: "2026-12-21" },
+  sources: ["https://github.com/ZENJWG/Red-Skies"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox"],
+  summary: "Crimson Skies: High Road to Revenge is a 2003 shooter video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Crimson Skies: High Road to Revenge es un videojuego de disparos de 2003 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made source port of Crimson Skies: High Road to Revenge. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crimson Skies: High Road to Revenge. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Crimson%20Skies%20-%20High%20Road%20to%20Revenge%20(USA)%20(En,Fr,De,Zh,Ko).png",
+    alt: "Crimson Skies: High Road to Revenge (box art)",
+    credit: "libretro",
+  },
+};

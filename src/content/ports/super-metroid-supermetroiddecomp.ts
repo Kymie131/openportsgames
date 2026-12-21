@@ -14,7 +14,7 @@ export const superMetroidSupermetroiddecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.9", date: "2026-12-14" },
+  release: { version: "2.0.9", date: "2026-12-18" },
   sources: ["https://github.com/MrJackSpade/SuperMetroidDecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

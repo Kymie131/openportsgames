@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dragonBallZBudokaiTenkaichi2Rexxcolder: Port = {
+  schema: "port",
+  id: "dragon-ball-z-budokai-tenkaichi-2-rexxcolder",
+  title: "Dragon Ball Z: Budokai Tenkaichi 2 (RexxColder)",
+  game: "Dragon Ball Z: Budokai Tenkaichi 2",
+  developers: ["RexxColder"],
+  publisher: "Bandai Namco Entertainment",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-17" },
+  sources: ["https://github.com/RexxColder/BT2-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Dragon Ball Z: Budokai Tenkaichi 2 is a 2006 fighting video game published by Bandai Namco Entertainment for PlayStation 2.",
+  summaryEs: "Dragon Ball Z: Budokai Tenkaichi 2 es un videojuego de lucha de 2006 publicado por Bandai Namco Entertainment para PlayStation 2.",
+  notes: "Fan-made source port of Dragon Ball Z: Budokai Tenkaichi 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Dragon Ball Z: Budokai Tenkaichi 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20Tenkaichi%202%20(Europe,%20Australia)%20(En,Fr,De,Es,It).png",
+    alt: "Dragon Ball Z: Budokai Tenkaichi 2 (box art)",
+    credit: "libretro",
+  },
+};

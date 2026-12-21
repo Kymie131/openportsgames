@@ -14,7 +14,7 @@ export const grandTheftAutoVGtavNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-12-10" },
+  release: { version: "0.2.0", date: "2026-12-16" },
   sources: ["https://github.com/LoLrD/gtav-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

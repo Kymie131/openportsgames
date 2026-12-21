@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ben10ProtectorOfEarth: Port = {
+  schema: "port",
+  id: "ben-10-protector-of-earth",
+  title: "Ben 10: Protector of Earth",
+  game: "Ben 10: Protector of Earth",
+  developers: ["tioitachinho"],
+  publisher: "D3 Publisher",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-12-20" },
+  sources: ["https://github.com/tioitachinho/ben10-protetor-da-terra"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ben 10: Protector of Earth is a 2007 action-adventure video game published by D3 Publisher for PlayStation 2.",
+  summaryEs: "Ben 10: Protector of Earth es un videojuego de acción y aventura de 2007 publicado por D3 Publisher para PlayStation 2.",
+  notes: "Fan-made source port of Ben 10: Protector of Earth. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Ben 10: Protector of Earth. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Ben%2010%20-%20Protector%20of%20Earth%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Ben 10: Protector of Earth (box art)",
+    credit: "libretro",
+  },
+};

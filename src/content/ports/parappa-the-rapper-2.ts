@@ -14,7 +14,7 @@ export const parappaTheRapper2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-12-14" },
+  release: { version: "0.2.6", date: "2026-12-19" },
   sources: ["https://github.com/Vyzroh/parappa2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

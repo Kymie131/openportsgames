@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const indianaJonesAndTheInfernalMachineN64IjimDecomp: Port = {
+  schema: "port",
+  id: "indiana-jones-and-the-infernal-machine-n64-ijim-decomp",
+  title: "Indiana Jones and the Infernal Machine (N64 Ijim Decomp)",
+  game: "Indiana Jones and the Infernal Machine",
+  developers: ["fzurita"],
+  publisher: "Lucasfilm",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-12-18" },
+  sources: ["https://github.com/fzurita/n64-ijim-decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Indiana Jones and the Infernal Machine is a 1999 action-adventure video game published by Lucasfilm for Nintendo 64.",
+  summaryEs: "Indiana Jones and the Infernal Machine es un videojuego de acción y aventura de 1999 publicado por Lucasfilm para Nintendo 64.",
+  notes: "Fan-made source port of Indiana Jones and the Infernal Machine. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Indiana Jones and the Infernal Machine. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Indiana%20Jones%20and%20the%20Infernal%20Machine%20(Australia)%20(Proto).png",
+    alt: "Indiana Jones and the Infernal Machine (box art)",
+    credit: "libretro",
+  },
+};

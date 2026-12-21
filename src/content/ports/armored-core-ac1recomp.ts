@@ -14,7 +14,7 @@ export const armoredCoreAc1recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.0", date: "2026-11-01" },
+  release: { version: "0.2.18", date: "2026-12-20" },
   sources: ["https://github.com/NeonLightning/AC1Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

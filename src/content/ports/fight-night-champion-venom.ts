@@ -14,7 +14,7 @@ export const fightNightChampionVenom: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.21", date: "2026-12-11" },
+  release: { version: "0.1.23", date: "2026-12-19" },
   sources: ["https://github.com/Syenar/fight-night-champion-venom"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

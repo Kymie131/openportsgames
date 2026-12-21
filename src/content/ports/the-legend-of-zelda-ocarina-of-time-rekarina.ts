@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theLegendOfZeldaOcarinaOfTimeRekarina: Port = {
+  schema: "port",
+  id: "the-legend-of-zelda-ocarina-of-time-rekarina",
+  title: "The Legend of Zelda: Ocarina of Time (Rekarina)",
+  game: "The Legend of Zelda: Ocarina of Time",
+  developers: ["hooxielooxie"],
+  publisher: "Nintendo",
+  originalYear: 2026,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","switch"],
+  status: "beta",
+  release: { version: "2.0.11", date: "2026-12-16" },
+  sources: ["https://github.com/hooxielooxie/Rekarina"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo Switch 2"],
+  summary: "The Legend of Zelda: Ocarina of Time is a 2026 action-adventure video game published by Nintendo for Nintendo Switch 2.",
+  summaryEs: "The Legend of Zelda: Ocarina of Time es un videojuego de acción y aventura de 2026 publicado por Nintendo para Nintendo Switch 2.",
+  notes: "Fan-made source port of The Legend of Zelda: Ocarina of Time. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de The Legend of Zelda: Ocarina of Time. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
+    alt: "The Legend of Zelda: Ocarina of Time (box art)",
+    credit: "Wikipedia",
+  },
+};

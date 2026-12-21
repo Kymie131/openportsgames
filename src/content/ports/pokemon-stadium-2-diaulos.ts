@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const pokemonStadium2Diaulos: Port = {
+  schema: "port",
+  id: "pokemon-stadium-2-diaulos",
+  title: "Pokémon Stadium 2 (Diaulos)",
+  game: "Pokémon Stadium 2",
+  developers: ["team-hippodrome"],
+  publisher: "Nintendo",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.0.2", date: "2026-12-18" },
+  sources: ["https://github.com/team-hippodrome/diaulos"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Nintendo 64"],
+  summary: "Pokémon Stadium 2 is a 2000 role-playing video game published by Nintendo for Nintendo 64.",
+  summaryEs: "Pokémon Stadium 2 es un videojuego de rol de 2000 publicado por Nintendo para Nintendo 64.",
+  notes: "Fan-made source port of Pokémon Stadium 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Pokémon Stadium 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Pokemon%20Stadium%202%20(Europe).png",
+    alt: "Pokémon Stadium 2 (box art)",
+    credit: "libretro",
+  },
+};

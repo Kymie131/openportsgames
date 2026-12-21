@@ -14,7 +14,7 @@ export const grandTheftAutoSanAndreasPs2Recompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-12-11" },
+  release: { version: "0.1.2", date: "2026-12-17" },
   sources: ["https://github.com/batinium/gta-sa-ps2-recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const geometryWarsRetroEvolved2Online: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.0", date: "2026-12-14" },
+  release: { version: "1.6.1", date: "2026-12-18" },
   sources: ["https://github.com/rauwman/geometry-wars-retro-evolved-2-online"],
   license: { spdx: "GPL-2.0" },
   verified: false,

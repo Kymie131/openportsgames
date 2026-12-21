@@ -14,7 +14,7 @@ export const tekkenTagTournament2WiiUEditionRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.1", date: "2026-12-03" },
+  release: { version: "0.10.2", date: "2026-12-19" },
   sources: ["https://github.com/Petexy/Golden-Fist-Launcher"],
   license: { spdx: "MIT" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const persona2EternalPunishmentRecomp: Port = {
+  schema: "port",
+  id: "persona-2-eternal-punishment-recomp",
+  title: "Persona 2 Eternal Punishment Recomp",
+  game: "Persona 2: Eternal Punishment",
+  developers: ["alexbeavs-ps1-ports"],
+  publisher: "Atlus",
+  originalYear: 2000,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.1", date: "2026-11-26" },
+  sources: ["https://github.com/alexbeavs-ps1-ports/persona-2-eternal-punishment-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation"],
+  summary: "Persona 2: Eternal Punishment is a 2000 role-playing video game published by Atlus for PlayStation.",
+  summaryEs: "Persona 2: Eternal Punishment es un videojuego de rol de 2000 publicado por Atlus para PlayStation.",
+  notes: "Fan-made source port of Persona 2: Eternal Punishment. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Persona 2: Eternal Punishment. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Persona%202%20-%20Eternal%20Punishment%20(USA)%20(Bonus%20Disc).png",
+    alt: "Persona 2: Eternal Punishment (box art)",
+    credit: "libretro",
+  },
+};

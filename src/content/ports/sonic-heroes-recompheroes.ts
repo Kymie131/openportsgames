@@ -14,7 +14,7 @@ export const sonicHeroesRecompheroes: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.71", date: "2026-12-15" },
+  release: { version: "0.9.82", date: "2026-12-19" },
   sources: ["https://github.com/projectarchangelrecomped/RecompHeroes"],
   license: { spdx: "GPL-3.0" },
   verified: false,

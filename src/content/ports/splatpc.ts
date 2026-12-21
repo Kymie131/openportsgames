@@ -14,7 +14,7 @@ export const splatpc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "2.0.0", date: "2026-12-13" },
+  release: { version: "2.0.1", date: "2026-12-19" },
   sources: ["https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port"],
   license: { spdx: "MPL-2.0" },
   verified: false,

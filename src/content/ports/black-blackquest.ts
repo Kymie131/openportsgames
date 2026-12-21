@@ -14,7 +14,7 @@ export const blackBlackquest: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.9", date: "2026-12-15" },
+  release: { version: "0.8.6", date: "2026-12-19" },
   sources: ["https://github.com/Slimybirch/BlackXR"],
   license: { spdx: "MIT" },
   verified: false,

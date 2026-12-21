@@ -14,7 +14,7 @@ export const superSmashBrosUltimateOpensmashUltimateOpensmashUltimate: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.2", date: "2026-12-15" },
+  release: { version: "0.6.3", date: "2026-12-18" },
   sources: ["https://github.com/OpenSmash-Ultimate/OpenSmash-Ultimate"],
   license: { spdx: "GPL-3.0" },
   verified: false,

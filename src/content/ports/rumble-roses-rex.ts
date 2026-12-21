@@ -14,7 +14,7 @@ export const rumbleRosesRex: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.0.3", date: "2026-11-12" },
+  release: { version: "1.8.1", date: "2026-12-20" },
   sources: ["https://github.com/360recomper/RumbleRosesReX"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const disruptorRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.23.0", date: "2026-12-15" },
+  release: { version: "0.24.0", date: "2026-12-17" },
   sources: ["https://github.com/RecompTeam/DisruptorRecomp"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const engageRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","switch"],
   status: "beta",
-  release: { version: "0.3.12", date: "2026-12-13" },
+  release: { version: "1.0.0", date: "2026-12-20" },
   sources: ["https://github.com/Rio77/engage-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

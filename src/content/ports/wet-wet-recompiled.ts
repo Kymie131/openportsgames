@@ -14,7 +14,7 @@ export const wetWetRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-07" },
+  release: { version: "0.3.7", date: "2026-12-18" },
   sources: ["https://github.com/zonehammer/wet-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const theLegendOfZeldaTearsOfTheKingdomPs5TearsOfTheKingdomRecomp: Port =
   originalGameLicense: "proprietary",
   platforms: ["ps5"],
   status: "beta",
-  release: { version: "0.1.13", date: "2026-12-14" },
+  release: { version: "0.1.15", date: "2026-12-19" },
   sources: ["https://github.com/Cloudiny/totk-ps5-recomp"],
   license: { spdx: "MIT" },
   verified: false,

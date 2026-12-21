@@ -14,7 +14,7 @@ export const turokRageWarsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.1.10", date: "2026-12-11" },
+  release: { version: "0.1.11", date: "2026-12-20" },
   sources: ["https://github.com/wootbeer/PaxDino"],
   license: { spdx: "GPL-3.0" },
   verified: false,

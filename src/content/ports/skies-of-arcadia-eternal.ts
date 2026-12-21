@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const skiesOfArcadiaEternal: Port = {
+  schema: "port",
+  id: "skies-of-arcadia-eternal",
+  title: "Skies of Arcadia Eternal",
+  game: "Skies of Arcadia Legends",
+  developers: ["itsendymion"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.5.0", date: "2026-12-20" },
+  sources: ["https://github.com/itsendymion/skies-eternal"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["GameCube"],
+  summary: "Skies of Arcadia Legends is a 2002 role-playing video game published by Sega for GameCube.",
+  summaryEs: "Skies of Arcadia Legends es un videojuego de rol de 2002 publicado por Sega para GameCube.",
+  notes: "Fan-made source port of Skies of Arcadia Legends. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Skies of Arcadia Legends. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Skies%20of%20Arcadia%20Legends%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Skies of Arcadia Legends (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const silentHill3Ryujiforreal: Port = {
+  schema: "port",
+  id: "silent-hill-3-ryujiforreal",
+  title: "Silent Hill 3 (Ryujiforreal)",
+  game: "Silent Hill 3",
+  developers: ["phoenixd123"],
+  publisher: "Konami",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.18.0", date: "2026-12-18" },
+  sources: ["https://github.com/phoenixd123/sh3-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Silent Hill 3 is a 2003 action-adventure video game published by Konami for PlayStation 2.",
+  summaryEs: "Silent Hill 3 es un videojuego de acción y aventura de 2003 publicado por Konami para PlayStation 2.",
+  notes: "Fan-made source port of Silent Hill 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Silent Hill 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Silent%20Hill%203%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Silent Hill 3 (box art)",
+    credit: "libretro",
+  },
+};

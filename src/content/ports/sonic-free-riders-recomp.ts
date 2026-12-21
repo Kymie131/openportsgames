@@ -14,7 +14,7 @@ export const sonicFreeRidersRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android", "ios"],
   status: "beta",
-  release: { version: "0.10.79", date: "2026-12-09" },
+  release: { version: "0.10.82", date: "2026-12-18" },
   sources: ["https://github.com/YuutaTsubasa/Free-Riders-Recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,
