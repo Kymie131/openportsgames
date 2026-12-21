@@ -14,7 +14,7 @@ export const blackOpsZombiesAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android","linux"],
   status: "alpha",
-  release: { version: "0.2", date: "2026-11-18" },
+  release: { version: "0.24-alpha", date: "2026-12-20" },
   sources: ["https://github.com/Joolace/T5-Jool---Black-Ops-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,6 +25,10 @@ export const blackOpsZombiesAndroid: Port = {
   summaryEs: "Call of Duty: Black Ops Zombies es el spin-off móvil de 2011 del modo Zombis, con supervivencia por oleadas en mapas clásicos.",
   notes: "Native 64-bit port for Linux and Android with Vulkan, upscalers, LAN co-op, touch and controller support. Game files are not included.",
   notesEs: "Port nativo de 64 bits para Linux y Android con Vulkan, escaladores, cooperativo en LAN y soporte táctil y de mando. No incluye archivos del juego.",
+  downloads: [
+    { label: "Android (arm64)", url: "https://github.com/Joolace/T5-Jool---Black-Ops-Recomp/releases/download/alpha-v0.24/T5Jool-v0.24-alpha-arm64.apk" },
+    { label: "Android (arm64, v8.2)", url: "https://github.com/Joolace/T5-Jool---Black-Ops-Recomp/releases/download/alpha-v0.24/T5Jool-v0.24-alpha-arm64-v8.2.apk" },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/0/0b/Cover_Art_of_Call_of_Duty%2C_Black_Ops_%E2%80%93_Zombies.png",
     alt: "Call of Duty: Black Ops Zombies (box art)",

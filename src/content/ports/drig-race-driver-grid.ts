@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const drigRaceDriverGrid: Port = {
+  schema: "port",
+  id: "drig-race-driver-grid",
+  title: "DRIG (Race Driver: GRID)",
+  game: "Race Driver: GRID",
+  developers: ["PipeKnight"],
+  publisher: "Codemasters",
+  originalYear: 2008,
+  portType: "reimplementation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android"],
+  status: "alpha",
+  release: { version: "0.1.3", date: "2026-12-15" },
+  sources: ["https://github.com/PipeKnight/drig-race-driver"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows"],
+  summary: "Race Driver: GRID is a 2008 racing video game published by Codemasters for Windows.",
+  summaryEs: "Race Driver: GRID es un videojuego de carreras de 2008 publicado por Codemasters para Windows.",
+  notes: "Fan-made reimplementation of Race Driver: GRID. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: reimplementación de Race Driver: GRID. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f1/Race_Driver_-_GRID_%28box_art%29.png",
+    alt: "Race Driver: GRID (box art)",
+    credit: "Wikipedia",
+  },
+};

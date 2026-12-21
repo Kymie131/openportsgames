@@ -14,7 +14,7 @@ export const gtaVAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.3", date: "2026-11-05" },
+  release: { version: "0.3-preview4", date: "2026-11-20" },
   sources: ["https://github.com/XHYN-PH/XHYN-V-reborn"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
@@ -25,6 +25,9 @@ export const gtaVAndroid: Port = {
   summaryEs: "Grand Theft Auto V es un juego de acción de mundo abierto de 2013 desarrollado por Rockstar North y publicado por Rockstar Games. Sigue a tres criminales en Los Santos mientras planean atracos.",
   notes: "Unofficial native Android port based on the Chinese Android version, maintained by XHYN-PH. Bring your own game files.",
   notesEs: "Port nativo no oficial para Android basado en la versión china, mantenido por XHYN-PH. Aporta tus propios archivos del juego.",
+  downloads: [
+    { label: "Android", url: "https://github.com/XHYN-PH/XHYN-V-reborn/releases/download/v0.3-preview4/XHYN-V-0.3-preview4.apk" },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
     alt: "Grand Theft Auto V (box art)",

@@ -14,7 +14,7 @@ export const gtaIvLibertyRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.1.1", date: "2025-12-13" },
+  release: { version: "1.0.1", date: "2025-12-13" },
   sources: ["https://github.com/OZORDI/LibertyRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

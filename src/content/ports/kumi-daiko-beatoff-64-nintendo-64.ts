@@ -24,9 +24,9 @@ export const kumiDaikoBeatoff64Nintendo64: Port = {
   summary: "Kumi-Daiko Beatoff 64 is a 2020 homebrew rhythm game for the Nintendo 64 based on Japanese taiko drumming.",
   summaryEs: "Kumi-Daiko Beatoff 64 es un juego de ritmo casero de 2020 para Nintendo 64 inspirado en el tambor taiko japonés.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/kumi-daiko-beatoff-64.svg",
-    alt: "Kumi-Daiko Beatoff 64 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Kumi-Daiko%20Beatoff%2064%20(World)%20(N64brew%20Game%20Jam%202020).png",
+    alt: "Kumi-Daiko Beatoff 64 (box art)",
+    credit: "libretro",
   },
   notes: "Kumi-Daiko Beatoff 64 (Homebrew, 2020) running on n64 through source port. Latest release: 1.0. You need your own copy of the game.",
   notesEs: "Kumi-Daiko Beatoff 64 (Homebrew, 2020) en n64 mediante port de código. Última release: 1.0. Necesitas tu propia copia del juego.",

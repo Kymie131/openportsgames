@@ -12,7 +12,7 @@ export const angryBirdsTrilogyRecompiled: Port = {
   genre: "puzzle",
   openSource: true,
   originalGameLicense: "proprietary",
-  platforms: ["windows"],
+  platforms: ["windows", "linux", "macos"],
   status: "beta",
   release: { version: "1.0.0", date: "2026-11-15" },
   sources: ["https://github.com/nvd123-YT/AngryBirdsRecomp"],
@@ -25,6 +25,11 @@ export const angryBirdsTrilogyRecompiled: Port = {
   summaryEs: "Angry Birds Trilogy es un videojuego de puzles de 2012 publicado por Rovio Entertainment para Nintendo 3DS.",
   notes: "Fan-made source port of Angry Birds Trilogy. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Angry Birds Trilogy. Requiere tu propia copia del juego.",
+  downloads: [
+    { label: "Windows", url: "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-windows-x86_64.zip" },
+    { label: "Linux", url: "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-linux-x86_64.tar.gz" },
+    { label: "macOS (arm64)", url: "https://github.com/nvd123-YT/AngryBirdsRecomp/releases/download/v1.0.0/angry-birds-trilogy-macos-arm64.zip" },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/1/18/Angry_Birds_Trilogy_3DS.jpg",
     alt: "Angry Birds Trilogy (box art)",

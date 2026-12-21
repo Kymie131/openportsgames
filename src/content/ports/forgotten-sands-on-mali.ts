@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const forgottenSandsOnMali: Port = {
+  schema: "port",
+  id: "forgotten-sands-on-mali",
+  title: "Forgotten Sands on Mali",
+  game: "Prince of Persia: The Forgotten Sands",
+  developers: ["iCleyvin"],
+  publisher: "Ubisoft",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "1.4.8-mali.12", date: "2026-12-20" },
+  sources: ["https://github.com/iCleyvin/ForgottenSands"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Xbox 360"],
+  summary: "Prince of Persia: The Forgotten Sands is a 2010 action-adventure video game published by Ubisoft for Xbox 360.",
+  summaryEs: "Prince of Persia: The Forgotten Sands es un videojuego de acción y aventura de 2010 publicado por Ubisoft para Xbox 360.",
+  notes: "Fan-made recompilation of Prince of Persia: The Forgotten Sands. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Prince of Persia: The Forgotten Sands. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b4/Prince_Of_Persia_Forgotten_Sands_Box_Artwork.jpg",
+    alt: "Prince of Persia: The Forgotten Sands (box art)",
+    credit: "Wikipedia",
+  },
+};

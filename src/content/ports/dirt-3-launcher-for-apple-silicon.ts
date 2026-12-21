@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const dirt3LauncherForAppleSilicon: Port = {
+  schema: "port",
+  id: "dirt-3-launcher-for-apple-silicon",
+  title: "DiRT 3 Launcher for Apple Silicon",
+  game: "DiRT 3",
+  developers: ["PipeKnight"],
+  publisher: "Codemasters",
+  originalYear: 2011,
+  portType: "runtime-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["macos"],
+  status: "stable",
+  release: { version: "0.8.0", date: "2026-12-06" },
+  sources: ["https://github.com/PipeKnight/dirt3-apple-silicon-launcher"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows","PlayStation 3","Xbox 360"],
+  summary: "DiRT 3 is a 2011 racing video game published by Codemasters for Windows, PlayStation 3, Xbox 360.",
+  summaryEs: "DiRT 3 es un videojuego de carreras de 2011 publicado por Codemasters para Windows, PlayStation 3, Xbox 360.",
+  notes: "Fan-made runtime port of DiRT 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port en tiempo de ejecución de DiRT 3. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2b/Dirt_3.jpg",
+    alt: "DiRT 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

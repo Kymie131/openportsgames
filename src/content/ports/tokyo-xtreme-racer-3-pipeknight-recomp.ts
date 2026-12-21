@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tokyoXtremeRacer3PipeknightRecomp: Port = {
+  schema: "port",
+  id: "tokyo-xtreme-racer-3-pipeknight-recomp",
+  title: "Tokyo Xtreme Racer 3 (PipeKnight Recomp)",
+  game: "Tokyo Xtreme Racer 3",
+  developers: ["PipeKnight"],
+  publisher: "Crave Entertainment",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.1.17", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/tokyo-xtreme-racer-3"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Tokyo Xtreme Racer 3 is a 2003 racing video game published by Crave Entertainment for PlayStation 2.",
+  summaryEs: "Tokyo Xtreme Racer 3 es un videojuego de carreras de 2003 publicado por Crave Entertainment para PlayStation 2.",
+  notes: "Fan-made recompilation of Tokyo Xtreme Racer 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tokyo Xtreme Racer 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tokyo%20Xtreme%20Racer%203%20(USA).png",
+    alt: "Tokyo Xtreme Racer 3 (box art)",
+    credit: "libretro",
+  },
+};

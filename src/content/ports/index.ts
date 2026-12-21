@@ -4610,7 +4610,6 @@ import { theHouseOfTheDeadOverkillRecomp } from "./the-house-of-the-dead-overkil
 import { blackBlackquest } from "./black-blackquest";
 import { silentHill3ds } from "./silent-hill-3ds";
 import { silentHillOriginsPsVita } from "./silent-hill-origins-ps-vita";
-import { assassinSCreedBrotherhoodAndroid } from "./assassin-s-creed-brotherhood-android";
 import { heroesLoreWindOfSoltiaDecomp } from "./heroes-lore-wind-of-soltia-decomp";
 import { twistedMetal2Roadkill } from "./twisted-metal-2-roadkill";
 import { godOfWarCollectionVitart } from "./god-of-war-collection-vitart";
@@ -4621,6 +4620,19 @@ import { pokemonPlatinumPokemonPc } from "./pokemon-platinum-pokemon-pc";
 import { pokemonRedPokemonPc } from "./pokemon-red-pokemon-pc";
 import { pokemonYellowPokemonPc } from "./pokemon-yellow-pokemon-pc";
 import { donkeyKongCountryReturnsHdUnbarreled } from "./donkey-kong-country-returns-hd-unbarreled";
+import { forgottenSandsOnMali } from "./forgotten-sands-on-mali";
+import { rRacingEvolutionPipeknightRecomp } from "./r-racing-evolution-pipeknight-recomp";
+import { segaRally2006PipeknightRecomp } from "./sega-rally-2006-pipeknight-recomp";
+import { tocaRaceDriver2PipeknightRecomp } from "./toca-race-driver-2-pipeknight-recomp";
+import { tokyoXtremeRacer3PipeknightRecomp } from "./tokyo-xtreme-racer-3-pipeknight-recomp";
+import { tokyoXtremeRacerDriftPipeknightRecomp } from "./tokyo-xtreme-racer-drift-pipeknight-recomp";
+import { tokyoXtremeRacerDrift2PipeknightRecomp } from "./tokyo-xtreme-racer-drift-2-pipeknight-recomp";
+import { tokyoXtremeRacerZeroPipeknightRecomp } from "./tokyo-xtreme-racer-zero-pipeknight-recomp";
+import { wrcRallyEvolvedPipeknightRecomp } from "./wrc-rally-evolved-pipeknight-recomp";
+import { uaReforged } from "./ua-reforged";
+import { dirt3LauncherForAppleSilicon } from "./dirt-3-launcher-for-apple-silicon";
+import { drigRaceDriverGrid } from "./drig-race-driver-grid";
+import { opensgolf } from "./opensgolf";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9230,7 +9242,6 @@ export const portCases: Port[] = [
   blackBlackquest,
   silentHill3ds,
   silentHillOriginsPsVita,
-  assassinSCreedBrotherhoodAndroid,
   heroesLoreWindOfSoltiaDecomp,
   twistedMetal2Roadkill,
   godOfWarCollectionVitart,
@@ -9241,4 +9252,17 @@ export const portCases: Port[] = [
   pokemonRedPokemonPc,
   pokemonYellowPokemonPc,
   donkeyKongCountryReturnsHdUnbarreled,
+  forgottenSandsOnMali,
+  rRacingEvolutionPipeknightRecomp,
+  segaRally2006PipeknightRecomp,
+  tocaRaceDriver2PipeknightRecomp,
+  tokyoXtremeRacer3PipeknightRecomp,
+  tokyoXtremeRacerDriftPipeknightRecomp,
+  tokyoXtremeRacerDrift2PipeknightRecomp,
+  tokyoXtremeRacerZeroPipeknightRecomp,
+  wrcRallyEvolvedPipeknightRecomp,
+  uaReforged,
+  dirt3LauncherForAppleSilicon,
+  drigRaceDriverGrid,
+  opensgolf,
 ];

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tokyoXtremeRacerDrift2PipeknightRecomp: Port = {
+  schema: "port",
+  id: "tokyo-xtreme-racer-drift-2-pipeknight-recomp",
+  title: "Tokyo Xtreme Racer Drift 2 (PipeKnight Recomp)",
+  game: "Tokyo Xtreme Racer Drift 2",
+  developers: ["PipeKnight"],
+  publisher: "Crave Entertainment",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.1.16", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Tokyo Xtreme Racer Drift 2 is a 2007 racing video game published by Crave Entertainment for PlayStation 2.",
+  summaryEs: "Tokyo Xtreme Racer Drift 2 es un videojuego de carreras de 2007 publicado por Crave Entertainment para PlayStation 2.",
+  notes: "Fan-made recompilation of Tokyo Xtreme Racer Drift 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tokyo Xtreme Racer Drift 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tokyo%20Xtreme%20Racer%20-%20Drift%202%20(USA).png",
+    alt: "Tokyo Xtreme Racer Drift 2 (box art)",
+    credit: "libretro",
+  },
+};

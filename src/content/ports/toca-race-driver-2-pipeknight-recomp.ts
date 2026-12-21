@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tocaRaceDriver2PipeknightRecomp: Port = {
+  schema: "port",
+  id: "toca-race-driver-2-pipeknight-recomp",
+  title: "TOCA Race Driver 2 (PipeKnight Recomp)",
+  game: "TOCA Race Driver 2",
+  developers: ["PipeKnight"],
+  publisher: "Codemasters",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "1.0.16", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/toca-race-driver-2"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "TOCA Race Driver 2 is a 2004 racing video game published by Codemasters for PlayStation 2.",
+  summaryEs: "TOCA Race Driver 2 es un videojuego de carreras de 2004 publicado por Codemasters para PlayStation 2.",
+  notes: "Fan-made recompilation of TOCA Race Driver 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de TOCA Race Driver 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/TOCA%20Race%20Driver%202%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "TOCA Race Driver 2 (box art)",
+    credit: "libretro",
+  },
+};

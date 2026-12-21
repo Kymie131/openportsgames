@@ -25,6 +25,9 @@ export const beatBangerSwitch: Port = {
   summaryEs: "Beat Banger es un juego de ritmo con canciones y mods de personajes, creado sobre el motor Godot.",
   notes: "Unofficial Nintendo Switch homebrew port (Godot 4.7.2). Tooling and documentation only, no game assets.",
   notesEs: "Port homebrew no oficial para Nintendo Switch (Godot 4.7.2). Solo herramientas y documentación, sin recursos del juego.",
+  downloads: [
+    { label: "Windows (RAR)", url: "https://github.com/Emil283498/beat-banger-switch/releases/download/beatBangerSwitchPort/Beat.banger.switch.port.rar" },
+  ],
   cover: {
     src: "https://cdn.cloudflare.steamstatic.com/steam/apps/1813430/header.jpg",
     alt: "Beat Banger (box art)",

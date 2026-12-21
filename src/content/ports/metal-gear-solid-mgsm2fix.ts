@@ -26,8 +26,8 @@ export const metalGearSolidMgsm2fix: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/metal-gear-solid.svg",
-    alt: "Metal Gear Solid (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Metal%20Gear%20Solid%20(Europe)%20(Disc%201).png",
+    alt: "Metal Gear Solid (box art)",
+    credit: "libretro",
   },
 };

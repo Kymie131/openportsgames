@@ -29,9 +29,9 @@ export const apotrisPsp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/apotris.svg",
-    alt: "Apotris (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Apotris%20(World)%20(v3.4.5).png",
+    alt: "Apotris (box art)",
+    credit: "libretro",
   },
   notes: "Apotris (Akouzoukos, 2021) running on PlayStation Portable through source port. Latest release: v4.1.0-psp1. You need your own copy of the game.",
   notesEs: "Apotris (Akouzoukos, 2021) en PlayStation Portable mediante port de código. Última release: v4.1.0-psp1. Necesitas tu propia copia del juego.",

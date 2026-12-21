@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const wrcRallyEvolvedPipeknightRecomp: Port = {
+  schema: "port",
+  id: "wrc-rally-evolved-pipeknight-recomp",
+  title: "WRC: Rally Evolved (PipeKnight Recomp)",
+  game: "WRC: Rally Evolved",
+  developers: ["PipeKnight"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.2.22", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/wrc-rally-evolved"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "WRC: Rally Evolved is a 2005 racing video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "WRC: Rally Evolved es un videojuego de carreras de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Fan-made recompilation of WRC: Rally Evolved. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de WRC: Rally Evolved. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/WRC%20-%20Rally%20Evolved%20(Europe)%20(En,Fr,De,Es,It,Pt,No,Fi)%20(v1.01).png",
+    alt: "WRC: Rally Evolved (box art)",
+    credit: "libretro",
+  },
+};

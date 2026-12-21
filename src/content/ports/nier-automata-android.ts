@@ -25,6 +25,9 @@ export const nierAutomataAndroid: Port = {
   summaryEs: "NieR:Automata es un videojuego de rol de acción de 2017 desarrollado por PlatinumGames y publicado por Square Enix. Los androides 2B, 9S y A2 luchan contra las máquinas en un mundo postapocalíptico.",
   notes: "Native Android port that runs your own Switch dump. No game code or assets are included.",
   notesEs: "Port nativo para Android que ejecuta tu propio volcado de Switch. No incluye código ni recursos del juego.",
+  downloads: [
+    { label: "Android", url: "https://github.com/Brandon04Gonzalez/nier-android/releases/download/v0.2.7/nier.apk" },
+  ],
   cover: {
     src: "https://upload.wikimedia.org/wikipedia/en/2/21/Nier_Automata_cover_art.jpg",
     alt: "NieR:Automata (box art)",

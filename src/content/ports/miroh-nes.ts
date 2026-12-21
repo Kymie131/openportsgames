@@ -24,9 +24,9 @@ export const mirohNes: Port = {
   summary: "Miroh (NES) is a 2023 homebrew platform game for the Nintendo Entertainment System, developed by wendelscardua.",
   summaryEs: "Miroh (NES) es un juego de plataformas homebrew de 2023 para Nintendo Entertainment System, desarrollado por wendelscardua.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/miroh.svg",
-    alt: "Miroh (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Miroh%20(World)%20(v1.0.1).png",
+    alt: "Miroh (box art)",
+    credit: "libretro",
   },
   notes: "Miroh (Homebrew, 2023) running on nes through source port. Latest release: 3.1.3-beta. You need your own copy of the game.",
   notesEs: "Miroh (Homebrew, 2023) en nes mediante port de código. Última release: 3.1.3-beta. Necesitas tu propia copia del juego.",

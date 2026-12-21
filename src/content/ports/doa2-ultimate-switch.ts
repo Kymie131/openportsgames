@@ -27,8 +27,8 @@ export const doa2UltimateSwitch: Port = {
   notes: "Native Nintendo Switch port. Bring your own copy of the game.",
   notesEs: "Port nativo para Nintendo Switch. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dead-or-alive-2-ultimate.svg",
-    alt: "Dead or Alive 2 Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Dead%20or%20Alive%202%20Ultimate%20(USA,%20Asia)%20(En,Ja).png",
+    alt: "Dead or Alive 2 Ultimate (box art)",
+    credit: "libretro",
   },
 };

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rRacingEvolutionPipeknightRecomp: Port = {
+  schema: "port",
+  id: "r-racing-evolution-pipeknight-recomp",
+  title: "R: Racing Evolution (PipeKnight Recomp)",
+  game: "R: Racing Evolution",
+  developers: ["PipeKnight"],
+  publisher: "Namco",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.1.16", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/r-racing-evolution"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "R: Racing Evolution is a 2003 racing video game published by Namco for PlayStation 2.",
+  summaryEs: "R: Racing Evolution es un videojuego de carreras de 2003 publicado por Namco para PlayStation 2.",
+  notes: "Fan-made recompilation of R: Racing Evolution. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de R: Racing Evolution. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/Racingbox.jpg",
+    alt: "R: Racing Evolution (box art)",
+    credit: "Wikipedia",
+  },
+};

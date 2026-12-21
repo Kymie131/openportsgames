@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const tokyoXtremeRacerZeroPipeknightRecomp: Port = {
+  schema: "port",
+  id: "tokyo-xtreme-racer-zero-pipeknight-recomp",
+  title: "Tokyo Xtreme Racer Zero (PipeKnight Recomp)",
+  game: "Tokyo Xtreme Racer Zero",
+  developers: ["PipeKnight"],
+  publisher: "Crave Entertainment",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.1.15", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/tokyo-xtreme-racer-zero"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Tokyo Xtreme Racer Zero is a 2001 racing video game published by Crave Entertainment for PlayStation 2.",
+  summaryEs: "Tokyo Xtreme Racer Zero es un videojuego de carreras de 2001 publicado por Crave Entertainment para PlayStation 2.",
+  notes: "Fan-made recompilation of Tokyo Xtreme Racer Zero. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tokyo Xtreme Racer Zero. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tokyo%20Xtreme%20Racer%20-%20Zero%20(USA).png",
+    alt: "Tokyo Xtreme Racer Zero (box art)",
+    credit: "libretro",
+  },
+};

@@ -41,9 +41,9 @@ export const deadOrAlive2UltimateRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/dead-or-alive-2-ultimate.svg",
-    alt: "Dead or Alive 2 Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Dead%20or%20Alive%202%20Ultimate%20(USA,%20Asia)%20(En,Ja).png",
+    alt: "Dead or Alive 2 Ultimate (box art)",
+    credit: "libretro",
   },
   notes: "Static recompilation of Dead or Alive 2 Ultimate (Xbox) for Windows with a hand-written runtime. Requires your own copy of the game.",
   notesEs: "Recompilación estática de Dead or Alive 2 Ultimate (Xbox) para Windows con un runtime propio. Requiere tu propia copia del juego.",

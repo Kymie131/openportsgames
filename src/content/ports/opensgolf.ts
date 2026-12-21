@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const opensgolf: Port = {
+  schema: "port",
+  id: "opensgolf",
+  title: "OpenSGolf",
+  game: "Sid Meier's SimGolf",
+  developers: ["crspytopgn"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "reimplementation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android","web"],
+  status: "stable",
+  release: { version: "0.9.25", date: "2026-12-20" },
+  sources: ["https://github.com/crspytopgn/opensgolf"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows"],
+  summary: "Sid Meier's SimGolf is a 2002 simulation video game published by Electronic Arts for Windows.",
+  summaryEs: "Sid Meier's SimGolf es un videojuego de simulación de 2002 publicado por Electronic Arts para Windows.",
+  notes: "Fan-made reimplementation of Sid Meier's SimGolf. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: reimplementación de Sid Meier's SimGolf. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9f/Sid_Meier%27s_SimGolf_Coverart.png",
+    alt: "Sid Meier's SimGolf (box art)",
+    credit: "Wikipedia",
+  },
+};

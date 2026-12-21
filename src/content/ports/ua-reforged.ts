@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const uaReforged: Port = {
+  schema: "port",
+  id: "ua-reforged",
+  title: "UA Reforged",
+  game: "Urban Assault",
+  developers: ["ameliaaura"],
+  publisher: "Microsoft",
+  originalYear: 1998,
+  portType: "reimplementation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.9.3", date: "2026-12-16" },
+  sources: ["https://github.com/ameliaaura/uareforged"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["Windows"],
+  summary: "Urban Assault is a 1998 strategy video game published by Microsoft for Windows.",
+  summaryEs: "Urban Assault es un videojuego de estrategia de 1998 publicado por Microsoft para Windows.",
+  notes: "Fan-made reimplementation of Urban Assault. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: reimplementación de Urban Assault. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/UrbanAssault-boxart.png",
+    alt: "Urban Assault (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -26,8 +26,8 @@ export const soulSacrificeDeltaPc: Port = {
   notes: "Native PC port of the PS Vita game (PCSA00152 / PCSF00532, v1.30). No game data is included.",
   notesEs: "Port nativo para PC del juego de PS Vita (PCSA00152 / PCSF00532, v1.30). No incluye datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/soul-sacrifice-delta.svg",
-    alt: "Soul Sacrifice Delta (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Vita/master/Named_Boxarts/Soul%20Sacrifice%20Delta%20(USA).png",
+    alt: "Soul Sacrifice Delta (box art)",
+    credit: "libretro",
   },
 };

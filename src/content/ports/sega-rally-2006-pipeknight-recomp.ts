@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const segaRally2006PipeknightRecomp: Port = {
+  schema: "port",
+  id: "sega-rally-2006-pipeknight-recomp",
+  title: "Sega Rally 2006 (PipeKnight Recomp)",
+  game: "Sega Rally 2006",
+  developers: ["PipeKnight"],
+  publisher: "Sega",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.1.17", date: "2026-12-20" },
+  sources: ["https://github.com/PipeKnight/sega-rally-2006"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-20",
+  originalSystems: ["PlayStation 2"],
+  summary: "Sega Rally 2006 is a 2006 racing video game published by Sega for PlayStation 2.",
+  summaryEs: "Sega Rally 2006 es un videojuego de carreras de 2006 publicado por Sega para PlayStation 2.",
+  notes: "Fan-made recompilation of Sega Rally 2006. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Sega Rally 2006. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sega%20Rally%202006%20(Japan)%20(Taikenban).png",
+    alt: "Sega Rally 2006 (box art)",
+    credit: "libretro",
+  },
+};
