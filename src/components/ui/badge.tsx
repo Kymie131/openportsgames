@@ -5,7 +5,7 @@ type Tone = "neutral" | "accent" | "ok" | "warning" | "danger";
 
 const toneClasses: Record<Tone, string> = {
   neutral: "border-border bg-surface-2 text-foreground",
-  accent: "border-accent/30 bg-accent/15 text-accent",
+  accent: "border-accent/30 bg-accent/15 text-accent-fg",
   ok: "border-ok/30 bg-ok/15 text-ok",
   warning: "border-warning/30 bg-warning/15 text-warning",
   danger: "border-danger/30 bg-danger/15 text-danger",

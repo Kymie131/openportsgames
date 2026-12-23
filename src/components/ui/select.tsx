@@ -56,7 +56,7 @@ export function Select({
                 value={option.value}
                 className={cn(
                   "flex cursor-pointer select-none items-center justify-between gap-6 rounded-md px-2 py-1.5 text-sm text-foreground",
-                  "data-[highlighted]:bg-surface-2 data-[state=checked]:text-accent",
+                  "data-[highlighted]:bg-surface-2 data-[state=checked]:text-accent-fg",
                 )}
               >
                 <RadixSelect.ItemText>{option.label}</RadixSelect.ItemText>

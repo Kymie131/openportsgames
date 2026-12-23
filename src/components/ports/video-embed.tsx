@@ -28,6 +28,7 @@ export function VideoEmbed({
   thumbnail?: string;
 }) {
   const [playing, setPlaying] = useState(false);
+  const [thumbFailed, setThumbFailed] = useState(false);
   const id = youtubeVideoId(url);
 
   if (!id) return null;
@@ -55,7 +56,7 @@ export function VideoEmbed({
         "transition-colors hover:border-accent/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
       )}
     >
-      {thumbnail ? (
+      {thumbnail && !thumbFailed ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={thumbnail}
@@ -63,6 +64,7 @@ export function VideoEmbed({
           loading="lazy"
           decoding="async"
           referrerPolicy="no-referrer"
+          onError={() => setThumbFailed(true)}
           className="size-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
         />
       ) : (

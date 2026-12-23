@@ -310,7 +310,7 @@ function ReportStatusBadge({
       ? "rounded-full bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-600 dark:text-emerald-400"
       : status === "dismissed"
         ? "rounded-full border border-border bg-surface-2 px-2 py-0.5 text-xs font-medium text-muted"
-        : "rounded-full bg-accent/10 px-2 py-0.5 text-xs font-medium text-accent";
+        : "rounded-full bg-accent/10 px-2 py-0.5 text-xs font-medium text-accent-fg";
   const label =
     status === "resolved"
       ? labels.statusResolved
@@ -628,7 +628,7 @@ export function AdminDashboard() {
       <Container className="max-w-3xl">
         <header className="flex flex-col gap-3">
           <div className="flex items-center gap-2">
-            <ShieldCheck className="size-5 text-accent" aria-hidden="true" />
+            <ShieldCheck className="size-5 text-accent-fg" aria-hidden="true" />
             <h1 className="text-2xl font-semibold tracking-tight">{t.title}</h1>
           </div>
           <p className="text-sm text-muted">{t.subtitle}</p>

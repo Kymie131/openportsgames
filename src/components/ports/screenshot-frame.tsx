@@ -20,6 +20,7 @@ export function ScreenshotFrame({
   imageClassName,
   eager = false,
   fallback = null,
+  backdrop = true,
 }: {
   src: string;
   alt: string;
@@ -28,8 +29,10 @@ export function ScreenshotFrame({
   imageClassName?: string;
   eager?: boolean;
   fallback?: ReactNode;
+  backdrop?: boolean;
 }) {
-  const [errored, setErrored] = useState(false);
+  const [erroredSrc, setErroredSrc] = useState<string | null>(null);
+  const errored = erroredSrc === src;
   const loading = eager ? "eager" : "lazy";
   const resolvedSrc = imageSrc(src);
 
@@ -50,18 +53,20 @@ export function ScreenshotFrame({
       className={cn("relative overflow-hidden bg-surface-2", className)}
     >
       {/* Blurred backdrop: same URL, so one network response. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={resolvedSrc}
-        alt=""
-        aria-hidden="true"
-        loading={loading}
-        decoding="async"
-        fetchPriority="low"
-        referrerPolicy="no-referrer"
-        onError={() => setErrored(true)}
-        className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover opacity-45 blur-md"
-      />
+      {backdrop && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={resolvedSrc}
+          alt=""
+          aria-hidden="true"
+          loading={loading}
+          decoding="async"
+          fetchPriority="low"
+          referrerPolicy="no-referrer"
+          onError={() => setErroredSrc(src)}
+          className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover opacity-45 blur-md"
+        />
+      )}
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         data-testid="screenshot-image"
@@ -71,7 +76,7 @@ export function ScreenshotFrame({
         decoding="async"
         fetchPriority={eager ? "high" : "auto"}
         referrerPolicy="no-referrer"
-        onError={() => setErrored(true)}
+        onError={() => setErroredSrc(src)}
         className={cn(
           "relative z-10 h-full w-full object-contain",
           pixelated && "image-pixelated",

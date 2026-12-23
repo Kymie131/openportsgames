@@ -31,7 +31,7 @@ export default function LandingPage() {
     <>
       <script dangerouslySetInnerHTML={{ __html: REDIRECT_SCRIPT }} />
       <main className="flex flex-1 flex-col items-center justify-center gap-6 px-6 py-16 text-center">
-        <p className="text-sm font-medium uppercase tracking-wide text-accent">OpenPortsGames</p>
+        <p className="text-sm font-medium uppercase tracking-wide text-accent-fg">OpenPortsGames</p>
         <h1 className="max-w-xl text-2xl font-semibold tracking-tight sm:text-3xl">
           Choose your language
         </h1>
@@ -42,14 +42,14 @@ export default function LandingPage() {
           <Link
             href="/es/"
             lang="es"
-            className="rounded-md border border-accent/40 px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:border-accent hover:bg-surface-2 hover:text-accent-hover"
+            className="rounded-md border border-accent/40 px-5 py-2.5 text-sm font-medium text-accent-fg transition-colors hover:border-accent hover:bg-surface-2 hover:text-accent-hover"
           >
             Español
           </Link>
           <Link
             href="/en/"
             lang="en"
-            className="rounded-md border border-accent/40 px-5 py-2.5 text-sm font-medium text-accent transition-colors hover:border-accent hover:bg-surface-2 hover:text-accent-hover"
+            className="rounded-md border border-accent/40 px-5 py-2.5 text-sm font-medium text-accent-fg transition-colors hover:border-accent hover:bg-surface-2 hover:text-accent-hover"
           >
             English
           </Link>

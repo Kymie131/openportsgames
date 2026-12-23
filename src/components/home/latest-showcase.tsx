@@ -30,7 +30,9 @@ export function LatestShowcase({
   featuredPorts: ShowcaseEntry[];
 }) {
   const t = useT();
-  const [active, setActive] = useState<Tab>("new");
+  const [active, setActive] = useState<Tab>(() =>
+    newPorts.length > 0 ? "new" : updatedPorts.length > 0 ? "updated" : "featured",
+  );
 
   const tabs: Array<{ id: Tab; label: string }> = [
     { id: "new", label: t.home.tabNew },
@@ -60,7 +62,7 @@ export function LatestShowcase({
     <section className="mt-14 sm:mt-20" aria-labelledby="showcase-heading">
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4 border-b border-border pb-4">
         <div className="max-w-xl">
-          <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent">03</p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">03</p>
           <h2
             id="showcase-heading"
             className="mt-1 text-2xl font-semibold tracking-tight text-foreground"
@@ -87,8 +89,8 @@ export function LatestShowcase({
               onClick={() => setActive(tab.id)}
               className={
                 active === tab.id
-                  ? "rounded-full bg-accent px-3.5 py-2 text-xs font-semibold text-accent-contrast"
-                  : "rounded-full px-3.5 py-2 text-xs font-medium text-muted transition-colors hover:text-foreground"
+                  ? "min-h-10 rounded-full bg-accent px-4 py-2.5 text-xs font-semibold text-accent-contrast"
+                  : "min-h-10 rounded-full px-4 py-2.5 text-xs font-medium text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
               }
             >
               {tab.label}
@@ -103,7 +105,15 @@ export function LatestShowcase({
         aria-labelledby={`showcase-tab-${active}`}
       >
         {entries.length === 0 ? (
-          <p className="mt-6 text-sm text-muted">{t.home.showcaseEmpty}</p>
+          <div className="mt-6 flex flex-col items-center gap-3 rounded-2xl border border-dashed border-border bg-surface/60 px-6 py-12 text-center">
+            <p className="text-sm text-muted">{t.home.showcaseEmpty}</p>
+            <Link
+              href="/ports"
+              className="text-sm font-medium text-accent-fg underline-offset-4 hover:underline"
+            >
+              {t.home.browseCatalog}
+            </Link>
+          </div>
         ) : (
           <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
             <LeadCard entry={entries[0]} />
@@ -139,7 +149,11 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-surface">
       <Link href={`/ports/${port.id}`} className="block" aria-label={port.game}>
-        <div className={`relative ${image && isPlaceholderCover(image.src) ? "aspect-video" : "aspect-[4/5]"}`}>
+        <div
+          className={`relative ${
+            image?.kind === "cover" && !isPlaceholderCover(image.src) ? "aspect-[4/5]" : "aspect-video"
+          }`}
+        >
           {image ? (
             <ScreenshotFrame
               src={image.src}
@@ -147,6 +161,7 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
               className="h-full w-full"
               imageClassName="transition-transform duration-500 group-hover:scale-[1.02]"
               fallback={fallback}
+              backdrop={false}
             />
           ) : (
             <div className="h-full w-full">{fallback}</div>
@@ -164,7 +179,7 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
         </div>
         <div>
           <h3 className="text-xl font-semibold leading-tight tracking-tight">
-            <Link href={`/ports/${port.id}`} className="hover:text-accent">
+            <Link href={`/ports/${port.id}`} className="hover:text-accent-fg">
               {port.game}
             </Link>
           </h3>
@@ -179,7 +194,7 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
           </span>
           <Link
             href={`/ports/${port.id}`}
-            className="inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
+            className="inline-flex items-center gap-1 text-sm font-medium text-accent-fg hover:underline"
           >
             {t.home.spotlightCta}
             <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -217,6 +232,7 @@ function PortRow({ entry, index }: { entry: ShowcaseEntry; index: number }) {
                 alt={imageAlt(image.kind, port.game, locale)}
                 className="h-full w-full"
                 fallback={fallback}
+                backdrop={false}
               />
             ) : (
               <div className="h-full w-full">{fallback}</div>
@@ -227,9 +243,9 @@ function PortRow({ entry, index }: { entry: ShowcaseEntry; index: number }) {
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
             <span className="font-mono text-[10px] text-muted">
-              {String(index + 1).padStart(2, "0")}
+              {String(index + 2).padStart(2, "0")}
             </span>
-            <span className="truncate text-sm font-semibold text-foreground group-hover:text-accent">
+            <span className="truncate text-sm font-semibold text-foreground group-hover:text-accent-fg">
               {port.game}
             </span>
           </div>
@@ -244,7 +260,7 @@ function PortRow({ entry, index }: { entry: ShowcaseEntry; index: number }) {
         </div>
 
         <ArrowUpRight
-          className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
+          className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-fg"
           aria-hidden="true"
         />
       </Link>

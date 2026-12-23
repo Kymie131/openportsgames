@@ -21,7 +21,7 @@ export function GuideContent({ locale }: { locale: Locale }) {
               <span className="flex items-start justify-between gap-3">
                 <span className="text-sm font-semibold text-foreground">{guide.title(guides)}</span>
                 <ArrowRight
-                  className="mt-0.5 size-4 shrink-0 text-muted transition-colors group-hover:text-accent"
+                  className="mt-0.5 size-4 shrink-0 text-muted transition-colors group-hover:text-accent-fg"
                   aria-hidden="true"
                 />
               </span>

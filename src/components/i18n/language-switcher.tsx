@@ -26,7 +26,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
           aria-current={locale === current ? "true" : undefined}
           lang={locale}
           className={cn(
-            "inline-flex h-8 items-center justify-center rounded-md px-2.5 text-xs font-medium uppercase tracking-wide transition-colors duration-150",
+            "inline-flex h-10 items-center justify-center rounded-md px-3 text-xs font-medium uppercase tracking-wide transition-colors duration-150 sm:h-9 sm:px-2.5",
             locale === current
               ? "bg-accent text-accent-contrast"
               : "text-muted hover:text-foreground",

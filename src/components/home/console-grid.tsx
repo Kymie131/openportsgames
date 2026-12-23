@@ -110,10 +110,10 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
 
   return (
     <section className="mt-14 sm:mt-20" aria-labelledby="consoles-heading">
-      <div className="rounded-3xl border border-border bg-[linear-gradient(140deg,#130d1c_0%,#1a1127_45%,#241637_100%)] p-5 shadow-[0_1px_2px_rgba(0,0,0,0.35)] sm:p-8">
+      <div className="rounded-3xl border border-border bg-[linear-gradient(140deg,var(--surface)_0%,var(--surface-2)_100%)] p-5 shadow-sm sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div className="max-w-xl">
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent">02</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">02</p>
             <h2
               id="consoles-heading"
               className="mt-1 text-2xl font-semibold tracking-tight text-foreground"
@@ -124,7 +124,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
           </div>
           <Link
             href="/console"
-            className="group inline-flex items-center gap-1 text-sm font-semibold text-accent hover:underline"
+            className="group inline-flex items-center gap-1 text-sm font-semibold text-accent-fg hover:text-accent-hover hover:underline"
           >
             {t.home.consolesAll}
             <ArrowRight
@@ -137,23 +137,24 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
         <ul className="mt-6 grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
           {systems.map((system) => (
             <li key={system.slug}>
-              <Link
-                href={consoleHref(system)}
-                title={`${t.home.consolesCount(system.count)}`}
-                className="group flex items-center gap-3.5"
-              >
-                <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface-2 p-2.5 shadow-[0_2px_8px_rgba(0,0,0,0.25)] transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
+              <Link href={consoleHref(system)} className="group flex items-center gap-3.5">
+                <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface p-2.5 shadow-sm transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                   <SystemGlyph system={system} />
                 </span>
-                <span className="min-w-0 truncate text-[15px] font-bold text-foreground group-hover:text-accent">
-                  {locale === "es" ? system.name.es : system.name.en}
+                <span className="min-w-0">
+                  <span className="block truncate text-[15px] font-bold text-foreground group-hover:text-accent-fg">
+                    {locale === "es" ? system.name.es : system.name.en}
+                  </span>
+                  <span className="block font-mono text-[11px] text-muted">
+                    {t.home.consolesCount(system.count)}
+                  </span>
                 </span>
               </Link>
             </li>
           ))}
           <li>
             <Link href="/pc" className="group flex items-center gap-3.5">
-              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface-2 p-2.5 shadow-[0_2px_8px_rgba(0,0,0,0.25)] transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
+              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface p-2.5 shadow-sm transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                 <span className="grid size-full grid-cols-2 gap-[3px] rounded-[10px] bg-[#0a7cd6] p-[5px]">
                   <span className="rounded-[2px] bg-white/95" />
                   <span className="rounded-[2px] bg-white/95" />
@@ -161,8 +162,11 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
                   <span className="rounded-[2px] bg-white/95" />
                 </span>
               </span>
-              <span className="min-w-0 truncate text-[15px] font-bold text-foreground group-hover:text-accent">
-                {t.home.consolesPc}
+              <span className="min-w-0">
+                <span className="block truncate text-[15px] font-bold text-foreground group-hover:text-accent-fg">
+                  {t.home.consolesPc}
+                </span>
+                <span className="block font-mono text-[11px] text-muted">Windows · Linux · macOS</span>
               </span>
             </Link>
           </li>

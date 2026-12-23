@@ -331,7 +331,7 @@ function EmulatorCard({ emu, consoleName }: { emu: Emulator; consoleName?: strin
           </span>
         )}
         {emu.recommended && (
-          <span className="rounded-full bg-[color-mix(in_oklab,var(--accent)_15%,transparent)] px-2 py-0.5 text-xs font-medium text-accent">
+          <span className="rounded-full bg-[color-mix(in_oklab,var(--accent)_15%,transparent)] px-2 py-0.5 text-xs font-medium text-accent-fg">
             {t.emulators.bestPick}
           </span>
         )}

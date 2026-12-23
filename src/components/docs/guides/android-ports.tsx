@@ -15,7 +15,7 @@ export function AndroidPortsGuide({ messages }: { messages: Messages }) {
         ))}
       </dl>
       <DocSection id="steps" title={t.phoneStepsTitle}>
-        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent">
+        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent-fg">
           {t.phoneSteps.map((step) => (
             <li key={step} className="pl-1">
               {step}

@@ -103,7 +103,10 @@ export function SiteHeader() {
             <img
               src={assetPath("/logos/brand/openportsgames-transparent.png")}
               alt=""
-              className="h-7 w-auto max-w-[8rem] object-contain sm:h-8 sm:max-w-[9rem] md:h-9"
+              width={168}
+              height={36}
+              decoding="async"
+              className="h-7 w-auto max-w-[6rem] object-contain sm:h-8 sm:max-w-[9rem] md:h-9"
             />
           </Link>
 
@@ -129,7 +132,7 @@ export function SiteHeader() {
             <DropdownMenu.Root>
               <DropdownMenu.Trigger
                 asChild
-                className="whitespace-nowrap rounded-md px-2.5 py-2 text-sm text-muted transition-colors duration-150 hover:bg-surface-2 hover:text-foreground outline-none data-[state=open]:bg-surface-2 data-[state=open]:text-foreground"
+                className="whitespace-nowrap rounded-md px-2.5 py-2 text-sm text-muted transition-colors duration-150 hover:bg-surface-2 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/60 data-[state=open]:bg-surface-2 data-[state=open]:text-foreground"
               >
                 <button type="button" className="inline-flex items-center gap-1">
                   {t.nav.project}
@@ -150,7 +153,7 @@ export function SiteHeader() {
                           href={item.href}
                           aria-current={active ? "page" : undefined}
                           className={cn(
-                            "rounded-sm px-2.5 py-1.5 text-sm text-muted transition-colors hover:bg-surface-2 hover:text-foreground",
+                            "rounded-sm px-2.5 py-1.5 text-sm text-muted transition-colors hover:bg-surface-2 hover:text-foreground focus-visible:outline-none focus-visible:bg-surface-2 focus-visible:text-foreground data-[highlighted]:bg-surface-2 data-[highlighted]:text-foreground",
                             active && "text-foreground",
                           )}
                         >
@@ -169,7 +172,7 @@ export function SiteHeader() {
           <form
             role="search"
             onSubmit={submitSearch}
-            className="hidden items-center gap-1.5 rounded-md border border-border bg-surface px-2.5 py-1.5 text-xs transition-colors focus-within:border-accent-hover sm:flex md:px-3"
+            className="hidden h-9 items-center gap-1.5 rounded-md border border-border bg-surface px-3 text-xs transition-colors focus-within:border-accent-hover focus-within:ring-2 focus-within:ring-ring/40 sm:flex"
           >
             <Search className="size-3.5 shrink-0 text-muted" aria-hidden="true" />
             <input
@@ -185,14 +188,14 @@ export function SiteHeader() {
               /
             </kbd>
           </form>
-          <LanguageSwitcher />
+          <LanguageSwitcher className="hidden sm:flex" />
           <ThemeToggle />
           <LoginButton />
           <Dialog.Root open={open} onOpenChange={setOpen}>
             <Dialog.Trigger asChild>
               <button
                 type="button"
-                className="rounded-md p-1.5 text-muted transition-colors hover:bg-surface-2 hover:text-foreground xl:hidden"
+                className="inline-flex size-10 items-center justify-center rounded-md text-muted transition-colors hover:bg-surface-2 hover:text-foreground xl:hidden"
                 aria-label={t.common.openMenu}
               >
                 {open ? (
@@ -207,9 +210,10 @@ export function SiteHeader() {
               <Dialog.Content className="opg-drawer-content fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-border bg-background focus:outline-none xl:hidden">
                 <div className="flex items-center justify-between border-b border-border px-4 py-3">
                   <Dialog.Title className="sr-only">{SITE_NAME}</Dialog.Title>
+                  <Dialog.Description className="sr-only">{t.common.mainNav}</Dialog.Description>
                   <span className="text-base font-semibold tracking-tight">{SITE_NAME}</span>
                   <Dialog.Close
-                    className="rounded-md p-1.5 text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
+                    className="inline-flex size-10 items-center justify-center rounded-md text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
                     aria-label={t.common.closeMenu}
                   >
                     <X className="size-5" aria-hidden="true" />
@@ -223,7 +227,7 @@ export function SiteHeader() {
                   <form
                     role="search"
                     onSubmit={submitSearch}
-                    className="flex items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 focus-within:border-accent-hover"
+                    className="flex items-center gap-2 rounded-md border border-border bg-surface px-3 py-2 focus-within:border-accent-hover focus-within:ring-2 focus-within:ring-ring/40"
                   >
                     <Search className="size-4 shrink-0 text-muted" aria-hidden="true" />
                     <input
@@ -241,7 +245,7 @@ export function SiteHeader() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => setOpen(false)}
-                      className="inline-flex min-h-11 w-fit items-center rounded-md border border-accent/40 px-4 text-sm text-accent transition-colors duration-150 hover:border-accent hover:text-accent-hover"
+                      className="inline-flex min-h-11 w-fit items-center rounded-md border border-accent/40 px-4 text-sm text-accent-fg transition-colors duration-150 hover:border-accent hover:text-accent-hover"
                     >
                       {t.nav.support}
                     </a>

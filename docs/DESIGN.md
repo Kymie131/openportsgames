@@ -21,7 +21,8 @@ remapped by Tailwind through `@theme inline`.
 | `border`                    | `#2e2045`                         | `#e2e8f0`                         |
 | `foreground`                | `#eae5f2`                         | `#0f172a`                         |
 | `muted`                     | `#8d839c`                         | `#64748b`                         |
-| `accent`                    | `#9333ea`                         | `#059669`                         |
+| `accent`                    | `#9333ea`                         | `#047857`                         |
+| `accent-fg`                 | `#c084fc`                         | `#047857`                         |
 | `accent-contrast`           | `#ffffff`                         | `#ffffff`                         |
 | `accent-hover`              | `#a855f7`                         | `#047857`                         |
 | `accent-2`                  | `#4ade80`                         | `#7c3aed`                         |
@@ -31,8 +32,16 @@ remapped by Tailwind through `@theme inline`.
 
 - Accent is for links, badges, buttons, focus rings and active states. Not for
   body text.
+- `accent-fg` is the accessible text variant of the accent for dark and light
+  themes; use it for eyebrow labels, icons-only accents and inline links.
 - `accent-2` and `accent-3` are secondary highlights (icons, version numbers).
 - The body has a faint accent glow and a dotted grid at low opacity.
+
+## Review workflow
+
+`.opencode/skills/frontend-review/SKILL.md` describes the multi-pass frontend
+review (visual hierarchy, tokens, responsive, accessibility, performance and
+verification) used when redesigning pages.
 
 ## Shape and spacing
 

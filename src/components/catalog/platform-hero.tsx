@@ -106,7 +106,7 @@ export function PlatformHero({
         />
         <div className="relative grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(280px,0.8fr)] lg:items-center">
           <div className="space-y-5">
-            <p className="font-mono text-xs uppercase tracking-widest text-accent">{eyebrow}</p>
+            <p className="font-mono text-xs uppercase tracking-widest text-accent-fg">{eyebrow}</p>
             <div className="space-y-2">
               <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 {title}
@@ -152,7 +152,7 @@ export function PlatformHero({
                     {t.catalog.systemsCount(count)}
                   </span>
                 </span>
-                <span className="mt-auto inline-flex items-center gap-1 text-[11px] font-medium text-accent">
+                <span className="mt-auto inline-flex items-center gap-1 text-[11px] font-medium text-accent-fg">
                   {t.catalog.filterPlatform}
                   <ArrowRight
                     className="size-3 transition-transform group-hover:translate-x-0.5"

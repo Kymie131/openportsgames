@@ -151,7 +151,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       }
       return b.count - a.count;
     })
-    .slice(0, 24);
+    .slice(0, 8);
 
   return (
     <>

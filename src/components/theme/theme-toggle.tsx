@@ -15,7 +15,7 @@ export function ThemeToggle({ className }: { className?: string }) {
     <button
       type="button"
       className={cn(
-        "inline-flex h-9 w-9 items-center justify-center rounded-md border border-border bg-surface text-foreground transition-colors duration-150 hover:bg-surface-2",
+        "inline-flex size-10 items-center justify-center rounded-md border border-border bg-surface text-foreground transition-colors duration-150 hover:bg-surface-2 sm:size-9",
         className,
       )}
       onClick={() => setTheme(next)}

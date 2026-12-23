@@ -274,7 +274,7 @@ export function CommentsSection({ portId }: { portId: string }) {
               className={cn(
                 "inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-xs transition-colors",
                 sentiment === "positive"
-                  ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-500"
+                  ? "border-ok/50 bg-ok/10 text-ok"
                   : "border-border text-muted hover:bg-surface-2",
               )}
             >
@@ -288,7 +288,7 @@ export function CommentsSection({ portId }: { portId: string }) {
               className={cn(
                 "inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-xs transition-colors",
                 sentiment === "negative"
-                  ? "border-rose-500/50 bg-rose-500/10 text-rose-500"
+                  ? "border-danger/50 bg-danger/10 text-danger"
                   : "border-border text-muted hover:bg-surface-2",
               )}
             >
@@ -365,7 +365,7 @@ export function CommentsSection({ portId }: { portId: string }) {
                 key={item.id}
                 className={cn(
                   "rounded-xl border border-border bg-surface p-4",
-                  item.parentId && "ml-6 border-l-2 border-l-accent/40",
+                  item.parentId && "ml-3 border-l-2 border-l-accent/40 sm:ml-6",
                 )}
               >
                 <div className="flex items-start gap-3">
@@ -389,8 +389,8 @@ export function CommentsSection({ portId }: { portId: string }) {
                         <span
                           className={
                             item.sentiment === "positive"
-                              ? "inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-500"
-                              : "inline-flex items-center gap-1 rounded-full bg-rose-500/10 px-2 py-0.5 text-[10px] font-medium text-rose-500"
+                              ? "inline-flex items-center gap-1 rounded-full bg-ok/10 px-2 py-0.5 text-[10px] font-medium text-ok"
+                              : "inline-flex items-center gap-1 rounded-full bg-danger/10 px-2 py-0.5 text-[10px] font-medium text-danger"
                           }
                         >
                           {item.sentiment === "positive" ? (

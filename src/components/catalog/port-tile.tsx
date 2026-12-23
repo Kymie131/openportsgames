@@ -41,7 +41,11 @@ export function PortTile({
   const rating = usePortRating(port.id);
   const [source] = port.sources;
   const starLabel =
-    stars !== undefined && stars > 0 ? new Intl.NumberFormat("en").format(stars) : undefined;
+    stars !== undefined && stars > 0
+      ? new Intl.NumberFormat(locale, { notation: "compact", maximumFractionDigits: 1 }).format(
+          stars,
+        )
+      : undefined;
   const primary = primaryImage(port);
   const statusLabel = t.catalog[`status${cap(port.status)}`];
   const fallback = <PortImageFallback game={port.game} system={system} statusLabel={statusLabel} />;
@@ -49,17 +53,13 @@ export function PortTile({
   return (
     <article
       className={cn(
-        "group flex h-full flex-col gap-2.5 rounded-2xl border border-border/80 bg-gradient-to-b from-surface to-surface-2 p-3 sm:gap-3 sm:p-4",
+        "group relative flex h-full flex-col gap-2.5 rounded-2xl border border-border/80 bg-gradient-to-b from-surface to-surface-2 p-3 sm:gap-3 sm:p-4",
         "transition-all duration-300",
         "hover:-translate-y-1 hover:border-accent/50 hover:bg-surface-2 hover:shadow-2xl hover:shadow-accent/10",
         className,
       )}
     >
-      <Link
-        href={`/ports/${port.id}`}
-        className="group/image block overflow-hidden rounded-lg border border-border shadow-sm shadow-black/10 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/15"
-        aria-label={port.title}
-      >
+      <div className="group/image block overflow-hidden rounded-lg border border-border shadow-sm shadow-black/10 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:border-accent/50 group-hover:shadow-lg group-hover:shadow-accent/15">
         {primary ? (
           <ScreenshotFrame
             src={primary.src}
@@ -73,15 +73,19 @@ export function PortTile({
             )}
             eager={eager}
             fallback={fallback}
+            backdrop={false}
           />
         ) : (
           <div className="aspect-video w-full">{fallback}</div>
         )}
-      </Link>
+      </div>
 
       <div className="flex flex-1 flex-col gap-1">
         <h3 className="line-clamp-2 text-sm font-semibold leading-snug sm:text-base">
-          <Link href={`/ports/${port.id}`} className="hover:text-link">
+          <Link
+            href={`/ports/${port.id}`}
+            className="hover:text-accent-fg after:absolute after:inset-0 after:content-['']"
+          >
             {port.game}
           </Link>
         </h3>
@@ -105,14 +109,14 @@ export function PortTile({
       </div>
 
       <div className="flex items-center justify-between gap-2">
-        <div className="hidden items-center gap-2.5 text-muted sm:flex" aria-hidden="true">
+        <div className="flex flex-wrap items-center gap-1.5 text-muted sm:gap-2.5" aria-hidden="true">
           {port.platforms.map((platform) => (
             <PlatformMark key={platform} platform={platform} />
           ))}
         </div>
         <div className="flex w-full flex-wrap items-center justify-start gap-1.5 sm:w-auto sm:justify-end">
           {port.wip && (
-            <span className="rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] px-2 py-0.5 text-xs font-medium text-accent">
+            <span className="rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] px-2 py-0.5 text-xs font-medium text-accent-fg">
               {t.catalog.inDevelopment}
             </span>
           )}
@@ -125,16 +129,20 @@ export function PortTile({
         </div>
       </div>
 
-      {port.release.version && (
-        <p className="hidden text-xs text-muted sm:block">
-          {t.catalog.version}{" "}
-          <span className="font-mono text-gradient font-bold">{port.release.version}</span>
+      {(port.release.version || starLabel) && (
+        <p className="text-xs text-muted">
+          {port.release.version && (
+            <>
+              {t.catalog.version}{" "}
+              <span className="font-mono text-gradient font-bold">{port.release.version}</span>
+            </>
+          )}
           {starLabel && <span className="ml-2 text-accent-2">★ {starLabel}</span>}
         </p>
       )}
 
       {source && (
-        <div className="border-t border-border pt-2 text-xs sm:pt-3 sm:text-sm">
+        <div className="relative z-10 border-t border-border pt-2 text-xs sm:pt-3 sm:text-sm">
           <a
             href={source}
             target="_blank"
@@ -167,11 +175,11 @@ export function PortTileSkeleton({
       role="status"
       aria-label={label}
       className={cn(
-        "flex h-full flex-col gap-3 rounded-xl border border-border bg-surface p-4",
+        "flex h-full flex-col gap-3 rounded-2xl border border-border bg-surface p-3 sm:p-4",
         className,
       )}
     >
-      <div className="aspect-[4/5] animate-pulse rounded-md bg-surface-2" aria-hidden="true" />
+      <div className="aspect-video animate-pulse rounded-md bg-surface-2" aria-hidden="true" />
       <div className="flex flex-1 flex-col gap-2" aria-hidden="true">
         <div className="h-4 w-3/4 animate-pulse rounded bg-surface-2" />
         <div className="h-4 w-1/2 animate-pulse rounded bg-surface-2" />

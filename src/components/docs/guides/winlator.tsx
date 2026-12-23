@@ -10,7 +10,7 @@ export function WinlatorGuide({ messages }: { messages: Messages }) {
         {t.winlatorWarning}
       </p>
       <DocSection id="setup" title={t.winlatorStepsTitle}>
-        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent">
+        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent-fg">
           {t.winlatorSteps.map((step) => (
             <li key={step} className="pl-1">
               {step}
@@ -28,7 +28,7 @@ export function WinlatorGuide({ messages }: { messages: Messages }) {
                 href={example.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex text-xs font-medium text-accent hover:underline"
+                className="mt-3 inline-flex text-xs font-medium text-accent-fg hover:underline"
               >
                 Steam ↗
               </a>
@@ -39,7 +39,7 @@ export function WinlatorGuide({ messages }: { messages: Messages }) {
           href="https://github.com/brunodev85/winlator"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex text-sm font-medium text-accent hover:underline"
+          className="inline-flex text-sm font-medium text-accent-fg hover:underline"
         >
           {t.winlatorSource} ↗
         </a>

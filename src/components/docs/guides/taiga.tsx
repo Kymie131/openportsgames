@@ -26,7 +26,7 @@ export function TaigaGuide({ messages }: { messages: Messages }) {
         </div>
       </DocSection>
       <DocSection id="setup" title={t.taigaStepsTitle}>
-        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent">
+        <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm leading-6 text-muted marker:font-mono marker:text-accent-fg">
           {t.taigaSteps.map((step) => (
             <li key={step} className="pl-1">
               {step}
@@ -40,7 +40,7 @@ export function TaigaGuide({ messages }: { messages: Messages }) {
           href="https://github.com/GabrielTaiga/Taiga-Launcher-for-Steam"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-sm font-medium text-accent hover:underline"
+          className="text-sm font-medium text-accent-fg hover:underline"
         >
           {t.taigaSource} →
         </a>

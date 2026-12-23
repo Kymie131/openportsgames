@@ -23,7 +23,7 @@ export default function GlobalNotFound() {
             className="h-8 w-auto"
           />
           <div className="flex flex-col items-center gap-2">
-            <p className="font-mono text-sm font-medium tracking-[0.3em] text-accent">404</p>
+            <p className="font-mono text-sm font-medium tracking-[0.3em] text-accent-fg">404</p>
             <h1 className="text-2xl font-semibold tracking-tight">Page not found</h1>
             <p className="max-w-sm text-sm leading-6 text-muted">
               This address may have changed or the link may be wrong. Choose a language to keep

@@ -37,7 +37,7 @@ export function Button({
     <Comp
       className={cn(
         "inline-flex select-none items-center justify-center gap-2 rounded-md font-medium transition-colors duration-150",
-        "focus-visible:outline-none disabled:pointer-events-none disabled:opacity-60",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-60",
         variantClasses[variant],
         sizeClasses[size],
         className,

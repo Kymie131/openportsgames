@@ -46,7 +46,7 @@ export function SpotlightCard({
       className="group relative block overflow-hidden rounded-2xl border border-border bg-surface shadow-xl shadow-black/10 transition-shadow duration-300 hover:shadow-2xl hover:shadow-accent/10"
       aria-label={`${label}: ${port.game}`}
     >
-      <div className="relative aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/5]">
+      <div className="relative aspect-[4/3] sm:aspect-[16/10] lg:aspect-[5/4]">
         {image ? (
           <ScreenshotFrame
             src={image.src}
@@ -60,13 +60,13 @@ export function SpotlightCard({
           <div className="h-full w-full">{fallback}</div>
         )}
 
-        <div className="absolute inset-0 z-20 bg-gradient-to-t from-background via-background/20 to-transparent" />
+        <div className="absolute inset-0 z-20 bg-gradient-to-t from-background from-20% via-background/65 via-45% to-transparent" />
 
-        <span className="absolute left-4 top-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-background/70 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-accent backdrop-blur">
+        <span className="absolute left-4 top-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-background/70 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-accent-fg backdrop-blur">
           <span className="size-1.5 rounded-full bg-accent" aria-hidden="true" />
           {label}
         </span>
-        <span className="absolute right-4 top-4 z-30 inline-flex size-8 items-center justify-center rounded-full border border-border bg-background/70 text-foreground backdrop-blur transition-colors group-hover:border-accent/50 group-hover:text-accent">
+        <span className="absolute right-4 top-4 z-30 inline-flex size-8 items-center justify-center rounded-full border border-border bg-background/70 text-foreground backdrop-blur transition-colors group-hover:border-accent/50 group-hover:text-accent-fg">
           <ArrowUpRight className="size-4" aria-hidden="true" />
         </span>
 
@@ -91,7 +91,7 @@ export function SpotlightCard({
           </div>
 
           <div className="flex items-center justify-between gap-3">
-            <span className="text-sm font-medium text-accent">{cta}</span>
+            <span className="text-sm font-medium text-accent-fg">{cta}</span>
             {port.release.version && (
               <span className="font-mono text-[11px] text-muted">
                 {t.catalog.version} {port.release.version}

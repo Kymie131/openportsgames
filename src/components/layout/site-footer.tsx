@@ -3,6 +3,7 @@
 import { LocalizedLink as Link } from "@/components/i18n/localized-link";
 import { GithubMark } from "@/components/platforms/github-mark";
 import { useT } from "@/lib/i18n/use-i18n";
+import { assetPath } from "@/lib/utils";
 import { Container } from "./container";
 
 const FOOTER_GROUPS = [
@@ -46,16 +47,25 @@ export function SiteFooter() {
     <footer className="border-t border-border">
       <Container className="flex flex-col gap-8 py-10">
         <div className="flex flex-col gap-8 lg:flex-row lg:justify-between">
-          <div className="max-w-sm space-y-2">
-            <Link href="/" className="text-base font-semibold tracking-tight text-foreground">
-              OpenPortsGames
+          <div className="max-w-sm space-y-3">
+            <Link href="/" className="inline-flex w-fit items-center" aria-label="OpenPortsGames">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={assetPath("/logos/brand/openportsgames-transparent.png")}
+                alt="OpenPortsGames"
+                width={168}
+                height={36}
+                loading="lazy"
+                decoding="async"
+                className="h-7 w-auto"
+              />
             </Link>
             <p className="text-sm leading-6 text-muted">{t.footer.about}</p>
           </div>
-          <div className="flex flex-wrap gap-10">
+          <div className="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3 lg:min-w-[26rem] lg:gap-x-12">
             {FOOTER_GROUPS.map((group) => (
               <div key={group.group} className="flex flex-col gap-2">
-                <p className="text-xs font-medium uppercase tracking-wide text-muted">
+                <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
                   {t.footer.groups[group.group]}
                 </p>
                 <nav aria-label={t.footer.groups[group.group]} className="flex flex-col gap-1.5">
@@ -63,7 +73,7 @@ export function SiteFooter() {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="w-fit text-sm leading-6 text-link underline-offset-4 hover:text-link-hover hover:underline"
+                      className="w-fit text-sm leading-6 text-accent-fg underline-offset-4 hover:text-accent-hover hover:underline"
                     >
                       {t.nav[item.key]}
                     </Link>
@@ -80,7 +90,7 @@ export function SiteFooter() {
             href="https://github.com/Kymie131/openportsgames"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-fit items-center gap-1.5 text-link underline-offset-4 hover:text-link-hover hover:underline"
+            className="inline-flex w-fit items-center gap-1.5 text-accent-fg underline-offset-4 hover:text-accent-hover hover:underline"
           >
             <GithubMark className="size-3.5" aria-hidden="true" />
             {t.footer.editOnGitHub}

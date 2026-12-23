@@ -155,14 +155,16 @@ export function ConsoleTabs({
                   <div className="flex items-center gap-2">
                     <span className="text-sm font-semibold text-foreground">{emu.name}</span>
                     {emu.recommended && (
-                      <span className="rounded-sm bg-[color-mix(in_oklab,var(--accent)_15%,transparent)] px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-accent">
+                      <span className="rounded-sm bg-[color-mix(in_oklab,var(--accent)_15%,transparent)] px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-accent-fg">
                         {t.console.emulatorsPick}
                       </span>
                     )}
                     <span
                       className={`ml-auto text-xs ${COMPAT_TONE[emu.compatibility] ?? "text-muted"}`}
                     >
-                      {emu.compatibility}
+                      {t.emulators.compatibility[
+                        emu.compatibility as keyof typeof t.emulators.compatibility
+                      ] ?? emu.compatibility}
                     </span>
                   </div>
                   <p className="mt-2 text-sm text-muted">{emu.note}</p>

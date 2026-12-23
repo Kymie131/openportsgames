@@ -93,14 +93,14 @@ export function HomeContent({
   ];
 
   return (
-    <Container className="py-10 sm:py-14">
+    <Container className="py-8 sm:py-12">
       <section
         aria-labelledby="home-hero"
         className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center lg:gap-12"
       >
         <div className="space-y-7">
           <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.24em]">
-            <span className="text-accent">01 / OpenPortsGames</span>
+            <span className="text-accent-fg">01</span>
             <span className="h-px w-8 bg-border" aria-hidden="true" />
             <span className="text-muted">{t.home.eyebrow}</span>
           </div>
@@ -112,7 +112,7 @@ export function HomeContent({
             >
               OpenPortsGames
             </h1>
-            <p className="font-serif text-2xl italic leading-[1.05] text-accent sm:text-4xl">
+            <p className="font-serif text-2xl italic leading-[1.05] text-accent-fg sm:text-4xl">
               {t.home.heroTaglineA}{" "}
               <span className="text-foreground">{t.home.heroTaglineB}</span>
             </p>
@@ -131,14 +131,14 @@ export function HomeContent({
               <Link href="/ports">{t.home.browseCatalog}</Link>
             </Button>
             {SUPPORT_PAYPAL_URL ? (
-              <Button asChild variant="secondary" size="lg">
+              <Button asChild variant="ghost" size="lg">
                 <a href={SUPPORT_PAYPAL_URL} target="_blank" rel="noopener noreferrer">
                   <PaypalMark className="size-4" aria-hidden="true" />
                   {t.support.donate}
                 </a>
               </Button>
             ) : (
-              <Button asChild variant="secondary" size="lg">
+              <Button asChild variant="ghost" size="lg">
                 <Link href="/support">
                   <PaypalMark className="size-4" aria-hidden="true" />
                   {t.support.donate}
@@ -195,22 +195,22 @@ export function HomeContent({
 
       <section className="mt-14 sm:mt-20" aria-labelledby="explore-heading">
         <SectionHeading id="explore-heading" index="04" title={t.home.exploreTitle} />
-        <ul className="mt-7 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {explore.map(({ href, icon: Icon, title, description }) => (
             <li key={href}>
               <Link
                 href={href}
-                className="group flex h-full flex-col gap-3 border-t border-border pt-4 transition-colors hover:border-accent/60"
+                className="group flex h-full flex-col gap-2.5 rounded-xl border border-border bg-surface/70 p-5 transition-colors hover:border-accent/50 hover:bg-surface"
               >
                 <div className="flex items-center justify-between">
-                  <Icon className="size-5 text-accent" aria-hidden="true" />
+                  <Icon className="size-5 text-accent-fg" aria-hidden="true" />
                   <ArrowUpRight
-                    className="size-4 text-muted transition-transform duration-150 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent"
+                    className="size-4 text-muted transition-transform duration-150 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-fg"
                     aria-hidden="true"
                   />
                 </div>
-                <span className="text-sm font-semibold text-foreground">{title}</span>
-                <span className="text-xs leading-5 text-muted">{description}</span>
+                <span className="text-base font-semibold text-foreground">{title}</span>
+                <span className="text-sm leading-6 text-muted">{description}</span>
               </Link>
             </li>
           ))}
@@ -223,7 +223,7 @@ export function HomeContent({
           {principles.map(({ icon: Icon, title, description }, index) => (
             <li key={title} className="border-t border-border pt-5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-accent">0{index + 1}</span>
+                <span className="font-mono text-xs text-accent-fg">0{index + 1}</span>
                 <Icon className="size-5 text-muted" aria-hidden="true" />
               </div>
               <h3 className="mt-3 text-lg font-semibold tracking-tight text-foreground">
@@ -238,7 +238,7 @@ export function HomeContent({
       <section className="mt-14 sm:mt-20" aria-labelledby="cta-heading">
         <div className="grid gap-6 border-t border-border pt-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <div className="max-w-xl">
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent">
+            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">
               06 / {t.home.ctaEyebrow}
             </p>
             <h2
@@ -290,7 +290,7 @@ function SectionHeading({
 }) {
   return (
     <div className="border-b border-border pb-4">
-      <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent">{index}</p>
+      <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">{index}</p>
       <h2 id={id} className="mt-1 text-2xl font-semibold tracking-tight text-foreground">
         {title}
       </h2>

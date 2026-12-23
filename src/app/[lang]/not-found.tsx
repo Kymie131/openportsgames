@@ -11,7 +11,7 @@ export default function NotFoundContent() {
   return (
     <section className="flex flex-1 items-center justify-center py-16">
       <Container className="flex max-w-xl flex-col items-start gap-4 py-16">
-        <p className="text-sm font-medium uppercase tracking-wide text-accent">404</p>
+        <p className="text-sm font-medium uppercase tracking-wide text-accent-fg">404</p>
         <h1 className="text-2xl font-semibold tracking-tight">{t.common.notFound.title}</h1>
         <p className="text-sm leading-6 text-muted">{t.common.notFound.body}</p>
         <div className="flex flex-wrap gap-3 pt-1">

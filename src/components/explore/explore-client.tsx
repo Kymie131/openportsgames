@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { ExternalLink, Globe, Layers, Monitor, Search, Smartphone, Star } from "lucide-react";
+import { ExternalLink, Globe, Layers, Monitor, Search, Smartphone, Star, X } from "lucide-react";
 import { useLocale, useT } from "@/lib/i18n/use-i18n";
 import { assetPath, cn } from "@/lib/utils";
 
@@ -108,7 +108,7 @@ export function ExploreClient() {
   return (
     <div className="space-y-8">
       <header className="max-w-3xl space-y-3">
-        <p className="font-mono text-xs uppercase tracking-widest text-accent">
+        <p className="font-mono text-xs uppercase tracking-widest text-accent-fg">
           {t.explore.eyebrow}
         </p>
         <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -120,7 +120,7 @@ export function ExploreClient() {
       </header>
 
       <div className="space-y-4 rounded-xl border border-border bg-surface p-4">
-        <label className="flex items-center gap-2 rounded-md border border-border bg-background px-3 py-2">
+        <label className="flex items-center gap-2 rounded-md border border-border bg-background px-3 py-2 transition-colors focus-within:border-accent-hover focus-within:ring-2 focus-within:ring-ring/50">
           <Search className="size-4 shrink-0 text-muted" aria-hidden="true" />
           <input
             value={query}
@@ -129,9 +129,22 @@ export function ExploreClient() {
               setVisible(PAGE_SIZE);
             }}
             placeholder={t.explore.searchPlaceholder}
-            className="w-full bg-transparent text-sm text-foreground placeholder:text-muted focus:outline-none"
+            className="h-9 w-full bg-transparent text-sm text-foreground placeholder:text-muted focus:outline-none"
             aria-label={t.explore.searchPlaceholder}
           />
+          {query && (
+            <button
+              type="button"
+              onClick={() => {
+                setQuery("");
+                setVisible(PAGE_SIZE);
+              }}
+              aria-label={t.catalog.clearSearch}
+              className="inline-flex size-8 shrink-0 items-center justify-center rounded-md text-muted hover:bg-surface-2 hover:text-foreground"
+            >
+              <X className="size-4" aria-hidden="true" />
+            </button>
+          )}
         </label>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -143,8 +156,9 @@ export function ExploreClient() {
                 setTarget(key);
                 setVisible(PAGE_SIZE);
               }}
+              aria-pressed={target === key}
               className={cn(
-                "rounded-full border px-3 py-1 text-xs font-medium transition-colors",
+                "min-h-10 rounded-full border px-3.5 py-2 text-xs font-medium transition-colors",
                 target === key
                   ? "border-accent bg-accent text-accent-contrast"
                   : "border-border text-muted hover:bg-surface-2",
@@ -160,7 +174,7 @@ export function ExploreClient() {
               setType(event.target.value as "all" | ProjectType);
               setVisible(PAGE_SIZE);
             }}
-            className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
+            className="h-10 rounded-md border border-border bg-background px-2 text-xs text-foreground focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
             aria-label={t.explore.typeAll}
           >
             <option value="all">{t.explore.typeAll}</option>
@@ -173,7 +187,8 @@ export function ExploreClient() {
           <select
             value={sort}
             onChange={(event) => setSort(event.target.value as "updated" | "stars")}
-            className="rounded-md border border-border bg-background px-2 py-1 text-xs text-foreground"
+            aria-label={t.catalog.sortLabel}
+            className="h-10 rounded-md border border-border bg-background px-2 text-xs text-foreground focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
           >
             <option value="updated">{t.explore.sortUpdated}</option>
             <option value="stars">{t.explore.sortStars}</option>
@@ -248,7 +263,7 @@ export function ExploreClient() {
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-medium text-accent hover:underline"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-accent-fg hover:underline"
                   >
                     {t.explore.openProject}
                     <ExternalLink className="size-3" aria-hidden="true" />

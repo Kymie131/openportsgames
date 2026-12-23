@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { LocalizedLink as Link } from "@/components/i18n/localized-link";
 import {
   ArrowLeft,
@@ -28,6 +28,7 @@ import { SystemMark } from "@/components/platforms/system-mark";
 import { SystemBadge } from "@/components/platforms/system-badge";
 import { Button } from "@/components/ui/button";
 import { ScreenshotFrame } from "@/components/ports/screenshot-frame";
+import { PortImageFallback } from "@/components/ports/port-image-fallback";
 import { VideoEmbed } from "@/components/ports/video-embed";
 import { consoleLogoForSystem } from "@/content/ports/console-logos";
 import { isPixelArtSystem } from "@/lib/ports/images";
@@ -95,6 +96,10 @@ export function PortDetail({
   const knownIssues =
     locale === "es" && guide?.knownIssuesEs ? guide.knownIssuesEs : (guide?.knownIssues ?? []);
   const [showReleaseHistory, setShowReleaseHistory] = useState(false);
+  const statusLabel = t.catalog[statusKey(port.status)];
+  const imageFallback = (
+    <PortImageFallback game={port.game} system={originalSystem} statusLabel={statusLabel} />
+  );
 
   return (
     <div className="flex flex-col gap-8">
@@ -110,7 +115,9 @@ export function PortDetail({
         <header className="flex flex-col gap-3">
           <div className="flex flex-col gap-1.5">
             <p className="text-sm text-muted">{port.game}</p>
-            <h1 className="text-2xl font-semibold tracking-tight">{port.title}</h1>
+            <h1 className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl">
+              {port.title}
+            </h1>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-3">
@@ -141,7 +148,7 @@ export function PortDetail({
                 {t.catalog[statusKey(port.status)]}
               </span>
               {port.wip && (
-                <span className="rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] px-2 py-0.5 text-xs font-medium text-accent">
+                <span className="rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] px-2 py-0.5 text-xs font-medium text-accent-fg">
                   {t.detail.inDevelopment}
                 </span>
               )}
@@ -181,6 +188,38 @@ export function PortDetail({
         </header>
       </div>
 
+      {port.cover ? (
+        <figure className="relative">
+          <ScreenshotFrame
+            src={port.cover.src}
+            alt={port.cover.alt}
+            eager
+            className="aspect-video w-full rounded-xl border border-border"
+            fallback={imageFallback}
+          />
+          <ConsoleBadge system={originalSystem} />
+        </figure>
+      ) : port.screenshots && port.screenshots.length > 0 ? (
+        <PortGallery
+          screenshots={port.screenshots}
+          originalSystem={originalSystem}
+          fallback={imageFallback}
+        />
+      ) : (
+        <figure className="relative flex aspect-video items-center justify-center overflow-hidden rounded-xl border border-border bg-gradient-to-br from-surface-2 to-surface">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,color-mix(in_srgb,var(--accent)_12%,transparent)_0%,transparent_65%)]" />
+          <div className="relative z-10 flex flex-col items-center gap-2 px-6 text-center">
+            <span className="text-sm font-mono text-muted tracking-wider uppercase">
+              {originalSystem}
+            </span>
+            <span className="max-w-md text-2xl font-bold leading-tight tracking-tight text-foreground/70">
+              {port.game}
+            </span>
+          </div>
+          <ConsoleBadge system={originalSystem} />
+        </figure>
+      )}
+
       {port.playUrl && (
         <div className="flex flex-col gap-2 rounded-xl border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_8%,transparent)] p-4">
           <a
@@ -203,7 +242,7 @@ export function PortDetail({
       )}
 
       {port.wip && (
-        <p className="rounded-xl border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_10%,transparent)] px-4 py-3 text-sm leading-relaxed text-accent">
+        <p className="rounded-xl border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_10%,transparent)] px-4 py-3 text-sm leading-relaxed text-accent-fg">
           {t.detail.inDevelopmentNotice}
         </p>
       )}
@@ -211,7 +250,7 @@ export function PortDetail({
       {!port.noOriginalGameRequired && (
         <section className="rounded-xl border border-accent/30 bg-[color-mix(in_oklab,var(--accent)_7%,transparent)] p-4">
           <div className="flex items-start gap-3">
-            <Gamepad2 className="mt-0.5 size-5 shrink-0 text-accent" aria-hidden="true" />
+            <Gamepad2 className="mt-0.5 size-5 shrink-0 text-accent-fg" aria-hidden="true" />
             <div>
               <h2 className="text-sm font-semibold text-foreground">{t.detail.yourGameCopy}</h2>
               <p className="mt-1 text-sm leading-6 text-muted">{t.detail.yourGameCopyDesc}</p>
@@ -238,7 +277,7 @@ export function PortDetail({
                   className="group flex items-center justify-between gap-3 rounded-xl border border-border bg-surface px-4 py-3 transition-colors hover:border-accent/50 hover:bg-surface-2"
                 >
                   <span className="flex min-w-0 items-center gap-3">
-                    <Download className="size-4 shrink-0 text-accent" aria-hidden="true" />
+                    <Download className="size-4 shrink-0 text-accent-fg" aria-hidden="true" />
                     <span className="min-w-0">
                       <span className="block truncate text-sm font-medium text-foreground">
                         {download.label}
@@ -309,36 +348,6 @@ export function PortDetail({
           )}
         </section>
       )}
-
-      {port.cover ? (
-        <figure className="relative">
-          <ScreenshotFrame
-            src={port.cover.src}
-            alt={port.cover.alt}
-            pixelated={isPixelArtSystem(originalSystem)}
-            eager
-            className="aspect-video w-full rounded-xl border border-border"
-          />
-          <ConsoleBadge system={originalSystem} />
-        </figure>
-      ) : port.screenshots && port.screenshots.length > 0 ? (
-        <PortGallery screenshots={port.screenshots} originalSystem={originalSystem} />
-      ) : (
-        <figure className="relative flex aspect-video items-center justify-center overflow-hidden rounded-xl border border-border bg-gradient-to-br from-surface-2 to-surface">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,color-mix(in_srgb,var(--accent)_12%,transparent)_0%,transparent_65%)]" />
-          <div className="relative z-10 flex flex-col items-center gap-2 px-6 text-center">
-            <span className="text-sm font-mono text-muted tracking-wider uppercase">
-              {originalSystem}
-            </span>
-            <span className="max-w-md text-2xl font-bold leading-tight tracking-tight text-foreground/70">
-              {port.game}
-            </span>
-          </div>
-          <ConsoleBadge system={originalSystem} />
-        </figure>
-      )}
-
-
 
       <dl className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
         <div className="flex flex-col gap-0.5">
@@ -469,7 +478,7 @@ export function PortDetail({
             onClick={() => setShowReleaseHistory((value) => !value)}
             aria-expanded={showReleaseHistory}
             aria-controls="releases-list"
-            className="flex w-fit items-center gap-1.5 rounded-md border border-border bg-surface-2/60 px-3 py-1.5 text-sm text-foreground transition-colors hover:border-accent/50 hover:text-accent"
+            className="flex w-fit items-center gap-1.5 rounded-md border border-border bg-surface-2/60 px-3 py-1.5 text-sm text-foreground transition-colors hover:border-accent/50 hover:text-accent-fg"
           >
             {showReleaseHistory ? t.detail.hideReleaseHistory : t.detail.showReleaseHistory}
             <span className="font-mono text-xs text-muted">({port.releases.length})</span>
@@ -515,7 +524,7 @@ export function PortDetail({
                       {formatDate(release.date, locale)}
                     </time>
                     {index === 0 && (
-                      <span className="rounded-full bg-[color-mix(in_oklab,var(--accent)_14%,transparent)] px-2 py-0.5 text-[11px] font-medium text-accent">
+                      <span className="rounded-full bg-[color-mix(in_oklab,var(--accent)_14%,transparent)] px-2 py-0.5 text-[11px] font-medium text-accent-fg">
                         {t.detail.latestRelease}
                       </span>
                     )}
@@ -542,7 +551,7 @@ export function PortDetail({
         </section>
       )}
 
-      {port.screenshots && port.screenshots.length > 0 && (
+      {port.cover && port.screenshots && port.screenshots.length > 0 && (
         <section className="flex flex-col gap-2">
           <h2 className="text-lg font-semibold tracking-tight">{t.detail.screenshots}</h2>
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -553,8 +562,9 @@ export function PortDetail({
                   alt={shot.alt}
                   pixelated={isPixelArtSystem(originalSystem)}
                   className="aspect-video w-full rounded-xl border border-border"
+                  fallback={imageFallback}
                 />
-                <p className="mt-1 text-xs text-muted">{shot.credit}</p>
+                {shot.credit && <p className="mt-1 text-xs text-muted">{shot.credit}</p>}
               </li>
             ))}
           </ul>
@@ -592,16 +602,19 @@ export function PortDetail({
                 href={source}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-link transition-colors hover:text-link-hover"
+                className="inline-flex min-w-0 max-w-full items-center gap-1.5 text-link transition-colors hover:text-link-hover"
+                title={t.detail.officialSource}
               >
                 {/^https:\/\/github\.com\//.test(source) ? (
-                  <GithubMark className="size-4" aria-hidden="true" />
+                  <GithubMark className="size-4 shrink-0" aria-hidden="true" />
                 ) : /^https:\/\/gitea\.com\//.test(source) ? (
-                  <GiteaMark className="size-4" aria-hidden="true" />
+                  <GiteaMark className="size-4 shrink-0" aria-hidden="true" />
                 ) : (
-                  <ExternalLink className="size-4" aria-hidden="true" />
+                  <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
                 )}
-                {t.detail.officialSource}
+                <span className="truncate">
+                  {source.replace(/^https?:\/\/(?:www\.)?/, "").replace(/\/$/, "")}
+                </span>
               </a>
             </li>
           ))}
@@ -775,12 +788,12 @@ function ConsoleBadge({ system }: { system: string }) {
   if (!logo) return null;
   return (
     <span
-      className="absolute bottom-3 right-3 rounded-xl bg-white/80 px-2.5 py-2 shadow-sm backdrop-blur-sm"
+      className="absolute bottom-2 right-2 rounded-xl bg-background/85 px-2 py-1.5 ring-1 ring-border backdrop-blur-md sm:bottom-3 sm:right-3 sm:px-2.5 sm:py-2"
       role="img"
       aria-label={system}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={logo} alt="" className="h-8 w-auto object-contain" />
+      <img src={logo} alt="" className="h-6 w-auto object-contain sm:h-8" />
     </span>
   );
 }
@@ -788,30 +801,39 @@ function ConsoleBadge({ system }: { system: string }) {
 function PortGallery({
   screenshots,
   originalSystem,
+  fallback,
 }: {
   screenshots: NonNullable<Port["screenshots"]>;
   originalSystem: string;
+  fallback?: ReactNode;
 }) {
   const t = useT();
   const [index, setIndex] = useState(0);
   const active = screenshots[Math.min(index, screenshots.length - 1)];
 
-
   return (
     <section className="flex flex-col gap-2">
       <h2 className="text-lg font-semibold tracking-tight">{t.detail.screenshots}</h2>
-      <div className="relative">
+      <figure className="relative">
         <ScreenshotFrame
           src={active.src}
           alt={active.alt}
           pixelated={isPixelArtSystem(originalSystem)}
           eager
           className="aspect-video w-full rounded-xl border border-border"
+          fallback={fallback}
         />
         <ConsoleBadge system={originalSystem} />
-      </div>
+        {active.credit && (
+          <figcaption className="mt-1 text-xs text-muted">{active.credit}</figcaption>
+        )}
+      </figure>
       {screenshots.length > 1 && (
-        <div className="flex gap-2 overflow-x-auto pb-1" role="group" aria-label={originalSystem}>
+        <div
+          className="flex gap-2 overflow-x-auto pb-1"
+          role="group"
+          aria-label={t.detail.screenshots}
+        >
           {screenshots.map((shot, i) => (
             <button
               key={shot.src}
@@ -820,7 +842,7 @@ function PortGallery({
               aria-pressed={i === index}
               aria-label={shot.alt}
               className={
-                "shrink-0 overflow-hidden rounded-md border-2 bg-surface-2 transition-colors duration-150 " +
+                "min-h-11 shrink-0 overflow-hidden rounded-md border-2 bg-surface-2 transition-colors duration-150 " +
                 (i === index ? "border-accent" : "border-transparent hover:border-accent-hover")
               }
             >

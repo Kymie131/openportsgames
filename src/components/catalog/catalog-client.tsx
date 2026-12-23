@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ChevronDown, Search, SlidersHorizontal, X } from "lucide-react";
 import type { ReactNode } from "react";
@@ -10,7 +9,6 @@ import type { Port } from "@/lib/ports/schema";
 import {
   activeFilterCount,
   applyCatalog,
-  availableSystems,
   buildIndex,
   catalogStateToParams,
   defaultCatalogState,
@@ -63,7 +61,6 @@ export function CatalogClient({
 }) {
   const t = useT();
   const locale = useLocale();
-  const router = useRouter();
 
   // The server render and the first client render both use the default state so
   // hydration matches. The filters are read from the URL after mount, which lets
@@ -72,7 +69,20 @@ export function CatalogClient({
   const [draft, setDraft] = useState(state.query);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const index = useMemo(() => buildIndex(ports), [ports]);
-  const systems = useMemo(() => availableSystems(ports, originalSystems), [ports, originalSystems]);
+  const systems = useMemo(() => {
+    const counts = new Map<string, number>();
+    const scopedPlatforms = SCOPED_PLATFORMS[scope];
+    for (const port of ports) {
+      if (!port.platforms.some((platform) => scopedPlatforms.includes(platform))) continue;
+      const names = new Set(
+        (originalSystems[port.id] ?? []).filter((name) => name && name !== "Unknown"),
+      );
+      for (const name of names) counts.set(name, (counts.get(name) ?? 0) + 1);
+    }
+    return [...counts.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([name]) => name);
+  }, [ports, originalSystems, scope]);
   const { results, total } = useMemo(
     () => applyCatalog(ports, index, state, scope, { originalSystems, testResults, stars }),
     [ports, index, state, scope, originalSystems, testResults, stars],
@@ -114,14 +124,14 @@ export function CatalogClient({
     const params = catalogStateToParams({ ...next, page: 1 });
     const href = params.size ? `${sectionHref}?${params.toString()}` : sectionHref;
     setState({ ...next, page: 1 });
-    void router.replace(href, { scroll: false });
+    window.history.replaceState(null, "", href);
   };
 
   const clear = () => {
     pushedQuery.current = "";
     setDraft("");
     setState(defaultCatalogState);
-    void router.replace(sectionHref, { scroll: false });
+    window.history.replaceState(null, "", sectionHref);
   };
 
   const resultsHeadingRef = useRef<HTMLHeadingElement>(null);
@@ -130,7 +140,11 @@ export function CatalogClient({
   useEffect(() => {
     if (visiblePage.current === pageResult.page) return;
     visiblePage.current = pageResult.page;
-    gridRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    gridRef.current?.scrollIntoView({
+      block: "start",
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
     resultsHeadingRef.current?.focus({ preventScroll: true });
   }, [pageResult.page]);
 
@@ -138,18 +152,21 @@ export function CatalogClient({
     if (draft === state.query) return;
     const id = window.setTimeout(() => {
       pushedQuery.current = draft;
-      const next = { ...state, query: draft, sort: defaultCatalogState.sort, page: 1 };
+      const next = { ...state, query: draft, page: 1 };
       const params = catalogStateToParams(next);
       setState(next);
-      void router.replace(params.size ? `${sectionHref}?${params.toString()}` : sectionHref, {
-        scroll: false,
-      });
+      window.history.replaceState(
+        null,
+        "",
+        params.size ? `${sectionHref}?${params.toString()}` : sectionHref,
+      );
     }, 150);
     return () => window.clearTimeout(id);
-  }, [draft, state, sectionHref, router]);
+  }, [draft, state, sectionHref]);
 
   const filterCount = activeFilterCount(state);
-  const canClear = hasActiveFilters(state);
+  const hasQuery = state.query.trim().length > 0;
+  const canClear = hasActiveFilters(state) || hasQuery;
   const filterChips: { key: SectionFilterKeys; value: string; label: string }[] = [
     ...state.platform.map((value) => ({
       key: "platform" as const,
@@ -226,7 +243,7 @@ export function CatalogClient({
     <div className="flex w-full flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:items-start lg:gap-6">
       <div className="flex w-full min-w-0 flex-col gap-4">
         <form
-          className="flex items-center gap-2 rounded-lg border border-border bg-surface px-3 py-2"
+          className="flex items-center gap-2 rounded-lg border border-border bg-surface px-3 py-2 transition-colors focus-within:border-accent-hover focus-within:ring-2 focus-within:ring-ring/50"
           role="search"
           onSubmit={(event) => event.preventDefault()}
         >
@@ -238,13 +255,13 @@ export function CatalogClient({
             onChange={(event) => setDraft(event.target.value)}
             placeholder={t.catalog.searchPlaceholder}
             aria-label={t.catalog.searchPlaceholder}
-            className="w-full bg-transparent text-sm text-foreground placeholder:text-muted focus:outline-none"
+            className="h-10 w-full bg-transparent text-sm text-foreground placeholder:text-muted focus:outline-none"
           />
           {draft && (
             <button
               type="button"
               onClick={() => setDraft("")}
-              className="rounded p-0.5 text-muted transition-colors hover:text-foreground"
+              className="inline-flex size-9 shrink-0 items-center justify-center rounded-md text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
               aria-label={t.catalog.clearSearch}
             >
               <X className="size-4" aria-hidden="true" />
@@ -253,12 +270,19 @@ export function CatalogClient({
         </form>
 
         <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-muted">
-          <p>{t.catalog.showingRange(pageResult.from, pageResult.to, pageResult.total)}</p>
+          <p aria-live="polite">
+            {t.catalog.showingRange(pageResult.from, pageResult.to, pageResult.total)}
+          </p>
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-3 py-2 text-sm text-foreground transition-colors duration-150 hover:border-accent-hover lg:hidden"
+              aria-label={
+                filterCount > 0
+                  ? `${t.catalog.filterPanel} (${filterCount})`
+                  : t.catalog.filterPanel
+              }
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-border bg-surface px-3 py-2 text-sm text-foreground transition-colors duration-150 hover:border-accent-hover lg:hidden"
             >
               <SlidersHorizontal className="size-4" aria-hidden="true" />
               <span>{t.catalog.filterPanel}</span>
@@ -279,7 +303,7 @@ export function CatalogClient({
                   commit({ ...state, sort: event.target.value as SortKey, page: 1 })
                 }
                 aria-label={t.catalog.sortLabel}
-                className="rounded-md border border-border bg-surface px-3 py-2 text-sm text-foreground focus:outline-none focus-visible:outline-none"
+                className="h-10 rounded-md border border-border bg-surface px-3 text-sm text-foreground focus-visible:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
               >
                 {SORT_OPTIONS.map(([value, labelKey]) => (
                   <option key={value} value={value}>
@@ -303,7 +327,7 @@ export function CatalogClient({
                 key={`${chip.key}:${chip.value}`}
                 type="button"
                 onClick={() => removeFilter(chip.key, chip.value)}
-                className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_10%,transparent)] px-2.5 py-1 text-xs text-foreground transition-colors duration-150 hover:border-accent hover:bg-[color-mix(in_oklab,var(--accent)_16%,transparent)]"
+                className="inline-flex min-h-9 items-center gap-1 rounded-full border border-accent/40 bg-[color-mix(in_oklab,var(--accent)_10%,transparent)] px-3 py-1.5 text-xs text-foreground transition-colors duration-150 hover:border-accent hover:bg-[color-mix(in_oklab,var(--accent)_16%,transparent)]"
               >
                 {chip.label}
                 <X className="size-3 text-muted" aria-hidden="true" />
@@ -335,7 +359,7 @@ export function CatalogClient({
                       testStatus={testStatuses[port.id]}
                       stars={stars[port.id]}
                       system={(originalSystems[port.id] ?? []).find((s) => s !== "Unknown")}
-                      eager={index < 6}
+                      eager={index < 2}
                     />
                   </li>
                 ))}
@@ -347,7 +371,10 @@ export function CatalogClient({
               />
             </>
           ) : (
-            <div className="flex flex-col items-center gap-3 rounded-lg border border-border bg-surface px-6 py-12 text-center">
+            <div
+              aria-live="polite"
+              className="flex flex-col items-center gap-3 rounded-xl border border-dashed border-border bg-surface px-6 py-12 text-center"
+            >
               <div
                 className="flex size-11 items-center justify-center rounded-full bg-surface-2 text-muted"
                 aria-hidden="true"
@@ -355,16 +382,20 @@ export function CatalogClient({
                 <Search className="size-5" />
               </div>
               <div className="flex flex-col gap-1">
-                <p className="text-sm font-medium text-foreground">{t.catalog.empty}</p>
+                <p className="text-sm font-medium text-foreground">
+                  {t.catalog.empty}
+                </p>
                 <p className="text-sm text-muted">{t.catalog.emptyHelp}</p>
               </div>
               {canClear && (
                 <button
                   type="button"
                   onClick={clear}
-                  className="rounded-full border border-border px-3 py-1.5 text-sm text-link transition-colors duration-150 hover:border-accent-hover hover:text-link-hover"
+                  className="rounded-full border border-border px-4 py-2 text-sm text-accent-fg transition-colors duration-150 hover:border-accent-hover hover:text-accent-hover"
                 >
-                  {t.catalog.clearFilters}
+                  {hasQuery && !hasActiveFilters(state)
+                    ? t.catalog.clearSearch
+                    : t.catalog.clearFilters}
                 </button>
               )}
             </div>
@@ -380,23 +411,21 @@ export function CatalogClient({
 
       <Dialog.Root open={drawerOpen} onOpenChange={setDrawerOpen}>
         <Dialog.Portal>
-          <Dialog.Overlay className="fixed inset-0 z-40 bg-background/70" />
-          <Dialog.Content className="opg-drawer-content fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-border bg-background focus:outline-none">
+          <Dialog.Overlay className="fixed inset-0 z-40 bg-background/70 lg:hidden" />
+          <Dialog.Content className="opg-drawer-content fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-border bg-background focus:outline-none lg:hidden">
+            <Dialog.Description className="sr-only">{t.catalog.filterPanel}</Dialog.Description>
             <div className="flex items-center justify-between border-b border-border px-4 py-3">
               <Dialog.Title className="flex items-center gap-1.5 text-base font-semibold tracking-tight">
                 <SlidersHorizontal className="size-4" aria-hidden="true" />
                 {t.catalog.filterPanel}
                 {filterCount > 0 && (
-                  <span
-                    className="rounded-full bg-accent px-2 text-xs font-medium text-accent-contrast"
-                    aria-hidden="true"
-                  >
+                  <span className="rounded-full bg-accent px-2 text-xs font-medium text-accent-contrast">
                     {filterCount}
                   </span>
                 )}
               </Dialog.Title>
               <Dialog.Close
-                className="rounded-md p-1.5 text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
+                className="inline-flex size-10 items-center justify-center rounded-md text-muted transition-colors hover:bg-surface-2 hover:text-foreground"
                 aria-label={t.common.closeMenu}
               >
                 <X className="size-5" aria-hidden="true" />
@@ -476,22 +505,34 @@ function Pagination({
   };
 
   return (
-    <nav
-      aria-label={t.catalog.pagination}
-      className="flex flex-wrap items-center justify-center gap-1.5"
-    >
-      {link(page - 1, t.catalog.previous, false, page <= 1, t.catalog.previous)}
-      {items.map((item, index) =>
-        item === "…" ? (
-          <span key={`gap-${index}`} aria-hidden="true" className="px-1 text-muted">
-            …
-          </span>
-        ) : (
-          link(item, item, item === page, false, t.catalog.goToPage(item))
-        ),
-      )}
-      {link(page + 1, t.catalog.next, false, page >= pageCount, t.catalog.next)}
-    </nav>
+    <>
+      <nav
+        aria-label={t.catalog.pagination}
+        className="hidden flex-wrap items-center justify-center gap-1.5 sm:flex"
+      >
+        {link(page - 1, t.catalog.previous, false, page <= 1, t.catalog.previous)}
+        {items.map((item, index) =>
+          item === "…" ? (
+            <span key={`gap-${index}`} aria-hidden="true" className="px-1 text-muted">
+              …
+            </span>
+          ) : (
+            link(item, item, item === page, false, t.catalog.goToPage(item))
+          ),
+        )}
+        {link(page + 1, t.catalog.next, false, page >= pageCount, t.catalog.next)}
+      </nav>
+      <nav
+        aria-label={t.catalog.pagination}
+        className="flex items-center justify-center gap-2 sm:hidden"
+      >
+        {link(page - 1, t.catalog.previous, false, page <= 1, t.catalog.previous)}
+        <span className="min-w-16 text-center font-mono text-sm text-muted" aria-current="page">
+          {page} / {pageCount}
+        </span>
+        {link(page + 1, t.catalog.next, false, page >= pageCount, t.catalog.next)}
+      </nav>
+    </>
   );
 }
 
@@ -510,7 +551,7 @@ function Chip({ active, onClick, label }: { active: boolean; onClick: () => void
       onClick={onClick}
       aria-pressed={active}
       className={cn(
-        "rounded-full border border-border px-3 py-1.5 text-sm text-muted transition-colors duration-150 hover:border-accent-hover hover:text-foreground",
+        "min-h-10 rounded-full border border-border px-3.5 py-2 text-sm text-muted transition-colors duration-150 hover:border-accent-hover hover:text-foreground",
         active &&
           "border-accent bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] text-foreground hover:border-accent hover:text-foreground",
       )}
@@ -537,7 +578,7 @@ function FilterSection({
           type="button"
           onClick={() => setOpen((value) => !value)}
           aria-expanded={open}
-          className="flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-foreground transition-colors duration-150 hover:bg-surface-2"
+          className="flex min-h-11 w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-foreground transition-colors duration-150 hover:bg-surface-2"
         >
           <span>{title}</span>
           <ChevronDown
@@ -606,6 +647,10 @@ function FilterPanel({
   filterCount: number;
 }) {
   const t = useT();
+  const [showAllSystems, setShowAllSystems] = useState(false);
+  const visibleSystems = showAllSystems
+    ? systems
+    : systems.filter((system, index) => index < 8 || state.system.includes(system));
   const toggle = (key: keyof CatalogState, value: string) => {
     const list = state[key] as string[];
     onToggle({ ...state, [key]: toggleValue(list, value), page: 1 });
@@ -644,11 +689,21 @@ function FilterPanel({
       <FilterSection title={t.catalog.filterSystem} defaultOpen>
         <ChipGroup
           label={t.catalog.filterSystem}
-          values={systems.map((system) => [system, system])}
+          values={visibleSystems.map((system) => [system, system])}
           selected={state.system}
           onToggle={(value) => toggle("system", value)}
           hideLabel
         />
+        {systems.length > 8 && (
+          <button
+            type="button"
+            onClick={() => setShowAllSystems((value) => !value)}
+            aria-expanded={showAllSystems}
+            className="min-h-9 w-fit text-xs font-medium text-accent-fg underline-offset-4 hover:text-accent-hover hover:underline"
+          >
+            {showAllSystems ? "−" : "+"} {systems.length}
+          </button>
+        )}
       </FilterSection>
 
       <FilterSection title={t.catalog.filterTechnique}>
@@ -754,6 +809,8 @@ const GENRE_OPTIONS: GenreValue[] = [
   "sports",
   "simulation",
   "open-world",
+  "puzzle",
+  "music",
 ];
 
 type SectionFilterKeys =
