@@ -4863,6 +4863,58 @@ import { sinAndPunishmentStarSuccessorStarsuccessorrecomp } from "./sin-and-puni
 import { paperMarioStickerStarPcRemastered } from "./paper-mario-sticker-star-pc-remastered";
 import { ultimateMortalKombat3Umk3Rust } from "./ultimate-mortal-kombat-3-umk3-rust";
 import { valkyriaRevolutionDiamonddogz } from "./valkyria-revolution-diamonddogz";
+import { guitarHeroIiiLegendsOfRockPs3Recomp } from "./guitar-hero-iii-legends-of-rock-ps3-recomp";
+import { ssxTrickyXboxPcPort } from "./ssx-tricky-xbox-pc-port";
+import { halfLife2XboxRecomp } from "./half-life-2-xbox-recomp";
+import { fifaStreet2XboxRecomp } from "./fifa-street-2-xbox-recomp";
+import { downhillDominationRecomp } from "./downhill-domination-recomp";
+import { metalGearSolidRecompAlexbeav } from "./metal-gear-solid-recomp-alexbeav";
+import { crazyTaxiXbox360Recomp } from "./crazy-taxi-xbox-360-recomp";
+import { driverYouAreTheWheelmanDecomp } from "./driver-you-are-the-wheelman-decomp";
+import { godHandGodhandPort } from "./god-hand-godhand-port";
+import { theLegendOfZeldaTearsOfTheKingdomSkyboundtotk } from "./the-legend-of-zelda-tears-of-the-kingdom-skyboundtotk";
+import { defJamFightForNyAndroidPort } from "./def-jam-fight-for-ny-android-port";
+import { pokemonPokopiaPokopiaRecomp } from "./pokemon-pokopia-pokopia-recomp";
+import { persona3FesDecompilation } from "./persona-3-fes-decompilation";
+import { starWarsTrilogyArcadeNative } from "./star-wars-trilogy-arcade-native";
+import { pokemonPokopiaPokopiaNative } from "./pokemon-pokopia-pokopia-native";
+import { spiderManTheMovie2002PcPort } from "./spider-man-the-movie-2002-pc-port";
+import { kageroDeceptionIiRecomp } from "./kagero-deception-ii-recomp";
+import { shinobiPs2Recomp } from "./shinobi-ps2-recomp";
+import { callOfDutyBlackOpsIiMacos } from "./call-of-duty-black-ops-ii-macos";
+import { grandTheftAutoIvLibertyProMax } from "./grand-theft-auto-iv-liberty-pro-max";
+import { superMario3dLandRecompiled } from "./super-mario-3d-land-recompiled";
+import { superMario64DsPcPort } from "./super-mario-64-ds-pc-port";
+import { theElderScrollsAdventuresRedguardMaiko } from "./the-elder-scrolls-adventures-redguard-maiko";
+import { killzoneHdProjectVekta } from "./killzone-hd-project-vekta";
+import { pokemonStadiumKyujoTrilogy } from "./pokemon-stadium-kyujo-trilogy";
+import { trialsHdRevolutionCollection } from "./trials-hd-revolution-collection";
+import { timeCrisisIiCrisisLauncher } from "./time-crisis-ii-crisis-launcher";
+import { apeEscape3OpenApeDecomp } from "./ape-escape-3-open-ape-decomp";
+import { perfectDarkMiyoo64 } from "./perfect-dark-miyoo64";
+import { beastBustersSecondNightmareRebusters2nd } from "./beast-busters-second-nightmare-rebusters-2nd";
+import { metroidDreadDecomp } from "./metroid-dread-decomp";
+import { shadowTowerAbyssCitadel } from "./shadow-tower-abyss-citadel";
+import { shadowTowerZeptar } from "./shadow-tower-zeptar";
+import { kidIcarusUprisingRecompiled } from "./kid-icarus-uprising-recompiled";
+import { grandTheftAutoIvWeb } from "./grand-theft-auto-iv-web";
+import { port3dDotGameHeroesCubicHeroes } from "./3d-dot-game-heroes-cubic-heroes";
+import { extremeG2Skylinedrop } from "./extreme-g-2-skylinedrop";
+import { topGear3000Recompiled } from "./top-gear-3000-recompiled";
+import { timeCrisis4Recomp } from "./time-crisis-4-recomp";
+import { aceCombat3ElectrosphereRecompAlexbeav } from "./ace-combat-3-electrosphere-recomp-alexbeav";
+import { deadOrAliveXtremeBeachVolleyballDoaxbvRe } from "./dead-or-alive-xtreme-beach-volleyball-doaxbv-re";
+import { dukeNukemZeroHourRecomp } from "./duke-nukem-zero-hour-recomp";
+import { extremeGRecompSonicdcer } from "./extreme-g-recomp-sonicdcer";
+import { luigiSMansionPcPort } from "./luigi-s-mansion-pc-port";
+import { marioKart64RecompSonicdcer } from "./mario-kart-64-recomp-sonicdcer";
+import { medievilRecompAlexbeav } from "./medievil-recomp-alexbeav";
+import { needForSpeedIiSeIiiHotPursuitRecompiled } from "./need-for-speed-ii-se-iii-hot-pursuit-recompiled";
+import { parasiteEveRecompAlexbeav } from "./parasite-eve-recomp-alexbeav";
+import { pikminOpenNectarLinuxPort } from "./pikmin-open-nectar-linux-port";
+import { starFox64RecompSonicdcer } from "./star-fox-64-recomp-sonicdcer";
+import { theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated } from "./the-legend-of-zelda-link-s-awakening-dx-ladxhd-updated";
+import { xenaWarriorPrincessRecompAlexbeav } from "./xena-warrior-princess-recomp-alexbeav";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9725,4 +9777,56 @@ export const portCases: Port[] = [
   paperMarioStickerStarPcRemastered,
   ultimateMortalKombat3Umk3Rust,
   valkyriaRevolutionDiamonddogz,
+  guitarHeroIiiLegendsOfRockPs3Recomp,
+  ssxTrickyXboxPcPort,
+  halfLife2XboxRecomp,
+  fifaStreet2XboxRecomp,
+  downhillDominationRecomp,
+  metalGearSolidRecompAlexbeav,
+  crazyTaxiXbox360Recomp,
+  driverYouAreTheWheelmanDecomp,
+  godHandGodhandPort,
+  theLegendOfZeldaTearsOfTheKingdomSkyboundtotk,
+  defJamFightForNyAndroidPort,
+  pokemonPokopiaPokopiaRecomp,
+  persona3FesDecompilation,
+  starWarsTrilogyArcadeNative,
+  pokemonPokopiaPokopiaNative,
+  spiderManTheMovie2002PcPort,
+  kageroDeceptionIiRecomp,
+  shinobiPs2Recomp,
+  callOfDutyBlackOpsIiMacos,
+  grandTheftAutoIvLibertyProMax,
+  superMario3dLandRecompiled,
+  superMario64DsPcPort,
+  theElderScrollsAdventuresRedguardMaiko,
+  killzoneHdProjectVekta,
+  pokemonStadiumKyujoTrilogy,
+  trialsHdRevolutionCollection,
+  timeCrisisIiCrisisLauncher,
+  apeEscape3OpenApeDecomp,
+  perfectDarkMiyoo64,
+  beastBustersSecondNightmareRebusters2nd,
+  metroidDreadDecomp,
+  shadowTowerAbyssCitadel,
+  shadowTowerZeptar,
+  kidIcarusUprisingRecompiled,
+  grandTheftAutoIvWeb,
+  port3dDotGameHeroesCubicHeroes,
+  extremeG2Skylinedrop,
+  topGear3000Recompiled,
+  timeCrisis4Recomp,
+  aceCombat3ElectrosphereRecompAlexbeav,
+  deadOrAliveXtremeBeachVolleyballDoaxbvRe,
+  dukeNukemZeroHourRecomp,
+  extremeGRecompSonicdcer,
+  luigiSMansionPcPort,
+  marioKart64RecompSonicdcer,
+  medievilRecompAlexbeav,
+  needForSpeedIiSeIiiHotPursuitRecompiled,
+  parasiteEveRecompAlexbeav,
+  pikminOpenNectarLinuxPort,
+  starFox64RecompSonicdcer,
+  theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated,
+  xenaWarriorPrincessRecompAlexbeav,
 ];

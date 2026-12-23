@@ -1,5 +1,12 @@
 # Missing ports backlog - 2026-12-23
 
+## Competidores revisados (2026-12-23)
+
+- **PortedGames** (`portedgames.com/recompiled-games`): 500 entradas con 347 repos GitHub; 59 ausentes por repo, de los cuales se añadieron la mayoría (Guitar Hero III PS3, SSX Tricky Xbox, Half-Life 2 Xbox, FIFA Street 2, Downhill Domination, Metal Gear Solid, Crazy Taxi, Driver, God Hand, SkyboundTOTK, Metroid Dread decomp, Ape Escape 3, Time Crisis 2/4, Top Gear 3000, Extreme-G 2, 3D Dot Game Heroes, Killzone HD, Kid Icarus Uprising, etc.); el resto eran herramientas o repos caídos.
+- **PortsDR** (`portsdr.com`): 313 entradas; 17 ausentes por repo y se añadieron 8 (Ace Combat 3, Banjo-Tooie, DOA Xtreme, Duke Nukem Zero Hour, Extreme-G, Luigi's Mansion PC, Mario Kart 64, MediEvil, nfs-recompiled, Parasite Eve, Pikmin Open Nectar, Star Fox 64, Syphon Filter 2, Link's Awakening DX, Xena).
+- **+52 ports nuevos** en total y **48 carátulas** nuevas (27 libretro + 21 Wikipedia/Steam).
+
+
 ## Lote 2026-12-23
 
 - **+14 ports** nuevos de RecompBox (variantes de Aggressive Inline, Crash Nitro Kart, Mortal Kombat Armageddon, Lufia II, PGR3, Luigi's Mansion 2, NHL 14, Star Successor, Paper Mario Sticker Star, UMK3, Valkyria Revolution, etc.).
