@@ -6,7 +6,7 @@ export const DanceCentral3: Port = {
   title: "Dance Central 3",
   game: "Dance Central 3",
   developers: ["rjkiv"],
-  publisher: "Xbox Game Studios",
+  publisher: "Microsoft Studios",
   originalYear: 2012,
   portType: "decompilation",
   genre: "music",

@@ -4915,6 +4915,7 @@ import { pikminOpenNectarLinuxPort } from "./pikmin-open-nectar-linux-port";
 import { starFox64RecompSonicdcer } from "./star-fox-64-recomp-sonicdcer";
 import { theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated } from "./the-legend-of-zelda-link-s-awakening-dx-ladxhd-updated";
 import { xenaWarriorPrincessRecompAlexbeav } from "./xena-warrior-princess-recomp-alexbeav";
+import { theLegendOfZeldaBreathOfTheWildNezgdoDecomp } from "./the-legend-of-zelda-breath-of-the-wild-nezgdo-decomp";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9829,4 +9830,5 @@ export const portCases: Port[] = [
   starFox64RecompSonicdcer,
   theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated,
   xenaWarriorPrincessRecompAlexbeav,
+  theLegendOfZeldaBreathOfTheWildNezgdoDecomp,
 ];

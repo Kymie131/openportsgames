@@ -4914,4 +4914,5 @@ export const originalSystemsById: Record<Port["id"], string[]> = {
   "star-fox-64-recomp-sonicdcer": ["Nintendo 64"],
   "the-legend-of-zelda-link-s-awakening-dx-ladxhd-updated": ["Game Boy Color"],
   "xena-warrior-princess-recomp-alexbeav": ["PlayStation"],
+  "the-legend-of-zelda-breath-of-the-wild-nezgdo-decomp": ["Nintendo Switch","Wii U"],
 };
