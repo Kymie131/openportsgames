@@ -14,7 +14,7 @@ export const pikmin2Moonsprout: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0-rc.4", date: "2026-11-26" },
+  release: { version: "0.1.0-rc.10", date: "2026-12-21" },
   sources: ["https://github.com/owallzz/moonsprout"],
   license: { spdx: "CC0-1.0" },
   verified: false,

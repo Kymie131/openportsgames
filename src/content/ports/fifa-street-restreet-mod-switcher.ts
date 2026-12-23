@@ -15,7 +15,7 @@ export const fifaStreetRestreetModSwitcher: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3-beta.1", date: "2026-12-08" },
+  release: { version: "0.3.5", date: "2026-12-21" },
   sources: ["https://github.com/smelbravo/restreet-mod-switcher"],
   license: { spdx: "MIT" },
   verified: false,

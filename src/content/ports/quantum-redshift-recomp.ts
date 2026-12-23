@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const quantumRedshiftRecomp: Port = {
+  schema: "port",
+  id: "quantum-redshift-recomp",
+  title: "Quantum Redshift (Recomp)",
+  game: "Quantum Redshift",
+  developers: ["apexJCL"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2026.12.2", date: "2026-12-10" },
+  sources: ["https://github.com/apexJCL/quantum-redshift-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox"],
+  summary: "Quantum Redshift is a 2002 racing video game published by Microsoft Game Studios for Xbox.",
+  summaryEs: "Quantum Redshift es un videojuego de carreras de 2002 publicado por Microsoft Game Studios para Xbox.",
+  notes: "Fan-made recompilation of Quantum Redshift. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Quantum Redshift. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Quantum%20Redshift%20(USA).png",
+    alt: "Quantum Redshift (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const virtuaFighter2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos", "linux"],
   status: "beta",
-  release: { version: "0.1.26", date: "2026-12-07" },
+  release: { version: "1.0.0", date: "2026-12-21" },
   sources: ["https://github.com/mr-finster/vf2-recomp"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const mlbTheShow26Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.1", date: "2026-11-24" },
+  release: { version: "0.2.2", date: "2026-12-21" },
   sources: ["https://github.com/sam110411/fastball"],
   license: { spdx: "MIT" },
   verified: false,

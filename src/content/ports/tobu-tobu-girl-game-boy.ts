@@ -24,9 +24,9 @@ export const tobuTobuGirlGameBoy: Port = {
   summary: "Tobu Tobu Girl (Game Boy) is a 2017 homebrew platform game for the Game Boy, developed by SimonLarsen.",
   summaryEs: "Tobu Tobu Girl (Game Boy) es un juego de plataformas homebrew de 2017 para Game Boy, desarrollado por SimonLarsen.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tobu-tobu-girl.svg",
-    alt: "Tobu Tobu Girl (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Tobu%20Tobu%20Girl%20(World).png",
+    alt: "Tobu Tobu Girl (box art)",
+    credit: "libretro",
   },
   notes: "Tobu Tobu Girl (Homebrew, 2017) running on gb through source port. You need your own copy of the game.",
   notesEs: "Tobu Tobu Girl (Homebrew, 2017) en gb mediante port de código. Necesitas tu propia copia del juego.",

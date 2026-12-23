@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedMostWanted2012Recomp: Port = {
+  schema: "port",
+  id: "need-for-speed-most-wanted-2012-recomp",
+  title: "Need for Speed: Most Wanted 2012 (Recomp)",
+  game: "Need for Speed: Most Wanted (2012)",
+  developers: ["hankaiyanh-dot"],
+  publisher: "Electronic Arts",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "5.0.0", date: "2026-12-17" },
+  sources: ["https://github.com/hankaiyanh-dot/NFSMW2012-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Need for Speed: Most Wanted (2012) is a 2012 racing video game published by Electronic Arts for Xbox 360.",
+  summaryEs: "Need for Speed: Most Wanted (2012) es un videojuego de carreras de 2012 publicado por Electronic Arts para Xbox 360.",
+  notes: "Fan-made recompilation of Need for Speed: Most Wanted (2012). Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Need for Speed: Most Wanted (2012). Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/need-for-speed-most-wanted-2012.svg",
+    alt: "Need for Speed: Most Wanted (2012) (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

@@ -14,7 +14,7 @@ export const theLegendOfZeldaTearsOfTheKingdomTotkNs2e: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-12-10" },
+  release: { version: "0.4.2", date: "2026-12-22" },
   sources: ["https://github.com/conongnang/totk-sw2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const superMarioGalaxy2Starship: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.2", date: "2026-12-20" },
+  release: { version: "1.1.4", date: "2026-12-22" },
   sources: ["https://github.com/tangerineturtle1/Faceship"],
   license: { spdx: "GPL-3.0" },
   verified: false,

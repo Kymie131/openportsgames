@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const despiriaRebirth: Port = {
+  schema: "port",
+  id: "despiria-rebirth",
+  title: "deSPIRIA (reBIRTH)",
+  game: "deSPIRIA",
+  developers: ["goodshepherd23"],
+  publisher: "Atlus",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.9", date: "2026-12-19" },
+  sources: ["https://github.com/goodshepherd23/deSPIRIA-DreamRecomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Dreamcast"],
+  summary: "deSPIRIA is a 2000 role-playing video game published by Atlus for Dreamcast.",
+  summaryEs: "deSPIRIA es un videojuego de rol de 2000 publicado por Atlus para Dreamcast.",
+  notes: "Fan-made recompilation of deSPIRIA. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de deSPIRIA. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/deSPIRIA%20(Japan).png",
+    alt: "deSPIRIA (box art)",
+    credit: "libretro",
+  },
+};

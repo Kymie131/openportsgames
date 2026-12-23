@@ -14,7 +14,7 @@ export const gauntletDarkLegacyArcadeEnhanced: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.6.4", date: "2026-12-12" },
+  release: { version: "2.6", date: "2026-12-21" },
   sources: ["https://github.com/meathax/gauntletdarkleg"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

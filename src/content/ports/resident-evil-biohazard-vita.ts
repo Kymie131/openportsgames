@@ -14,7 +14,7 @@ export const residentEvilBiohazardVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "psvita"],
   status: "beta",
-  release: { version: "1.0", date: "2026-10-19" },
+  release: { version: "1.1.1", date: "2026-12-22" },
   sources: ["https://github.com/KiddRwxSsj/biohazard-vita"],
   license: { spdx: "GPL-3.0" },
   verified: false,

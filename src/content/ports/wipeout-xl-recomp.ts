@@ -10,7 +10,7 @@ export const wipeoutXlRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.4", date: "2026-11-15" },
+  release: { version: "0.1.5", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/wipeout-xl-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,  originalSystems: ["PlayStation"],  summary: "Wipeout XL (Wipeout 2097) is a 1996 futuristic racing game developed by Psygnosis. Anti-gravity craft race at high speed on tracks with weapons, shields and a licensed electronic soundtrack.",  summaryEs: "Wipeout XL (Wipeout 2097) es un juego de carreras futurista de 1996 desarrollado por Psygnosis. Naves antigravedad compiten a gran velocidad en circuitos con armas, escudos y banda sonora electrónica licenciada.",  notes:

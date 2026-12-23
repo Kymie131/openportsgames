@@ -14,7 +14,7 @@ export const splinterCellChaosTheorySwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "alpha",
-  release: { version: "0.4.0", date: "2026-12-09" },
+  release: { version: "0.4.1", date: "2026-12-21" },
   sources: ["https://github.com/itouchdennis/scct-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

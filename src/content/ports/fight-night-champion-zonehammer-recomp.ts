@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const fightNightChampionZonehammerRecomp: Port = {
+  schema: "port",
+  id: "fight-night-champion-zonehammer-recomp",
+  title: "Fight Night Champion (Zonehammer Recomp)",
+  game: "Fight Night Champion",
+  developers: ["zonehammer"],
+  publisher: "EA Sports",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.14", date: "2026-12-18" },
+  sources: ["https://github.com/zonehammer/fightnight-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Fight Night Champion is a 2011 sports video game published by EA Sports for Xbox 360.",
+  summaryEs: "Fight Night Champion es un videojuego de deportes de 2011 publicado por EA Sports para Xbox 360.",
+  notes: "Fan-made recompilation of Fight Night Champion. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Fight Night Champion. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/34/Fight_Night_Champion.jpg",
+    alt: "Fight Night Champion (box art)",
+    credit: "Wikipedia",
+  },
+};

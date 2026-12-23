@@ -14,7 +14,7 @@ export const angryBirdsEpicSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.0.4", date: "2026-08-30" },
+  release: { version: "1.0.5", date: "2026-12-14" },
   sources: ["https://github.com/xflipperkast/angrybirdsas_nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const projectZero: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-16" },
+  release: { version: "1.0.1", date: "2026-12-21" },
   sources: ["https://github.com/FZGX-Project/Project-Zero"],
   license: { spdx: "GPL-2.0" },
   verified: false,

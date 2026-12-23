@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const steambotChroniclesRecomp: Port = {
+  schema: "port",
+  id: "steambot-chronicles-recomp",
+  title: "Steambot Chronicles (Recomp)",
+  game: "Steambot Chronicles",
+  developers: ["TheBozos"],
+  publisher: "Irem",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-12-16" },
+  sources: ["https://github.com/TheBozos/Steambot_Chronicles_Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 2"],
+  summary: "Steambot Chronicles is a 2005 action-adventure video game published by Irem for PlayStation 2.",
+  summaryEs: "Steambot Chronicles es un videojuego de acción y aventura de 2005 publicado por Irem para PlayStation 2.",
+  notes: "Fan-made recompilation of Steambot Chronicles. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Steambot Chronicles. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Steambot%20Chronicles%20(Europe).png",
+    alt: "Steambot Chronicles (box art)",
+    credit: "libretro",
+  },
+};

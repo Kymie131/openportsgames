@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hotWheelsVelocityXHwvxSdl: Port = {
+  schema: "port",
+  id: "hot-wheels-velocity-x-hwvx-sdl",
+  title: "Hot Wheels: Velocity X (HWVX-SDL)",
+  game: "Hot Wheels: Velocity X",
+  developers: ["Alaxend0l"],
+  publisher: "THQ",
+  originalYear: 2002,
+  portType: "decompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5", date: "2026-12-09" },
+  sources: ["https://github.com/Alaxend0l/HWVX-SDL"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["GameCube"],
+  summary: "Hot Wheels: Velocity X is a 2002 racing video game published by THQ for GameCube.",
+  summaryEs: "Hot Wheels: Velocity X es un videojuego de carreras de 2002 publicado por THQ para GameCube.",
+  notes: "Fan-made decompilation of Hot Wheels: Velocity X. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Hot Wheels: Velocity X. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Hot%20Wheels%20-%20Velocity%20X%20(Europe).png",
+    alt: "Hot Wheels: Velocity X (box art)",
+    credit: "libretro",
+  },
+};

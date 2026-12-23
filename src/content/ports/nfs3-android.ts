@@ -14,7 +14,7 @@ export const nfs3Android: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.87", date: "2026-12-19" },
+  release: { version: "0.88", date: "2026-12-22" },
   sources: ["https://github.com/ZloiKILLER/nfs3recompiled-android"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

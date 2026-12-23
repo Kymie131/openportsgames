@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const residentEvil15Re15pc: Port = {
+  schema: "port",
+  id: "resident-evil-1-5-re15pc",
+  title: "Resident Evil 1.5 (RE15pc)",
+  game: "Resident Evil 1.5",
+  developers: ["JulioCacko"],
+  publisher: "Capcom",
+  originalYear: 1996,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-09-29" },
+  sources: ["https://github.com/JulioCacko/RE15pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation"],
+  summary: "Resident Evil 1.5 is a 1996 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Resident Evil 1.5 es un videojuego de acción y aventura de 1996 publicado por Capcom para PlayStation.",
+  notes: "Fan-made recompilation of Resident Evil 1.5. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Resident Evil 1.5. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Resident_Evil_1.5.png",
+    alt: "Resident Evil 1.5 (box art)",
+    credit: "Wikipedia",
+  },
+};

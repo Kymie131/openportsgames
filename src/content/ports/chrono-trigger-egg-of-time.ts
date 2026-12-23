@@ -14,7 +14,7 @@ export const chronoTriggerEggOfTime: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.8.1", date: "2026-12-18" },
+  release: { version: "1.9.0", date: "2026-12-22" },
   sources: ["https://github.com/power-pudu/egg-of-time"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

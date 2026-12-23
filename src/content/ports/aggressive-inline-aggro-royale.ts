@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aggressiveInlineAggroRoyale: Port = {
+  schema: "port",
+  id: "aggressive-inline-aggro-royale",
+  title: "Aggressive Inline (Aggro Royale)",
+  game: "Aggressive Inline",
+  developers: ["AsukaNeo"],
+  publisher: "Acclaim Entertainment",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.2", date: "2026-12-22" },
+  sources: ["https://github.com/AsukaNeo/aggro-royale"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox"],
+  summary: "Aggressive Inline is a 2002 sports video game published by Acclaim Entertainment for Xbox.",
+  summaryEs: "Aggressive Inline es un videojuego de deportes de 2002 publicado por Acclaim Entertainment para Xbox.",
+  notes: "Fan-made recompilation of Aggressive Inline. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Aggressive Inline. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Aggressive%20Inline%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Aggressive Inline (box art)",
+    credit: "libretro",
+  },
+};

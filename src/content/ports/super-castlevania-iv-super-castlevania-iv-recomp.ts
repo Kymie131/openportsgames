@@ -14,7 +14,7 @@ export const superCastlevaniaIvSuperCastlevaniaIvRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.2", date: "2026-12-19" },
+  release: { version: "0.2.3", date: "2026-12-21" },
   sources: ["https://github.com/mpolizel/SCIVRecomp"],
   license: { spdx: "MIT" },
   verified: false,

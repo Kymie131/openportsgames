@@ -14,7 +14,7 @@ export const superMetroidSnesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.4.20", date: "2026-12-19" },
+  release: { version: "0.4.21", date: "2026-12-21" },
   sources: ["https://github.com/mstan/SuperMetroidRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

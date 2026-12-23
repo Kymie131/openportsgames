@@ -14,7 +14,7 @@ export const crashTeamRacingCtrDecrypted: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.21.3", date: "2026-12-16" },
+  release: { version: "1.22.0", date: "2026-12-21" },
   sources: ["https://github.com/Decryptu/ctr-decrypted"],
   license: { spdx: "GPL-3.0" },
   verified: false,

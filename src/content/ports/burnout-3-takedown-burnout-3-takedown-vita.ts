@@ -14,7 +14,7 @@ export const burnout3TakedownBurnout3TakedownVita: Port = {
   originalGameLicense: "proprietary",
   platforms: ["psvita"],
   status: "beta",
-  release: { version: "0.8.3", date: "2026-12-07" },
+  release: { version: "0.9.5", date: "2026-12-21" },
   sources: ["https://github.com/gt5juanpiquer-star/Burnout-3-Takedown-Vita"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nflBlitz2000NewBlitz2027: Port = {
+  schema: "port",
+  id: "nfl-blitz-2000-new-blitz-2027",
+  title: "NFL Blitz 2000 (New Blitz 2027)",
+  game: "NFL Blitz 2000",
+  developers: ["blitzrecomp"],
+  publisher: "Midway",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-12-18" },
+  sources: ["https://github.com/blitzrecomp/newblitz"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Arcade","Nintendo 64"],
+  summary: "NFL Blitz 2000 is a 2000 sports video game published by Midway for Arcade, Nintendo 64.",
+  summaryEs: "NFL Blitz 2000 es un videojuego de deportes de 2000 publicado por Midway para Arcade, Nintendo 64.",
+  notes: "Fan-made recompilation of NFL Blitz 2000. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de NFL Blitz 2000. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b7/NFL_Blitz_2000_cover.jpg",
+    alt: "NFL Blitz 2000 (box art)",
+    credit: "Wikipedia",
+  },
+};

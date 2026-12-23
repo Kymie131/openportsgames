@@ -13,7 +13,7 @@ export const perfectDarkDabsMod: Port = {
   portType: "decompilation",
   platforms: ["windows", "linux", "macos"],
   status: "stable",
-  release: { version: "3.15.1", date: "2026-10-21" },
+  release: { version: "3.15.3", date: "2026-12-22" },
   sources: ["https://github.com/DabDavis/perfect-dark-dabs-mod"],
   license: { spdx: "MIT" },
   verified: true,

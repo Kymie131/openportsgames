@@ -14,7 +14,7 @@ export const fearEffectRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.1.4", date: "2026-11-15" },
+  release: { version: "0.1.5", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/fear-effect-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

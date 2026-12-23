@@ -14,7 +14,7 @@ export const megaManLegends1Decompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0-windows", date: "2026-12-06" },
+  release: { version: "1.0.1-windows", date: "2026-12-21" },
   sources: ["https://github.com/ch3mic4l/mega_man_legends_1_decompiled"],
   license: { spdx: "MIT" },
   verified: false,

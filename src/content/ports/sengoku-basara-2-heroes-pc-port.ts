@@ -14,7 +14,7 @@ export const sengokuBasara2HeroesPcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-12-20" },
+  release: { version: "1.3.0", date: "2026-12-21" },
   sources: ["https://github.com/krixsan/Sengoku-Basara-2-Heroes-Port-PC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

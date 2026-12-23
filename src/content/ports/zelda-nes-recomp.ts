@@ -14,7 +14,7 @@ export const zeldaNesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "stable",
-  release: { version: "1.12.5", date: "2026-12-02" },
+  release: { version: "1.12.6", date: "2026-12-21" },
   sources: ["https://github.com/mstan/LegendOfZeldaNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

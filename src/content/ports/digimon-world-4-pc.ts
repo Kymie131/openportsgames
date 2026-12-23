@@ -14,7 +14,7 @@ export const digimonWorld4Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.7", date: "2026-12-20" },
+  release: { version: "0.2.9", date: "2026-12-21" },
   sources: ["https://github.com/Dekirai/DW4_PC"],
   license: { spdx: "MIT" },
   verified: false,

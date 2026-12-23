@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const hackVersusPort: Port = {
+  schema: "port",
+  id: "hack-versus-port",
+  title: ".hack//Versus (Port)",
+  game: ".hack//Versus",
+  developers: ["joseflores-dev"],
+  publisher: "Bandai Namco Games",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","android"],
+  status: "beta",
+  release: { version: "0.4.9-android", date: "2026-12-21" },
+  sources: ["https://github.com/joseflores-dev/dot-hack-versus-port"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 3"],
+  summary: ".hack//Versus is a 2012 fighting video game published by Bandai Namco Games for PlayStation 3.",
+  summaryEs: ".hack//Versus es un videojuego de lucha de 2012 publicado por Bandai Namco Games para PlayStation 3.",
+  notes: "Fan-made source port of .hack//Versus. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de .hack//Versus. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/hack-versus.svg",
+    alt: ".hack//Versus (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

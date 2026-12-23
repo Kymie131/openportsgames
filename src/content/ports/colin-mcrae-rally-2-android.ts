@@ -14,7 +14,7 @@ export const colinMcraeRally2Android: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android", "windows"],
   status: "beta",
-  release: { version: "1.8.4", date: "2026-11-02" },
+  release: { version: "1.9.1", date: "2026-11-24" },
   sources: ["https://github.com/pablocpas/OpenCMR2"],
   license: { spdx: "GPL-3.0" },
   verified: false,

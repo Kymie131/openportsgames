@@ -1,4 +1,12 @@
-# Missing ports backlog - 2026-12-21
+# Missing ports backlog - 2026-12-22
+
+## Lote 2026-12-22
+
+- **GameWave** (`gamewave.digital`): revisados sus 3.034 ports del sitemap; 328 no estaban por título/repo, 158 con repo GitHub y 60 con repo activo y juego aún ausente; añadidos **52** ports (CrossCode Android, Auto-TMC, Kameo: RePowered, OpenPREY, Commander Genius, UZDoom, OpenXRay, 7KAA, Castlevania HoD, Metal Slug, Disgaea D2, Bloody Roar, Half-Life 64, Wave Race, OpenCross, Chrono Cross, Worms Armageddon, etc.).
+- **+90 ports nuevos** en total: 35 de awesome-decomp-games, 52 de GameWave y 3 de RecompBox.
+- **297 actualizaciones** de versión/fecha aplicadas y **77 carátulas** nuevas (42 libretro + 35 Wikipedia/Steam).
+- Issues abiertos: 7 (3 con comentario pidiendo detalle y 4 no accionables/spam); sin incidencias nuevas.
+
 
 ## Lote 2026-12-20/21
 

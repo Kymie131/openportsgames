@@ -14,7 +14,7 @@ export const superMarioRpgSwitchSmrpgRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.69.1-beta", date: "2026-12-18" },
+  release: { version: "0.70.0-beta", date: "2026-12-22" },
   sources: ["https://github.com/ElKiro1311/smrpg-recompiled"],
   license: { spdx: "MIT" },
   verified: false,

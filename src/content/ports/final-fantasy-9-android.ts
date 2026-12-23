@@ -14,7 +14,7 @@ export const finalFantasy9Android: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.0.56", date: "2026-12-20" },
+  release: { version: "1.0.66", date: "2026-12-22" },
   sources: ["https://github.com/bhuiyah/ff9-recomp-android"],
   license: { spdx: "GPL-3.0" },
   verified: false,

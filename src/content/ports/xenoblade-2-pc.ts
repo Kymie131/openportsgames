@@ -14,7 +14,7 @@ export const xenoblade2Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.5.0", date: "2026-12-20" },
+  release: { version: "0.5.1", date: "2026-12-22" },
   sources: ["https://github.com/weile10000/xc2-ns2-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

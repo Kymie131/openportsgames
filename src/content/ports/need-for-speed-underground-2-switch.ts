@@ -14,7 +14,7 @@ export const needForSpeedUnderground2Switch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.5.13", date: "2026-10-18" },
+  release: { version: "0.6.0", date: "2026-12-21" },
   sources: ["https://github.com/antoxa2584x/nfsu2-sw"],
   license: { spdx: "NOASSERTION", note: "license not declared in the repository" },
   verified: false,

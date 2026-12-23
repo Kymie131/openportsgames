@@ -14,7 +14,7 @@ export const tekkenTagTournament2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.25", date: "2026-12-19" },
+  release: { version: "0.2.26", date: "2026-12-21" },
   sources: ["https://github.com/760hdz-creator/TTT2-Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

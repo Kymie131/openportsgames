@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bullyScholarshipEditionXbox360: Port = {
+  schema: "port",
+  id: "bully-scholarship-edition-xbox-360",
+  title: "Bully: Scholarship Edition (Xbox 360)",
+  game: "Bully: Scholarship Edition",
+  developers: ["meandmydawgcoco-collab"],
+  publisher: "Rockstar Games",
+  originalYear: 2008,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.7", date: "2026-12-21" },
+  sources: ["https://github.com/meandmydawgcoco-collab/bully-pc"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Bully: Scholarship Edition is a 2008 action-adventure video game published by Rockstar Games for Xbox 360.",
+  summaryEs: "Bully: Scholarship Edition es un videojuego de acción y aventura de 2008 publicado por Rockstar Games para Xbox 360.",
+  notes: "Fan-made source port of Bully: Scholarship Edition. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bully: Scholarship Edition. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/12200/header.jpg",
+    alt: "Bully: Scholarship Edition (box art)",
+    credit: "Steam",
+  },
+};

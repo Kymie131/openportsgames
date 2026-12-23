@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shinMegamiTenseiIiiNocturneMagatama: Port = {
+  schema: "port",
+  id: "shin-megami-tensei-iii-nocturne-magatama",
+  title: "Shin Megami Tensei III Nocturne (Magatama)",
+  game: "Shin Megami Tensei III: Nocturne",
+  developers: ["BittahBandit1"],
+  publisher: "Atlus",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-22" },
+  sources: ["https://github.com/BittahBandit1/Magatama"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 2"],
+  summary: "Shin Megami Tensei III: Nocturne is a 2003 role-playing video game published by Atlus for PlayStation 2.",
+  summaryEs: "Shin Megami Tensei III: Nocturne es un videojuego de rol de 2003 publicado por Atlus para PlayStation 2.",
+  notes: "Fan-made recompilation of Shin Megami Tensei III: Nocturne. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Shin Megami Tensei III: Nocturne. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20(Japan)%20(Deluxe%20Pack).png",
+    alt: "Shin Megami Tensei III: Nocturne (box art)",
+    credit: "libretro",
+  },
+};

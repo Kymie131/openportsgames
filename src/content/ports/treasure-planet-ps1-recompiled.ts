@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const treasurePlanetPs1Recompiled: Port = {
+  schema: "port",
+  id: "treasure-planet-ps1-recompiled",
+  title: "Treasure Planet (PS1) (Recompiled)",
+  game: "Disney's Treasure Planet",
+  developers: ["kingTaven"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.5", date: "2026-12-20" },
+  sources: ["https://github.com/kingTaven/TreasurePlanetRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation"],
+  summary: "Disney's Treasure Planet is a 2002 platformer video game published by Sony Computer Entertainment for PlayStation.",
+  summaryEs: "Disney's Treasure Planet es un videojuego de plataformas de 2002 publicado por Sony Computer Entertainment para PlayStation.",
+  notes: "Fan-made recompilation of Disney's Treasure Planet. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Disney's Treasure Planet. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Disney's%20Treasure%20Planet%20(Europe).png",
+    alt: "Disney's Treasure Planet (box art)",
+    credit: "libretro",
+  },
+};

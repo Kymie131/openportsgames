@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rockBandRecomp: Port = {
+  schema: "port",
+  id: "rock-band-recomp",
+  title: "Rock Band (Recomp)",
+  game: "Rock Band",
+  developers: ["kelvin-quida"],
+  publisher: "MTV Games",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.7.0", date: "2026-12-11" },
+  sources: ["https://github.com/kelvin-quida/rock-band-recomp"],
+  license: { spdx: "BSD-3-Clause" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Rock Band is a 2007 music video game published by MTV Games for Xbox 360.",
+  summaryEs: "Rock Band es un videojuego de música de 2007 publicado por MTV Games para Xbox 360.",
+  notes: "Fan-made recompilation of Rock Band. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Rock Band. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/rock-band.svg",
+    alt: "Rock Band (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

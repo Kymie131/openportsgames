@@ -14,7 +14,7 @@ export const grandTheftAuto2Reg2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","macos","android","web"],
   status: "beta",
-  release: { version: "0.10.0", date: "2026-12-13" },
+  release: { version: "0.10.1", date: "2026-12-20" },
   sources: ["https://github.com/reG2-project/reG2"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

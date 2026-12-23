@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedUndergroundReundrPs5: Port = {
+  schema: "port",
+  id: "need-for-speed-underground-reundr-ps5",
+  title: "Need for Speed: Underground (reUndr PS5)",
+  game: "Need for Speed: Underground",
+  developers: ["bystritskiy"],
+  publisher: "Electronic Arts",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["ps5"],
+  status: "beta",
+  release: { version: "01.003.000", date: "2026-11-26" },
+  sources: ["https://github.com/bystritskiy/reUndr-ps5"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["GameCube","Xbox","PlayStation 2"],
+  summary: "Need for Speed: Underground is a 2003 racing video game published by Electronic Arts for GameCube, Xbox, PlayStation 2.",
+  summaryEs: "Need for Speed: Underground es un videojuego de carreras de 2003 publicado por Electronic Arts para GameCube, Xbox, PlayStation 2.",
+  notes: "Fan-made recompilation of Need for Speed: Underground. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Need for Speed: Underground. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Need%20for%20Speed%20-%20Underground%20(Europe).png",
+    alt: "Need for Speed: Underground (box art)",
+    credit: "libretro",
+  },
+};

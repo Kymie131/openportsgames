@@ -14,7 +14,7 @@ export const twistedMetal2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.1", date: "2026-11-26" },
+  release: { version: "0.1.2", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/twisted-metal-2-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

@@ -14,7 +14,7 @@ export const princeOfPersiaTheSandsOfTime: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.6.0", date: "2026-12-13" },
+  release: { version: "0.7.2", date: "2026-12-21" },
   sources: ["https://github.com/jeremybris/PrinceOfPersia-SoT-Recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

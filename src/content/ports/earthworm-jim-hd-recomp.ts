@@ -14,7 +14,7 @@ export const earthwormJimHdRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.0.0", date: "2026-12-03" },
+  release: { version: "2.1.0", date: "2026-12-21" },
   sources: ["https://github.com/TekRantGaming/earthworm-jim-hd-recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

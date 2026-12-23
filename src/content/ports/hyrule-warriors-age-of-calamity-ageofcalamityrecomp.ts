@@ -14,7 +14,7 @@ export const hyruleWarriorsAgeOfCalamityAgeofcalamityrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "alpha",
-  release: { version: "0.5.21-alpha", date: "2026-12-19" },
+  release: { version: "0.5.23-alpha", date: "2026-12-21" },
   sources: ["https://github.com/eliasm4r/AgeOfCalamityRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

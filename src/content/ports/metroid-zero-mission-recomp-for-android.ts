@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metroidZeroMissionRecompForAndroid: Port = {
+  schema: "port",
+  id: "metroid-zero-mission-recomp-for-android",
+  title: "Metroid: Zero Mission (Recomp for Android)",
+  game: "Metroid: Zero Mission",
+  developers: ["kalasyan"],
+  publisher: "Nintendo",
+  originalYear: 2004,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-10-22" },
+  sources: ["https://github.com/kalasyan/metroid-zm-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Metroid: Zero Mission is a 2004 action-adventure video game published by Nintendo for Game Boy Advance.",
+  summaryEs: "Metroid: Zero Mission es un videojuego de acción y aventura de 2004 publicado por Nintendo para Game Boy Advance.",
+  notes: "Fan-made recompilation of Metroid: Zero Mission. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metroid: Zero Mission. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Metroid%20-%20Zero%20Mission%20(Europe)%20(En,Fr,De,Es,It)%20(Virtual%20Console).png",
+    alt: "Metroid: Zero Mission (box art)",
+    credit: "libretro",
+  },
+};

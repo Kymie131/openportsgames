@@ -14,7 +14,7 @@ export const legoStarWarsCompleteSagaSwitch: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.3.0", date: "2026-11-18" },
+  release: { version: "0.6.0", date: "2026-12-10" },
   sources: ["https://github.com/lswtcs-nx/lswtcs-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

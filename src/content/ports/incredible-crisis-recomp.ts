@@ -14,7 +14,7 @@ export const incredibleCrisisRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.2", date: "2026-11-15" },
+  release: { version: "0.1.3", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/incredible-crisis-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

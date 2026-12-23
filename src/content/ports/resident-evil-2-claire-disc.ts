@@ -14,7 +14,7 @@ export const residentEvil2ClaireDisc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.0", date: "2026-11-15" },
+  release: { version: "0.1.2", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/resident-evil-2-claire-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

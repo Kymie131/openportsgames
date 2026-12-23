@@ -14,7 +14,7 @@ export const theChroniclesOfRiddickEscapeFromButcherBayRiddickRecompiled: Port =
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.0", date: "2026-12-17" },
+  release: { version: "1.4.1", date: "2026-12-22" },
   sources: ["https://github.com/jeremybris/Riddick-Recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

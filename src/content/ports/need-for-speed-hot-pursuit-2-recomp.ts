@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const needForSpeedHotPursuit2Recomp: Port = {
+  schema: "port",
+  id: "need-for-speed-hot-pursuit-2-recomp",
+  title: "Need for Speed: Hot Pursuit 2 (Recomp)",
+  game: "Need for Speed: Hot Pursuit 2",
+  developers: ["gabegm"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-11-15" },
+  sources: ["https://github.com/gabegm/nfshp2-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 2"],
+  summary: "Need for Speed: Hot Pursuit 2 is a 2002 racing video game published by Electronic Arts for PlayStation 2.",
+  summaryEs: "Need for Speed: Hot Pursuit 2 es un videojuego de carreras de 2002 publicado por Electronic Arts para PlayStation 2.",
+  notes: "Fan-made recompilation of Need for Speed: Hot Pursuit 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Need for Speed: Hot Pursuit 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Need%20for%20Speed%20-%20Hot%20Pursuit%202%20(Asia).png",
+    alt: "Need for Speed: Hot Pursuit 2 (box art)",
+    credit: "libretro",
+  },
+};

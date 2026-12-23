@@ -14,7 +14,7 @@ export const conkerLiveReloadedPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "7.0.0", date: "2026-12-05" },
+  release: { version: "8.0.1", date: "2026-12-21" },
   sources: ["https://github.com/giacomozama/live-and-recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

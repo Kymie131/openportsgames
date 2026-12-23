@@ -14,7 +14,7 @@ export const projectGothamRacing4Pgr42026: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.90", date: "2026-12-20" },
+  release: { version: "1.95", date: "2026-12-21" },
   sources: ["https://github.com/tazzkiller/PGR4_2026"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

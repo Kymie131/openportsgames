@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rawDangerPc: Port = {
+  schema: "port",
+  id: "raw-danger-pc",
+  title: "Raw Danger! (PC)",
+  game: "Raw Danger!",
+  developers: ["rams95blue"],
+  publisher: "Agetec",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.10.29", date: "2026-12-18" },
+  sources: ["https://github.com/rams95blue/rawdanger-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 2"],
+  summary: "Raw Danger! is a 2006 action-adventure video game published by Agetec for PlayStation 2.",
+  summaryEs: "Raw Danger! es un videojuego de acción y aventura de 2006 publicado por Agetec para PlayStation 2.",
+  notes: "Fan-made recompilation of Raw Danger!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Raw Danger!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Raw%20Danger%20(Europe).png",
+    alt: "Raw Danger! (box art)",
+    credit: "libretro",
+  },
+};

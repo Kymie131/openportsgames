@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGothamRacing3Pgr3Nx: Port = {
+  schema: "port",
+  id: "project-gotham-racing-3-pgr3-nx",
+  title: "Project Gotham Racing 3 (pgr3-nx)",
+  game: "Project Gotham Racing 3",
+  developers: ["ChanseyIsTheBest"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "1.0.1", date: "2026-12-18" },
+  sources: ["https://github.com/ChanseyIsTheBest/pgr3-nx"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Project Gotham Racing 3 is a 2005 racing video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Project Gotham Racing 3 es un videojuego de carreras de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made recompilation of Project Gotham Racing 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Project Gotham Racing 3. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/ProjectGothamRacing3_CoverArt.jpg",
+    alt: "Project Gotham Racing 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

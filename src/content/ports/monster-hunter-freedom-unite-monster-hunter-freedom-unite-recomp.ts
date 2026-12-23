@@ -14,7 +14,7 @@ export const monsterHunterFreedomUniteMonsterHunterFreedomUniteRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-12-04" },
+  release: { version: "0.5.3", date: "2026-12-21" },
   sources: ["https://github.com/PateeerQ/FreedomUniteRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

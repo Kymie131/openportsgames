@@ -14,7 +14,7 @@ export const medalOfHonorFrontlineMohfrontlineRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.2", date: "2026-12-17" },
+  release: { version: "0.3.5", date: "2026-12-21" },
   sources: ["https://github.com/goodshepherd23/MOHFrontline-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

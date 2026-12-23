@@ -14,7 +14,7 @@ export const port007QuantumOfSolacePc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.5", date: "2026-12-19" },
+  release: { version: "0.4.6", date: "2026-12-20" },
   sources: ["https://github.com/thegh0sts/007-QOS-X360-PORT"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

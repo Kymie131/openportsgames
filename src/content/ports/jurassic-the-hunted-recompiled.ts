@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const jurassicTheHuntedRecompiled: Port = {
+  schema: "port",
+  id: "jurassic-the-hunted-recompiled",
+  title: "Jurassic: The Hunted (Recompiled)",
+  game: "Jurassic: The Hunted",
+  developers: ["PopSmokeThe2nd"],
+  publisher: "Activision",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.0", date: "2026-11-26" },
+  sources: ["https://github.com/PopSmokeThe2nd/jurassic-the-hunted-recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Jurassic: The Hunted is a 2009 shooter video game published by Activision for Xbox 360.",
+  summaryEs: "Jurassic: The Hunted es un videojuego de disparos de 2009 publicado por Activision para Xbox 360.",
+  notes: "Fan-made recompilation of Jurassic: The Hunted. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Jurassic: The Hunted. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/66/Jurassic_The_Hunted_Box_Art.jpg",
+    alt: "Jurassic: The Hunted (box art)",
+    credit: "Wikipedia",
+  },
+};

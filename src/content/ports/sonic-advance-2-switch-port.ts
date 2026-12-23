@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicAdvance2SwitchPort: Port = {
+  schema: "port",
+  id: "sonic-advance-2-switch-port",
+  title: "Sonic Advance 2 (Switch Port)",
+  game: "Sonic Advance 2",
+  developers: ["boraeskicioglu"],
+  publisher: "Sega",
+  originalYear: 2002,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "0.3", date: "2026-09-16" },
+  sources: ["https://github.com/boraeskicioglu/sonic_advance2_nx"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Game Boy Advance"],
+  summary: "Sonic Advance 2 is a 2002 platformer video game published by Sega for Game Boy Advance.",
+  summaryEs: "Sonic Advance 2 es un videojuego de plataformas de 2002 publicado por Sega para Game Boy Advance.",
+  notes: "Fan-made decompilation of Sonic Advance 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: descompilación de Sonic Advance 2. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Advance/master/Named_Boxarts/Sonic%20Advance%202%20(Europe)%20(En,Ja,Fr,De,Es,It).png",
+    alt: "Sonic Advance 2 (box art)",
+    credit: "libretro",
+  },
+};

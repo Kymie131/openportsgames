@@ -14,7 +14,7 @@ export const kingSFieldVerdite2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-12-19" },
+  release: { version: "0.8.1", date: "2026-12-22" },
   sources: ["https://github.com/verdite-project/verdite2"],
   license: { spdx: "MIT" },
   verified: false,

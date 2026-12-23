@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const splinterCellBlacklistScblNx: Port = {
+  schema: "port",
+  id: "splinter-cell-blacklist-scbl-nx",
+  title: "Splinter Cell: Blacklist (scbl-nx)",
+  game: "Tom Clancy's Splinter Cell: Blacklist",
+  developers: ["itouchdennis"],
+  publisher: "Ubisoft",
+  originalYear: 2013,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "0.7.3", date: "2026-12-01" },
+  sources: ["https://github.com/itouchdennis/scbl-nx"],
+  license: { spdx: "MPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 3","Xbox 360","Wii U"],
+  summary: "Tom Clancy's Splinter Cell: Blacklist is a 2013 action-adventure video game published by Ubisoft for PlayStation 3, Xbox 360, Wii U.",
+  summaryEs: "Tom Clancy's Splinter Cell: Blacklist es un videojuego de acción y aventura de 2013 publicado por Ubisoft para PlayStation 3, Xbox 360, Wii U.",
+  notes: "Fan-made recompilation of Tom Clancy's Splinter Cell: Blacklist. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Tom Clancy's Splinter Cell: Blacklist. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Splinter_Cell_Blacklist_box_art.png",
+    alt: "Tom Clancy's Splinter Cell: Blacklist (box art)",
+    credit: "Wikipedia",
+  },
+};

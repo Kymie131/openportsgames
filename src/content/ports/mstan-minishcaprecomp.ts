@@ -14,7 +14,7 @@ export const mstanMinishcaprecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.0.13", date: "2026-12-05" },
+  release: { version: "0.0.14", date: "2026-12-21" },
   sources: ["https://github.com/mstan/MinishCapRecomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

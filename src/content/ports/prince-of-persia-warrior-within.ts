@@ -14,7 +14,7 @@ export const princeOfPersiaWarriorWithin: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.21", date: "2026-12-17" },
+  release: { version: "0.1.22", date: "2026-12-21" },
   sources: ["https://github.com/jeremybris/WarriorWithin-Recompiled"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

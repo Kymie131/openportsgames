@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metalMax3Recompiled: Port = {
+  schema: "port",
+  id: "metal-max-3-recompiled",
+  title: "Metal Max 3 (Recompiled)",
+  game: "Metal Max 3",
+  developers: ["lvmaozilinke"],
+  publisher: "Enterbrain",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.7.7", date: "2026-12-17" },
+  sources: ["https://github.com/lvmaozilinke/MetalMax3-Recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Nintendo DS"],
+  summary: "Metal Max 3 is a 2010 role-playing video game published by Enterbrain for Nintendo DS.",
+  summaryEs: "Metal Max 3 es un videojuego de rol de 2010 publicado por Enterbrain para Nintendo DS.",
+  notes: "Fan-made recompilation of Metal Max 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metal Max 3. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Metal%20Max%203%20(Japan).png",
+    alt: "Metal Max 3 (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperMarioStickerStarProjectGlitterstar: Port = {
+  schema: "port",
+  id: "paper-mario-sticker-star-project-glitterstar",
+  title: "Paper Mario: Sticker Star (Project Glitterstar)",
+  game: "Paper Mario: Sticker Star",
+  developers: ["Kaito-Shirakumo"],
+  publisher: "Nintendo",
+  originalYear: 2012,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.6-beta.2", date: "2026-11-30" },
+  sources: ["https://github.com/Kaito-Shirakumo/Project-Glitterstar-Recompiled"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Paper Mario: Sticker Star is a 2012 role-playing video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Paper Mario: Sticker Star es un videojuego de rol de 2012 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made recompilation of Paper Mario: Sticker Star. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Paper Mario: Sticker Star. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Paper%20Mario%20-%20Sticker%20Star%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Paper Mario: Sticker Star (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const bloodborneBloodborneForLinux: Port = {
   originalGameLicense: "proprietary",
   platforms: ["linux"],
   status: "beta",
-  release: { version: "0.70-linux.12", date: "2026-12-12" },
+  release: { version: "0.70-linux.13", date: "2026-12-22" },
   sources: ["https://github.com/ayozetr/bloodborne_linux"],
   license: { spdx: "GPL-3.0" },
   verified: false,

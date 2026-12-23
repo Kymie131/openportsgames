@@ -14,7 +14,7 @@ export const borderlands2AndroidRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.4.2", date: "2026-12-08" },
+  release: { version: "1.8.0", date: "2026-12-21" },
   sources: ["https://github.com/james2doyle/borderlands-2-android-recomp"],
   license: { spdx: "BSD-3-Clause" },
   verified: false,

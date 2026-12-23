@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const metropolismaniaPc: Port = {
+  schema: "port",
+  id: "metropolismania-pc",
+  title: "Metropolismania (PC)",
+  game: "Metropolismania",
+  developers: ["koaque"],
+  publisher: "Natsume",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-12-21" },
+  sources: ["https://github.com/koaque/Metropolismania-PC"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation 2"],
+  summary: "Metropolismania is a 2001 simulation video game published by Natsume for PlayStation 2.",
+  summaryEs: "Metropolismania es un videojuego de simulación de 2001 publicado por Natsume para PlayStation 2.",
+  notes: "Fan-made recompilation of Metropolismania. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Metropolismania. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Metropolismania%20(Europe).png",
+    alt: "Metropolismania (box art)",
+    credit: "libretro",
+  },
+};

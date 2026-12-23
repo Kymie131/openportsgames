@@ -14,7 +14,7 @@ export const shiningForce3Native: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.9.6", date: "2026-12-15" },
+  release: { version: "0.9.7", date: "2026-12-21" },
   sources: ["https://github.com/mattkuhnQAAI/sfiii-native"],
   license: { spdx: "MIT" },
   verified: false,

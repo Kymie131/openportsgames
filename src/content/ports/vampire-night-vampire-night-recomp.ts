@@ -14,7 +14,7 @@ export const vampireNightVampireNightRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.11", date: "2026-12-20" },
+  release: { version: "0.1.12", date: "2026-12-21" },
   sources: ["https://github.com/davidptrssvea/Vampire-Night-Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

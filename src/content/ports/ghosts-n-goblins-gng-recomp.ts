@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ghostsNGoblinsGngRecomp: Port = {
+  schema: "port",
+  id: "ghosts-n-goblins-gng-recomp",
+  title: "Ghosts 'n Goblins (gng-recomp)",
+  game: "Ghosts 'n Goblins",
+  developers: ["patxetes"],
+  publisher: "Capcom",
+  originalYear: 1985,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "2026.12.16-11", date: "2026-12-16" },
+  sources: ["https://github.com/patxetes/gng-recomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Arcade"],
+  summary: "Ghosts 'n Goblins is a 1985 platformer video game published by Capcom for Arcade.",
+  summaryEs: "Ghosts 'n Goblins es un videojuego de plataformas de 1985 publicado por Capcom para Arcade.",
+  notes: "Fan-made recompilation of Ghosts 'n Goblins. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Ghosts 'n Goblins. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Ghosts'n%20Goblins%20(Italian%20bootleg,%20harder).png",
+    alt: "Ghosts 'n Goblins (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const grandTheftAutoIvReliberty: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.0", date: "2026-12-06" },
+  release: { version: "0.10.0", date: "2026-12-21" },
   sources: ["https://github.com/azhvibes/reliberty"],
   license: { spdx: "GPL-3.0" },
   verified: false,

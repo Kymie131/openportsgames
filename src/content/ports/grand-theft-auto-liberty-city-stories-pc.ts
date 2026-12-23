@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const grandTheftAutoLibertyCityStoriesPc: Port = {
+  schema: "port",
+  id: "grand-theft-auto-liberty-city-stories-pc",
+  title: "Grand Theft Auto: Liberty City Stories (PC)",
+  game: "Grand Theft Auto: Liberty City Stories",
+  developers: ["illustricious"],
+  publisher: "Rockstar Games",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-09" },
+  sources: ["https://github.com/illustricious/gta-lcs-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation Portable","Mobile"],
+  summary: "Grand Theft Auto: Liberty City Stories is a 2005 action-adventure video game published by Rockstar Games for PlayStation Portable, Mobile.",
+  summaryEs: "Grand Theft Auto: Liberty City Stories es un videojuego de acción y aventura de 2005 publicado por Rockstar Games para PlayStation Portable, Mobile.",
+  notes: "Fan-made recompilation of Grand Theft Auto: Liberty City Stories. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Grand Theft Auto: Liberty City Stories. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20(Europe)%20(En,Fr,De,Es,It)%20(v1.05).png",
+    alt: "Grand Theft Auto: Liberty City Stories (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const bleachHts7Releases: Port = {
+  schema: "port",
+  id: "bleach-hts7-releases",
+  title: "Bleach HTS7 Releases",
+  game: "Bleach: Heat the Soul 7",
+  developers: ["krprojecthts"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2010,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.02.1", date: "2026-11-24" },
+  sources: ["https://github.com/krprojecthts/Bleach-HTS7-Releases"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Bleach: Heat the Soul 7 is a 2010 fighting video game published by Sony Computer Entertainment for PlayStation Portable.",
+  summaryEs: "Bleach: Heat the Soul 7 es un videojuego de lucha de 2010 publicado por Sony Computer Entertainment para PlayStation Portable.",
+  notes: "Fan-made source port of Bleach: Heat the Soul 7. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Bleach: Heat the Soul 7. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Bleach%20-%20Heat%20the%20Soul%207%20(Japan).png",
+    alt: "Bleach: Heat the Soul 7 (box art)",
+    credit: "libretro",
+  },
+};

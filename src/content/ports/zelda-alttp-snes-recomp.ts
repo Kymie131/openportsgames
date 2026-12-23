@@ -14,7 +14,7 @@ export const zeldaAlttpSnesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "beta",
-  release: { version: "0.6.8", date: "2026-12-09" },
+  release: { version: "0.6.9", date: "2026-12-21" },
   sources: ["https://github.com/mstan/ZeldaAlttPSNESRecomp"],
   license: { spdx: "PolyForm-Noncommercial-1.0.0", note: "PolyForm Noncommercial 1.0.0" },
   verified: false,

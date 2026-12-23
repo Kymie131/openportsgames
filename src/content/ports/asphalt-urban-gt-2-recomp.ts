@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const asphaltUrbanGt2Recomp: Port = {
+  schema: "port",
+  id: "asphalt-urban-gt-2-recomp",
+  title: "Asphalt: Urban GT 2 (Recomp)",
+  game: "Asphalt: Urban GT 2",
+  developers: ["samsixx6"],
+  publisher: "Gameloft",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","android"],
+  status: "beta",
+  release: { version: "1.0", date: "2026-11-11" },
+  sources: ["https://github.com/samsixx6/Asphalt-Urban-GT-2-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["PlayStation Portable","Nintendo DS"],
+  summary: "Asphalt: Urban GT 2 is a 2005 racing video game published by Gameloft for PlayStation Portable, Nintendo DS.",
+  summaryEs: "Asphalt: Urban GT 2 es un videojuego de carreras de 2005 publicado por Gameloft para PlayStation Portable, Nintendo DS.",
+  notes: "Fan-made recompilation of Asphalt: Urban GT 2. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Asphalt: Urban GT 2. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Asphalt_Urban_GT_2.jpg",
+    alt: "Asphalt: Urban GT 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

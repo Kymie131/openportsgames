@@ -14,7 +14,7 @@ export const godOfWarIiRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.2", date: "2026-12-13" },
+  release: { version: "0.6.0", date: "2026-12-21" },
   sources: ["https://github.com/almost-drowned-rat/God-of-War-2-Recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

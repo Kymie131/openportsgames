@@ -14,7 +14,7 @@ export const pokemonXdPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.9.16", date: "2026-12-19" },
+  release: { version: "0.9.18", date: "2026-12-21" },
   sources: ["https://github.com/imyourhuckleberryponcho/Pokemon-XD-PC-Port"],
   license: { spdx: "MIT" },
   verified: false,

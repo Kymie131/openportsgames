@@ -14,7 +14,7 @@ export const wantedWeaponsOfFateXbox360Recompilation: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.5", date: "2026-12-18" },
+  release: { version: "0.1.7", date: "2026-12-22" },
   sources: ["https://github.com/thegh0sts/wwof-x360-port"],
   license: { spdx: "GPL-3.0" },
   verified: false,

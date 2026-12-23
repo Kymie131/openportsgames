@@ -14,7 +14,7 @@ export const theOrder1886APortOfTheOrder1886ThatsActuallyAlive: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.81", date: "2026-12-20" },
+  release: { version: "0.2.84", date: "2026-12-22" },
   sources: ["https://github.com/DivinusX/a-port-of-the-order-1886-thats-actually-alive"],
   license: { spdx: "GPL-2.0" },
   verified: false,

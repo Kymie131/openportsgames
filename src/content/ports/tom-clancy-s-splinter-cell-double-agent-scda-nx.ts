@@ -14,7 +14,7 @@ export const tomClancySSplinterCellDoubleAgentScdaNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.9", date: "2026-11-04" },
+  release: { version: "0.4.10", date: "2026-12-22" },
   sources: ["https://github.com/itouchdennis/scda-nx"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const starFoxAssaultStarfoxAssaultRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "beta",
-  release: { version: "0.2.29", date: "2026-12-17" },
+  release: { version: "0.2.30", date: "2026-12-21" },
   sources: ["https://github.com/Elroy1995/starfox-assault-recomp"],
   license: { spdx: "CC0-1.0" },
   verified: false,

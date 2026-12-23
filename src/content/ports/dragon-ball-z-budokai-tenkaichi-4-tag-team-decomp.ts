@@ -14,7 +14,7 @@ export const dragonBallZBudokaiTenkaichi4TagTeamDecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.40.0-R4.7", date: "2026-12-13" },
+  release: { version: "0.1.40.0-R5.4", date: "2026-12-21" },
   sources: ["https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp"],
   license: { spdx: "AGPL-3.0" },
   verified: false,

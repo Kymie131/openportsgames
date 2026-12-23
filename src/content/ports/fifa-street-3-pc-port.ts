@@ -14,7 +14,7 @@ export const fifaStreet3PcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "0.1.3", date: "2026-12-12" },
+  release: { version: "1.0.1", date: "2026-12-22" },
   sources: ["https://github.com/Simon3Sarkis/fifa-street-3-pc-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

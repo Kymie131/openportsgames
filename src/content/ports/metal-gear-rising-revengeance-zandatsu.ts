@@ -14,7 +14,7 @@ export const metalGearRisingRevengeanceZandatsu: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.4.1", date: "2026-11-28" },
+  release: { version: "1.5", date: "2026-12-21" },
   sources: ["https://github.com/dfdx047/Zandatsu"],
   license: { spdx: "GPL-3.0" },
   verified: false,

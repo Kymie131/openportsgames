@@ -14,7 +14,7 @@ export const skuzaOssDownhillRevived: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.13", date: "2026-11-25" },
+  release: { version: "0.9.0", date: "2026-12-22" },
   sources: ["https://github.com/skuza-oss/downhill-revived"],
   license: { spdx: "GPL-3.0" },
   verified: false,

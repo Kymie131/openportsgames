@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sonicShuffleRecompiled: Port = {
+  schema: "port",
+  id: "sonic-shuffle-recompiled",
+  title: "Sonic Shuffle (Recompiled)",
+  game: "Sonic Shuffle",
+  developers: ["ch1ppyone"],
+  publisher: "Sega",
+  originalYear: 2000,
+  portType: "recompilation",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","macos","android"],
+  status: "beta",
+  release: { version: "0.2.0", date: "2026-12-15" },
+  sources: ["https://github.com/ch1ppyone/shuffle-recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Dreamcast"],
+  summary: "Sonic Shuffle is a 2000 puzzle video game published by Sega for Dreamcast.",
+  summaryEs: "Sonic Shuffle es un videojuego de puzles de 2000 publicado por Sega para Dreamcast.",
+  notes: "Fan-made recompilation of Sonic Shuffle. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Sonic Shuffle. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Sonic%20Shuffle%20(Europe)%20(En,Fr,De,Es).png",
+    alt: "Sonic Shuffle (box art)",
+    credit: "libretro",
+  },
+};

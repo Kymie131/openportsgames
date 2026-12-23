@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const guitarHeroAerosmithGhaerorecomp: Port = {
+  schema: "port",
+  id: "guitar-hero-aerosmith-ghaerorecomp",
+  title: "Guitar Hero: Aerosmith (GHAeroRecomp)",
+  game: "Guitar Hero: Aerosmith",
+  developers: ["ElGuslml"],
+  publisher: "Activision",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-11-25" },
+  sources: ["https://github.com/ElGuslml/GHAeroRecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360"],
+  summary: "Guitar Hero: Aerosmith is a 2008 music video game published by Activision for Xbox 360.",
+  summaryEs: "Guitar Hero: Aerosmith es un videojuego de música de 2008 publicado por Activision para Xbox 360.",
+  notes: "Fan-made recompilation of Guitar Hero: Aerosmith. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de Guitar Hero: Aerosmith. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/dc/Guitar_hero_aerosmith_cover_neutral.jpg",
+    alt: "Guitar Hero: Aerosmith (box art)",
+    credit: "Wikipedia",
+  },
+};

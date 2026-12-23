@@ -14,7 +14,7 @@ export const superOdysseyPcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux"],
   status: "alpha",
-  release: { version: "1.5.0", date: "2026-12-20" },
+  release: { version: "1.5.2", date: "2026-12-22" },
   sources: ["https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

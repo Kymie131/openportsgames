@@ -14,7 +14,7 @@ export const tetrisGbRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.10.4", date: "2026-11-30" },
+  release: { version: "1.0.0", date: "2026-12-21" },
   sources: ["https://github.com/etroimcasso/Kirpich"],
   license: { spdx: "NOASSERTION", note: "no public repository or license" },
   verified: false,

@@ -14,7 +14,7 @@ export const metropolisStreetRacerQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.14.3", date: "2026-12-18" },
+  release: { version: "0.14.4", date: "2026-12-22" },
   sources: ["https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

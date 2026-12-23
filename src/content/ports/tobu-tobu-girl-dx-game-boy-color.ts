@@ -24,9 +24,9 @@ export const tobuTobuGirlDxGameBoyColor: Port = {
   summary: "Tobu Tobu Girl DX (Game Boy Color) is a 2018 homebrew platform game for the Game Boy, developed by SimonLarsen.",
   summaryEs: "Tobu Tobu Girl DX (Game Boy Color) es un juego de plataformas homebrew de 2018 para Game Boy, desarrollado por SimonLarsen.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tobu-tobu-girl.svg",
-    alt: "Tobu Tobu Girl (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Boxarts/Tobu%20Tobu%20Girl%20(World).png",
+    alt: "Tobu Tobu Girl (box art)",
+    credit: "libretro",
   },
   notes: "Tobu Tobu Girl (Homebrew, 2018) running on gb and gbc through source port. You need your own copy of the game.",
   notesEs: "Tobu Tobu Girl (Homebrew, 2018) en gb and gbc mediante port de código. Necesitas tu propia copia del juego.",

@@ -10,7 +10,7 @@ export const Meleepc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.4.2", date: "2026-10-21" },
+  release: { version: "0.5.0", date: "2026-12-21" },
   sources: ["https://github.com/999sian/melee-pc"],
   license: { spdx: "NOASSERTION" },
   verified: false,

@@ -14,7 +14,7 @@ export const darkCloudDcRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.5", date: "2026-12-14" },
+  release: { version: "0.9.0", date: "2026-12-22" },
   sources: ["https://github.com/TheBozos/DC_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

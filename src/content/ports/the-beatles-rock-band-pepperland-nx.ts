@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const theBeatlesRockBandPepperlandNx: Port = {
+  schema: "port",
+  id: "the-beatles-rock-band-pepperland-nx",
+  title: "The Beatles: Rock Band (Pepperland NX)",
+  game: "The Beatles: Rock Band",
+  developers: ["SantiBros"],
+  publisher: "MTV Games",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["switch"],
+  status: "beta",
+  release: { version: "1.1.0", date: "2026-12-19" },
+  sources: ["https://github.com/SantiBros/Pepperland-NX"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-22",
+  originalSystems: ["Xbox 360","PlayStation 3","Wii"],
+  summary: "The Beatles: Rock Band is a 2009 music video game published by MTV Games for Xbox 360, PlayStation 3, Wii.",
+  summaryEs: "The Beatles: Rock Band es un videojuego de música de 2009 publicado por MTV Games para Xbox 360, PlayStation 3, Wii.",
+  notes: "Fan-made recompilation of The Beatles: Rock Band. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: recompilación de The Beatles: Rock Band. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0f/The_Beatles_Rock_Band_box_art.jpg",
+    alt: "The Beatles: Rock Band (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -14,7 +14,7 @@ export const godHandGodhandPs2recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-12-20" },
+  release: { version: "1.0.3", date: "2026-12-21" },
   sources: ["https://github.com/PotatoRecomp/GodHand-PS2Recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

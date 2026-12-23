@@ -13,7 +13,7 @@ export const roadRash64Recompiled: Port = {
   portType: "recompilation",
   platforms: ["windows", "linux"],
   status: "stable",
-  release: { version: "1.5.1", date: "2026-12-05" },
+  release: { version: "1.5.2", date: "2026-12-21" },
   sources: ["https://github.com/linkssy2/RoadRash64Recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: true,

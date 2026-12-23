@@ -14,7 +14,7 @@ export const formulaOne05F105Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.1", date: "2026-12-09" },
+  release: { version: "1.3.0", date: "2026-12-21" },
   sources: ["https://github.com/KevinL50-sysadmin/F1-05-PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const grandTheftAutoViceCityStoriesGtaStoriesRecompiled: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-12-03" },
+  release: { version: "0.3.4", date: "2026-12-20" },
   sources: ["https://github.com/batinium/gta-stories-recompiled"],
   license: { spdx: "GPL-3.0" },
   verified: false,

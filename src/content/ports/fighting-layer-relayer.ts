@@ -14,7 +14,7 @@ export const fightingLayerRelayer: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.11", date: "2026-12-05" },
+  release: { version: "0.1.12", date: "2026-12-21" },
   sources: ["https://github.com/QuietClubGames/ReLayer"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

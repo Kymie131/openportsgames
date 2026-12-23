@@ -14,7 +14,7 @@ export const proPinballTimeshockRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "0.1.1", date: "2026-09-30" },
+  release: { version: "0.1.2", date: "2026-12-21" },
   sources: ["https://github.com/alexbeavs-ps1-ports/pro-pinball-timeshock-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

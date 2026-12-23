@@ -21,8 +21,8 @@ export const lagoonRecomp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "0.6.14",
-    "date": "2026-12-20"
+    "version": "0.6.15",
+    "date": "2026-12-21"
   },
   "sources": [
     "https://github.com/rages4calm/LagoonSNESRecomp"

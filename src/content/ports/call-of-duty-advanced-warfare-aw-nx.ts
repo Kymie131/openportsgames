@@ -14,7 +14,7 @@ export const callOfDutyAdvancedWarfareAwNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.3", date: "2026-12-11" },
+  release: { version: "0.3.5", date: "2026-12-21" },
   sources: ["https://github.com/yassinsolim/aw-nx"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

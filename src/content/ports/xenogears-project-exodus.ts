@@ -14,7 +14,7 @@ export const xenogearsProjectExodus: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","android"],
   status: "beta",
-  release: { version: "2026.12.16.0", date: "2026-12-17" },
+  release: { version: "2026.12.21.0", date: "2026-12-22" },
   sources: ["https://github.com/EtherAura/xenogears-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,

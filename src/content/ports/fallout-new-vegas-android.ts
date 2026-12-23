@@ -14,7 +14,7 @@ export const falloutNewVegasAndroid: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "0.10.7", date: "2026-12-19" },
+  release: { version: "0.10.8", date: "2026-12-20" },
   sources: ["https://github.com/ttom795/Fallout_Android"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,
