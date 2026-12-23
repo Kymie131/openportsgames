@@ -62,10 +62,9 @@ export function LatestShowcase({
     <section className="mt-14 sm:mt-20" aria-labelledby="showcase-heading">
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4 border-b border-border pb-4">
         <div className="max-w-xl">
-          <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">03</p>
           <h2
             id="showcase-heading"
-            className="mt-1 text-2xl font-semibold tracking-tight text-foreground"
+            className="text-2xl font-semibold tracking-tight text-foreground"
           >
             {t.home.showcaseTitle}
           </h2>
@@ -118,8 +117,8 @@ export function LatestShowcase({
           <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
             <LeadCard entry={entries[0]} />
             <ul className="flex flex-col justify-center divide-y divide-border">
-              {entries.slice(1).map((entry, index) => (
-                <PortRow key={entry.port.id} entry={entry} index={index} />
+              {entries.slice(1).map((entry) => (
+                <PortRow key={entry.port.id} entry={entry} />
               ))}
             </ul>
           </div>
@@ -205,7 +204,7 @@ function LeadCard({ entry }: { entry: ShowcaseEntry }) {
   );
 }
 
-function PortRow({ entry, index }: { entry: ShowcaseEntry; index: number }) {
+function PortRow({ entry }: { entry: ShowcaseEntry }) {
   const t = useT();
   const locale = useLocale();
   const { port, system, testStatus } = entry;
@@ -242,9 +241,6 @@ function PortRow({ entry, index }: { entry: ShowcaseEntry; index: number }) {
 
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2">
-            <span className="font-mono text-[10px] text-muted">
-              {String(index + 2).padStart(2, "0")}
-            </span>
             <span className="truncate text-sm font-semibold text-foreground group-hover:text-accent-fg">
               {port.game}
             </span>

@@ -100,8 +100,7 @@ export function HomeContent({
       >
         <div className="space-y-7">
           <div className="flex flex-wrap items-center gap-3 font-mono text-[11px] uppercase tracking-[0.24em]">
-            <span className="text-accent-fg">01</span>
-            <span className="h-px w-8 bg-border" aria-hidden="true" />
+            <span className="size-1.5 rounded-full bg-accent" aria-hidden="true" />
             <span className="text-muted">{t.home.eyebrow}</span>
           </div>
 
@@ -129,7 +128,7 @@ export function HomeContent({
             <Button
               asChild
               size="lg"
-              className="shadow-[4px_4px_0_0_color-mix(in_oklab,var(--accent-2)_75%,transparent)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_0_color-mix(in_oklab,var(--accent-2)_75%,transparent)]"
+              className="shadow-[4px_4px_0_0_color-mix(in_oklab,var(--accent)_55%,transparent)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_0_color-mix(in_oklab,var(--accent)_55%,transparent)]"
             >
               <Link href="/ports">{t.home.browseCatalog}</Link>
             </Button>
@@ -197,7 +196,7 @@ export function HomeContent({
       />
 
       <section className="mt-14 sm:mt-20" aria-labelledby="explore-heading">
-        <SectionHeading id="explore-heading" index="04" title={t.home.exploreTitle} />
+        <SectionHeading id="explore-heading" title={t.home.exploreTitle} />
         <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {explore.map(({ href, icon: Icon, title, description }) => (
             <li key={href}>
@@ -221,13 +220,12 @@ export function HomeContent({
       </section>
 
       <section className="mt-14 sm:mt-20" aria-labelledby="principles-heading">
-        <SectionHeading id="principles-heading" index="05" title={t.home.principlesTitle} />
+        <SectionHeading id="principles-heading" title={t.home.principlesTitle} />
         <ul className="mt-7 grid gap-6 sm:grid-cols-3">
-          {principles.map(({ icon: Icon, title, description }, index) => (
+          {principles.map(({ icon: Icon, title, description }) => (
             <li key={title} className="border-t border-border pt-5">
               <div className="flex items-center justify-between">
-                <span className="font-mono text-xs text-accent-fg">0{index + 1}</span>
-                <Icon className="size-5 text-muted" aria-hidden="true" />
+                <Icon className="size-5 text-accent-fg" aria-hidden="true" />
               </div>
               <h3 className="mt-3 text-lg font-semibold tracking-tight text-foreground">
                 {title}
@@ -242,7 +240,7 @@ export function HomeContent({
         <div className="grid gap-6 border-t border-border pt-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <div className="max-w-xl">
             <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">
-              06 / {t.home.ctaEyebrow}
+              {t.home.ctaEyebrow}
             </p>
             <h2
               id="cta-heading"
@@ -282,19 +280,10 @@ function Stat({ href, value, label }: { href: string; value: string; label: stri
   );
 }
 
-function SectionHeading({
-  id,
-  index,
-  title,
-}: {
-  id: string;
-  index: string;
-  title: string;
-}) {
+function SectionHeading({ id, title }: { id: string; title: string }) {
   return (
     <div className="border-b border-border pb-4">
-      <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">{index}</p>
-      <h2 id={id} className="mt-1 text-2xl font-semibold tracking-tight text-foreground">
+      <h2 id={id} className="text-2xl font-semibold tracking-tight text-foreground">
         {title}
       </h2>
     </div>

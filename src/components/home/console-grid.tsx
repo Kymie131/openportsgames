@@ -113,10 +113,9 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
       <div className="rounded-xl border border-border bg-surface p-5 shadow-[6px_6px_0_0_color-mix(in_oklab,var(--accent)_18%,transparent)] sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div className="max-w-xl">
-            <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">02</p>
             <h2
               id="consoles-heading"
-              className="mt-1 text-2xl font-semibold tracking-tight text-foreground"
+              className="text-2xl font-semibold tracking-tight text-foreground"
             >
               {t.home.consolesTitle}
             </h2>

@@ -15,37 +15,37 @@ remapped by Tailwind through `@theme inline`.
 
 | Token | Dark | Light |
 | --- | --- | --- |
-| `background` | `#09110d` | `#f4f1e7` |
-| `surface` | `#101a14` | `#fcfbf5` |
-| `surface-2` | `#17261d` | `#eae6d8` |
-| `border` | `#273a2e` | `#cec9b6` |
-| `foreground` | `#edf2e6` | `#142019` |
-| `muted` | `#92a395` | `#55635a` |
-| `accent` | `#b9f24d` | `#1e5b34` |
-| `accent-fg` | `#cbf76f` | `#17643a` |
-| `accent-contrast` | `#0b130e` | `#ffffff` |
-| `accent-hover` | `#cbf76f` | `#174a2a` |
-| `accent-2` | `#ff8a4c` | `#c2410c` |
-| `accent-3` | `#6ee7b7` | `#0f766e` |
-| `link` | `#cbf76f` | `#17643a` |
-| `link-hover` | `#e2fca6` | `#14532d` |
-| `ok` / `warning` / `danger` | `#4ade80` / `#fb923c` / `#f87171` | `#15803d` / `#a4550a` / `#b91c1c` |
+| `background` | `#0a0710` | `#f8fafc` |
+| `surface` | `#130d1c` | `#ffffff` |
+| `surface-2` | `#1f152e` | `#f1f5f9` |
+| `border` | `#2e2045` | `#e2e8f0` |
+| `foreground` | `#eae5f2` | `#0f172a` |
+| `muted` | `#8d839c` | `#475569` |
+| `accent` | `#9333ea` | `#047857` |
+| `accent-fg` | `#c084fc` | `#047857` |
+| `accent-contrast` | `#ffffff` | `#ffffff` |
+| `accent-hover` | `#a855f7` | `#065f46` |
+| `accent-2` | `#4ade80` | `#7c3aed` |
+| `accent-3` | `#22c55e` | `#2563eb` |
+| `link` | `#4ade80` | `#047857` |
+| `link-hover` | `#86efac` | `#065f46` |
+| `ok` / `warning` / `danger` | `#22c55e` / `#f97316` / `#ef4444` | `#15803d` / `#b45309` / `#dc2626` |
 
 - Accent is for links, badges, buttons, focus rings and active states. Not for
   body text.
 - `accent-fg` is the accessible text variant of the accent for dark and light
   themes; use it for eyebrow labels, icons-only accents and inline links.
 - `accent-2` and `accent-3` are secondary highlights (icons, version numbers).
-- The body has a faint 48px square grid, like a technical drafting sheet.
+- The body has a faint violet glow at the top and a 24px dot grid.
 
 ## Visual direction
 
-Retro terminal / arcade catalog inspired by niche port indexes (GameWave's
-pixel-and-teal identity, PortsDR's high-contrast yellow/black, PortedGames'
-directory density). Signals: forest-green near-black surfaces, lime accent,
-orange secondary, uppercase mono labels with wide tracking, hard offset shadows
-instead of soft blur, square corners on large panels and bracket-style
-numerals (`01`, `02`). Avoid purple gradients and generic glassmorphism.
+Dark arcade catalog inspired by niche port indexes (GameWave's pixel energy,
+PortsDR's high-contrast blocks, PortedGames' directory density). Signals:
+violet night surfaces, green secondary accents, uppercase mono labels with wide
+tracking, a terminal underscore in the hero, hard offset shadows on featured
+panels instead of soft blur. Avoid numbered section eyebrows (`01`, `02`),
+purple-to-pink AI gradients and generic glassmorphism.
 
 ## Review workflow
 
@@ -57,7 +57,7 @@ verification) used when redesigning pages.
 
 - Radius: `sm` 4px, `md` 8px, `lg` 12px, `xl` 16px, `2xl` 24px.
 - 8px grid. Page capped at `max-w-6xl`.
-- 1px borders; hard offset shadows tinted with the accent for featured panels.
+- 1px borders; hard offset shadows tinted with the accent for featured cards.
 
 ## Components
 

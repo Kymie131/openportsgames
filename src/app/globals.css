@@ -6,46 +6,46 @@
 
 :root {
   color-scheme: dark;
-  --background: #09110d;
-  --surface: #101a14;
-  --surface-2: #17261d;
-  --border: #273a2e;
-  --foreground: #edf2e6;
-  --muted: #92a395;
-  --accent: #b9f24d;
-  --accent-fg: #cbf76f;
-  --accent-contrast: #0b130e;
-  --accent-hover: #cbf76f;
-  --accent-2: #ff8a4c;
-  --accent-3: #6ee7b7;
-  --link: #cbf76f;
-  --link-hover: #e2fca6;
-  --ring: #b9f24d;
-  --ok: #4ade80;
-  --warning: #fb923c;
-  --danger: #f87171;
+  --background: #0a0710;
+  --surface: #130d1c;
+  --surface-2: #1f152e;
+  --border: #2e2045;
+  --foreground: #eae5f2;
+  --muted: #8d839c;
+  --accent: #9333ea;
+  --accent-fg: #c084fc;
+  --accent-contrast: #ffffff;
+  --accent-hover: #a855f7;
+  --accent-2: #4ade80;
+  --accent-3: #22c55e;
+  --link: #4ade80;
+  --link-hover: #86efac;
+  --ring: #9333ea;
+  --ok: #22c55e;
+  --warning: #f97316;
+  --danger: #ef4444;
 }
 
 .light {
   color-scheme: light;
-  --background: #f4f1e7;
-  --surface: #fcfbf5;
-  --surface-2: #eae6d8;
-  --border: #cec9b6;
-  --foreground: #142019;
-  --muted: #55635a;
-  --accent: #1e5b34;
-  --accent-fg: #17643a;
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #e2e8f0;
+  --foreground: #0f172a;
+  --muted: #475569;
+  --accent: #047857;
+  --accent-fg: #047857;
   --accent-contrast: #ffffff;
-  --accent-hover: #174a2a;
-  --accent-2: #c2410c;
-  --accent-3: #0f766e;
-  --link: #17643a;
-  --link-hover: #14532d;
-  --ring: #1e5b34;
+  --accent-hover: #065f46;
+  --accent-2: #7c3aed;
+  --accent-3: #2563eb;
+  --link: #047857;
+  --link-hover: #065f46;
+  --ring: #047857;
   --ok: #15803d;
-  --warning: #a4550a;
-  --danger: #b91c1c;
+  --warning: #b45309;
+  --danger: #dc2626;
 }
 
 @theme inline {
@@ -96,32 +96,32 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background-image:
-    linear-gradient(
-      to right,
-      color-mix(in srgb, var(--foreground) 4%, transparent) 1px,
-      transparent 1px
+    radial-gradient(
+      1000px circle at 50% -10%,
+      color-mix(in srgb, var(--accent) 25%, transparent),
+      transparent 100%
     ),
-    linear-gradient(
-      to bottom,
-      color-mix(in srgb, var(--foreground) 4%, transparent) 1px,
+    radial-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent) 1px,
       transparent 1px
     );
-  background-size: 48px 48px;
+  background-size: 100% 100%, 24px 24px;
+  background-position: center top, center center;
 }
 
 .light body::before {
   background-image:
-    linear-gradient(
-      to right,
-      color-mix(in srgb, var(--foreground) 5%, transparent) 1px,
-      transparent 1px
+    radial-gradient(
+      800px circle at 50% -20%,
+      color-mix(in srgb, var(--accent) 8%, transparent),
+      transparent 100%
     ),
-    linear-gradient(
-      to bottom,
-      color-mix(in srgb, var(--foreground) 5%, transparent) 1px,
+    radial-gradient(
+      color-mix(in srgb, var(--foreground) 3.5%, transparent) 1px,
       transparent 1px
     );
-  background-size: 48px 48px;
+  background-size: 100% 100%, 24px 24px;
+  background-position: center top, center center;
 }
 
 .text-gradient {
