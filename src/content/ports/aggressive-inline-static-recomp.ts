@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aggressiveInlineStaticRecomp: Port = {
+  schema: "port",
+  id: "aggressive-inline-static-recomp",
+  title: "Aggressive Inline Static Recomp",
+  game: "Aggressive Inline",
+  developers: ["Spaced1127"],
+  publisher: "Acclaim Entertainment",
+  originalYear: 2002,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.3", date: "2026-11-21" },
+  sources: ["https://github.com/Spaced1127/Aggressive-Inline-Static-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["GameCube"],
+  summary: "Aggressive Inline is a 2002 sports video game published by Acclaim Entertainment for GameCube.",
+  summaryEs: "Aggressive Inline es un videojuego de deportes de 2002 publicado por Acclaim Entertainment para GameCube.",
+  notes: "Fan-made source port of Aggressive Inline. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Aggressive Inline. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://openportsgames.com/covers/generated/aggressive-inline.svg",
+    alt: "Aggressive Inline (generated cover)",
+    credit: "OpenPortsGames",
+  },
+};

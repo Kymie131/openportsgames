@@ -14,7 +14,7 @@ export const granTurismo5Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.272", date: "2026-12-21" },
+  release: { version: "1.0.1", date: "2026-12-23" },
   sources: ["https://github.com/MormonFTP-hub/gt5-recomp"],
   license: { spdx: "MIT" },
   verified: false,

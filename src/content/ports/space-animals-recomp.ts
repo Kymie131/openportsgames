@@ -14,7 +14,7 @@ export const spaceAnimalsRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.1", date: "2026-12-16" },
+  release: { version: "1.3.2", date: "2026-12-23" },
   sources: ["https://github.com/SerenityG4K/SpaceAnimalsRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

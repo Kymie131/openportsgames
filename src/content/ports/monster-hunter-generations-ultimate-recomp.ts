@@ -14,7 +14,7 @@ export const monsterHunterGenerationsUltimateRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "stable",
-  release: { version: "0.23.5", date: "2026-12-21" },
+  release: { version: "0.24.0", date: "2026-12-23" },
   sources: ["https://github.com/morerokk/MHGURecomp"],
   license: { spdx: "MIT" },
   verified: false,

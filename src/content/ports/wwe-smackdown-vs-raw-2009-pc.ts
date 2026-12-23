@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2009Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "4.0.3", date: "2026-12-13" },
+  release: { version: "4.1", date: "2026-12-22" },
   sources: ["https://github.com/nefariousjosiah/WWE-SVR2009-RECOMP"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const port18WheelerAmericanProTruckerQilinRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.3", date: "2026-12-18" },
+  release: { version: "0.2.4", date: "2026-12-22" },
   sources: ["https://github.com/Qilin1066/18Wheeler--QilinRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

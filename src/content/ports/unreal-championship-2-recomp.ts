@@ -14,7 +14,7 @@ export const unrealChampionship2Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.0", date: "2026-12-20" },
+  release: { version: "0.6.0", date: "2026-12-23" },
   sources: ["https://github.com/ClydeyEXE/uc2-recomp"],
   license: { spdx: "MIT" },
   verified: false,

@@ -14,7 +14,7 @@ export const wrcRallyEvolvedPipeknightRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux","macos"],
   status: "beta",
-  release: { version: "0.2.22", date: "2026-12-20" },
+  release: { version: "0.2.24", date: "2026-12-23" },
   sources: ["https://github.com/PipeKnight/wrc-rally-evolved"],
   license: { spdx: "MIT" },
   verified: false,

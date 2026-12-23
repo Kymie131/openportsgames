@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const paperMarioStickerStarPcRemastered: Port = {
+  schema: "port",
+  id: "paper-mario-sticker-star-pc-remastered",
+  title: "Paper Mario Sticker Star PC Remastered",
+  game: "Paper Mario: Sticker Star",
+  developers: ["meandmydawgcoco-collab"],
+  publisher: "Nintendo",
+  originalYear: 2012,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.11", date: "2026-12-21" },
+  sources: ["https://github.com/meandmydawgcoco-collab/sticker-star-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Paper Mario: Sticker Star is a 2012 role-playing video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Paper Mario: Sticker Star es un videojuego de rol de 2012 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of Paper Mario: Sticker Star. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Paper Mario: Sticker Star. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Paper%20Mario%20-%20Sticker%20Star%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Paper Mario: Sticker Star (box art)",
+    credit: "libretro",
+  },
+};

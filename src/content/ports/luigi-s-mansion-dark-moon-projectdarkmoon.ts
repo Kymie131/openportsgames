@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const luigiSMansionDarkMoonProjectdarkmoon: Port = {
+  schema: "port",
+  id: "luigi-s-mansion-dark-moon-projectdarkmoon",
+  title: "Luigi's Mansion: Dark Moon (ProjectDarkMoon)",
+  game: "Luigi's Mansion: Dark Moon",
+  developers: ["ILIuIcIaI"],
+  publisher: "Nintendo",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-05" },
+  sources: ["https://github.com/ILIuIcIaI/ProjectDarkMoon"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Nintendo 3DS"],
+  summary: "Luigi's Mansion: Dark Moon is a 2013 action-adventure video game published by Nintendo for Nintendo 3DS.",
+  summaryEs: "Luigi's Mansion: Dark Moon es un videojuego de acción y aventura de 2013 publicado por Nintendo para Nintendo 3DS.",
+  notes: "Fan-made source port of Luigi's Mansion: Dark Moon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Luigi's Mansion: Dark Moon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Luigi's%20Mansion%20-%20Dark%20Moon%20(USA)%20(En,Fr,Es).png",
+    alt: "Luigi's Mansion: Dark Moon (box art)",
+    credit: "libretro",
+  },
+};

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const projectGothamRacing3Pgr3RegpuRecomp: Port = {
+  schema: "port",
+  id: "project-gotham-racing-3-pgr3-regpu-recomp",
+  title: "Project Gotham Racing 3 (PGR3 ReGPU Recomp)",
+  game: "Project Gotham Racing 3",
+  developers: ["braaap-stututu"],
+  publisher: "Microsoft Game Studios",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.5.3-beta", date: "2026-12-14" },
+  sources: ["https://github.com/braaap-stututu/PGR3-ReGPU-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Xbox 360"],
+  summary: "Project Gotham Racing 3 is a 2005 racing video game published by Microsoft Game Studios for Xbox 360.",
+  summaryEs: "Project Gotham Racing 3 es un videojuego de carreras de 2005 publicado por Microsoft Game Studios para Xbox 360.",
+  notes: "Fan-made source port of Project Gotham Racing 3. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Project Gotham Racing 3. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/ba/ProjectGothamRacing3_CoverArt.jpg",
+    alt: "Project Gotham Racing 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

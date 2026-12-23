@@ -14,7 +14,7 @@ export const pokemonBlackPokemonWhiteEidos: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.13", date: "2026-12-19" },
+  release: { version: "0.3.0", date: "2026-12-23" },
   sources: ["https://github.com/Project-Holon/eidos"],
   license: { spdx: "MIT" },
   verified: false,

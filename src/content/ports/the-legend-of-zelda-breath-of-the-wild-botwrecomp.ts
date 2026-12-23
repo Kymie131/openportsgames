@@ -14,7 +14,7 @@ export const theLegendOfZeldaBreathOfTheWildBotwrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.4.0", date: "2026-11-24" },
+  release: { version: "0.5.0", date: "2026-12-22" },
   sources: ["https://github.com/vasist15-source/BOTWRecomp"],
   license: { spdx: "MPL-2.0" },
   verified: false,

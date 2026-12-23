@@ -14,7 +14,7 @@ export const marioKart8DeluxeMk8Online: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.8.1", date: "2026-12-18" },
+  release: { version: "0.9.0", date: "2026-12-22" },
   sources: ["https://github.com/Vnnc1/MK8-online"],
   license: { spdx: "GPL-3.0" },
   verified: false,

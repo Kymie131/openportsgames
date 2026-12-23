@@ -1,4 +1,11 @@
-# Missing ports backlog - 2026-12-22
+# Missing ports backlog - 2026-12-23
+
+## Lote 2026-12-23
+
+- **+14 ports** nuevos de RecompBox (variantes de Aggressive Inline, Crash Nitro Kart, Mortal Kombat Armageddon, Lufia II, PGR3, Luigi's Mansion 2, NHL 14, Star Successor, Paper Mario Sticker Star, UMK3, Valkyria Revolution, etc.).
+- **94 actualizaciones** de versión/fecha aplicadas y **13 carátulas** nuevas (9 libretro + 4 Wikipedia/Steam).
+- awesome-decomp-games sin ports nuevos reales (solo emuladores/herramientas); GameWave pasó de 3.034 a 3.051 ports (+17 pendientes de revisar).
+
 
 ## Lote 2026-12-22
 

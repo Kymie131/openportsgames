@@ -14,7 +14,7 @@ export const racit: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "android"],
   status: "beta",
-  release: { version: "1.5", date: "2026-12-17" },
+  release: { version: "1.6", date: "2026-12-23" },
   sources: ["https://github.com/HighDrexler/RACiT"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

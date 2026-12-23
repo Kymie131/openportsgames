@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2007WweSvr2007Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "3.0.1", date: "2026-12-13" },
+  release: { version: "3.2", date: "2026-12-23" },
   sources: ["https://github.com/nefariousjosiah/WWE-SVR2007-RECOMP"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nhl14Native: Port = {
+  schema: "port",
+  id: "nhl-14-native",
+  title: "NHL 14 Native",
+  game: "NHL 14",
+  developers: ["csrpfivem"],
+  publisher: "EA Sports",
+  originalYear: 2013,
+  portType: "source-port",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-10" },
+  sources: ["https://github.com/csrpfivem/PS3NHL14Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["PlayStation 3"],
+  summary: "NHL 14 is a 2013 sports video game published by EA Sports for PlayStation 3.",
+  summaryEs: "NHL 14 es un videojuego de deportes de 2013 publicado por EA Sports para PlayStation 3.",
+  notes: "Fan-made source port of NHL 14. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de NHL 14. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f6/NHL_14_cover_art.jpg",
+    alt: "NHL 14 (box art)",
+    credit: "Wikipedia",
+  },
+};

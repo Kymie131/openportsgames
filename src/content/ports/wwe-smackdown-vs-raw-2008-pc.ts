@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2008Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "3.1", date: "2026-12-05" },
+  release: { version: "3.2", date: "2026-12-22" },
   sources: ["https://github.com/nefariousjosiah/WWE-SVR2008-RECOMP"],
   license: { spdx: "GPL-3.0" },
   verified: false,

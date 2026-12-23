@@ -14,7 +14,7 @@ export const donkeyKongBananzaDkbPs5Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.5.3", date: "2026-12-19" },
+  release: { version: "0.6.0", date: "2026-12-23" },
   sources: ["https://github.com/Cloudiny/dkb-ps5-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

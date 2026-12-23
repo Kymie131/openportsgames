@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const lufiaIiRecomp: Port = {
+  schema: "port",
+  id: "lufia-ii-recomp",
+  title: "Lufia II Recomp",
+  game: "Lufia II: Rise of the Sinistrals",
+  developers: ["aitorcachero"],
+  publisher: "Natsume",
+  originalYear: 1995,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-11-11" },
+  sources: ["https://github.com/aitorcachero/Lufia-II-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Super Nintendo"],
+  summary: "Lufia II: Rise of the Sinistrals is a 1995 role-playing video game published by Natsume for Super Nintendo.",
+  summaryEs: "Lufia II: Rise of the Sinistrals es un videojuego de rol de 1995 publicado por Natsume para Super Nintendo.",
+  notes: "Fan-made source port of Lufia II: Rise of the Sinistrals. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Lufia II: Rise of the Sinistrals. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Boxarts/Lufia%20II%20-%20Rise%20of%20the%20Sinistrals%20(USA).png",
+    alt: "Lufia II: Rise of the Sinistrals (box art)",
+    credit: "libretro",
+  },
+};

@@ -14,7 +14,7 @@ export const Vf1Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.10.0", date: "2026-12-21" },
+  release: { version: "1.10.1", date: "2026-12-23" },
   sources: ["https://github.com/mr-finster/vf1-recomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

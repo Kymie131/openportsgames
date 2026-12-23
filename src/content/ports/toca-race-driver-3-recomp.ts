@@ -14,7 +14,7 @@ export const tocaRaceDriver3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos"],
   status: "alpha",
-  release: { version: "1.0.19", date: "2026-12-20" },
+  release: { version: "1.0.23", date: "2026-12-23" },
   sources: ["https://github.com/PipeKnight/toca-race-driver-3"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

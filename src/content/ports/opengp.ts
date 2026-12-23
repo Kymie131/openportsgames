@@ -21,8 +21,8 @@ export const opengp: Port = {
   ],
   "status": "beta",
   "release": {
-    "version": "1.1.2",
-    "date": "2026-12-14"
+    "version": "1.1.3",
+    "date": "2026-12-22"
   },
   "sources": [
     "https://github.com/OpenGP-dev/OpenGP"

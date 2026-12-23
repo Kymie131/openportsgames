@@ -14,7 +14,7 @@ export const tonyHawkSProSkater2Thpsource2: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.0", date: "2026-12-20" },
+  release: { version: "1.2.1", date: "2026-12-22" },
   sources: ["https://github.com/afcurtis/THPSource2"],
   license: { spdx: "MIT" },
   verified: false,

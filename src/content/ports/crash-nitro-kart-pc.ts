@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const crashNitroKartPc: Port = {
+  schema: "port",
+  id: "crash-nitro-kart-pc",
+  title: "Crash Nitro Kart Pc",
+  game: "Crash Nitro Kart",
+  developers: ["paralhama"],
+  publisher: "Vivendi Universal Games",
+  originalYear: 2003,
+  portType: "source-port",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.6", date: "2026-12-09" },
+  sources: ["https://github.com/paralhama/crash-nitro-kart-pc"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["PlayStation 2"],
+  summary: "Crash Nitro Kart is a 2003 racing video game published by Vivendi Universal Games for PlayStation 2.",
+  summaryEs: "Crash Nitro Kart es un videojuego de carreras de 2003 publicado por Vivendi Universal Games para PlayStation 2.",
+  notes: "Fan-made source port of Crash Nitro Kart. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Crash Nitro Kart. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Crash%20Nitro%20Kart%20(Europe)%20(En,Fr,De,Es,It,Nl).png",
+    alt: "Crash Nitro Kart (box art)",
+    credit: "libretro",
+  },
+};

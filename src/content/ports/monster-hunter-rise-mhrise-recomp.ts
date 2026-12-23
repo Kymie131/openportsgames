@@ -14,7 +14,7 @@ export const monsterHunterRiseMhriseRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["android"],
   status: "beta",
-  release: { version: "1.0.139", date: "2026-12-16" },
+  release: { version: "1.0.140", date: "2026-12-22" },
   sources: ["https://github.com/klark231/mhrise-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

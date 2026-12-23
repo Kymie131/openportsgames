@@ -14,7 +14,7 @@ export const residentEvilCodeVeronicaXHdPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "stable",
-  release: { version: "2.9.2", date: "2026-12-21" },
+  release: { version: "2.9.5", date: "2026-12-23" },
   sources: ["https://github.com/kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC"],
   license: { spdx: "MIT" },
   verified: false,

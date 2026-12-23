@@ -14,7 +14,7 @@ export const hatsuneMikuProjectDivaExtendDivaextendrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.10.7", date: "2026-12-17" },
+  release: { version: "0.10.9", date: "2026-12-23" },
   sources: ["https://github.com/abdiCobos/DivaExtendRecomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

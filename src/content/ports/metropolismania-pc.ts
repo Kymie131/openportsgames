@@ -14,7 +14,7 @@ export const metropolismaniaPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0", date: "2026-12-21" },
+  release: { version: "1.0.2", date: "2026-12-23" },
   sources: ["https://github.com/koaque/Metropolismania-PC"],
   license: { spdx: "GPL-3.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const modnationRacersPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.12.21.2100", date: "2026-12-22" },
+  release: { version: "2026.12.23.0139", date: "2026-12-23" },
   sources: ["https://github.com/quackmeansquack/mnr-pc-public"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

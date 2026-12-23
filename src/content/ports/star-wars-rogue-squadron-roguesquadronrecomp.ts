@@ -14,7 +14,7 @@ export const starWarsRogueSquadronRoguesquadronrecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.2", date: "2026-12-10" },
+  release: { version: "1.0.3", date: "2026-12-22" },
   sources: ["https://github.com/Imadynamo/RogueSquadronRecomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

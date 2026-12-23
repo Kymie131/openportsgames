@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const chuchuRocketDuckmarines: Port = {
+  schema: "port",
+  id: "chuchu-rocket-duckmarines",
+  title: "ChuChu Rocket! (duckmarines)",
+  game: "ChuChu Rocket!",
+  developers: ["SimonLarsen"],
+  publisher: "Sega",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "puzzle",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0", date: "2014-07-10" },
+  sources: ["https://github.com/SimonLarsen/duckmarines"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Dreamcast"],
+  summary: "ChuChu Rocket! is a 1999 puzzle video game published by Sega for Dreamcast.",
+  summaryEs: "ChuChu Rocket! es un videojuego de puzles de 1999 publicado por Sega para Dreamcast.",
+  notes: "Fan-made source port of ChuChu Rocket!. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de ChuChu Rocket!. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/ChuChu%20Rocket!%20(Europe)%20(En,Ja,Fr,De,Es).png",
+    alt: "ChuChu Rocket! (box art)",
+    credit: "libretro",
+  },
+};

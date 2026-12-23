@@ -14,7 +14,7 @@ export const eggIsland: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.1.0", date: "2026-12-20" },
+  release: { version: "1.2.0", date: "2026-12-22" },
   sources: ["https://github.com/DavLink/egg-island"],
   license: { spdx: "GPL-3.0" },
   verified: false,

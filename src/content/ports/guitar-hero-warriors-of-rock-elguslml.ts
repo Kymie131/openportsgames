@@ -14,7 +14,7 @@ export const guitarHeroWarriorsOfRockElguslml: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2.1.0", date: "2026-12-21" },
+  release: { version: "2.2.0", date: "2026-12-23" },
   sources: ["https://github.com/ElGuslml/GHWoR-Ultimate-Edition"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

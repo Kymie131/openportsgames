@@ -14,7 +14,7 @@ export const droogieBbhost: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.2.40", date: "2026-12-20" },
+  release: { version: "0.2.41", date: "2026-12-23" },
   sources: ["https://github.com/droogie/bbhost"],
   license: { spdx: "GPL-3.0" },
   verified: false,

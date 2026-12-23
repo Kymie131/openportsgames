@@ -14,7 +14,7 @@ export const tomClancySGhostRecon2Gr2Xberecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5", date: "2026-12-10" },
+  release: { version: "1.6", date: "2026-12-22" },
   sources: ["https://github.com/PepperBelly01/GR2-XBERecomp"],
   license: { spdx: "MIT" },
   verified: false,

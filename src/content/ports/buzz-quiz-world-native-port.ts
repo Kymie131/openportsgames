@@ -14,7 +14,7 @@ export const buzzQuizWorldNativePort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.3.29-1", date: "2026-12-19" },
+  release: { version: "0.3.31", date: "2026-12-22" },
   sources: ["https://github.com/mario910/buzz-quizworld-recomp"],
   license: { spdx: "MIT" },
   verified: false,

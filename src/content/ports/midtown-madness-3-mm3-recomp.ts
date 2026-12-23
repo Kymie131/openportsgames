@@ -14,7 +14,7 @@ export const midtownMadness3Mm3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "2026.12.19.28.1", date: "2026-12-19" },
+  release: { version: "2026.12.22.29.1", date: "2026-12-22" },
   sources: ["https://github.com/MattSG/midtown-madness-3-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

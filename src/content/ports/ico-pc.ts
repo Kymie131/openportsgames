@@ -14,7 +14,7 @@ export const icoPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "linux", "macos", "android"],
   status: "beta",
-  release: { version: "0.12.6", date: "2026-12-19" },
+  release: { version: "0.12.7", date: "2026-12-23" },
   sources: ["https://github.com/nathanialf/ico-pc"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

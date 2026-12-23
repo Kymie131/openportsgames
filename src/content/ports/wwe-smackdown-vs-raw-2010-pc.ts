@@ -14,7 +14,7 @@ export const wweSmackdownVsRaw2010Pc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows","linux"],
   status: "beta",
-  release: { version: "3.0.1", date: "2026-12-05" },
+  release: { version: "3.1", date: "2026-12-22" },
   sources: ["https://github.com/nefariousjosiah/WWE-SVR2010-RECOMP"],
   license: { spdx: "GPL-3.0" },
   verified: false,

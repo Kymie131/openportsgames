@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mortalKombatArmageddonDiaxMkarmageddon: Port = {
+  schema: "port",
+  id: "mortal-kombat-armageddon-diax-mkarmageddon",
+  title: "Mortal Kombat: Armageddon (Diax Mkarmageddon)",
+  game: "Mortal Kombat: Armageddon",
+  developers: ["0diax"],
+  publisher: "Midway Games",
+  originalYear: 2006,
+  portType: "source-port",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.2", date: "2026-11-16" },
+  sources: ["https://github.com/0diax/diax-mkarmageddon"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["PlayStation 2"],
+  summary: "Mortal Kombat: Armageddon is a 2006 fighting video game published by Midway Games for PlayStation 2.",
+  summaryEs: "Mortal Kombat: Armageddon es un videojuego de lucha de 2006 publicado por Midway Games para PlayStation 2.",
+  notes: "Fan-made source port of Mortal Kombat: Armageddon. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Mortal Kombat: Armageddon. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Mortal%20Kombat%20-%20Armageddon%20(Europe)%20(En,Fr,De,Es,It).png",
+    alt: "Mortal Kombat: Armageddon (box art)",
+    credit: "libretro",
+  },
+};

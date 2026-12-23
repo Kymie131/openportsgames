@@ -14,7 +14,7 @@ export const despiriaRebirth: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.9", date: "2026-12-19" },
+  release: { version: "0.1.10", date: "2026-12-23" },
   sources: ["https://github.com/goodshepherd23/deSPIRIA-DreamRecomp"],
   license: { spdx: "GPL-2.0" },
   verified: false,

@@ -14,7 +14,7 @@ export const steambotChroniclesRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.1.3", date: "2026-12-16" },
+  release: { version: "0.1.4", date: "2026-12-22" },
   sources: ["https://github.com/TheBozos/Steambot_Chronicles_Recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

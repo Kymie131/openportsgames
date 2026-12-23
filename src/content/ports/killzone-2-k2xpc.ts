@@ -14,7 +14,7 @@ export const killzone2K2xpc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.0.4", date: "2026-12-21" },
+  release: { version: "1.0.9", date: "2026-12-23" },
   sources: ["https://github.com/dodoflump/K2XPC"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

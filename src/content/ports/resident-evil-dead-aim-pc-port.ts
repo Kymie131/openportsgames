@@ -14,7 +14,7 @@ export const residentEvilDeadAimPcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.3.3", date: "2026-12-21" },
+  release: { version: "1.3.4", date: "2026-12-23" },
   sources: ["https://github.com/haaisexyz/dead-aim-pc-port-public"],
   license: { spdx: "MIT" },
   verified: false,

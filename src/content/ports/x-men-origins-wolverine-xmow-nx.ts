@@ -14,7 +14,7 @@ export const xMenOriginsWolverineXmowNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "1.0", date: "2026-12-01" },
+  release: { version: "1.1", date: "2026-12-22" },
   sources: ["https://github.com/ramonDias07/XMOW-nx"],
   license: { spdx: "GPL-3.0" },
   verified: false,

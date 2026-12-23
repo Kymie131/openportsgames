@@ -14,7 +14,7 @@ export const ssx3Ssx3PcPort: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.5.3", date: "2026-12-19" },
+  release: { version: "1.5.4", date: "2026-12-22" },
   sources: ["https://github.com/AmarilloNL/ssx3-recomp"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

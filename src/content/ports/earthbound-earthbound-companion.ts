@@ -14,7 +14,7 @@ export const earthboundEarthboundCompanion: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "android", "macos", "linux"],
   status: "alpha",
-  release: { version: "1.0.44", date: "2026-12-07" },
+  release: { version: "1.0.46", date: "2026-12-23" },
   sources: ["https://github.com/rages4calm/earthbound-companion"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

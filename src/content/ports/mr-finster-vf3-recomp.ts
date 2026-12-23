@@ -14,7 +14,7 @@ export const mrFinsterVf3Recomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows", "macos"],
   status: "beta",
-  release: { version: "1.0.0", date: "2026-12-21" },
+  release: { version: "1.0.1", date: "2026-12-23" },
   sources: ["https://github.com/mr-finster/vf3-recomp"],
   license: { spdx: "NOASSERTION" },
   verified: false,

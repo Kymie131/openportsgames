@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const sinAndPunishmentStarSuccessorStarsuccessorrecomp: Port = {
+  schema: "port",
+  id: "sin-and-punishment-star-successor-starsuccessorrecomp",
+  title: "Sin and Punishment: Star Successor (StarSuccessorRecomp)",
+  game: "Sin and Punishment: Star Successor",
+  developers: ["VininhosannZX"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2", date: "2026-11-25" },
+  sources: ["https://github.com/VininhosannZX/StarSuccessorRecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["Wii"],
+  summary: "Sin and Punishment: Star Successor is a 2009 shooter video game published by Nintendo for Wii.",
+  summaryEs: "Sin and Punishment: Star Successor es un videojuego de disparos de 2009 publicado por Nintendo para Wii.",
+  notes: "Fan-made source port of Sin and Punishment: Star Successor. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Sin and Punishment: Star Successor. Requiere tu propia copia del juego.",
+    cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7b/SinPunishmentStarSuccessorBox.jpg",
+    alt: "Sin and Punishment: Star Successor (box art)",
+    credit: "Wikipedia",
+  },
+};

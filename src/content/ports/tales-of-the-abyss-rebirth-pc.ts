@@ -14,7 +14,7 @@ export const talesOfTheAbyssRebirthPc: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.7.0", date: "2026-12-21" },
+  release: { version: "0.8.0", date: "2026-12-23" },
   sources: ["https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc"],
   license: { spdx: "GPL-3.0" },
   verified: false,

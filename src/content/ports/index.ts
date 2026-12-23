@@ -4849,6 +4849,20 @@ import { luigiSMansion2Recompiled } from "./luigi-s-mansion-2-recompiled";
 import { bleachHts7Releases } from "./bleach-hts7-releases";
 import { bullyScholarshipEditionXbox360 } from "./bully-scholarship-edition-xbox-360";
 import { sonicUnleashedUlisesEstrad } from "./sonic-unleashed-ulises-estrad";
+import { aggressiveInlineStaticRecomp } from "./aggressive-inline-static-recomp";
+import { battleHunterRecompiled } from "./battle-hunter-recompiled";
+import { crashNitroKartPc } from "./crash-nitro-kart-pc";
+import { mortalKombatArmageddonDiaxMkarmageddon } from "./mortal-kombat-armageddon-diax-mkarmageddon";
+import { chuchuRocketDreamcastrecompiled } from "./chuchu-rocket-dreamcastrecompiled";
+import { chuchuRocketDuckmarines } from "./chuchu-rocket-duckmarines";
+import { lufiaIiRecomp } from "./lufia-ii-recomp";
+import { projectGothamRacing3Pgr3RegpuRecomp } from "./project-gotham-racing-3-pgr3-regpu-recomp";
+import { luigiSMansionDarkMoonProjectdarkmoon } from "./luigi-s-mansion-dark-moon-projectdarkmoon";
+import { nhl14Native } from "./nhl-14-native";
+import { sinAndPunishmentStarSuccessorStarsuccessorrecomp } from "./sin-and-punishment-star-successor-starsuccessorrecomp";
+import { paperMarioStickerStarPcRemastered } from "./paper-mario-sticker-star-pc-remastered";
+import { ultimateMortalKombat3Umk3Rust } from "./ultimate-mortal-kombat-3-umk3-rust";
+import { valkyriaRevolutionDiamonddogz } from "./valkyria-revolution-diamonddogz";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9697,4 +9711,18 @@ export const portCases: Port[] = [
   bleachHts7Releases,
   bullyScholarshipEditionXbox360,
   sonicUnleashedUlisesEstrad,
+  aggressiveInlineStaticRecomp,
+  battleHunterRecompiled,
+  crashNitroKartPc,
+  mortalKombatArmageddonDiaxMkarmageddon,
+  chuchuRocketDreamcastrecompiled,
+  chuchuRocketDuckmarines,
+  lufiaIiRecomp,
+  projectGothamRacing3Pgr3RegpuRecomp,
+  luigiSMansionDarkMoonProjectdarkmoon,
+  nhl14Native,
+  sinAndPunishmentStarSuccessorStarsuccessorrecomp,
+  paperMarioStickerStarPcRemastered,
+  ultimateMortalKombat3Umk3Rust,
+  valkyriaRevolutionDiamonddogz,
 ];

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const battleHunterRecompiled: Port = {
+  schema: "port",
+  id: "battle-hunter-recompiled",
+  title: "Battle Hunter Recompiled",
+  game: "Battle Hunter",
+  developers: ["salman95"],
+  publisher: "Agetec",
+  originalYear: 1999,
+  portType: "source-port",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.2.2", date: "2026-11-11" },
+  sources: ["https://github.com/salman95/BattleHunterRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-23",
+  originalSystems: ["PlayStation"],
+  summary: "Battle Hunter is a 1999 strategy video game published by Agetec for PlayStation.",
+  summaryEs: "Battle Hunter es un videojuego de estrategia de 1999 publicado por Agetec para PlayStation.",
+  notes: "Fan-made source port of Battle Hunter. Requires your own copy of the game.",
+  notesEs: "Proyecto amateur: port del código fuente de Battle Hunter. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Battle%20Hunter%20(USA).png",
+    alt: "Battle Hunter (box art)",
+    credit: "libretro",
+  },
+};

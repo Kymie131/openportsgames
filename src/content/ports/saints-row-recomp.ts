@@ -14,7 +14,7 @@ export const saintsRowRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "1.2.2", date: "2026-10-02" },
+  release: { version: "1.3", date: "2026-12-22" },
   sources: ["https://github.com/whompay/SaintsReborn"],
   license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
   verified: false,

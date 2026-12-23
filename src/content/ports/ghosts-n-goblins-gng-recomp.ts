@@ -14,7 +14,7 @@ export const ghostsNGoblinsGngRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["linux"],
   status: "beta",
-  release: { version: "2026.12.16-11", date: "2026-12-16" },
+  release: { version: "2026.12.22-4", date: "2026-12-22" },
   sources: ["https://github.com/patxetes/gng-recomp"],
   license: { spdx: "GPL-3.0" },
   verified: false,

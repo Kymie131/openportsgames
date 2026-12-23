@@ -14,7 +14,7 @@ export const magMagRecomp: Port = {
   originalGameLicense: "proprietary",
   platforms: ["windows"],
   status: "beta",
-  release: { version: "0.18.1", date: "2026-12-15" },
+  release: { version: "0.19.0", date: "2026-12-22" },
   sources: ["https://github.com/tekulvw/mag-recomp"],
   license: { spdx: "MIT" },
   verified: false,

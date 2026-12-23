@@ -14,7 +14,7 @@ export const splinterCellBlacklistScblNx: Port = {
   originalGameLicense: "proprietary",
   platforms: ["switch"],
   status: "beta",
-  release: { version: "0.7.3", date: "2026-12-01" },
+  release: { version: "0.7.4", date: "2026-12-23" },
   sources: ["https://github.com/itouchdennis/scbl-nx"],
   license: { spdx: "MPL-2.0" },
   verified: false,
