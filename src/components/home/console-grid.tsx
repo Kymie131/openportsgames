@@ -110,7 +110,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
 
   return (
     <section className="mt-14 sm:mt-20" aria-labelledby="consoles-heading">
-      <div className="rounded-3xl border border-border bg-[linear-gradient(140deg,var(--surface)_0%,var(--surface-2)_100%)] p-5 shadow-sm sm:p-8">
+      <div className="rounded-xl border border-border bg-surface p-5 shadow-[6px_6px_0_0_color-mix(in_oklab,var(--accent)_18%,transparent)] sm:p-8">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div className="max-w-xl">
             <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-accent-fg">02</p>
@@ -138,7 +138,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
           {systems.map((system) => (
             <li key={system.slug}>
               <Link href={consoleHref(system)} className="group flex items-center gap-3.5">
-                <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface p-2.5 shadow-sm transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
+                <span className="flex size-14 shrink-0 items-center justify-center rounded-lg border border-border bg-surface-2 p-2.5 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                   <SystemGlyph system={system} />
                 </span>
                 <span className="min-w-0">
@@ -154,7 +154,7 @@ export function ConsoleGrid({ systems }: { systems: ConsoleSummary[] }) {
           ))}
           <li>
             <Link href="/pc" className="group flex items-center gap-3.5">
-              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-border bg-surface p-2.5 shadow-sm transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
+              <span className="flex size-14 shrink-0 items-center justify-center rounded-lg border border-border bg-surface-2 p-2.5 transition-all duration-150 group-hover:-translate-y-0.5 group-hover:border-accent/40">
                 <span className="grid size-full grid-cols-2 gap-[3px] rounded-[10px] bg-[#0a7cd6] p-[5px]">
                   <span className="rounded-[2px] bg-white/95" />
                   <span className="rounded-[2px] bg-white/95" />

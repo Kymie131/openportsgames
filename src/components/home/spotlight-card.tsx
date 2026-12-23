@@ -43,7 +43,7 @@ export function SpotlightCard({
   return (
     <Link
       href={`/ports/${port.id}`}
-      className="group relative block overflow-hidden rounded-2xl border border-border bg-surface shadow-xl shadow-black/10 transition-shadow duration-300 hover:shadow-2xl hover:shadow-accent/10"
+      className="group relative block overflow-hidden rounded-lg border border-border bg-surface shadow-[8px_8px_0_0_color-mix(in_oklab,var(--accent)_25%,transparent)] transition-shadow duration-300"
       aria-label={`${label}: ${port.game}`}
     >
       <div className="relative aspect-[4/3] sm:aspect-[16/10] lg:aspect-[5/4]">

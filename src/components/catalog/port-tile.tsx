@@ -53,9 +53,9 @@ export function PortTile({
   return (
     <article
       className={cn(
-        "group relative flex h-full flex-col gap-2.5 rounded-2xl border border-border/80 bg-gradient-to-b from-surface to-surface-2 p-3 sm:gap-3 sm:p-4",
+        "group relative flex h-full flex-col gap-2.5 rounded-lg border border-border bg-surface p-3 sm:gap-3 sm:p-4",
         "transition-all duration-300",
-        "hover:-translate-y-1 hover:border-accent/50 hover:bg-surface-2 hover:shadow-2xl hover:shadow-accent/10",
+        "hover:-translate-y-0.5 hover:border-accent/50 hover:bg-surface-2 hover:shadow-[6px_6px_0_0_color-mix(in_oklab,var(--accent)_30%,transparent)]",
         className,
       )}
     >

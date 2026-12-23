@@ -111,8 +111,11 @@ export function HomeContent({
               className="text-4xl font-semibold leading-[0.95] tracking-[-0.055em] text-foreground sm:text-6xl lg:text-7xl"
             >
               OpenPortsGames
+              <span aria-hidden="true" className="text-accent">
+                _
+              </span>
             </h1>
-            <p className="font-serif text-2xl italic leading-[1.05] text-accent-fg sm:text-4xl">
+            <p className="font-mono text-sm font-semibold uppercase leading-relaxed tracking-[0.12em] text-accent-fg sm:text-lg">
               {t.home.heroTaglineA}{" "}
               <span className="text-foreground">{t.home.heroTaglineB}</span>
             </p>
@@ -126,7 +129,7 @@ export function HomeContent({
             <Button
               asChild
               size="lg"
-              className="shadow-lg shadow-accent/20 transition-shadow hover:shadow-accent/30"
+              className="shadow-[4px_4px_0_0_color-mix(in_oklab,var(--accent-2)_75%,transparent)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_0_color-mix(in_oklab,var(--accent-2)_75%,transparent)]"
             >
               <Link href="/ports">{t.home.browseCatalog}</Link>
             </Button>

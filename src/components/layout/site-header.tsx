@@ -92,8 +92,8 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-40 bg-background/90 backdrop-blur transition-shadow duration-150 supports-[backdrop-filter]:bg-background/80",
-        scrolled ? "border-b border-border shadow-sm" : "border-b border-transparent",
+        "sticky top-0 z-40 border-b-2 border-border/80 bg-background/95 backdrop-blur-md transition-shadow duration-150",
+        scrolled ? "shadow-[0_4px_0_0_color-mix(in_oklab,var(--accent)_16%,transparent)]" : "",
       )}
     >
       <Container wide className="flex h-16 items-center justify-between gap-3 md:h-20">
