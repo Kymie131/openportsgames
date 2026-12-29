@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const galaxyctrBeta: Port = {
+  schema: "port",
+  id: "galaxyctr-beta",
+  title: "GalaxyCTR (Super Mario Galaxy 3DS)",
+  game: "Super Mario Galaxy",
+  developers: ["Im-Monee"],
+  publisher: "Nintendo",
+  originalYear: 2007,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["3ds"],
+  status: "beta",
+  release: { version: "0.26.0", date: "2026-12-27" },
+  sources: ["https://github.com/Im-Monee/galaxyctr-beta"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Wii"],
+  summary: "Super Mario Galaxy is a 2007 platform game developed and published by Nintendo for the Wii.",
+  summaryEs: "Super Mario Galaxy es un videojuego de plataformas de 2007 desarrollado y publicado por Nintendo para Wii.",
+  notes: "GalaxyCTR is an open-source native port of Super Mario Galaxy to New Nintendo 3DS, built on the Petari decompilation. No game data included.",
+  notesEs: "GalaxyCTR es un port nativo libre de Super Mario Galaxy para New Nintendo 3DS, basado en la descompilación Petari. No incluye datos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/76/SuperMarioGalaxy.jpg",
+    alt: "Super Mario Galaxy (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -26,8 +26,8 @@ export const theSimpsonsHitRunHitandrunrecomp: Port = {
   notes: "Fan-made source port of The Simpsons: Hit & Run. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Simpsons: Hit & Run. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-simpsons-hit-run.svg",
-    alt: "The Simpsons: Hit & Run (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5f/The_Simpsons_Hit_and_Run_cover.png",
+    alt: "The Simpsons: Hit & Run (box art)",
+    credit: "Wikipedia",
   },
 };

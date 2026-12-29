@@ -26,8 +26,8 @@ export const theLastOfUsRemasteredTlouPc: Port = {
   notes: "Fan-made source port of The Last of Us Remastered. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de The Last of Us Remastered. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-last-of-us-remastered.svg",
-    alt: "The Last of Us Remastered (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/46/Video_Game_Cover_-_The_Last_of_Us.jpg",
+    alt: "The Last of Us Remastered (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,8 +26,8 @@ export const pokemonFirered3ds: Port = {
   notes: "Native Nintendo 3DS port; source only, built with your own ROM. No game files are included.",
   notesEs: "Port nativo para Nintendo 3DS; solo código, compilado con tu propia ROM. No incluye archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-firered.svg",
-    alt: "Pokémon FireRed (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a7/Pokemon_LeafGreen_box.jpg",
+    alt: "Pokémon FireRed (box art)",
+    credit: "Wikipedia",
   },
 };

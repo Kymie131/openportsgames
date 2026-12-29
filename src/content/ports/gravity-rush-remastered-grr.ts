@@ -52,8 +52,8 @@ export const gravityRushRemasteredGrr: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/gravity-rush-remastered.svg",
-    alt: "Gravity Rush Remastered (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_4/master/Named_Boxarts/Gravity%20Rush%20Remastered%20(Europe).png",
+    alt: "Gravity Rush Remastered (box art)",
+    credit: "libretro",
   },
 };

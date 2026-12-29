@@ -26,8 +26,8 @@ export const tomJerryWarOfTheWhiskersSwitch: Port = {
   notes: "Unofficial Nintendo Switch homebrew port with local multiplayer. Bring your own Xbox 2003 game files.",
   notesEs: "Port homebrew no oficial para Nintendo Switch con multijugador local. Aporta tus propios archivos del juego de Xbox de 2003.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tom-jerry-war-of-the-whiskers.svg",
-    alt: "Tom & Jerry: War of the Whiskers (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Tom%20and%20Jerry%20in%20War%20of%20the%20Whiskers%20(USA).png",
+    alt: "Tom & Jerry: War of the Whiskers (box art)",
+    credit: "libretro",
   },
 };

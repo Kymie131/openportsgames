@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const opentennis: Port = {
+  schema: "port",
+  id: "opentennis",
+  title: "OpenTennis",
+  game: "Hot Shots Tennis",
+  developers: ["FIZL0"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2006,
+  portType: "reimplementation",
+  genre: "sports",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android","ios","web"],
+  status: "beta",
+  release: { version: "2.5.2", date: "2026-12-15" },
+  sources: ["https://github.com/FIZL0/opentennis"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Hot Shots Tennis, known as Everybody's Tennis in Europe, is a 2006 sports game developed and published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Hot Shots Tennis, conocido como Everybody's Tennis en Europa, es un videojuego deportivo de 2006 desarrollado y publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "OpenTennis is an open-source remaster and rewrite of Hot Shots Tennis for Windows, Linux, macOS, Android, iOS and the web, with online play and updated visuals.",
+  notesEs: "OpenTennis es una remasterización y reescritura libre de Hot Shots Tennis para Windows, Linux, macOS, Android, iOS y web, con juego online y gráficos renovados.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Hot%20Shots%20Tennis%20(USA).png",
+    alt: "Hot Shots Tennis (box art)",
+    credit: "libretro",
+  },
+};

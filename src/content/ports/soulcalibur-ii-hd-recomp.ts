@@ -40,9 +40,9 @@ export const soulcaliburIiHdRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/soulcalibur-ii-hd-online.svg",
-    alt: "Soulcalibur II HD Online (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/37/Soulcalibur_II_flyer.png",
+    alt: "Soulcalibur II HD Online (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Soulcalibur II HD Online (Bandai Namco, 2013) running natively on Windows, Linux and Mac through static recompilation. It needs your own copy.",

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const alienTrilogyEnhanced: Port = {
+  schema: "port",
+  id: "alien-trilogy-enhanced",
+  title: "Alien Trilogy: Enhanced Version",
+  game: "Alien Trilogy",
+  developers: ["Atlantean98"],
+  publisher: "Acclaim Entertainment",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.9.9-beta", date: "2026-12-23" },
+  sources: ["https://github.com/Atlantean98/Alien-Trilogy-Enhanced-Version"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation"],
+  summary: "Alien Trilogy is a 1996 first-person shooter game developed by Probe Entertainment and published by Acclaim Entertainment for PlayStation, MS-DOS and Sega Saturn.",
+  summaryEs: "Alien Trilogy es un videojuego de disparos en primera persona de 1996 desarrollado por Probe Entertainment y publicado por Acclaim Entertainment para PlayStation, MS-DOS y Sega Saturn.",
+  notes: "Alien Trilogy: Enhanced Version is a native Windows port of the 1996 shooter with modern rendering, new controls and extra modes. Bring your own PlayStation disc.",
+  notesEs: "Alien Trilogy: Enhanced Version es un port nativo para Windows del shooter de 1996 con renderizado moderno, nuevos controles y modos extra. Aporta tu propio disco de PlayStation.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b2/Alien_Trilogy.jpg",
+    alt: "Alien Trilogy (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -60,8 +60,8 @@ export const metroidDreadRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/metroid-dread-recomp.svg",
-    "alt": "Metroid Dread (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/f/f7/Metroid_Dread_Banner.png",
+    "alt": "Metroid Dread (box art)",
+    "credit": "Wikipedia",
   }
 };

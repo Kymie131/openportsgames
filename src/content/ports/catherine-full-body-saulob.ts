@@ -26,8 +26,8 @@ export const catherineFullBodySaulob: Port = {
   notes: "Fan-made source port of Catherine: Full Body. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Catherine: Full Body. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/catherine-full-body.svg",
-    alt: "Catherine: Full Body (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/2/20/Catherine_Cover_Art.png",
+    alt: "Catherine: Full Body (box art)",
+    credit: "Wikipedia",
   },
 };

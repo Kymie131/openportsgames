@@ -26,8 +26,8 @@ export const nbaJamOnFireEditionNbaJamOfe: Port = {
   notes: "Fan-made source port of NBA Jam: On Fire Edition. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de NBA Jam: On Fire Edition. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/nba-jam-on-fire-edition.svg",
-    alt: "NBA Jam: On Fire Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/89/Nba_jam_2010_cover.png",
+    alt: "NBA Jam: On Fire Edition (box art)",
+    credit: "Wikipedia",
   },
 };

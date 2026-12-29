@@ -29,9 +29,9 @@ export const StarfoxRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/starfox-recomp.svg",
-    alt: "Starfox Recomp (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/6/63/StarFox64_N64_Game_Box.jpg",
+    alt: "Star Fox 64 (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Star Fox recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community.",

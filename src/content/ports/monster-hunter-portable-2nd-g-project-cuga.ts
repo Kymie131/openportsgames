@@ -26,8 +26,8 @@ export const monsterHunterPortable2ndGProjectCuga: Port = {
   notes: "Fan-made source port of Monster Hunter Portable 2nd G. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Monster Hunter Portable 2nd G. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-portable-2nd-g.svg",
-    alt: "Monster Hunter Portable 2nd G (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/01/MonsterHunterFreedomUnite.jpg",
+    alt: "Monster Hunter Portable 2nd G (box art)",
+    credit: "Wikipedia",
   },
 };

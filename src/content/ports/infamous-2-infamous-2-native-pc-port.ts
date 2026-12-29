@@ -38,8 +38,8 @@ export const infamous2Infamous2NativePcPort: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/infamous-2.svg",
-    alt: "inFAMOUS 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/db/Infamous_2.png",
+    alt: "inFAMOUS 2 (box art)",
+    credit: "Wikipedia",
   },
 };

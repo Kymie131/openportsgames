@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ceus: Port = {
+  schema: "port",
+  id: "ceus",
+  title: "Ceus (Pokémon Legends: Arceus)",
+  game: "Pokémon Legends: Arceus",
+  developers: ["Dittobyte"],
+  publisher: "Nintendo",
+  originalYear: 2022,
+  portType: "recompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "0.29.1", date: "2026-12-27" },
+  sources: ["https://github.com/Dittobyte/Ceus"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Pokémon Legends: Arceus is a 2022 action role-playing game developed by Game Freak and published by Nintendo for the Nintendo Switch. It is set in the Hisui region.",
+  summaryEs: "Pokémon Legends: Arceus es un juego de rol de acción de 2022 desarrollado por Game Freak y publicado por Nintendo para Nintendo Switch. Ambientado en la región de Hisui.",
+  notes: "Ceus is a static recompilation of Pokémon Legends: Arceus (Switch) for Windows and Linux. Development is currently paused while looking for a new maintainer.",
+  notesEs: "Ceus es una recompilación estática de Pokémon Legends: Arceus (Switch) para Windows y Linux. El desarrollo está en pausa mientras buscan un nuevo mantenedor.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9c/Pokemon_Legends_Arceus_cover.jpg",
+    alt: "Pokémon Legends: Arceus (box art)",
+    credit: "Wikipedia",
+  },
+};

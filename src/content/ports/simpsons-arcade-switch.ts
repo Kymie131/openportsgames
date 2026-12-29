@@ -38,8 +38,8 @@ export const simpsonsArcadeSwitch: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-simpsons-arcade-game.svg",
-    alt: "The Simpsons Arcade Game (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Simpsons_Arcade_Game.jpg/960px-The_Simpsons_Arcade_Game.jpg",
+    alt: "The Simpsons Arcade Game (box art)",
+    credit: "Wikipedia",
   },
 };

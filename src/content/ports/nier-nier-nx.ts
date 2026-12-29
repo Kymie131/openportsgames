@@ -26,8 +26,8 @@ export const nierNierNx: Port = {
   notes: "Fan-made recompilation of NieR. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de NieR. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/nier.svg",
-    alt: "NieR (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/56/Nier_%28game_box_art%29.jpg",
+    alt: "NieR (box art)",
+    credit: "Wikipedia",
   },
 };

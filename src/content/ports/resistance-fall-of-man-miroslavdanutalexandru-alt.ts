@@ -26,8 +26,8 @@ export const resistanceFallOfManMiroslavdanutalexandruAlt: Port = {
   notes: "Fan-made recompilation of Resistance: Fall of Man. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Resistance: Fall of Man. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/resistance-fall-of-man.svg",
-    alt: "Resistance: Fall of Man (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a8/Resistance_Fall_of_Man.jpg",
+    alt: "Resistance: Fall of Man (box art)",
+    credit: "Wikipedia",
   },
 };

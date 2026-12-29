@@ -27,8 +27,8 @@ export const zeldaOraclesSwitch: Port = {
   notes: "Nintendo Switch homebrew port (.nro) of the oracles-decomp reimplementation. Bring your own USA ROMs.",
   notesEs: "Port homebrew para Nintendo Switch (.nro) de la reimplementación oracles-decomp. Aporta tus propias ROM estadounidenses.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-oracle-of-ages.svg",
-    alt: "The Legend of Zelda: Oracle of Ages (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/The_Legend_of_Zelda_Oracle_of_Seasons_and_Oracle_of_Ages_Game_Cover.png",
+    alt: "The Legend of Zelda: Oracle of Ages (box art)",
+    credit: "Wikipedia",
   },
 };

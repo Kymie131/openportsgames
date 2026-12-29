@@ -26,8 +26,8 @@ export const spaceHulkSwitch: Port = {
   notes: "Unofficial fan-made Nintendo Switch port of the Android version. Bring your own game files.",
   notesEs: "Port no oficial hecho por fans para Nintendo Switch de la versión de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/space-hulk.svg",
-    alt: "Space Hulk (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6a/Space_hulk_box.jpg",
+    alt: "Space Hulk (box art)",
+    credit: "Wikipedia",
   },
 };

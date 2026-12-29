@@ -26,8 +26,8 @@ export const mhguAndroid: Port = {
   notes: "Native Android port with touch controls, built from your own copy. No game files are included.",
   notesEs: "Port nativo para Android con controles táctiles, creado a partir de tu propia copia. No incluye archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-generations-ultimate.svg",
-    alt: "Monster Hunter Generations Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/2/23/Monster_hunter_generations_cover_art.jpg",
+    alt: "Monster Hunter Generations Ultimate (box art)",
+    credit: "Wikipedia",
   },
 };

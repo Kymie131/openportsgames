@@ -26,8 +26,8 @@ export const playstationAllStarsBattleRoyalePcPort: Port = {
   notes: "Fan-made source port of PlayStation All-Stars Battle Royale. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de PlayStation All-Stars Battle Royale. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/playstation-all-stars-battle-royale.svg",
-    alt: "PlayStation All-Stars Battle Royale (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ca/PlayStationAllStars.jpg",
+    alt: "PlayStation All-Stars Battle Royale (box art)",
+    credit: "Wikipedia",
   },
 };

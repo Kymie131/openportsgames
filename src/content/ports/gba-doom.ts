@@ -30,8 +30,8 @@ export const gbaDoom: Port = {
   notesEs:
     "Port de prBoom para GBA. El renderizador conserva la iluminación por distancia y los suelos y techos a resolución completa, y admite los IWAD Shareware, Retail, Ultimate y Doom II; incluye una ROM precompilada con el episodio shareware. La tasa de frames varía según la escena.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom.svg",
-    alt: "Doom (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/DOOM%20(1993).png",
+    alt: "Doom (box art)",
+    credit: "libretro",
   },
 };

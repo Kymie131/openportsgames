@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const conkerDecomp: Port = {
+  schema: "port",
+  id: "conker-decomp",
+  title: "Conker's Bad Fur Day (Sloprano 64)",
+  game: "Conker's Bad Fur Day",
+  developers: ["sholdee"],
+  publisher: "Rare",
+  originalYear: 2001,
+  portType: "decompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "1.1.4", date: "2026-12-27" },
+  sources: ["https://github.com/sholdee/conker-decomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Nintendo 64"],
+  summary: "Conker's Bad Fur Day is a 2001 platform game developed by Rare for the Nintendo 64. It is the second installment in the Conker series.",
+  summaryEs: "Conker's Bad Fur Day es un videojuego de plataformas de 2001 desarrollado por Rare para Nintendo 64. Es la segunda entrega de la serie Conker.",
+  notes: "Sloprano 64 is a native Windows and Linux port of Conker's Bad Fur Day built from a matching decompilation, plus Conker Explorer to view and export game assets.",
+  notesEs: "Sloprano 64 es un port nativo para Windows y Linux de Conker's Bad Fur Day creado a partir de una descompilación coincidente, con Conker Explorer para ver y exportar recursos.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/99/Conkersbfdbox.jpg",
+    alt: "Conker's Bad Fur Day (box art)",
+    credit: "Wikipedia",
+  },
+};

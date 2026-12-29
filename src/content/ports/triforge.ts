@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const triforge: Port = {
+  schema: "port",
+  id: "triforge",
+  title: "The Legend of Zelda: A Link to the Past (Triforge)",
+  game: "The Legend of Zelda: A Link to the Past",
+  developers: ["Lejiww"],
+  publisher: "Nintendo",
+  originalYear: 1991,
+  portType: "reimplementation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android"],
+  status: "beta",
+  release: { version: "1.0.8", date: "2026-12-28" },
+  sources: ["https://github.com/Lejiww/Triforge"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Super Nintendo"],
+  summary: "The Legend of Zelda: A Link to the Past is a 1991 action-adventure video game published by Nintendo for Super Nintendo.",
+  summaryEs: "The Legend of Zelda: A Link to the Past es un videojuego de acción y aventura de 1991 publicado por Nintendo para Super Nintendo.",
+  notes: "Triforge is a fan-made port of A Link to the Past to C# with a launcher, mod support and a game editor for Windows, Linux, macOS and Android. Needs your own copy.",
+  notesEs: "Triforge es un port amateur de A Link to the Past a C# con lanzador, soporte de mods y editor de juegos para Windows, Linux, macOS y Android. Necesita tu propia copia.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/21/The_Legend_of_Zelda_A_Link_to_the_Past_SNES_Game_Cover.jpg",
+    alt: "The Legend of Zelda: A Link to the Past (box art)",
+    credit: "Wikipedia",
+  },
+};

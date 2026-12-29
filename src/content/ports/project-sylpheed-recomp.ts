@@ -23,9 +23,9 @@ export const projectSylpheedRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/project-sylpheed.svg",
-    alt: "Project Sylpheed (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c9/Project_Sylpheed.jpg",
+    alt: "Project Sylpheed: Arc of Deception (box art)",
+    credit: "Wikipedia",
   },
   notes: "Project Sylpheed Recompiled: native recompilation of Project Sylpheed for windows. Bring your own copy of the game.",
   notesEs: "Project Sylpheed Recompiled: recompilación nativo de Project Sylpheed para windows. Aporta tu propia copia del juego.",

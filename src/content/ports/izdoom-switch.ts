@@ -26,8 +26,8 @@ export const izdoomSwitch: Port = {
   notes: "Homebrew DOOM port for Nintendo Switch 2. Bring your own game data.",
   notesEs: "Port homebrew de DOOM para Nintendo Switch 2. Aporta tus propios datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom.svg",
-    alt: "DOOM (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/DOOM%20(1993).png",
+    alt: "DOOM (box art)",
+    credit: "libretro",
   },
 };

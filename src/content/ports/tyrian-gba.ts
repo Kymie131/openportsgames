@@ -30,8 +30,8 @@ export const tyrianGba: Port = {
   notesEs:
     "Port para GBA guiado por el código de OpenTyrian y los datos originales de Tyrian 2.1. Reproduce la campaña de PC, tres capas de fondo con scroll, 128 sprites OAM y una banda sonora OPL2 de nueve canales; la build v90 usa detalle LOW a velocidad normal. Para compilarlo hacen falta los datos de Tyrian obtenidos legalmente.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/tyrian.svg",
-    alt: "Tyrian (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Tyrian%20(1995).png",
+    alt: "Tyrian (box art)",
+    credit: "libretro",
   },
 };

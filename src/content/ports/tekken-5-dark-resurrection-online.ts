@@ -56,8 +56,8 @@ export const tekken5DarkResurrectionOnline: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/tekken-5-dark-resurrection-online.svg",
-    "alt": "Tekken 5: Dark Resurrection (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/d/d0/PSP-TekkenDarkRessurectionUSversion-FrontCover.jpg",
+    "alt": "Tekken 5: Dark Resurrection (box art)",
+    "credit": "Wikipedia",
   }
 };

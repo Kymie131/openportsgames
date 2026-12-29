@@ -31,9 +31,9 @@ export const sal063AceCombat3StaticRecompilation: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/ace-combat-3.svg",
-    alt: "Ace Combat 3 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/12/Ace_Combat_3_cover.jpg",
+    alt: "Ace Combat 3 (box art)",
+    credit: "Wikipedia",
   },
   notes: "Ace Combat 3: static recompilation by sal063 for Windows. Bring your own copy of the game.",
   notesEs: "Ace Combat 3: recompilación estática de sal063 para Windows. Aporta tu propia copia del juego.",

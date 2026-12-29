@@ -38,8 +38,8 @@ export const theLegendOfZeldaALinkBetweenWorldsAlbwNative: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-a-link-between-worlds.svg",
-    alt: "The Legend of Zelda: A Link Between Worlds (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1b/The_Legend_of_Zelda_A_Link_Between_Worlds_NA_cover.jpg",
+    alt: "The Legend of Zelda: A Link Between Worlds (box art)",
+    credit: "Wikipedia",
   },
 };

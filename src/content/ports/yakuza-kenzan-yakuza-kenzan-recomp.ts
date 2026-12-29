@@ -27,8 +27,8 @@ export const yakuzaKenzanYakuzaKenzanRecomp: Port = {
   notes: "Fan-made recompilation of Yakuza Kenzan. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Yakuza Kenzan. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/yakuza-kenzan.svg",
-    alt: "Yakuza Kenzan (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/12/Ryu_ga_Gotoku_Kenzan%21_cover.png",
+    alt: "Yakuza Kenzan (box art)",
+    credit: "Wikipedia",
   },
 };

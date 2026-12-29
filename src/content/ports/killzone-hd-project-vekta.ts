@@ -27,8 +27,8 @@ export const killzoneHdProjectVekta: Port = {
   notes: "Fan-made recompilation of Killzone HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Killzone HD. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/killzone-hd.svg",
-    alt: "Killzone HD (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/94/Killzonecoverart.jpg",
+    alt: "Killzone HD (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -47,9 +47,9 @@ export const Openkrush: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/openkrush.svg",
-    alt: "OpenKrush (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7f/KKnD_Coverart.png",
+    alt: "Krush Kill 'n Destroy (box art)",
+    credit: "Wikipedia",
   },
   notes: "A KKnD and KKnD2 mod on OpenRA engine.",
   notesEs: "Un mod de KKnD y KKnD2 sobre el motor OpenRA.",

@@ -30,8 +30,8 @@ export const rayman3HdRecomp: Port = {
   notesEs:
     "Recompilación nativa para Windows de la versión de Xbox 360 con mejoras HD+ y localización al turco. Requiere tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/rayman-3-hd.svg",
-    alt: "Rayman 3 HD (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/34/Rayman_3_Box_Art.png",
+    alt: "Rayman 3 HD (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -27,8 +27,8 @@ export const hotShotsGolfPc: Port = {
   notes: "Native PC port by PS3 static recompilation, currently work in progress: it boots but does not render yet. Bring your own game files.",
   notesEs: "Port nativo para PC por recompilación estática de PS3, en desarrollo: arranca pero aún no renderiza. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/hot-shots-golf-world-invitational.svg",
-    alt: "Hot Shots Golf: World Invitational (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bb/Everybodys_Golf_6_cover.png",
+    alt: "Hot Shots Golf: World Invitational (box art)",
+    credit: "Wikipedia",
   },
 };

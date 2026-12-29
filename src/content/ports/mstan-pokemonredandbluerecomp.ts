@@ -31,9 +31,9 @@ export const mstanPokemonredandbluerecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-red-and-blue.svg",
-    alt: "Pokémon Red and Blue (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp",
+    alt: "Pokémon Red and Blue (box art)",
+    credit: "Wikipedia",
   },
   notes: "Pokémon Red and Blue: static recompilation by mstan for Windows. Bring your own copy of the game.",
   notesEs: "Pokémon Red and Blue: recompilación estática de mstan para Windows. Aporta tu propia copia del juego.",

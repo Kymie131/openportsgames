@@ -26,8 +26,8 @@ export const pokemonYellowPokemonPc: Port = {
   notes: "Fan-made source port of Pokemon Yellow. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Yellow. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-yellow.svg",
-    alt: "Pokemon Yellow (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp",
+    alt: "Pokemon Yellow (box art)",
+    credit: "Wikipedia",
   },
 };

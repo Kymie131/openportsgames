@@ -65,8 +65,8 @@ export const kof98Recomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/kof-98-recomp.svg",
-    "alt": "The King of Fighters '98 (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/1/18/The_King_of_Fighters_%2798_arcade_flyer.jpg",
+    "alt": "The King of Fighters '98 (box art)",
+    "credit": "Wikipedia",
   }
 };

@@ -30,9 +30,9 @@ export const sonicManiaDecompilationAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-mania-plus.svg",
-    alt: "Sonic Mania Plus (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d2/Sonic_Mania_%28artwork%29.jpg",
+    alt: "Sonic Mania Plus (box art)",
+    credit: "Wikipedia",
   },
   notes: "Sonic Mania Plus (Sega, 2017) for Android (decompilation). Latest release: v1.1.1. Needs your own copy of the game (Game Files).",
   notesEs: "Sonic Mania Plus (Sega, 2017) para Android (decompilación). Última release: v1.1.1. Necesita tu propia copia del juego.",

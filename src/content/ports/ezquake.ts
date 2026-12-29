@@ -42,9 +42,9 @@ export const ezquake: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/ezquake.svg",
-    alt: "QuakeWorld (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4c/Quake1cover.jpg",
+    alt: "QuakeWorld (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "ezQuake is the main source port for QuakeWorld, adding modern rendering, HUD customization and match features. It requires the original game data.",

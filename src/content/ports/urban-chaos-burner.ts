@@ -61,8 +61,8 @@ export const urbanChaosBurner: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/urban-chaos-burner.svg",
-    "alt": "Urban Chaos: Riot Response (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/b/b6/UrbanChaosRiotResponse_ps2.jpg",
+    "alt": "Urban Chaos: Riot Response (box art)",
+    "credit": "Wikipedia",
   }
 };

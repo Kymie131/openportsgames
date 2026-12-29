@@ -26,8 +26,8 @@ export const dragonSCrownProOpencrownPc: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-s-crown-pro.svg",
-    alt: "Dragon's Crown Pro (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cd/Dragons_Crown.png",
+    alt: "Dragon's Crown Pro (box art)",
+    credit: "Wikipedia",
   },
 };

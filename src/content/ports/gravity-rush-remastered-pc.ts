@@ -30,9 +30,9 @@ export const gravityRushRemasteredPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/gravity-rush-remastered.svg",
-    alt: "Gravity Rush Remastered (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_4/master/Named_Boxarts/Gravity%20Rush%20Remastered%20(Europe).png",
+    alt: "Gravity Rush Remastered (box art)",
+    credit: "libretro",
   },
   notes: "Gravity Rush Remastered (SIE Japan Studio, 2015) running natively on Windows. You need your own PS4 copy of Gravity Rush Remastered.",
   notesEs: "Gravity Rush Remastered (SIE Japan Studio, 2015) en Windows de forma nativa. Necesitas tu propia copia de PS4 de Gravity Rush Remastered.",

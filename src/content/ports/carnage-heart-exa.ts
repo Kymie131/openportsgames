@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const carnageHeartExa: Port = {
+  schema: "port",
+  id: "carnage-heart-exa",
+  title: "Carnage Heart EXA (Native Port)",
+  game: "Carnage Heart EXA",
+  developers: ["ComfyShorts"],
+  publisher: "Artdink",
+  originalYear: 2010,
+  portType: "decompilation",
+  genre: "strategy",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "alpha",
+  release: { version: "0.2.0", date: "2026-12-12" },
+  sources: ["https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Carnage Heart EXA is a 2010 mecha strategy game developed and published by Artdink for the PlayStation Portable.",
+  summaryEs: "Carnage Heart EXA es un videojuego de estrategia con mechas de 2010 desarrollado y publicado por Artdink para PlayStation Portable.",
+  notes: "Work-in-progress non-matching decompilation of Carnage Heart EXA and a native Windows/Linux SDL3 port. Bring your own legally dumped copy of the PSP game.",
+  notesEs: "Descompilación no coincidente en curso de Carnage Heart EXA y port nativo en SDL3 para Windows y Linux. Aporta tu propia copia volcada legalmente del juego de PSP.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Carnage%20Heart%20EXA%20(Japan)%20(v1.01).png",
+    alt: "Carnage Heart EXA (box art)",
+    credit: "libretro",
+  },
+};

@@ -55,8 +55,8 @@ export const grandia3Pc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/grandia-3-pc.svg",
-    "alt": "Grandia III (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/b/b4/Grandia_3.jpg",
+    "alt": "Grandia III (box art)",
+    "credit": "Wikipedia",
   }
 };

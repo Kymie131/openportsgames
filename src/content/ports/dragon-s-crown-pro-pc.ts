@@ -31,9 +31,9 @@ export const dragonSCrownProPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-s-crown-pro.svg",
-    alt: "Dragon's Crown Pro (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cd/Dragons_Crown.png",
+    alt: "Dragon's Crown Pro (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Dragon's Crown Pro (Vanillaware, 2018) running on Windows and Linux through a runtime layer. Latest release: v1.7.0. You need your own copy of the game.",

@@ -26,8 +26,8 @@ export const monsterHunterGenerationsUltimateMhgurecompPs5: Port = {
   notes: "Fan-made source port of Monster Hunter Generations Ultimate. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Monster Hunter Generations Ultimate. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-generations-ultimate.svg",
-    alt: "Monster Hunter Generations Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/2/23/Monster_hunter_generations_cover_art.jpg",
+    alt: "Monster Hunter Generations Ultimate (box art)",
+    credit: "Wikipedia",
   },
 };

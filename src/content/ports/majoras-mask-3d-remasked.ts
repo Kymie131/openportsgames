@@ -70,8 +70,8 @@ export const majorasMask3dRemasked: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/majoras-mask-3d-remasked.svg",
-    "alt": "The Legend of Zelda: Majora's Mask 3D (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/d/d1/Majora%27s_Mask_3D_cover.png",
+    "alt": "The Legend of Zelda: Majora's Mask 3D (box art)",
+    "credit": "Wikipedia",
   }
 };

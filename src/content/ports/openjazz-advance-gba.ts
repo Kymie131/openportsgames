@@ -30,8 +30,8 @@ export const openjazzAdvanceGba: Port = {
   notesEs:
     "Fork de OpenJazz para GBA que ejecuta el motor original en el hardware de GBA. Preconvierte gráficos y audio para Maxmod, añade guardado SRAM y menús, y carga los niveles dentro de los 256 KB de RAM. Requiere los archivos de datos originales de Jazz Jackrabbit.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/jazz-jackrabbit.svg",
-    alt: "Jazz Jackrabbit (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Jazz%20Jackrabbit%20(1994).png",
+    alt: "Jazz Jackrabbit (box art)",
+    credit: "libretro",
   },
 };

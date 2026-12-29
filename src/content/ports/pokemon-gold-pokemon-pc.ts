@@ -26,8 +26,8 @@ export const pokemonGoldPokemonPc: Port = {
   notes: "Fan-made source port of Pokemon Gold. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Gold. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-gold.svg",
-    alt: "Pokemon Gold (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4c/Pok%C3%A9mon_box_art_-_Gold_Version.png",
+    alt: "Pokemon Gold (box art)",
+    credit: "Wikipedia",
   },
 };

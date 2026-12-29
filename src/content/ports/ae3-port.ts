@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ae3Port: Port = {
+  schema: "port",
+  id: "ae3-port",
+  title: "Ape Escape 3 (Open-Ape Port)",
+  game: "Ape Escape 3",
+  developers: ["Open-Ape"],
+  publisher: "Sony Computer Entertainment",
+  originalYear: 2005,
+  portType: "source-port",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.1.3", date: "2026-12-28" },
+  sources: ["https://github.com/Open-Ape/ae3-port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Ape Escape 3 is a 2005 platformer video game published by Sony Computer Entertainment for PlayStation 2.",
+  summaryEs: "Ape Escape 3 es un videojuego de plataformas de 2005 publicado por Sony Computer Entertainment para PlayStation 2.",
+  notes: "Early native PC port of Ape Escape 3 (PS2) built from the matching ae3-decomp decompilation and distributed through the Open-Ape launcher. No game files included.",
+  notesEs: "Port nativo temprano para PC de Ape Escape 3 (PS2) creado desde la descompilación ae3-decomp y distribuido con el lanzador Open-Ape. No incluye archivos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/75/Ape_Escape_3_Coverart.png",
+    alt: "Ape Escape 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -27,8 +27,8 @@ export const streetFighterIiiDoubleImpactCps3Port: Port = {
   notes: "Fan-made source port of Street Fighter III: Double Impact. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Street Fighter III: Double Impact. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/street-fighter-iii-double-impact.svg",
-    alt: "Street Fighter III: Double Impact (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d3/Street_Fighter_III_flyer.png",
+    alt: "Street Fighter III: Double Impact (box art)",
+    credit: "Wikipedia",
   },
 };

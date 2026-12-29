@@ -26,8 +26,8 @@ export const monsterHunterGenerationsUltimateMhguiosRecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/monster-hunter-generations-ultimate.svg",
-    alt: "Monster Hunter Generations Ultimate (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/2/23/Monster_hunter_generations_cover_art.jpg",
+    alt: "Monster Hunter Generations Ultimate (box art)",
+    credit: "Wikipedia",
   },
 };

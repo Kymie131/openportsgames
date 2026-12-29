@@ -26,8 +26,8 @@ export const doom3BfgPs5: Port = {
   notes: "Native PS5 homebrew port of RBDoom3BFG on Vulkan (RADV) at 4K. Requires your own BFG Edition data.",
   notesEs: "Port homebrew nativo para PS5 de RBDoom3BFG sobre Vulkan (RADV) a 4K. Requiere tus propios datos de BFG Edition.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom-3-bfg-edition.svg",
-    alt: "Doom 3: BFG Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4e/Doom3box.jpg",
+    alt: "Doom 3: BFG Edition (box art)",
+    credit: "Wikipedia",
   },
 };

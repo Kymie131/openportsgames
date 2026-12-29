@@ -26,8 +26,8 @@ export const needForSpeedMostWanted2012Recomp: Port = {
   notes: "Fan-made recompilation of Need for Speed: Most Wanted (2012). Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Need for Speed: Most Wanted (2012). Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/need-for-speed-most-wanted-2012.svg",
-    alt: "Need for Speed: Most Wanted (2012) (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b0/Nfs-most-wanted-2012-gen-packart.jpg",
+    alt: "Need for Speed: Most Wanted (2012) (box art)",
+    credit: "Wikipedia",
   },
 };

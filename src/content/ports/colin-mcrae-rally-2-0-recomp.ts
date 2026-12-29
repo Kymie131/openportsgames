@@ -48,9 +48,9 @@ export const colinMcraeRally20Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/colin-mcrae-rally-2-0.svg",
-    alt: "Colin McRae Rally 2.0 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9e/Colin_McRae_Rally_2_cover.jpg",
+    alt: "Colin McRae Rally 2.0 (box art)",
+    credit: "Wikipedia",
   },
   screenshots: [
     {

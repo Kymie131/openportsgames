@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const openjade: Port = {
+  schema: "port",
+  id: "openjade",
+  title: "Prince of Persia Trilogy (OpenJade)",
+  game: "Prince of Persia: The Sands of Time",
+  developers: ["dekamaru"],
+  publisher: "Ubisoft",
+  originalYear: 2003,
+  portType: "reimplementation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1.1", date: "2026-12-17" },
+  sources: ["https://github.com/dekamaru/openjade"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2","Xbox","GameCube","Windows"],
+  summary: "Prince of Persia: The Sands of Time is a 2003 action-adventure game developed and published by Ubisoft.",
+  summaryEs: "Prince of Persia: The Sands of Time es un videojuego de acción y aventura de 2003 desarrollado y publicado por Ubisoft.",
+  notes: "OpenJade is an independent implementation of the Jade engine that supports the Prince of Persia trilogy: The Sands of Time, Warrior Within and The Two Thrones on Windows.",
+  notesEs: "OpenJade es una implementación independiente del motor Jade que soporta la trilogía de Prince of Persia: The Sands of Time, Warrior Within y The Two Thrones en Windows.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/86/Sands_of_time_cover.jpg",
+    alt: "Prince of Persia: The Sands of Time (box art)",
+    credit: "Wikipedia",
+  },
+};

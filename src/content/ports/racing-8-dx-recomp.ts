@@ -31,8 +31,8 @@ export const racing8DxRecomp: Port = {
     "Recompilación estática de Mario Kart 8 Deluxe con FSR 3.1 y frame generation, DLSS experimental y HDR10. Requiere tu propia copia base 3.0.4 y, opcionalmente, tus propios DLC; no incluye archivos del juego.",
   related: ["mario-kart-8-deluxe-recomp"],
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-8-deluxe.svg",
-    alt: "Mario Kart 8 Deluxe (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg",
+    alt: "Mario Kart 8 Deluxe (box art)",
+    credit: "Wikipedia",
   },
 };

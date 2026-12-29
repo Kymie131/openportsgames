@@ -26,8 +26,8 @@ export const farCryInstinctsPredatorFarCryInstinctsPredatorRecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/far-cry-instincts-predator.svg",
-    alt: "Far Cry Instincts: Predator (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png",
+    alt: "Far Cry Instincts: Predator (box art)",
+    credit: "Wikipedia",
   },
 };

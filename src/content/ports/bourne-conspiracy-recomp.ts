@@ -28,8 +28,8 @@ export const bourneConspiracyRecomp: Port = {
   notes: "Windows recompilation of the Xbox 360 game. Requires your own copy.",
   notesEs: "Recompilación para Windows del juego de Xbox 360. Requiere tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-bourne-conspiracy.svg",
-    alt: "The Bourne Conspiracy (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a0/The_Bourne_Conspiracy.png",
+    alt: "The Bourne Conspiracy (box art)",
+    credit: "Wikipedia",
   },
 };

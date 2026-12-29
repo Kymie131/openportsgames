@@ -26,8 +26,8 @@ export const raymanJungleRunVita: Port = {
   notes: "Android to PS Vita port. No game data is included.",
   notesEs: "Port de Android a PS Vita. No incluye datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/rayman-jungle-run.svg",
-    alt: "Rayman Jungle Run (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7f/Rayman_Origins_Box_Art.jpg",
+    alt: "Rayman Jungle Run (box art)",
+    credit: "Wikipedia",
   },
 };

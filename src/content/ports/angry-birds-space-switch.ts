@@ -26,8 +26,8 @@ export const angryBirdsSpaceSwitch: Port = {
   notes: "Nintendo Switch port of the Android HD version. Bring your own game files.",
   notesEs: "Port para Nintendo Switch de la versión HD de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/angry-birds-space.svg",
-    alt: "Angry Birds Space (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/80/Angry_Birds_Space.jpg",
+    alt: "Angry Birds Space (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -26,8 +26,8 @@ export const godOfWarIiiRemasteredGow3rehooked: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/god-of-war-iii-remastered.svg",
-    alt: "God of War III Remastered (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8b/God_of_War_III_cover_art.jpg",
+    alt: "God of War III Remastered (box art)",
+    credit: "Wikipedia",
   },
 };

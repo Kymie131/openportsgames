@@ -55,8 +55,8 @@ export const untilDawnPc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/until-dawn-pc.svg",
-    "alt": "Until Dawn (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/d/d7/Until_Dawn_cover_art.jpg",
+    "alt": "Until Dawn (box art)",
+    "credit": "Wikipedia",
   }
 };

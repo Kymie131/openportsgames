@@ -60,8 +60,8 @@ export const wipeoutOmegaPc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/wipeout-omega-pc.svg",
-    "alt": "WipEout Omega Collection (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/a/ae/WipeoutOmega_coverUS.jpg",
+    "alt": "WipEout Omega Collection (box art)",
+    "credit": "Wikipedia",
   }
 };

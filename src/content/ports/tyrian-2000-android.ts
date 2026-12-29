@@ -31,9 +31,9 @@ export const tyrian2000Android: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/tyrian-2000.svg",
-    alt: "Tyrian 2000 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Tyrian%202000%20(1999).png",
+    alt: "Tyrian 2000 (box art)",
+    credit: "libretro",
   },
   notes: "Open-source port of Tyrian 2000 with an Android package in releases, built on the original DOS shoot-em-up data.",
   notesEs: "Port de código abierto de Tyrian 2000 con paquete para Android en las releases, construido sobre los datos originales del shooter de DOS.",

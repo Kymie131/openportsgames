@@ -65,8 +65,8 @@ export const gunstarHeroesRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/gunstar-heroes-recomp.svg",
-    "alt": "Gunstar Heroes (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/8/80/Gunstar_Heroes.jpg",
+    "alt": "Gunstar Heroes (box art)",
+    "credit": "Wikipedia",
   }
 };

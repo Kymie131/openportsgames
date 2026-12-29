@@ -58,9 +58,9 @@ export const openLoco: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/openloco.svg",
-    alt: "Chris Sawyer's Locomotion (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1d/Chrissawyerlocomotion.jpg",
+    alt: "Chris Sawyer's Locomotion (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "OpenLoco is an open-source reimplementation of Chris Sawyer's Locomotion. It requires the original game data.",

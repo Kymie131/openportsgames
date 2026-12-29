@@ -32,9 +32,9 @@ export const Openxw: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/openxw.svg",
-    alt: "OpenXW (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Star%20Wars%20X-Wing%20(Collector's%20CD-ROM).png",
+    alt: "Star Wars: X-Wing (box art)",
+    credit: "libretro",
   },
   notes: "Source port of OpenXW (Other).",
   notesEs: "Port del código fuente de OpenXW (Other).",

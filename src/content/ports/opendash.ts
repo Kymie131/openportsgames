@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const opendash: Port = {
+  schema: "port",
+  id: "opendash",
+  title: "OpenDash",
+  game: "Mega Man Legends 2",
+  developers: ["mateuspina69"],
+  publisher: "Capcom",
+  originalYear: 2000,
+  portType: "reimplementation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "0.6.1", date: "2026-12-24" },
+  sources: ["https://github.com/mateuspina69/opendash"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation"],
+  summary: "Mega Man Legends 2 is a 2000 action-adventure video game published by Capcom for PlayStation.",
+  summaryEs: "Mega Man Legends 2 es un videojuego de acción y aventura de 2000 publicado por Capcom para PlayStation.",
+  notes: "OpenDash is an open-source reimplementation of the Mega Man Legends 2 PC engine in C++20 with SDL3 and Direct3D 12 on Windows or Vulkan on Linux. Bring your own game files.",
+  notesEs: "OpenDash es una reimplementación libre del motor de la versión PC de Mega Man Legends 2 en C++20 con SDL3 y Direct3D 12 en Windows o Vulkan en Linux. Aporta tus propios archivos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d9/MMLegends2Box.jpg",
+    alt: "Mega Man Legends 2 (box art)",
+    credit: "Wikipedia",
+  },
+};

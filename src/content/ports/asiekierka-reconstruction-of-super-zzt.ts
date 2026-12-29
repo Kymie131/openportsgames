@@ -31,9 +31,9 @@ export const asiekierkaReconstructionOfSuperZzt: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-zzt.svg",
-    alt: "Super ZZT (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/df/ZZT_Title_screen.gif",
+    alt: "Super ZZT (box art)",
+    credit: "Wikipedia",
   },
   notes: "Super ZZT: decompilation by asiekierka for Windows. Bring your own copy of the game.",
   notesEs: "Super ZZT: decompilación de asiekierka para Windows. Aporta tu propia copia del juego.",

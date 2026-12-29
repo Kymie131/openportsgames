@@ -36,9 +36,9 @@ export const djultra64Clayfighter64: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/clayfighter-631-3.svg",
-    alt: "ClayFighter 63⅓ (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/57/ClayFighter_63_box.jpg",
+    alt: "ClayFighter 63⅓ (box art)",
+    credit: "Wikipedia",
   },
   notes: "ClayFighter 63⅓: source port by djultra64 for Windows, Linux. Bring your own copy of the game.",
   notesEs: "ClayFighter 63⅓: source port de djultra64 para Windows, Linux. Aporta tu propia copia del juego.",

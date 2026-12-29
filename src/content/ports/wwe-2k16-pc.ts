@@ -56,8 +56,8 @@ export const wwe2k16Pc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/wwe-2k16-pc.svg",
-    "alt": "WWE 2K16 (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/b/b4/WWE_2K16_Cover.jpg",
+    "alt": "WWE 2K16 (box art)",
+    "credit": "Wikipedia",
   }
 };

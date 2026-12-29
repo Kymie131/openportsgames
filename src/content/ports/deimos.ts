@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const deimos: Port = {
+  schema: "port",
+  id: "deimos",
+  title: "Armored Core 2: Another Age (Deimos)",
+  game: "Armored Core 2: Another Age",
+  developers: ["Zexyen"],
+  publisher: "FromSoftware",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "0.7", date: "2026-12-25" },
+  sources: ["https://github.com/Zexyen/Deimos"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Armored Core 2: Another Age is a 2001 mecha action game developed by FromSoftware and published for PlayStation 2.",
+  summaryEs: "Armored Core 2: Another Age es un videojuego de mechas y acción de 2001 desarrollado por FromSoftware y publicado para PlayStation 2.",
+  notes: "Deimos is a native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U) for Windows and Linux. Requires your own copy of the game.",
+  notesEs: "Deimos es una recompilación estática nativa para PC de Armored Core 2: Another Age (PS2, NTSC-U) para Windows y Linux. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/7/7b/Armored_Core_2_-_Another_Age.jpg",
+    alt: "Armored Core 2: Another Age (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -27,8 +27,8 @@ export const atomixAndroid: Port = {
   notes: "Android port of the classic Atomix puzzle game. No game files are required.",
   notesEs: "Port para Android del clásico juego de puzles Atomix. No requiere archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/atomix.svg",
-    alt: "Atomix (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Atomix.png",
+    alt: "Atomix (box art)",
+    credit: "libretro",
   },
 };

@@ -27,8 +27,8 @@ export const luigiSMansion2HdMansion2recomp: Port = {
   notes: "Fan-made source port of Luigi's Mansion 2 HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Luigi's Mansion 2 HD. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/luigi-s-mansion-2-hd.svg",
-    alt: "Luigi's Mansion 2 HD (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Luigi%27s_Mansion_Dark_Moon_%28Boxart%29.png",
+    alt: "Luigi's Mansion 2 HD (box art)",
+    credit: "Wikipedia",
   },
 };

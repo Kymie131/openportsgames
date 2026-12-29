@@ -33,9 +33,9 @@ export const linksAwakeningRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-link-s-awakening-dx.svg",
-    alt: "The Legend of Zelda: Link's Awakening DX (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5c/The_Legend_of_Zelda_-_Link%27s_Awakening_DX_box_art.png",
+    alt: "The Legend of Zelda: Link's Awakening DX (box art)",
+    credit: "Wikipedia",
   },
   screenshots: [
     {

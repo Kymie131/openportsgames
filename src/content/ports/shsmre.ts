@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const shsmre: Port = {
+  schema: "port",
+  id: "shsmre",
+  title: "Silent Hill: Shattered Memories (SHSMRe)",
+  game: "Silent Hill: Shattered Memories",
+  developers: ["Trejomonster"],
+  publisher: "Konami",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.1.0", date: "2026-12-21" },
+  sources: ["https://github.com/Trejomonster/SHSMRe"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Silent Hill: Shattered Memories is a 2009 survival horror game developed and published by Konami for the Wii, PlayStation 2 and PSP.",
+  summaryEs: "Silent Hill: Shattered Memories es un videojuego de terror de 2009 desarrollado y publicado por Konami para Wii, PlayStation 2 y PSP.",
+  notes: "SHSMRe is a static recompilation of Silent Hill: Shattered Memories (PS2, USA) to native Windows x64 with a Vulkan renderer, high-FPS support and DualSense audio.",
+  notesEs: "SHSMRe es una recompilación estática de Silent Hill: Shattered Memories (PS2, USA) para Windows x64 nativo con renderizador Vulkan, alto FPS y audio DualSense.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/9/93/Silent_Hill_Shattered_Memories.jpg",
+    alt: "Silent Hill: Shattered Memories (box art)",
+    credit: "Wikipedia",
+  },
+};

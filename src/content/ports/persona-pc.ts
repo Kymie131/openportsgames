@@ -26,8 +26,8 @@ export const personaPc: Port = {
   notes: "Fan-made source port of Megami Ibunroku Persona. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Megami Ibunroku Persona. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/megami-ibunroku-persona.svg",
-    alt: "Megami Ibunroku Persona (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/04/Revelations_Persona_cover.jpg",
+    alt: "Megami Ibunroku Persona (box art)",
+    credit: "Wikipedia",
   },
 };

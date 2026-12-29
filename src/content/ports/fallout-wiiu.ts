@@ -26,8 +26,8 @@ export const falloutWiiu: Port = {
   notes: "Native Wii U port of Fallout Community Edition. Bring your own game files.",
   notesEs: "Port nativo para Wii U de Fallout Community Edition. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/fallout.svg",
-    alt: "Fallout (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Fallout%20(1990).png",
+    alt: "Fallout (box art)",
+    credit: "libretro",
   },
 };

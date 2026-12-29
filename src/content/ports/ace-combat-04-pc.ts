@@ -55,8 +55,8 @@ export const aceCombat04Pc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/ace-combat-04-pc.svg",
-    "alt": "Ace Combat 04: Shattered Skies (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/5/51/Ac04box.jpg",
+    "alt": "Ace Combat 04: Shattered Skies (box art)",
+    "credit": "Wikipedia",
   }
 };

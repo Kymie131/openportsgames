@@ -30,8 +30,8 @@ export const racit: Port = {
   notesEs:
     "Recompilación estática del juego de PS3 con builds nativas para Windows, Linux y Android. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ratchet-clank-a-crack-in-time.svg",
-    alt: "Ratchet & Clank: A Crack in Time (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/44/Ratchet_%26_Clank_Future-_A_Crack_in_Time.jpg",
+    alt: "Ratchet & Clank: A Crack in Time (box art)",
+    credit: "Wikipedia",
   },
 };

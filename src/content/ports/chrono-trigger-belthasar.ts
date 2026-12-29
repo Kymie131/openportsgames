@@ -53,8 +53,8 @@ export const chronoTriggerBelthasar: Port = {
     "Necesita tu propia ROM de SNES."
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/chrono-trigger-belthasar.svg",
-    "alt": "Chrono Trigger (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/a/a7/Chrono_Trigger.jpg",
+    "alt": "Chrono Trigger (box art)",
+    "credit": "Wikipedia",
   }
 };

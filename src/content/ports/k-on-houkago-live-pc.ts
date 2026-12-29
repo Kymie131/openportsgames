@@ -22,9 +22,9 @@ export const kOnHoukagoLivePc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/k-on-houkago-live.svg",
-    alt: "K-On! Houkago Live!! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/K-ON!%20Houkago%20Live!!%20(Japan).png",
+    alt: "K-On! Houkago Live!! (box art)",
+    credit: "libretro",
   },
   notes: "K-On! Houkago Live!! (Sega, 2010) running on Windows through static recompilation. Latest release: v0.1.0. You need your own copy of the game.",
   notesEs: "K-On! Houkago Live!! (Sega, 2010) en Windows mediante recompilación estática. Última release: v0.1.0. Necesitas tu propia copia del juego.",

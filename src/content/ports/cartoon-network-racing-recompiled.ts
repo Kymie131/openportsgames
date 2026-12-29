@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cartoonNetworkRacingRecompiled: Port = {
+  schema: "port",
+  id: "cartoon-network-racing-recompiled",
+  title: "Cartoon Network Racing Recompiled",
+  game: "Cartoon Network Racing",
+  developers: ["TekRantGaming"],
+  publisher: "Eidos Interactive",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-10-30" },
+  sources: ["https://github.com/TekRantGaming/cartoon-network-racing-recompiled"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Cartoon Network Racing is a 2006 kart racing game developed by Firebrand Games and published by Eidos Interactive for PlayStation 2 and Nintendo DS.",
+  summaryEs: "Cartoon Network Racing es un videojuego de karts de 2006 desarrollado por Firebrand Games y publicado por Eidos Interactive para PlayStation 2 y Nintendo DS.",
+  notes: "Native PC static recompilation of Cartoon Network Racing (PS2) with the TRG launcher, widescreen, up to 4K resolution and up to 165 FPS. Bring your own disc.",
+  notesEs: "Recompilación estática nativa para PC de Cartoon Network Racing (PS2) con el lanzador TRG, pantalla ancha, hasta 4K y hasta 165 FPS. Aporta tu propio disco.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d0/Cartoon_Network_Racing.jpg",
+    alt: "Cartoon Network Racing (box art)",
+    credit: "Wikipedia",
+  },
+};

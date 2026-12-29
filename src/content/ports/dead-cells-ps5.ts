@@ -55,8 +55,8 @@ export const deadCellsPs5: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/dead-cells-ps5.svg",
-    "alt": "Dead Cells (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/1/1f/Dead_cells_cover_art.png",
+    "alt": "Dead Cells (box art)",
+    "credit": "Wikipedia",
   }
 };

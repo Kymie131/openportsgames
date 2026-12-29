@@ -4916,6 +4916,44 @@ import { starFox64RecompSonicdcer } from "./star-fox-64-recomp-sonicdcer";
 import { theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated } from "./the-legend-of-zelda-link-s-awakening-dx-ladxhd-updated";
 import { xenaWarriorPrincessRecompAlexbeav } from "./xena-warrior-princess-recomp-alexbeav";
 import { theLegendOfZeldaBreathOfTheWildNezgdoDecomp } from "./the-legend-of-zelda-breath-of-the-wild-nezgdo-decomp";
+import { abuse2025 } from "./abuse-2025";
+import { mk3dRollback } from "./mk3d-rollback";
+import { openrow } from "./openrow";
+import { opendash } from "./opendash";
+import { secretOfTheStarsCompanion } from "./secret-of-the-stars-companion";
+import { lasrecompandroid } from "./lasrecompandroid";
+import { port50CentBulletproofRecomp } from "./50-cent-bulletproof-recomp";
+import { deimos } from "./deimos";
+import { ddp2Recomp } from "./ddp2-recomp";
+import { neogecomp } from "./neogecomp";
+import { opengroove } from "./opengroove";
+import { carnageHeartExa } from "./carnage-heart-exa";
+import { cporNdsRecomp } from "./cpor-nds-recomp";
+import { parasiteEveHdRemaster } from "./parasite-eve-hd-remaster";
+import { openjade } from "./openjade";
+import { triforge } from "./triforge";
+import { xenogearsHd } from "./xenogears-hd";
+import { opentennis } from "./opentennis";
+import { aljibaxcRecomp } from "./aljibaxc-recomp";
+import { shsmre } from "./shsmre";
+import { kofxiUnited } from "./kofxi-united";
+import { cartoonNetworkRacingRecompiled } from "./cartoon-network-racing-recompiled";
+import { craftedrecomp } from "./craftedrecomp";
+import { ff6Hd2d } from "./ff6-hd2d";
+import { ssarecomp } from "./ssarecomp";
+import { ae3Port } from "./ae3-port";
+import { harvestMoonSnesDecomp } from "./harvest-moon-snes-decomp";
+import { ceus } from "./ceus";
+import { conkerDecomp } from "./conker-decomp";
+import { zebes } from "./zebes";
+import { xenosagaTrilogyPort } from "./xenosaga-trilogy-port";
+import { galaxyctrBeta } from "./galaxyctr-beta";
+import { splitsecondrewrite } from "./splitsecondrewrite";
+import { burnoutparadiserewrite } from "./burnoutparadiserewrite";
+import { alienTrilogyEnhanced } from "./alien-trilogy-enhanced";
+import { rs3Xberecomp } from "./rs3-xberecomp";
+import { nightfireRecomp } from "./nightfire-recomp";
+import { spiritedDrive } from "./spirited-drive";
 export const portCases: Port[] = [
   _0ADParaAndroidArm64,
   p0herculabsHl360Forza2,
@@ -9831,4 +9869,42 @@ export const portCases: Port[] = [
   theLegendOfZeldaLinkSAwakeningDxLadxhdUpdated,
   xenaWarriorPrincessRecompAlexbeav,
   theLegendOfZeldaBreathOfTheWildNezgdoDecomp,
+  abuse2025,
+  mk3dRollback,
+  openrow,
+  opendash,
+  secretOfTheStarsCompanion,
+  lasrecompandroid,
+  port50CentBulletproofRecomp,
+  deimos,
+  ddp2Recomp,
+  neogecomp,
+  opengroove,
+  carnageHeartExa,
+  cporNdsRecomp,
+  parasiteEveHdRemaster,
+  openjade,
+  triforge,
+  xenogearsHd,
+  opentennis,
+  aljibaxcRecomp,
+  shsmre,
+  kofxiUnited,
+  cartoonNetworkRacingRecompiled,
+  craftedrecomp,
+  ff6Hd2d,
+  ssarecomp,
+  ae3Port,
+  harvestMoonSnesDecomp,
+  ceus,
+  conkerDecomp,
+  zebes,
+  xenosagaTrilogyPort,
+  galaxyctrBeta,
+  splitsecondrewrite,
+  burnoutparadiserewrite,
+  alienTrilogyEnhanced,
+  rs3Xberecomp,
+  nightfireRecomp,
+  spiritedDrive,
 ];

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const mk3dRollback: Port = {
+  schema: "port",
+  id: "mk3d-rollback",
+  title: "MK3D Rollback",
+  game: "Mortal Kombat: Deadly Alliance",
+  developers: ["Jstackzz"],
+  publisher: "Midway Games",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0.43", date: "2026-12-28" },
+  sources: ["https://github.com/Jstackzz/MK-3D-rollback"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox"],
+  summary: "Mortal Kombat: Deadly Alliance is a 2002 fighting game developed and published by Midway for Xbox, PlayStation 2, GameCube and Game Boy Advance.",
+  summaryEs: "Mortal Kombat: Deadly Alliance es un videojuego de lucha de 2002 desarrollado y publicado por Midway para Xbox, PlayStation 2, GameCube y Game Boy Advance.",
+  notes: "MK3D Rollback ports the original Xbox 3D-era Mortal Kombat fighters (Deadly Alliance, Deception and Armageddon) to PC with rollback netplay. Build from your own disc.",
+  notesEs: "MK3D Rollback lleva a PC los Mortal Kombat 3D de la era Xbox original (Deadly Alliance, Deception y Armageddon) con rollback online. Se compila desde tu propio disco.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/32/MK_Deadly_Alliance_Cover_Art.png",
+    alt: "Mortal Kombat: Deadly Alliance (box art)",
+    credit: "Wikipedia",
+  },
+};

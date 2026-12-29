@@ -30,8 +30,8 @@ export const nfsSpecialEditionNative: Port = {
   notesEs:
     "Ports nativos para Windows, macOS, PS3 y PS Vita mediante recompilación estática. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-need-for-speed-special-edition.svg",
-    alt: "The Need for Speed: Special Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/85/The_NFS_Video_cover.jpg",
+    alt: "The Need for Speed: Special Edition (box art)",
+    credit: "Wikipedia",
   },
 };

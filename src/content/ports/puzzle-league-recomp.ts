@@ -26,8 +26,8 @@ export const puzzleLeagueRecomp: Port = {
   notes: "Fan-made source port of Pokemon Puzzle League. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Pokemon Puzzle League. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-puzzle-league.svg",
-    alt: "Pokemon Puzzle League (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b6/Pok%C3%A9mon_Puzzle_League_Coverart.png",
+    alt: "Pokemon Puzzle League (box art)",
+    credit: "Wikipedia",
   },
 };

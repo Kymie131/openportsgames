@@ -27,8 +27,8 @@ export const hatsuneMikuProjectDivaExtendDivaextendrecomp: Port = {
   notes: "Fan-made recompilation of Hatsune Miku: Project DIVA Extend. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Hatsune Miku: Project DIVA Extend. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/hatsune-miku-project-diva-extend.svg",
-    alt: "Hatsune Miku: Project DIVA Extend (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ca/Project_Diva_2nd_cover.jpg",
+    alt: "Hatsune Miku: Project DIVA Extend (box art)",
+    credit: "Wikipedia",
   },
 };

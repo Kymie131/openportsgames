@@ -32,9 +32,9 @@ export const twistedMetal4Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/twisted-metal-4.svg",
-    alt: "Twisted Metal 4 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e5/Twisted_Metal_4.jpg",
+    alt: "Twisted Metal 4 (box art)",
+    credit: "Wikipedia",
   },
   screenshots: [
     {

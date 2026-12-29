@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const secretOfTheStarsCompanion: Port = {
+  schema: "port",
+  id: "secret-of-the-stars-companion",
+  title: "Secret of the Stars Companion",
+  game: "Secret of the Stars",
+  developers: ["rages4calm"],
+  publisher: "Tecmo",
+  originalYear: 1993,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","android"],
+  status: "alpha",
+  release: { version: "0.5.14.7", date: "2026-12-23" },
+  sources: ["https://github.com/rages4calm/secret-of-the-stars-companion"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Super Nintendo"],
+  summary: "Secret of the Stars is a 1993 role-playing video game developed and published by Tecmo for the Super Nintendo Entertainment System.",
+  summaryEs: "Secret of the Stars es un videojuego de rol de 1993 desarrollado y publicado por Tecmo para Super Nintendo.",
+  notes: "Secret of the Stars Companion is a Windows, Linux and Android port of the SNES role-playing game with a companion launcher, controller support, enhanced pixel art and widescreen.",
+  notesEs: "Secret of the Stars Companion es un port para Windows, Linux y Android del RPG de SNES con lanzador companion, soporte de mando, píxeles mejorados y pantalla ancha.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5d/Secret_of_the_stars.jpg",
+    alt: "Secret of the Stars (box art)",
+    credit: "Wikipedia",
+  },
+};

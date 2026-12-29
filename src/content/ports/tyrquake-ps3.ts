@@ -26,8 +26,8 @@ export const tyrquakePs3: Port = {
   notes: "TyrQuake homebrew port running natively on the PlayStation 3. Bring your own game data.",
   notesEs: "Port homebrew de TyrQuake que se ejecuta de forma nativa en PlayStation 3. Aporta tus propios datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/quake.svg",
-    alt: "Quake (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/2310/header.jpg",
+    alt: "Quake (box art)",
+    credit: "Steam",
   },
 };

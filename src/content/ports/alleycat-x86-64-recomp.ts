@@ -41,9 +41,9 @@ export const alleycatX8664Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/alley-cat.svg",
-    alt: "Alley Cat (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Alley%20Cat%20(1984).png",
+    alt: "Alley Cat (box art)",
+    credit: "libretro",
   },
   notes: "Recompilation of Alley Cat (Bill Williams, 1984) from its original DOS executable for x86_64 platforms, with CGA and PCjr graphics. About 99% of the code is LLM-generated. Latest release: 1.3.",
   notesEs: "Recompilación de Alley Cat (Bill Williams, 1984) desde su ejecutable original de DOS para plataformas x86_64, con gráficos CGA y PCjr. Alrededor del 99 % del código lo generó un LLM. Última release: 1.3.",

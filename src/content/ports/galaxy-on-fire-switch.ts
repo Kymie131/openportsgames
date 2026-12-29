@@ -26,8 +26,8 @@ export const galaxyOnFireSwitch: Port = {
   notes: "Nintendo Switch port of the Android game. Bring your own game files.",
   notesEs: "Port para Nintendo Switch del juego de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/galaxy-on-fire.svg",
-    alt: "Galaxy on Fire (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e1/Deep_Silver_Fishlabs_dark.svg/960px-Deep_Silver_Fishlabs_dark.svg.png",
+    alt: "Galaxy on Fire (box art)",
+    credit: "Wikipedia",
   },
 };

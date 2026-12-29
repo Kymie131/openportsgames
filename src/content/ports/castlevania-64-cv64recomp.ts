@@ -27,8 +27,8 @@ export const castlevania64Cv64recomp: Port = {
   notes: "Fan-made recompilation of Castlevania 64. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Castlevania 64. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/castlevania-64.svg",
-    alt: "Castlevania 64 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0b/Castlevania_%28Nintendo_64%29.jpg",
+    alt: "Castlevania 64 (box art)",
+    credit: "Wikipedia",
   },
 };

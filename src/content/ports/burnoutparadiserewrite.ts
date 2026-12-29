@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const burnoutparadiserewrite: Port = {
+  schema: "port",
+  id: "burnoutparadiserewrite",
+  title: "Burnout Paradise Rewrite",
+  game: "Burnout Paradise",
+  developers: ["GaetanVigner"],
+  publisher: "Electronic Arts",
+  originalYear: 2008,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "alpha",
+  release: { version: "0.1.1025.1", date: "2026-12-22" },
+  sources: ["https://github.com/GaetanVigner/BurnoutParadiseRewrite"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox 360"],
+  summary: "Burnout Paradise is a 2008 racing video game developed by Criterion Games and published by Electronic Arts for PlayStation 3, Xbox 360 and Microsoft Windows.",
+  summaryEs: "Burnout Paradise es un videojuego de carreras de 2008 desarrollado por Criterion Games y publicado por Electronic Arts para PlayStation 3, Xbox 360 y Windows.",
+  notes: "Burnout Paradise Rewrite statically recompiles the Xbox 360 version of Burnout Paradise into native PC code and rewrites it onto the Any360 runtime. Bring your own copy.",
+  notesEs: "Burnout Paradise Rewrite recompila estáticamente la versión de Xbox 360 de Burnout Paradise a código nativo de PC y la reescribe sobre el runtime Any360. Aporta tu propia copia.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/ab/Burnout_Paradise_Boxart_2.jpg",
+    alt: "Burnout Paradise (box art)",
+    credit: "Wikipedia",
+  },
+};

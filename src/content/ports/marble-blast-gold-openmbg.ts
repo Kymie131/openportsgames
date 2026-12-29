@@ -26,8 +26,8 @@ export const marbleBlastGoldOpenmbg: Port = {
   notes: "Fan-made source port of Marble Blast Gold. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Marble Blast Gold. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/marble-blast-gold.svg",
-    alt: "Marble Blast Gold (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a3/Marble_blast_gold.jpg",
+    alt: "Marble Blast Gold (box art)",
+    credit: "Wikipedia",
   },
 };

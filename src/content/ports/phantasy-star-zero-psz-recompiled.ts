@@ -26,8 +26,8 @@ export const phantasyStarZeroPszRecompiled: Port = {
   notes: "Fan-made recompilation of Phantasy Star Zero. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Phantasy Star Zero. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/phantasy-star-zero.svg",
-    alt: "Phantasy Star Zero (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3f/Phantasy_Star_Zero.jpg",
+    alt: "Phantasy Star Zero (box art)",
+    credit: "Wikipedia",
   },
 };

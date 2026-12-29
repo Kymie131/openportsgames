@@ -26,8 +26,8 @@ export const deadOrAliveXtreme3Scarlet: Port = {
   notes: "Fan-made source port of Dead or Alive Xtreme 3 Scarlet. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dead or Alive Xtreme 3 Scarlet. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dead-or-alive-xtreme-3-scarlet.svg",
-    alt: "Dead or Alive Xtreme 3 Scarlet (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/53/DeadOrAliveXtreme3.jpg",
+    alt: "Dead or Alive Xtreme 3 Scarlet (box art)",
+    credit: "Wikipedia",
   },
 };

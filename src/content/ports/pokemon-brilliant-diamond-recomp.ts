@@ -27,8 +27,8 @@ export const pokemonBrilliantDiamondRecomp: Port = {
   notes: "Fan-made recompilation of Pokémon Brilliant Diamond. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Pokémon Brilliant Diamond. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-brilliant-diamond.svg",
-    alt: "Pokémon Brilliant Diamond (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/3e/Pokemon_Brilliant_Diamond_Shining_Pearl.png",
+    alt: "Pokémon Brilliant Diamond (box art)",
+    credit: "Wikipedia",
   },
 };

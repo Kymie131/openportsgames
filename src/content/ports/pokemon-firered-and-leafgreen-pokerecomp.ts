@@ -38,8 +38,8 @@ export const pokemonFireredAndLeafgreenPokerecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-firered-and-leafgreen.svg",
-    alt: "Pokémon FireRed and LeafGreen (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a7/Pokemon_LeafGreen_box.jpg",
+    alt: "Pokémon FireRed and LeafGreen (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -76,8 +76,8 @@ export const redriver2: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/driver-2.svg",
-    alt: "Driver 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8e/Driver_2_Coverart.jpg",
+    alt: "Driver 2 (box art)",
+    credit: "Wikipedia",
   },
 };

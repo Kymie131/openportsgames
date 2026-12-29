@@ -65,8 +65,8 @@ export const dkrR: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/diddy-kong-racing.svg",
-    alt: "Diddy Kong Racing (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/7/72/Diddy_Kong_Racing_Cover_Art.png",
+    alt: "Diddy Kong Racing (box art)",
+    credit: "Wikipedia",
   },
 };

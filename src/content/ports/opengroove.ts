@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const opengroove: Port = {
+  schema: "port",
+  id: "opengroove",
+  title: "OpenGroove",
+  game: "Bust a Groove",
+  developers: ["Keyaku"],
+  publisher: "Enix",
+  originalYear: 1998,
+  portType: "reimplementation",
+  genre: "music",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android","ios"],
+  status: "beta",
+  release: { version: "0.6.1", date: "2026-12-21" },
+  sources: ["https://github.com/Keyaku/OpenGroove"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation"],
+  summary: "Bust a Groove is a 1998 music rhythm game developed by Metro Graphics and published by Enix for the original PlayStation.",
+  summaryEs: "Bust a Groove es un videojuego de ritmo y música de 1998 desarrollado por Metro Graphics y publicado por Enix para la primera PlayStation.",
+  notes: "OpenGroove is an open-source engine for Bust a Groove (PlayStation, 1998) that runs the game from your own disc on Windows, Linux, macOS, Android and iOS.",
+  notesEs: "OpenGroove es un motor libre para Bust a Groove (PlayStation, 1998) que ejecuta el juego desde tu propio disco en Windows, Linux, macOS, Android e iOS.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/ca/Bust_a_Groove_cover.jpg",
+    alt: "Bust a Groove (box art)",
+    credit: "Wikipedia",
+  },
+};

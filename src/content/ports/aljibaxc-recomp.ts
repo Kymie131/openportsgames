@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const aljibaxcRecomp: Port = {
+  schema: "port",
+  id: "aljibaxc-recomp",
+  title: "Castlevania: The Dracula X Chronicles (AljibaXC)",
+  game: "Castlevania: The Dracula X Chronicles",
+  developers: ["GreenStrangerJr"],
+  publisher: "Konami",
+  originalYear: 2007,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","android"],
+  status: "beta",
+  release: { version: "1.04", date: "2026-12-26" },
+  sources: ["https://github.com/GreenStrangerJr/AljibaXC-Recomp"],
+  license: { spdx: "GPL-2.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation Portable"],
+  summary: "Castlevania: The Dracula X Chronicles is a 2007 action-adventure game developed and published by Konami for the PlayStation Portable.",
+  summaryEs: "Castlevania: The Dracula X Chronicles es un videojuego de acción y aventura de 2007 desarrollado y publicado por Konami para PlayStation Portable.",
+  notes: "AljibaXC is a native recompilation of Castlevania: The Dracula X Chronicles from the PSP original for Windows, Linux and Android with 60 fps support.",
+  notesEs: "AljibaXC es una recompilación nativa de Castlevania: The Dracula X Chronicles desde la versión original de PSP para Windows, Linux y Android con 60 fps.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Castlevania_Dracula_X_Chronicles.jpg",
+    alt: "Castlevania: The Dracula X Chronicles (box art)",
+    credit: "Wikipedia",
+  },
+};

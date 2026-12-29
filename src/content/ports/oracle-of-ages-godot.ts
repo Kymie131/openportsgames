@@ -31,9 +31,9 @@ export const oracleOfAgesGodot: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-oracle-of-ages.svg",
-    alt: "The Legend of Zelda: Oracle of Ages (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/47/The_Legend_of_Zelda_Oracle_of_Seasons_and_Oracle_of_Ages_Game_Cover.png",
+    alt: "The Legend of Zelda: Oracle of Ages (box art)",
+    credit: "Wikipedia",
   },
   notes: "In-progress Godot and C# reconstruction of The Legend of Zelda: Oracle of Ages based on the disassembly, with an Android arm64 APK.",
   notesEs: "Reconstrucción en desarrollo de The Legend of Zelda: Oracle of Ages en Godot y C#, basada en la desensamblación, con APK arm64 para Android.",

@@ -71,8 +71,8 @@ export const rampageTotalDestructionRe: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/rampage-total-destruction-re.svg",
-    "alt": "Rampage: Total Destruction (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/5/55/Rampage_-_Total_Destruction_%28game_box_art%29.jpg",
+    "alt": "Rampage: Total Destruction (box art)",
+    "credit": "Wikipedia",
   }
 };

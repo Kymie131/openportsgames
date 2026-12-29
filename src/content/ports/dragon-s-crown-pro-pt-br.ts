@@ -26,8 +26,8 @@ export const dragonSCrownProPtBr: Port = {
   notes: "Fan-made source port of Dragon's Crown Pro. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Dragon's Crown Pro. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/dragon-s-crown-pro.svg",
-    alt: "Dragon's Crown Pro (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cd/Dragons_Crown.png",
+    alt: "Dragon's Crown Pro (box art)",
+    credit: "Wikipedia",
   },
 };

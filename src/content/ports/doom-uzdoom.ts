@@ -27,8 +27,8 @@ export const doomUzdoom: Port = {
   notes: "Fan-made source port of DOOM. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de DOOM. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom.svg",
-    alt: "DOOM (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/DOOM%20(1993).png",
+    alt: "DOOM (box art)",
+    credit: "libretro",
   },
 };

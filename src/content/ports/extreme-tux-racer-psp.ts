@@ -30,9 +30,9 @@ export const extremeTuxRacerPsp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/extreme-tux-racer.svg",
-    alt: "Extreme Tux Racer (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/46/Tux_Racer_cover.png",
+    alt: "Extreme Tux Racer (box art)",
+    credit: "Wikipedia",
   },
   notes: "Extreme Tux Racer (Extreme Tux Racer team, 2008) running on PlayStation Portable through source port. Latest release: v1.0.0. The original game is free software, so no commercial copy is needed.",
   notesEs: "Extreme Tux Racer (Extreme Tux Racer team, 2008) en PlayStation Portable mediante port de código. Última release: v1.0.0. El juego original es software libre, así que no hace falta una copia comercial.",

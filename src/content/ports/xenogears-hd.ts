@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenogearsHd: Port = {
+  schema: "port",
+  id: "xenogears-hd",
+  title: "Xenogears HD (Vermili0n)",
+  game: "Xenogears",
+  developers: ["Vermili0n"],
+  publisher: "Square",
+  originalYear: 1998,
+  portType: "source-port",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "2.0", date: "2026-12-26" },
+  sources: ["https://github.com/Vermili0n/xenogears-hd"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation"],
+  summary: "Xenogears is a 1998 role-playing video game developed and published by Square for the PlayStation.",
+  summaryEs: "Xenogears es un videojuego de rol de 1998 desarrollado y publicado por Square para PlayStation.",
+  notes: "Xenogears HD is a fan mod that runs the PlayStation game in high resolution with redrawn sprites through a Godot shell over the open-source Weltall core. No game files included.",
+  notesEs: "Xenogears HD es un mod amateur que ejecuta el juego de PlayStation en alta resolución con sprites redibujados mediante Godot sobre el núcleo libre Weltall. No incluye archivos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6f/Xenogears_box.jpg",
+    alt: "Xenogears (box art)",
+    credit: "Wikipedia",
+  },
+};

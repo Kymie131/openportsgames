@@ -30,9 +30,9 @@ export const DanceDanceRevolution1stMix: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/dance-dance-revolution-1st-mix.svg",
-    alt: "Dance Dance Revolution 1st Mix (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b4/DDR_1stMIX_flyer.jpg",
+    alt: "Dance Dance Revolution 1st Mix (box art)",
+    credit: "Wikipedia",
   },
   notes:
     "Static recompilation of Dance Dance Revolution 1st Mix (SLPM-86222), built on PSXRecomp. Configuration and tooling only — you supply your own legal disc dump.",

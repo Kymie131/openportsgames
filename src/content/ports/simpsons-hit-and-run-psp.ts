@@ -27,8 +27,8 @@ export const simpsonsHitAndRunPsp: Port = {
   notes: "Native PSP engine written in C with PSPSDK, not an emulator. Data is converted from your own disc; no game files are included.",
   notesEs: "Motor nativo para PSP escrito en C con PSPSDK, no es un emulador. Los datos se convierten desde tu propio disco; no incluye archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-simpsons-hit-run.svg",
-    alt: "The Simpsons: Hit & Run (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5f/The_Simpsons_Hit_and_Run_cover.png",
+    alt: "The Simpsons: Hit & Run (box art)",
+    credit: "Wikipedia",
   },
 };

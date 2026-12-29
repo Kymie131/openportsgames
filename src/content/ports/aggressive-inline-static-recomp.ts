@@ -26,8 +26,8 @@ export const aggressiveInlineStaticRecomp: Port = {
   notes: "Fan-made source port of Aggressive Inline. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Aggressive Inline. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/aggressive-inline.svg",
-    alt: "Aggressive Inline (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Aggressive%20Inline%20(Europe)%20(En%2CFr%2CDe%2CEs).png",
+    alt: "Aggressive Inline (box art)",
+    credit: "libretro",
   },
 };

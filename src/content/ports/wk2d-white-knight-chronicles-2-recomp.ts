@@ -37,9 +37,9 @@ export const wk2dWhiteKnightChronicles2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/white-knight-chronicles-ii.svg",
-    alt: "White Knight Chronicles II (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cc/White_Knight_Chronicles_2.png",
+    alt: "White Knight Chronicles II (box art)",
+    credit: "Wikipedia",
   },
   notes: "White Knight Chronicles II: static recompilation by WK2D for Windows. Bring your own copy of the game.",
   notesEs: "White Knight Chronicles II: recompilación estática de WK2D para Windows. Aporta tu propia copia del juego.",

@@ -27,8 +27,8 @@ export const snootGamePsp: Port = {
   notes: "Unofficial Spanish port of Snoot Game for PSP and PSP Go, compiled from the original source. No game files are included.",
   notesEs: "Port no oficial en español de Snoot Game para PSP y PSP Go, compilado desde el código original. No incluye archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/snoot-game.svg",
-    alt: "Snoot Game (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/82/Goodbye_Volcano_High.png",
+    alt: "Snoot Game (box art)",
+    credit: "Wikipedia",
   },
 };

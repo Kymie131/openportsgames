@@ -27,8 +27,8 @@ export const disgaeaD2RecompForMacos: Port = {
   notes: "Fan-made recompilation of Disgaea D2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Disgaea D2. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/disgaea-d2.svg",
-    alt: "Disgaea D2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/41/Disgaea_D2_cover.jpg",
+    alt: "Disgaea D2 (box art)",
+    credit: "Wikipedia",
   },
 };

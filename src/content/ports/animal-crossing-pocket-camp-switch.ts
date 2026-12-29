@@ -26,8 +26,8 @@ export const animalCrossingPocketCampSwitch: Port = {
   notes: "Nintendo Switch port of the Android game. Bring your own game files.",
   notesEs: "Port para Nintendo Switch del juego de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/animal-crossing-pocket-camp.svg",
-    alt: "Animal Crossing: Pocket Camp (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a4/Animal_crossing_pocket_camp_art.jpg",
+    alt: "Animal Crossing: Pocket Camp (box art)",
+    credit: "Wikipedia",
   },
 };

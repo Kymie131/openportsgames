@@ -26,8 +26,8 @@ export const chocolateDoomDs: Port = {
   notes: "Chocolate Doom port for the Nintendo DS with a Dockerized build and GDB debugging through melonDS. Bring your own WADs.",
   notesEs: "Port de Chocolate Doom para Nintendo DS con compilación en Docker y depuración GDB mediante melonDS. Aporta tus propios WAD.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom.svg",
-    alt: "Doom (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/DOOM%20(1993).png",
+    alt: "Doom (box art)",
+    credit: "libretro",
   },
 };

@@ -31,9 +31,9 @@ export const clickingmasterPokeheartgoldSingleScreen: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-soulsilver.svg",
-    alt: "Pokémon SoulSilver (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/c/cb/PokemonHGSSBox.jpg",
+    alt: "Pokémon SoulSilver (box art)",
+    credit: "Wikipedia",
   },
   notes: "Pokémon SoulSilver: decompilation by ClickingMaster for Windows. Bring your own copy of the game.",
   notesEs: "Pokémon SoulSilver: decompilación de ClickingMaster para Windows. Aporta tu propia copia del juego.",

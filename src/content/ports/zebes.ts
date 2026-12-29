@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const zebes: Port = {
+  schema: "port",
+  id: "zebes",
+  title: "Metroid Prime Trilogy (Zebes)",
+  game: "Metroid Prime Trilogy",
+  developers: ["Azrapha3l"],
+  publisher: "Nintendo",
+  originalYear: 2009,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.4.0", date: "2026-12-27" },
+  sources: ["https://github.com/Azrapha3l/zebes"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Wii"],
+  summary: "Metroid Prime Trilogy is a 2009 compilation of the three Metroid Prime games developed by Retro Studios and published by Nintendo for the Wii.",
+  summaryEs: "Metroid Prime Trilogy es una recopilación de 2009 de los tres juegos de Metroid Prime desarrollada por Retro Studios y publicada por Nintendo para Wii.",
+  notes: "Zebes is a standalone native PC recompilation of Metroid Prime Trilogy for Windows. Requires your own copy of the Wii game.",
+  notesEs: "Zebes es una recompilación nativa independiente para PC de Metroid Prime Trilogy en Windows. Requiere tu propia copia del juego de Wii.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/1/16/Metroid_Prime_Trilogy.jpg",
+    alt: "Metroid Prime Trilogy (box art)",
+    credit: "Wikipedia",
+  },
+};

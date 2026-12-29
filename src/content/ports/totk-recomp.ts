@@ -60,8 +60,8 @@ export const totkRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/totk-recomp.svg",
-    "alt": "The Legend of Zelda: Tears of the Kingdom (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg",
+    "alt": "The Legend of Zelda: Tears of the Kingdom (box art)",
+    "credit": "Wikipedia",
   }
 };

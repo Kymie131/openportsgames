@@ -30,9 +30,9 @@ export const goldenEyeRecompDualScreen: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/goldeneye-007-reloaded.svg",
-    alt: "GoldenEye 007: Reloaded (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f1/GoldenEye_007_2010_remake_box_art.png",
+    alt: "GoldenEye 007: Reloaded (box art)",
+    credit: "Wikipedia",
   },
   notes: "GoldenEye 007: Reloaded (Microsoft Game Studios, 2010) for Android (static recompilation). Latest release: v1.7.1. Needs your own copy of the game (Golden Eye 007 Remaster folder).",
   notesEs: "GoldenEye 007: Reloaded (Microsoft Game Studios, 2010) para Android (recompilación estática). Última release: v1.7.1. Necesita tu propia copia del juego.",

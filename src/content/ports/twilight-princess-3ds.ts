@@ -34,8 +34,8 @@ export const twilightPrincess3ds: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/the-legend-of-zelda-twilight-princess.svg",
-    alt: "The Legend of Zelda: Twilight Princess (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0e/The_Legend_of_Zelda_Twilight_Princess_Game_Cover.jpg",
+    alt: "The Legend of Zelda: Twilight Princess (box art)",
+    credit: "Wikipedia",
   },
 };

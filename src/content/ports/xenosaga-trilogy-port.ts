@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const xenosagaTrilogyPort: Port = {
+  schema: "port",
+  id: "xenosaga-trilogy-port",
+  title: "Xenosaga Trilogy Port",
+  game: "Xenosaga Episode I: Der Wille zur Macht",
+  developers: ["xenosagaport"],
+  publisher: "Namco",
+  originalYear: 2002,
+  portType: "decompilation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["linux"],
+  status: "beta",
+  release: { version: "0.1.10", date: "2026-12-27" },
+  sources: ["https://github.com/xenosagaport/xenosaga-trilogy-port"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "Xenosaga Episode I: Der Wille zur Macht is a 2002 role-playing video game developed by Monolith Soft and published by Namco for the PlayStation 2.",
+  summaryEs: "Xenosaga Episode I: Der Wille zur Macht es un videojuego de rol de 2002 desarrollado por Monolith Soft y publicado por Namco para PlayStation 2.",
+  notes: "Xenosaga Trilogy Port is a native Linux port of the Xenosaga trilogy for PlayStation 2, built from the OpokXeno decompilations with AI assistance. Bring your own discs.",
+  notesEs: "Xenosaga Trilogy Port es un port nativo para Linux de la trilogía Xenosaga de PlayStation 2, creado desde las descompilaciones OpokXeno con ayuda de IA. Aporta tus propios discos.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/6/6b/Xenosaga1box.jpg",
+    alt: "Xenosaga Episode I: Der Wille zur Macht (box art)",
+    credit: "Wikipedia",
+  },
+};

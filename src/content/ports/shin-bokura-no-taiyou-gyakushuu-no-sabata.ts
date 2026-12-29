@@ -23,9 +23,9 @@ export const ShinBokuraNoTaiyouGyakushuuNoSabata: Port = {
   summary: "Boktai 3: Sabata's Counterattack is a 2005 action role-playing game developed and published by Konami for the Game Boy Advance, using a solar sensor cartridge.",
   summaryEs: "Boktai 3: Sabata's Counterattack es un videojuego de rol de acción de 2005 desarrollado y publicado por Konami para Game Boy Advance, con cartucho de sensor solar.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/shin-bokura-no-taiyou-gyakushuu-no-sabata.svg",
-    alt: "Shin Bokura no Taiyou: Gyakushuu no Sabata (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f0/Boktai_cover_art.jpg",
+    alt: "Boktai 3: Sabata's Counterattack (box art)",
+    credit: "Wikipedia",
   },
   notes: "Decompilation of Shin Bokura no Taiyou: Gyakushuu no Sabata (Other).",
   notesEs: "Decompilación de Shin Bokura no Taiyou: Gyakushuu no Sabata (Other).",

@@ -26,8 +26,8 @@ export const goldenSunTheBrokenSealGoldensunthebrokensealrecomp: Port = {
   notes: "Fan-made source port of Golden Sun: The Broken Seal. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Golden Sun: The Broken Seal. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/golden-sun-the-broken-seal.svg",
-    alt: "Golden Sun: The Broken Seal (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f8/Golden_Sun_video_game_box_art.jpg",
+    alt: "Golden Sun: The Broken Seal (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ff6Hd2d: Port = {
+  schema: "port",
+  id: "ff6-hd2d",
+  title: "Final Fantasy VI HD-2D (Saieno)",
+  game: "Final Fantasy VI",
+  developers: ["saieno"],
+  publisher: "Square",
+  originalYear: 1994,
+  portType: "reimplementation",
+  genre: "rpg",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "1.0.0", date: "2026-12-27" },
+  sources: ["https://github.com/saieno/FF6-HD2D"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Super Nintendo"],
+  summary: "Final Fantasy VI is a 1994 role-playing video game published by Square for Super Nintendo.",
+  summaryEs: "Final Fantasy VI es un videojuego de rol de 1994 publicado por Square para Super Nintendo.",
+  notes: "Final Fantasy VI HD-2D is an unofficial HD-2D player for the SNES version of Final Fantasy VI on Windows and Linux. Requires your own ROM.",
+  notesEs: "Final Fantasy VI HD-2D es un reproductor HD-2D no oficial de la versión de SNES de Final Fantasy VI para Windows y Linux. Requiere tu propia ROM.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/0/05/Final_Fantasy_VI.jpg",
+    alt: "Final Fantasy VI (box art)",
+    credit: "Wikipedia",
+  },
+};

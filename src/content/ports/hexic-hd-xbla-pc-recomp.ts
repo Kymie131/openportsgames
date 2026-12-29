@@ -27,8 +27,8 @@ export const hexicHdXblaPcRecomp: Port = {
   notes: "Fan-made source port of Hexic HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Hexic HD. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/hexic-hd.svg",
-    alt: "Hexic HD (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/8e/Hexic_Running_on_Windows_8.1.png",
+    alt: "Hexic HD (box art)",
+    credit: "Wikipedia",
   },
 };

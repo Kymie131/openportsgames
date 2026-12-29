@@ -56,8 +56,8 @@ export const metroidPrime4BeyondRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/metroid-prime-4-beyond-recomp.svg",
-    "alt": "Metroid Prime 4: Beyond (Nintendo Switch box art)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/4/48/Metroid_Prime_4_Beyond_cover_art.png",
+    "alt": "Metroid Prime 4: Beyond (box art)",
+    "credit": "Wikipedia",
   }
 };

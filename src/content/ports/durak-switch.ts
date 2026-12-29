@@ -26,8 +26,8 @@ export const durakSwitch: Port = {
   notes: "Durak for Nintendo Switch, ported from the Unity 6 ARM64 Android build, with touch, controller cursor and audio support.",
   notesEs: "Durak para Nintendo Switch, portado desde la versión Android ARM64 de Unity 6, con soporte táctil, cursor de mando y audio.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/durak.svg",
-    alt: "Durak (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Russian_card_game_Durak.jpg/960px-Russian_card_game_Durak.jpg",
+    alt: "Durak (box art)",
+    credit: "Wikipedia",
   },
 };

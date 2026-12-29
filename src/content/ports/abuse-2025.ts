@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const abuse2025: Port = {
+  schema: "port",
+  id: "abuse-2025",
+  title: "Abuse 2025",
+  game: "Abuse",
+  developers: ["apancik"],
+  publisher: "Crack dot Com",
+  originalYear: 1996,
+  portType: "source-port",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "2025.1.0", date: "2025-01-17" },
+  sources: ["https://github.com/apancik/Abuse_2025"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["MS-DOS"],
+  summary: "Abuse is a run and gun video game developed by Crack dot Com and published by Electronic Arts in North America and Origin Systems in Europe. It was released on February 29, 1996 for MS-DOS.",
+  summaryEs: "Abuse es un videojuego de plataformas y disparos desarrollado por Crack dot Com y publicado por Electronic Arts en América del Norte y Origin Systems en Europa. Se lanzó el 29 de febrero de 1996 para MS-DOS.",
+  notes: "Modern source port of Abuse (1996) for Windows, Linux and macOS with high-resolution graphics, controller support and quality-of-life updates. Bring your own copy of the game.",
+  notesEs: "Port moderno del código fuente de Abuse (1996) para Windows, Linux y macOS con gráficos de alta resolución, soporte de mando y mejoras de calidad de vida. Aporta tu propia copia del juego.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Abuse%20(1996).png",
+    alt: "Abuse (box art)",
+    credit: "libretro",
+  },
+};

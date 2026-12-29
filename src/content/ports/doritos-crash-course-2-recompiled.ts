@@ -26,8 +26,8 @@ export const doritosCrashCourse2Recompiled: Port = {
   notes: "Fan-made recompilation of Doritos Crash Course 2. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Doritos Crash Course 2. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doritos-crash-course-2.svg",
-    alt: "Doritos Crash Course 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/97/Dorito_crash_course_cover.jpg",
+    alt: "Doritos Crash Course 2 (box art)",
+    credit: "Wikipedia",
   },
 };

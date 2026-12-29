@@ -31,9 +31,9 @@ export const kylofonTestDrive3Sdl3: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/test-drive-iii.svg",
-    alt: "Test Drive III (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/6/66/Test_Drive_III_-_The_Passion_cover.jpg",
+    alt: "Test Drive III (box art)",
+    credit: "Wikipedia",
   },
   notes: "Test Drive III: engine remake by kylofon for Windows. Bring your own copy of the game.",
   notesEs: "Test Drive III: recreación de motor de kylofon para Windows. Aporta tu propia copia del juego.",

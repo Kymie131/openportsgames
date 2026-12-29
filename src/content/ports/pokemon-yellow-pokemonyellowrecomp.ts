@@ -26,8 +26,8 @@ export const pokemonYellowPokemonyellowrecomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/pokemon-yellow.svg",
-    alt: "Pokemon Yellow (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/af/Pok%C3%A9mon_Red_and_Blue_cover_art.webp",
+    alt: "Pokemon Yellow (box art)",
+    credit: "Wikipedia",
   },
 };

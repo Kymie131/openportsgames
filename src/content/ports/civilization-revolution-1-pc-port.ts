@@ -26,8 +26,8 @@ export const civilizationRevolution1PcPort: Port = {
   notes: "Fan-made source port of Sid Meier's Civilization Revolution. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Sid Meier's Civilization Revolution. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/sid-meier-s-civilization-revolution.svg",
-    alt: "Sid Meier's Civilization Revolution (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/32/Civilization_Revolution_Game_Cover.png",
+    alt: "Sid Meier's Civilization Revolution (box art)",
+    credit: "Wikipedia",
   },
 };

@@ -29,9 +29,9 @@ export const tomJerryWarOfTheWhiskersPc: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/tom-jerry-war-of-the-whiskers.svg",
-    alt: "Tom & Jerry: War of the Whiskers (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_Xbox/master/Named_Boxarts/Tom%20and%20Jerry%20in%20War%20of%20the%20Whiskers%20(USA).png",
+    alt: "Tom & Jerry: War of the Whiskers (box art)",
+    credit: "libretro",
   },
   notes: "Tom & Jerry: War of the Whiskers (NewKidCo, 2002) running on Windows through static recompilation. Latest release: v2.2.0. You need your own copy of the game.",
   notesEs: "Tom & Jerry: War of the Whiskers (NewKidCo, 2002) en Windows mediante recompilación estática. Última release: v2.2.0. Necesitas tu propia copia del juego.",

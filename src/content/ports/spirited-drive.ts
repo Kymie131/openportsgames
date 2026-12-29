@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const spiritedDrive: Port = {
+  schema: "port",
+  id: "spirited-drive",
+  title: "Spirited Drive",
+  game: "The Need for Speed",
+  developers: ["BytesNRust"],
+  publisher: "Electronic Arts",
+  originalYear: 1994,
+  portType: "reimplementation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "beta",
+  release: { version: "0.21.0", date: "2026-12-27" },
+  sources: ["https://github.com/BytesNRust/spirited-drive"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["MS-DOS"],
+  summary: "The Need for Speed is a 1994 racing video game developed by Pioneer Productions and published by Electronic Arts. Its Special Edition arrived on MS-DOS in 1996.",
+  summaryEs: "The Need for Speed es un videojuego de carreras de 1994 desarrollado por Pioneer Productions y publicado por Electronic Arts. Su Special Edition llegó a MS-DOS en 1996.",
+  notes: "Spirited Drive is a from-scratch open-source engine for The Need for Speed Special Edition (1996) on Windows, Linux and macOS with night, weather, new layouts and mods. Bring your own CD.",
+  notesEs: "Spirited Drive es un motor libre escrito desde cero para The Need for Speed Special Edition (1996) en Windows, Linux y macOS con noche, clima, circuitos nuevos y mods. Aporta tu propio CD.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/85/The_NFS_Video_cover.jpg",
+    alt: "The Need for Speed (box art)",
+    credit: "Wikipedia",
+  },
+};

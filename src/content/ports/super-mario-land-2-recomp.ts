@@ -43,9 +43,9 @@ export const superMarioLand2Recomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-land-2-6-golden-coins.svg",
-    alt: "Super Mario Land 2: 6 Golden Coins (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0d/Super_Mario_Land_2_box_art.jpg",
+    alt: "Super Mario Land 2: 6 Golden Coins (box art)",
+    credit: "Wikipedia",
   },
   notes: "Static recompilation of Super Mario Land 2: 6 Golden Coins (Game Boy) with adaptive widescreen and DX mods, including an Android ARM64 build.",
   notesEs: "Recompilación estática de Super Mario Land 2: 6 Golden Coins (Game Boy) con pantalla ancha adaptativa y mods DX, incluida una build ARM64 para Android.",

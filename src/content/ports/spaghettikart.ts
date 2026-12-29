@@ -69,8 +69,8 @@ export const spaghettiKart: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-64.svg",
-    alt: "Mario Kart 64 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg",
+    alt: "Mario Kart 64 (box art)",
+    credit: "Wikipedia",
   },
 };

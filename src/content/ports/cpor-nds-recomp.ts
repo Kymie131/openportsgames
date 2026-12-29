@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const cporNdsRecomp: Port = {
+  schema: "port",
+  id: "cpor-nds-recomp",
+  title: "Castlevania: Portrait of Ruin (NDS Recomp)",
+  game: "Castlevania: Portrait of Ruin",
+  developers: ["Neguchads"],
+  publisher: "Konami",
+  originalYear: 2006,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "alpha",
+  release: { version: "0.1.0-alpha.2", date: "2026-12-20" },
+  sources: ["https://github.com/Neguchads/cpor-nds-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Nintendo DS"],
+  summary: "Castlevania: Portrait of Ruin is a 2006 action-adventure game developed and published by Konami for the Nintendo DS.",
+  summaryEs: "Castlevania: Portrait of Ruin es un videojuego de acción y aventura de 2006 desarrollado y publicado por Konami para Nintendo DS.",
+  notes: "Native Windows recompilation of Castlevania: Portrait of Ruin (Nintendo DS) with a focus on the original dual-screen gameplay. Requires your own copy of the game.",
+  notesEs: "Recompilación nativa para Windows de Castlevania: Portrait of Ruin (Nintendo DS) centrada en la jugabilidad original de doble pantalla. Requiere tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/f/f2/Portrait_of_Ruin.jpg",
+    alt: "Castlevania: Portrait of Ruin (box art)",
+    credit: "Wikipedia",
+  },
+};

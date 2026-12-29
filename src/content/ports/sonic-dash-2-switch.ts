@@ -26,8 +26,8 @@ export const sonicDash2Switch: Port = {
   notes: "Nintendo Switch port of the Android game. Bring your own game files.",
   notesEs: "Port para Nintendo Switch del juego de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/sonic-dash-2-sonic-boom.svg",
-    alt: "Sonic Dash 2: Sonic Boom (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/39/Sonic_Dash.jpg",
+    alt: "Sonic Dash 2: Sonic Boom (box art)",
+    credit: "Wikipedia",
   },
 };

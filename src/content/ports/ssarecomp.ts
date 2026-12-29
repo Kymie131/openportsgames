@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ssarecomp: Port = {
+  schema: "port",
+  id: "ssarecomp",
+  title: "Skylanders: Spyro's Adventure (SSARecomp)",
+  game: "Skylanders: Spyro's Adventure",
+  developers: ["tsapZ"],
+  publisher: "Activision",
+  originalYear: 2011,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.12.0-beta.8", date: "2026-12-28" },
+  sources: ["https://github.com/tsapZ/SSARecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox 360"],
+  summary: "Skylanders: Spyro's Adventure is a 2011 toys-to-life action-adventure game developed by Toys for Bob and published by Activision.",
+  summaryEs: "Skylanders: Spyro's Adventure es un videojuego de acción y aventura toys-to-life de 2011 desarrollado por Toys for Bob y publicado por Activision.",
+  notes: "Native Windows port of Skylanders: Spyro's Adventure (Xbox 360) recompiled with ReXGlue, with support for the Portal of Power and real figures or no figures at all.",
+  notesEs: "Port nativo para Windows de Skylanders: Spyro's Adventure (Xbox 360) recompilado con ReXGlue, compatible con el Portal of Power y figuras reales o sin figuras.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/b/bc/Skylanders-spyros-adventure-cover-okladka.jpg",
+    alt: "Skylanders: Spyro's Adventure (box art)",
+    credit: "Wikipedia",
+  },
+};

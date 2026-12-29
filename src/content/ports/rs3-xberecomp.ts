@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const rs3Xberecomp: Port = {
+  schema: "port",
+  id: "rs3-xberecomp",
+  title: "Rainbow Six 3 & Black Arrow (XBE Recomp)",
+  game: "Rainbow Six 3",
+  developers: ["PepperBelly01"],
+  publisher: "Ubisoft",
+  originalYear: 2003,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.1", date: "2026-12-22" },
+  sources: ["https://github.com/PepperBelly01/RS3-XBERecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox"],
+  summary: "Tom Clancy's Rainbow Six 3 is a 2003 tactical shooter developed by Ubisoft Montreal and published by Ubisoft for Xbox.",
+  summaryEs: "Tom Clancy's Rainbow Six 3 es un videojuego de disparos tácticos de 2003 desarrollado por Ubisoft Montreal y publicado por Ubisoft para Xbox.",
+  notes: "Unofficial native Windows ports of the Xbox versions of Rainbow Six 3 and Rainbow Six 3: Black Arrow, launched from one app built with Xbox XBE Recomp. Requires your own game files.",
+  notesEs: "Ports nativos no oficiales para Windows de las versiones de Xbox de Rainbow Six 3 y Rainbow Six 3: Black Arrow, lanzados desde una app creada con Xbox XBE Recomp. Requiere tus archivos.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/2f/Rainbowsix3.jpg",
+    alt: "Rainbow Six 3 (box art)",
+    credit: "Wikipedia",
+  },
+};

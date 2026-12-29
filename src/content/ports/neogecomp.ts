@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const neogecomp: Port = {
+  schema: "port",
+  id: "neogecomp",
+  title: "Breakers Revenge (NeoGeComp)",
+  game: "Breakers Revenge",
+  developers: ["tmcleroy"],
+  publisher: "Visco",
+  originalYear: 1998,
+  portType: "recompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos"],
+  status: "stable",
+  release: { version: "1.0.0", date: "2026-12-24" },
+  sources: ["https://github.com/tmcleroy/neogecomp"],
+  license: { spdx: "GPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Arcade"],
+  summary: "Breakers Revenge is a 1998 2D fighting game developed and published by Visco for Neo Geo arcade systems.",
+  summaryEs: "Breakers Revenge es un videojuego de lucha 2D de 1998 desarrollado y publicado por Visco para los sistemas arcade Neo Geo.",
+  notes: "NeoGeComp is an unofficial static recompilation of Breakers Revenge for PC with rollback online play, training mode and replays. Requires your own game files.",
+  notesEs: "NeoGeComp es una recompilación estática no oficial de Breakers Revenge para PC con juego online rollback, modo entrenamiento y repeticiones. Requiere tus propios archivos.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/Breakers%20Revenge.png",
+    alt: "Breakers Revenge (box art)",
+    credit: "libretro",
+  },
+};

@@ -61,8 +61,8 @@ export const digDugNative: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/dig-dug-native.svg",
-    "alt": "Dig Dug (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/9/95/Dig_Dug_Flyer.png",
+    "alt": "Dig Dug (box art)",
+    "credit": "Wikipedia",
   }
 };

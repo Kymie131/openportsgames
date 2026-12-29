@@ -33,9 +33,9 @@ export const aerofoilAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/glider-pro.svg",
-    alt: "Glider PRO (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/0/0a/Glider-PRO-game-cover-art.png",
+    alt: "Glider PRO (box art)",
+    credit: "Wikipedia",
   },
   notes: "Multiplatform port of Glider PRO, the classic Macintosh paper airplane game, with an Android build and the original house layouts.",
   notesEs: "Port multiplataforma de Glider PRO, el clásico juego de aviones de papel de Macintosh, con build para Android y las casas originales.",

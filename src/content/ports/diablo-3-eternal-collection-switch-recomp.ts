@@ -29,8 +29,8 @@ export const diablo3EternalCollectionSwitchRecomp: Port = {
   notesEs:
     "Recompilación estática de la versión de Switch para PC. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/diablo-iii-eternal-collection.svg",
-    alt: "Diablo III: Eternal Collection (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/80/Diablo_III_cover.png",
+    alt: "Diablo III: Eternal Collection (box art)",
+    credit: "Wikipedia",
   },
 };

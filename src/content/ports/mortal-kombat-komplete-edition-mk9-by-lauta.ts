@@ -26,8 +26,8 @@ export const mortalKombatKompleteEditionMk9ByLauta: Port = {
   notes: "Fan-made source port of Mortal Kombat: Komplete Edition. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Mortal Kombat: Komplete Edition. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mortal-kombat-komplete-edition.svg",
-    alt: "Mortal Kombat: Komplete Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/Mortal_Kombat_box_art.png",
+    alt: "Mortal Kombat: Komplete Edition (box art)",
+    credit: "Wikipedia",
   },
 };

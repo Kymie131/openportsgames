@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const lasrecompandroid: Port = {
+  schema: "port",
+  id: "lasrecompandroid",
+  title: "LAS Recomp for Android",
+  game: "The Legend of Zelda: Link's Awakening",
+  developers: ["mamcjr"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "action-adventure",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["android"],
+  status: "beta",
+  release: { version: "0.5.15", date: "2026-12-14" },
+  sources: ["https://github.com/mamcjr/LASRecompAndroid"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Nintendo Switch"],
+  summary: "The Legend of Zelda: Link's Awakening is the 2019 Switch remake of the Game Boy classic, with a diorama art style and the new Chamber Dungeon mode.",
+  summaryEs: "The Legend of Zelda: Link's Awakening es el remake de 2019 para Switch del clásico de Game Boy, con estilo de diorama y el nuevo modo Chamber Dungeon.",
+  notes: "Static recompilation of The Legend of Zelda: Link's Awakening (Switch, 2019) to native Android with touch controls and gamepad support. Requires your own game files.",
+  notesEs: "Recompilación estática de The Legend of Zelda: Link's Awakening (Switch, 2019) para Android nativo con controles táctiles y mando. Requiere tus propios archivos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/c/c1/Link%27s_Awakening.png",
+    alt: "The Legend of Zelda: Link's Awakening (box art)",
+    credit: "Wikipedia",
+  },
+};

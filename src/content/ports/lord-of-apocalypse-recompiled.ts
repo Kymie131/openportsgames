@@ -27,8 +27,8 @@ export const lordOfApocalypseRecompiled: Port = {
   notes: "Fan-made recompilation of Lord of Apocalypse. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Lord of Apocalypse. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/lord-of-apocalypse.svg",
-    alt: "Lord of Apocalypse (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Lord%20of%20Apocalypse%20(Japan).png",
+    alt: "Lord of Apocalypse (box art)",
+    credit: "libretro",
   },
 };

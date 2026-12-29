@@ -27,8 +27,8 @@ export const harryPotterAndThePhilosopherSStoneHp1recomp: Port = {
   notes: "Fan-made recompilation of Harry Potter and the Philosopher's Stone. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Harry Potter and the Philosopher's Stone. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/harry-potter-and-the-philosopher-s-stone.svg",
-    alt: "Harry Potter and the Philosopher's Stone (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Harry%20Potter%20and%20the%20Philosopher's%20Stone%20(Canada)%20(En%2CFr%2CDe).png",
+    alt: "Harry Potter and the Philosopher's Stone (box art)",
+    credit: "libretro",
   },
 };

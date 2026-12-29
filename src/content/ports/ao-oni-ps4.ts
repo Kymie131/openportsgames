@@ -26,8 +26,8 @@ export const aoOniPs4: Port = {
   notes: "Native 1:1 PS4 and PS4 Pro port for GoldHEN in C++17 with a custom RGSS1 engine, 60 FPS up to 4K and DualShock 4 haptics.",
   notesEs: "Port nativo 1:1 para PS4 y PS4 Pro con GoldHEN en C++17 con motor RGSS1 propio, 60 FPS hasta 4K y hápticos de DualShock 4.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ao-oni.svg",
-    alt: "Ao Oni (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/commons/6/63/Ao_oni_title_screen.png",
+    alt: "Ao Oni (box art)",
+    credit: "Wikipedia",
   },
 };

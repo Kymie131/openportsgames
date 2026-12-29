@@ -30,9 +30,9 @@ export const sma3RecompAndroid: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-advance-3-yoshi-s-island.svg",
-    alt: "Super Mario Advance 3: Yoshi's Island (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/9a/Yoshi%27s_Island_%28Super_Mario_World_2%29_box_art.jpg",
+    alt: "Super Mario Advance 3: Yoshi's Island (box art)",
+    credit: "Wikipedia",
   },
   notes: "Super Mario Advance 3: Yoshi's Island (Nintendo, 2002) for Android (static recompilation). Latest release: Descarga. Needs your own copy of the game (Yoshi’s Island: Super Mario Advance 3 (USA)).",
   notesEs: "Super Mario Advance 3: Yoshi's Island (Nintendo, 2002) para Android (recompilación estática). Última release: Descarga. Necesita tu propia copia del juego.",

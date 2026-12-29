@@ -22,9 +22,9 @@ export const Remc2: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/remc2.svg",
-    alt: "remc2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Magic%20Carpet%202_%20The%20Netherworlds.png",
+    alt: "Magic Carpet 2: The Netherworlds (box art)",
+    credit: "libretro",
   },
   notes: "Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform).",
   notesEs:

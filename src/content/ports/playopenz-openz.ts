@@ -28,9 +28,9 @@ export const playopenzOpenz: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/openz.svg",
-    alt: "OpenZ (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Z%20(1996).png",
+    alt: "Z (1996 video game) (box art)",
+    credit: "libretro",
   },
   notes: "OpenZ: engine remake by playopenz for Windows. Bring your own copy of the game.",
   notesEs: "OpenZ: recreación de motor de playopenz para Windows. Aporta tu propia copia del juego.",

@@ -56,8 +56,8 @@ export const looneyTunesBBallRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/looney-tunes-b-ball-recomp.svg",
-    "alt": "Looney Tunes B-Ball (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/5/50/SNES_Looney_Tunes_B-Ball_cover_art.jpg",
+    "alt": "Looney Tunes B-Ball (box art)",
+    "credit": "Wikipedia",
   }
 };

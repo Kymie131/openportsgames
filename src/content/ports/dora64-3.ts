@@ -22,9 +22,9 @@ export const dora643: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/doraemon-3-nobita-no-machi-sos.svg",
-    alt: "Doraemon 3: Nobita no Machi SOS! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Doraemon%203%20-%20Nobita%20no%20Machi%20SOS!%20(Japan).png",
+    alt: "Doraemon 3: Nobita no Machi SOS! (box art)",
+    credit: "libretro",
   },
   notes: "Doraemon 3: Nobita no Machi SOS! (Epoch, 2000) for Android (source port). Latest release: v1.0.0. Needs your own copy of the game.",
   notesEs: "Doraemon 3: Nobita no Machi SOS! (Epoch, 2000) para Android (port de código). Última release: v1.0.0. Necesita tu propia copia del juego.",

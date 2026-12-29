@@ -26,8 +26,8 @@ export const segaRallyChampionshipSegaRallyChampionshipPc: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/sega-rally-championship.svg",
-    alt: "Sega Rally Championship (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/e/eb/Sega_Rally_flyer.jpg",
+    alt: "Sega Rally Championship (box art)",
+    credit: "Wikipedia",
   },
 };

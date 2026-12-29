@@ -25,9 +25,9 @@ export const carnage3d: Port = {
   summaryEs:
     "Grand Theft Auto es un juego de acción y aventura desarrollado por DMA Design y publicado por BMG Interactive en 1997. Sigue a un criminal que asciende en el hampa a través de tres ciudades ficticias.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/carnage3d.svg",
-    alt: "Grand Theft Auto (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Grand%20Theft%20Auto%20(1997).png",
+    alt: "Grand Theft Auto (box art)",
+    credit: "libretro",
   },
   notes:
     "Carnage3D is an open-source reimplementation of Grand Theft Auto 1 with split-screen support. It requires the original game assets.",

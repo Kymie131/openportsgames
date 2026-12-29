@@ -26,8 +26,8 @@ export const crispyDoomPs3: Port = {
   notes: "Homebrew port running natively on the PlayStation 3. Bring your own game data.",
   notesEs: "Port homebrew que se ejecuta de forma nativa en PlayStation 3. Aporta tus propios datos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/doom.svg",
-    alt: "Doom (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/DOOM%20(1993).png",
+    alt: "Doom (box art)",
+    credit: "libretro",
   },
 };

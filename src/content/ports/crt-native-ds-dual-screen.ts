@@ -30,9 +30,9 @@ export const crtNativeDsDualScreen: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/ctr-crash-team-racing.svg",
-    alt: "CTR: Crash Team Racing (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/4/4f/CrashTeamRacingNACover.png",
+    alt: "CTR: Crash Team Racing (box art)",
+    credit: "Wikipedia",
   },
   notes: "CTR: Crash Team Racing (Sony Computer Entertainment, 1999) for Android (source port). Latest release: v0.1.0. Needs your own copy of the game (CTR - Crash Team Racing (USA)).",
   notesEs: "CTR: Crash Team Racing (Sony Computer Entertainment, 1999) para Android (port de código). Última release: v0.1.0. Necesita tu propia copia del juego.",

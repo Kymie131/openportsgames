@@ -27,8 +27,8 @@ export const littlebigplanet2Pc: Port = {
   notes: "Static recompilation of the PS3 game to PC. Bring your own game.",
   notesEs: "Recompilación estática del juego de PS3 a PC. Aporta tu propio juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/littlebigplanet-2.svg",
-    alt: "LittleBigPlanet 2 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e7/Littlebigplanet2-boxart.jpg",
+    alt: "LittleBigPlanet 2 (box art)",
+    credit: "Wikipedia",
   },
 };

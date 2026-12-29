@@ -26,8 +26,8 @@ export const marioKart8DeluxeMk8Online: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mario-kart-8-deluxe.svg",
-    alt: "Mario Kart 8 Deluxe (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b5/MarioKart8Boxart.jpg",
+    alt: "Mario Kart 8 Deluxe (box art)",
+    credit: "Wikipedia",
   },
 };

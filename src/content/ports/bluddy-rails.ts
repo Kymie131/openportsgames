@@ -31,9 +31,9 @@ export const bluddyRails: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/railroad-tycoon.svg",
-    alt: "Railroad Tycoon (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Railroad%20Tycoon.png",
+    alt: "Railroad Tycoon (box art)",
+    credit: "libretro",
   },
   notes: "Railroad Tycoon: engine remake by bluddy for Windows. Bring your own copy of the game.",
   notesEs: "Railroad Tycoon: recreación de motor de bluddy para Windows. Aporta tu propia copia del juego.",

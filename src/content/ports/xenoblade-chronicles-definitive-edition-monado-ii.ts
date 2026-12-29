@@ -26,8 +26,8 @@ export const xenobladeChroniclesDefinitiveEditionMonadoIi: Port = {
   notes: "Fan-made source port of Xenoblade Chronicles: Definitive Edition. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Xenoblade Chronicles: Definitive Edition. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-definitive-edition.svg",
-    alt: "Xenoblade Chronicles: Definitive Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png",
+    alt: "Xenoblade Chronicles: Definitive Edition (box art)",
+    credit: "Wikipedia",
   },
 };

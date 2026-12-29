@@ -71,8 +71,8 @@ export const metroidSamusReturnsPc: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/metroid-samus-returns-pc.svg",
-    "alt": "Metroid: Samus Returns (Nintendo 3DS box art)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/1/16/Metroid_Samus_Returns.jpg",
+    "alt": "Metroid: Samus Returns (box art)",
+    "credit": "Wikipedia",
   }
 };

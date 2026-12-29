@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const craftedrecomp: Port = {
+  schema: "port",
+  id: "craftedrecomp",
+  title: "CraftedRecomp",
+  game: "Yoshi's Crafted World",
+  developers: ["kirianL"],
+  publisher: "Nintendo",
+  originalYear: 2019,
+  portType: "recompilation",
+  genre: "platformer",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.2", date: "2026-12-28" },
+  sources: ["https://github.com/kirianL/CraftedRecomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Nintendo Switch"],
+  summary: "Yoshi's Crafted World is a 2019 platform game developed and published by Nintendo for the Nintendo Switch.",
+  summaryEs: "Yoshi's Crafted World es un videojuego de plataformas de 2019 desarrollado y publicado por Nintendo para Nintendo Switch.",
+  notes: "CraftedRecomp is a native Windows x86-64 static recompilation of Yoshi's Crafted World with Vulkan rendering, FSR 1/3.1 and 60 or 120+ FPS support.",
+  notesEs: "CraftedRecomp es una recompilación estática nativa para Windows x86-64 de Yoshi's Crafted World con Vulkan, FSR 1/3.1 y soporte de 60 o más de 120 FPS.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/3/38/Yoshi%27s_Crafted_World.jpg",
+    alt: "Yoshi's Crafted World (box art)",
+    credit: "Wikipedia",
+  },
+};

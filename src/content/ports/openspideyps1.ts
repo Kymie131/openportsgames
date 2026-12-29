@@ -34,9 +34,9 @@ export const Openspideyps1: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/openspideyps1.svg",
-    alt: "OpenSpideyPS1 (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spider-Man%20(Europe).png",
+    alt: "Spider-Man (box art)",
+    credit: "libretro",
   },
   notes:
     "Native recompilations of Neversoft's PlayStation Spider-Man games, built with RecompOne. Games are siloed; only the recompiler and runtime are shared.",

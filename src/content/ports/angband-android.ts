@@ -26,8 +26,8 @@ export const angbandAndroid: Port = {
   notes: "Browser-based port of Angband 4.2.6 for iOS and Android, with a touch interface, ASCII and tile graphics and offline support.",
   notesEs: "Port en navegador de Angband 4.2.6 para iOS y Android, con interfaz táctil, gráficos ASCII y de tiles y soporte sin conexión.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/angband.svg",
-    alt: "Angband (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Angband.png",
+    alt: "Angband (box art)",
+    credit: "libretro",
   },
 };

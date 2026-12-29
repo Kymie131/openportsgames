@@ -26,8 +26,8 @@ export const port007NightfireNightfireRemastered: Port = {
   notes: "Fan-made recompilation of 007: Nightfire. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de 007: Nightfire. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/007-nightfire.svg",
-    alt: "007: Nightfire (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/8/82/007_-_Nightfire_Coverart.png",
+    alt: "007: Nightfire (box art)",
+    credit: "Wikipedia",
   },
 };

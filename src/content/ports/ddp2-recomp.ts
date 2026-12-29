@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const ddp2Recomp: Port = {
+  schema: "port",
+  id: "ddp2-recomp",
+  title: "DoDonPachi II: Bee Storm (DDP2 Recomp)",
+  game: "DoDonPachi II: Bee Storm",
+  developers: ["Sjikkenjus1313"],
+  publisher: "IGS",
+  originalYear: 2001,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "beta",
+  release: { version: "1.4.1", date: "2026-12-28" },
+  sources: ["https://github.com/Sjikkenjus1313/ddp2-recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Arcade"],
+  summary: "DoDonPachi II: Bee Storm is a 2001 vertically scrolling bullet hell shooter released for IGS arcade hardware.",
+  summaryEs: "DoDonPachi II: Bee Storm es un videojuego de disparos vertical de 2001 lanzado para las placas arcade de IGS.",
+  notes: "Clean-room native PC static recompiler and IGS PGM runtime for DoDonPachi II: Bee Storm on Windows and Linux. Bring your own arcade ROM.",
+  notesEs: "Recompilador estático nativo y entorno IGS PGM para DoDonPachi II: Bee Storm en Windows y Linux, creado desde cero. Aporta tu propia ROM de arcade.",
+  cover: {
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/FBNeo_-_Arcade_Games/master/Named_Boxarts/DoDonPachi%20II%20-%20Bee%20Storm%20(Korea%2C%20ver.%20100).png",
+    alt: "DoDonPachi II: Bee Storm (box art)",
+    credit: "libretro",
+  },
+};

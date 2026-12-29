@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const harvestMoonSnesDecomp: Port = {
+  schema: "port",
+  id: "harvest-moon-snes-decomp",
+  title: "Harvest Moon SNES Decomp",
+  game: "Harvest Moon",
+  developers: ["RodoLy"],
+  publisher: "Natsume",
+  originalYear: 1996,
+  portType: "decompilation",
+  genre: "simulation",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux","macos","android"],
+  status: "beta",
+  release: { version: "1.7.1", date: "2026-12-28" },
+  sources: ["https://github.com/RodoLy/HarvestMoonSnesDecomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Super Nintendo"],
+  summary: "Harvest Moon is a 1996 farm simulation game published by Natsume for the Super Nintendo Entertainment System.",
+  summaryEs: "Harvest Moon es un videojuego de simulación agrícola de 1996 publicado por Natsume para Super Nintendo.",
+  notes: "Harvest Moon SNES Decomp rewrites the game's code in C, byte for byte, and adds a launcher, 16:9 widescreen and a pause menu across Windows, Linux, macOS and Android. Needs your own ROM.",
+  notesEs: "Harvest Moon SNES Decomp reescribe el código del juego en C, byte a byte, y añade lanzador, pantalla ancha 16:9 y menú de pausa en Windows, Linux, macOS y Android. Necesita tu propia ROM.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a9/Harvest_Moon_Coverart.png",
+    alt: "Harvest Moon (box art)",
+    credit: "Wikipedia",
+  },
+};

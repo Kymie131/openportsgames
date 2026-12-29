@@ -25,9 +25,9 @@ export const _3dPinballSpaceCadetPsp: Port = {
   summaryEs:
     "3D Pinball for Windows – Space Cadet es un juego de pinball de 1995 desarrollado por Cinematronics e incluido con Microsoft Windows. Simula una mesa ambientada en el espacio con misiones, rampas y puntuaciones altas.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/3d-pinball-for-windows.svg",
-    alt: "3D Pinball for Windows – Space Cadet (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e0/Full_Tilt%21_Pinball_coverart.png",
+    alt: "3D Pinball for Windows – Space Cadet (box art)",
+    credit: "Wikipedia",
   },
   notes: "3D Pinball for Windows (Microsoft, 1995) running on PlayStation Portable through source port. Latest release: v1.0.2. You need your own copy of the game.",
   notesEs: "3D Pinball for Windows (Microsoft, 1995) en PlayStation Portable mediante port de código. Última release: v1.0.2. Necesitas tu propia copia del juego.",

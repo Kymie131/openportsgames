@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const kofxiUnited: Port = {
+  schema: "port",
+  id: "kofxi-united",
+  title: "The King of Fighters XI (KOF XI United)",
+  game: "The King of Fighters XI",
+  developers: ["LetramChi"],
+  publisher: "SNK Playmore",
+  originalYear: 2005,
+  portType: "decompilation",
+  genre: "fighting",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "0.3.0", date: "2026-12-28" },
+  sources: ["https://github.com/LetramChi/kofxi-united"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Arcade","PlayStation 2"],
+  summary: "The King of Fighters XI is a 2005 fighting game developed and published by SNK Playmore for arcade and PlayStation 2.",
+  summaryEs: "The King of Fighters XI es un videojuego de lucha de 2005 desarrollado y publicado por SNK Playmore para arcade y PlayStation 2.",
+  notes: "KOF XI United rebuilds the Atomiswave arcade and PlayStation 2 versions of The King of Fighters XI from C into one native Windows port. No game data included.",
+  notesEs: "KOF XI United reconstruye las versiones arcade Atomiswave y PlayStation 2 de The King of Fighters XI desde C en un port nativo para Windows. No incluye datos del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e0/KofXI_poster_06.jpg",
+    alt: "The King of Fighters XI (box art)",
+    credit: "Wikipedia",
+  },
+};

@@ -26,8 +26,8 @@ export const xenobladeChroniclesDefinitiveEditionXcdeNs2Recomp: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/xenoblade-chronicles-definitive-edition.svg",
-    alt: "Xenoblade Chronicles: Definitive Edition (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/d/d9/Xenoblade_box_artwork.png",
+    alt: "Xenoblade Chronicles: Definitive Edition (box art)",
+    credit: "Wikipedia",
   },
 };

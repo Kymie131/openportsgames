@@ -27,8 +27,8 @@ export const rinnegatamanteVitaquake: Port = {
   notes: "Quake: source port by Rinnegatamante for Windows. Bring your own copy of the game.",
   notesEs: "Quake: source port de Rinnegatamante para Windows. Aporta tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/quake.svg",
-    alt: "Quake (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/2310/header.jpg",
+    alt: "Quake (box art)",
+    credit: "Steam",
   },
 };

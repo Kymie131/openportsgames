@@ -35,8 +35,8 @@ export const exultPort: Port = {
   notesEs:
     "Motor de código abierto para los juegos Ultima VII y VIII. Las releases de GitHub publicadas son solo versiones preliminares, así que no se registra una versión estable.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ultima-vii.svg",
-    alt: "Ultima VII (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/b/b3/Ultima_VII_Black_Gate_box.jpg",
+    alt: "Ultima VII (box art)",
+    credit: "Wikipedia",
   },
 };

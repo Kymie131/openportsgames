@@ -26,8 +26,8 @@ export const angband: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/angband.svg",
-    alt: "Angband (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/Angband.png",
+    alt: "Angband (box art)",
+    credit: "libretro",
   },
 };

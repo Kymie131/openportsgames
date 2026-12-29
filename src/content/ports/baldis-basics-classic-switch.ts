@@ -26,8 +26,8 @@ export const baldisBasicsClassicSwitch: Port = {
   notes: "Nintendo Switch port of the Android game. Bring your own game files.",
   notesEs: "Port para Nintendo Switch del juego de Android. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/baldi-s-basics-classic.svg",
-    alt: "Baldi's Basics Classic (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/13/Baldis_Basics_in_Education_and_Learining_cover_art.webp",
+    alt: "Baldi's Basics Classic (box art)",
+    credit: "Wikipedia",
   },
 };

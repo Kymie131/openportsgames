@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const splitsecondrewrite: Port = {
+  schema: "port",
+  id: "splitsecondrewrite",
+  title: "Split/Second Rewrite",
+  game: "Split/Second",
+  developers: ["GaetanVigner"],
+  publisher: "Disney Interactive Studios",
+  originalYear: 2010,
+  portType: "recompilation",
+  genre: "racing",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows","linux"],
+  status: "alpha",
+  release: { version: "0.1.873.1", date: "2026-12-18" },
+  sources: ["https://github.com/GaetanVigner/SplitSecondRewrite"],
+  license: { spdx: "AGPL-3.0" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox 360"],
+  summary: "Split/Second is a 2010 racing game developed by Black Rock Studio and published by Disney Interactive Studios for Xbox 360, PlayStation 3 and Windows.",
+  summaryEs: "Split/Second es un videojuego de carreras de 2010 desarrollado por Black Rock Studio y publicado por Disney Interactive Studios para Xbox 360, PlayStation 3 y Windows.",
+  notes: "Split/Second Rewrite statically recompiles the Xbox 360 version of Split/Second into native PC code and rewrites it onto the Any360 runtime. Bring your own copy of the game.",
+  notesEs: "Split/Second Rewrite recompila estáticamente la versión de Xbox 360 de Split/Second a código nativo de PC y la reescribe sobre el runtime Any360. Aporta tu propia copia del juego.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a8/Split_Second_Velocity_EU_Cover.jpg",
+    alt: "Split/Second (box art)",
+    credit: "Wikipedia",
+  },
+};

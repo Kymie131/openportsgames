@@ -26,8 +26,8 @@ export const spiderManTotalMayhemSwitch: Port = {
   notes: "Wrapper and port of the Android HD version for the Nintendo Switch. Bring your own game files.",
   notesEs: "Contenedor y port de la versión Android HD para Nintendo Switch. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/spider-man-total-mayhem.svg",
-    alt: "Spider-Man: Total Mayhem (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/39/Spider-Man_Total_Mayhem.jpg",
+    alt: "Spider-Man: Total Mayhem (box art)",
+    credit: "Wikipedia",
   },
 };

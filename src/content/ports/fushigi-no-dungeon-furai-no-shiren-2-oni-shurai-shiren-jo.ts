@@ -23,9 +23,9 @@ export const FushigiNoDungeonFuraiNoShiren2OniShuraiShirenJo: Port = {
   summary: "Fushigi no Dungeon: Fūrai no Shiren 2 is a 2000 roguelike role-playing game developed by Chunsoft and published by Nintendo for the Nintendo 64. Shiren explores randomly generated dungeons where every step and item matters.",
   summaryEs: "Fushigi no Dungeon: Fūrai no Shiren 2 es un videojuego de rol roguelike de 2000 desarrollado por Chunsoft y publicado por Nintendo para Nintendo 64. Shiren explora mazmorras generadas aleatoriamente donde cada paso y cada objeto importan.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/fushigi-no-dungeon-furai-no-shiren-2-oni-shurai-shiren-jo.svg",
-    alt: "Fushigi no Dungeon: Fūrai no Shiren 2 — Oni Shūrai! Shiren-jō! (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/a/a9/Fushigi_no_Dungeon_-_Furai_no_Siren_2_-_Oni_Shurai_Siren-jo_Coverart.png",
+    alt: "Fushigi no Dungeon: Fūrai no Shiren 2 (box art)",
+    credit: "Wikipedia",
   },
   notes: "Matching decompilation of Fushigi no Dungeon: Fuurai no Shiren 2 (N64, Japan).",
   notesEs: "Decompilación que coincide de Fushigi no Dungeon: Fuurai no Shiren 2 (N64, Japón).",

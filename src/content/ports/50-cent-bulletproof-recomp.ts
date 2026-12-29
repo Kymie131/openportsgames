@@ -1,0 +1,33 @@
+﻿import type { Port } from "@/lib/ports/schema";
+
+export const port50CentBulletproofRecomp: Port = {
+  schema: "port",
+  id: "50-cent-bulletproof-recomp",
+  title: "50 Cent: Bulletproof PC Recomp",
+  game: "50 Cent: Bulletproof",
+  developers: ["villain2991"],
+  publisher: "Vivendi Universal Games",
+  originalYear: 2005,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: null, date: null },
+  sources: ["https://github.com/villain2991/50-Cent-Bulletproof-PC-PS2-Recomp"],
+  license: { spdx: "NOASSERTION", note: "no SPDX license in the repository" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["PlayStation 2"],
+  summary: "50 Cent: Bulletproof is a 2005 action-adventure shooter video game developed by Genuine Games and published by Vivendi Universal Games for PlayStation 2 and Xbox.",
+  summaryEs: "50 Cent: Bulletproof es un videojuego de acciÃ³n y disparos de 2005 desarrollado por Genuine Games y publicado por Vivendi Universal Games para PlayStation 2 y Xbox.",
+  notes: "Windows launcher that recompiles your own PlayStation 2 copy of 50 Cent: Bulletproof into a native PC program using ps2-native-recomp. US and EU discs supported.",
+  notesEs: "Lanzador para Windows que recompila tu propia copia de PlayStation 2 de 50 Cent: Bulletproof en un programa nativo de PC con ps2-native-recomp. Discos US y EU.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/2/28/50_Cent_Bulletproof.jpg",
+    alt: "50 Cent: Bulletproof (box art)",
+    credit: "Wikipedia",
+  },
+};

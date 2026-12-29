@@ -27,8 +27,8 @@ export const ysBookIIiYsrecomp: Port = {
   notes: "Fan-made recompilation of Ys Book I & II. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: recompilación de Ys Book I & II. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/ys-book-i-ii.svg",
-    alt: "Ys Book I & II (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/e/e1/Ys_Book_1_%26_2.jpg",
+    alt: "Ys Book I & II (box art)",
+    credit: "Wikipedia",
   },
 };

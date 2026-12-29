@@ -1,0 +1,33 @@
+import type { Port } from "@/lib/ports/schema";
+
+export const nightfireRecomp: Port = {
+  schema: "port",
+  id: "nightfire-recomp",
+  title: "007: Nightfire (NightFire Recomp)",
+  game: "007: Nightfire",
+  developers: ["hk21x"],
+  publisher: "Electronic Arts",
+  originalYear: 2002,
+  portType: "recompilation",
+  genre: "shooter",
+  openSource: true,
+  originalGameLicense: "proprietary",
+  platforms: ["windows"],
+  status: "beta",
+  release: { version: "1.2.0", date: "2026-11-15" },
+  sources: ["https://github.com/hk21x/nightfire-recomp"],
+  license: { spdx: "MIT" },
+  verified: false,
+  sourceVerified: true,
+  addedAt: "2026-12-28",
+  originalSystems: ["Xbox"],
+  summary: "007: Nightfire is a 2002 shooter video game published by Electronic Arts for Xbox.",
+  summaryEs: "007: Nightfire es un videojuego de disparos de 2002 publicado por Electronic Arts para Xbox.",
+  notes: "NightFire Recomp is a native Windows static recompilation of 007: Nightfire from the Xbox version, with Direct3D 12 and 11 rendering and a launcher. Bring your own copy.",
+  notesEs: "NightFire Recomp es una recompilación estática nativa para Windows de 007: Nightfire desde la versión de Xbox, con renderizado Direct3D 12 y 11 y lanzador. Aporta tu propia copia.",
+  cover: {
+    src: "https://upload.wikimedia.org/wikipedia/en/8/82/007_-_Nightfire_Coverart.png",
+    alt: "007: Nightfire (box art)",
+    credit: "Wikipedia",
+  },
+};

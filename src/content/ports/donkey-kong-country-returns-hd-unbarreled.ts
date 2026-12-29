@@ -26,8 +26,8 @@ export const donkeyKongCountryReturnsHdUnbarreled: Port = {
   notes: "Fan-made source port of Donkey Kong Country Returns HD. Requires your own copy of the game.",
   notesEs: "Proyecto amateur: port del código fuente de Donkey Kong Country Returns HD. Requiere tu propia copia del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/donkey-kong-country-returns-hd.svg",
-    alt: "Donkey Kong Country Returns HD (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/1/1f/Donkeykongcountryreturns.jpg",
+    alt: "Donkey Kong Country Returns HD (box art)",
+    credit: "Wikipedia",
   },
 };

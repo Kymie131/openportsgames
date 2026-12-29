@@ -21,9 +21,9 @@ export const KkndKrushKillNDestroy: Port = {
   sourceVerified: true,
   originalSystems: ["MS-DOS"],
   cover: {
-    src: "https://openportsgames.com/covers/generated/kknd-krush-kill-n-destroy.svg",
-    alt: "KKND: Krush Kill 'n Destroy (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/KKND_%20Krush%2C%20Kill%20'N'%20Destroy.png",
+    alt: "KKND: Krush Kill 'n Destroy (box art)",
+    credit: "libretro",
   },
   summary: "KKND: Krush Kill 'n Destroy is a 1997 real-time strategy game developed by Beam Software and published by Electronic Arts. Two survivor factions fight over a post-apocalyptic wasteland using tanks, infantry and base building.",
   summaryEs: "KKND: Krush Kill 'n Destroy es un videojuego de estrategia en tiempo real de 1997 desarrollado por Beam Software y publicado por Electronic Arts. Dos facciones supervivientes se disputan un páramo postapocalíptico con tanques, infantería y construcción de bases.",

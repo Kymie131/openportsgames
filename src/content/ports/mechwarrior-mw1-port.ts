@@ -30,8 +30,8 @@ export const mechwarriorMw1Port: Port = {
   notesEs:
     "Port nativo de las versiones de DOS de 1989 y PC-98 de 1992 para Windows, Linux y macOS. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/mechwarrior.svg",
-    alt: "MechWarrior (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Boxarts/MechWarrior%20(1989).png",
+    alt: "MechWarrior (box art)",
+    credit: "libretro",
   },
 };

@@ -27,8 +27,8 @@ export const projectIgiAndroid: Port = {
   notes: "Ground-up native Android port with resolution options and gamma controls. Bring your own game files.",
   notesEs: "Port nativo para Android hecho desde cero, con opciones de resolución y controles de gamma. Aporta tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/project-i-g-i-i-m-going-in.svg",
-    alt: "Project I.G.I.: I'm Going In (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/f/fe/Project_I.G.I._I%27m_Going_In_%28cover%29.jpg",
+    alt: "Project I.G.I.: I'm Going In (box art)",
+    credit: "Wikipedia",
   },
 };

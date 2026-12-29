@@ -30,8 +30,8 @@ export const farCryInstinctsPredatorRecomp: Port = {
   notesEs:
     "Recompilación estática no oficial del juego de Xbox 360 para Windows. Requiere tu propia copia.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/far-cry-instincts-predator.svg",
-    alt: "Far Cry Instincts: Predator (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/7/70/Far_Cry_Instincts_Coverart.png",
+    alt: "Far Cry Instincts: Predator (box art)",
+    credit: "Wikipedia",
   },
 };

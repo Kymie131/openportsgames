@@ -26,9 +26,9 @@ export const cncTiberianDawnAndroid: Port = {
   summaryEs:
     "Command & Conquer: Tiberian Dawn es un videojuego de estrategia en tiempo real de 1995 desarrollado por Westwood Studios y publicado por Virgin Interactive. Enfrenta a la Iniciativa de Defensa Global contra la Hermandad de Nod en una campaña por el recurso alienígena Tiberium.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/command-conquer-tiberian-dawn.svg",
-    alt: "Command & Conquer: Tiberian Dawn (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/3/34/Command_%26_Conquer_1995_cover.jpg",
+    alt: "Command & Conquer: Tiberian Dawn (box art)",
+    credit: "Wikipedia",
   },
   notes: "Unofficial native port of Command & Conquer: Tiberian Dawn for Android, iOS and macOS. Bring your own game assets.",
   notesEs: "Port nativo no oficial de Command & Conquer: Tiberian Dawn para Android, iOS y macOS. Aporta tus propios recursos del juego.",

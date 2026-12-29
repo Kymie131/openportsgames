@@ -1,4 +1,12 @@
-# Missing ports backlog - 2026-12-23
+# Missing ports backlog - 2026-12-28
+
+## Lote 2026-12-28
+
+- **Issues de GitHub**: revisados y cerrados los 4 abiertos. #171 (GTA IV iOS) verificada: el enlace de descarga v0.3.2 responde HTTP 200; #168 (Deadpool) cerrada por enlazar un mirror de APK fuera de la política editorial; #169 y #170 (drivers Vulkan) eran diagnósticos de Project Nemesis ajenos al catálogo.
+- **GameWave** (`gamewave.digital/ports/catalog.json`): 3.079 entradas; 53 repos ausentes por nombre/repo, de los que 28 seguían activos y 50 eran candidatos reales. Añadidos **24 ports**: Abuse 2025, MK3D Rollback, OpenRow, OpenDash, Secret of the Stars Companion, LAS Recomp for Android, 50 Cent: Bulletproof PC Recomp, Armored Core 2: Another Age (Deimos), DoDonPachi II (DDP2 Recomp), Breakers Revenge (NeoGeComp), OpenGroove, Carnage Heart EXA, Castlevania: Portrait of Ruin (NDS Recomp), Parasite Eve HD Remaster, Prince of Persia Trilogy (OpenJade), Triforge, Xenogears HD, OpenTennis, Castlevania: The Dracula X Chronicles (AljibaXC), Silent Hill: Shattered Memories (SHSMRe), KOF XI United, Cartoon Network Racing Recompiled, CraftedRecomp y Final Fantasy VI HD-2D.
+- **PortedGames / PortsDR / PCPort**: revisados sus repos ausentes; tras descartar herramientas, lanzadores, repos caídos y duplicados, añadidos **14 ports**: Skylanders: Spyro's Adventure (SSARecomp), Ape Escape 3 (Open-Ape Port), Harvest Moon SNES Decomp, Ceus (Pokémon Legends: Arceus), Conker's Bad Fur Day (Sloprano 64), Metroid Prime Trilogy (Zebes), Xenosaga Trilogy Port, GalaxyCTR, Split/Second Rewrite, Burnout Paradise Rewrite, Alien Trilogy: Enhanced Version, Rainbow Six 3 & Black Arrow (XBE Recomp), 007: Nightfire (NightFire Recomp) y Spirited Drive.
+- **+38 ports nuevos** en total; catálogo con **4.952 fichas**.
+- **Portadas**: todas las fichas tienen portada (0 sin portada). Se pasó de 4.106 a **4.363 portadas reales** y de 808 a **589 placeholders generados**: 48 libretro + 44 Wikipedia/Steam + 113 por redirecciones de Wikipedia + el resto de portadas nuevas de los lotes. Los 589 placeholders restantes son homebrew/ports muy minoritarios sin artículo con imagen en Wikipedia, Steam o libretro.
 
 ## Competidores revisados (2026-12-23)
 

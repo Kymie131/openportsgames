@@ -37,8 +37,8 @@ export const mushihimesamaFutariRecomp: Port = {
     },
   ],
   cover: {
-    src: "https://openportsgames.com/covers/generated/mushihimesama-futari.svg",
-    alt: "Mushihimesama Futari (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/9/98/Mushihimesama_Futari_arcade_flyer.jpg",
+    alt: "Mushihimesama Futari (box art)",
+    credit: "Wikipedia",
   },
 };

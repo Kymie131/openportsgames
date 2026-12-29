@@ -62,8 +62,8 @@ export const mutantRampageBodyslamRecomp: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/mutant-rampage-bodyslam-recomp.svg",
-    "alt": "Mutant Rampage: Bodyslam (generated cover)",
-    "credit": "OpenPortsGames"
-  }
+    "src": "https://raw.githubusercontent.com/libretro-thumbnails/Philips_-_CD-i/main/Named_Boxarts/Mutant%20Rampage%20-%20Bodyslam%20(Europe).png",
+    "alt": "Mutant Rampage: Bodyslam (box art)",
+    "credit": "libretro",
+  },
 };

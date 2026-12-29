@@ -26,8 +26,8 @@ export const superMario3dWorldBowserSFurySuper3d: Port = {
   notes: "Imported from awesome-decomp-games. Requires your own game files.",
   notesEs: "Importado de awesome-decomp-games. Requiere tus propios archivos del juego.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/super-mario-3d-world-bowser-s-fury.svg",
-    alt: "Super Mario 3D World + Bowser's Fury (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg",
+    alt: "Super Mario 3D World + Bowser's Fury (box art)",
+    credit: "Wikipedia",
   },
 };

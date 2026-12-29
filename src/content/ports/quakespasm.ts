@@ -28,9 +28,9 @@ export const quakeSpasm: Port = {
   notesEs:
     "Port de código fuente minimalista de Quake, muy cercano al renderizador por software original. No se publican releases en GitHub; las builds se distribuyen en otro sitio.",
   cover: {
-    src: "https://openportsgames.com/covers/generated/quake.svg",
-    alt: "Quake (generated cover)",
-    credit: "OpenPortsGames",
+    src: "https://cdn.cloudflare.steamstatic.com/steam/apps/2310/header.jpg",
+    alt: "Quake (box art)",
+    credit: "Steam",
   },
   screenshots: [
     {

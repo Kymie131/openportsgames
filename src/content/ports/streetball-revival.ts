@@ -60,8 +60,8 @@ export const streetballRevival: Port = {
     },
   ],
   "cover": {
-    "src": "https://openportsgames.com/covers/generated/streetball-revival.svg",
-    "alt": "NBA Street Vol. 2 (generated cover)",
-    "credit": "OpenPortsGames"
+    "src": "https://upload.wikimedia.org/wikipedia/en/e/ea/NBA_Street_Vol._2_Coverart.png",
+    "alt": "NBA Street Vol. 2 (box art)",
+    "credit": "Wikipedia",
   }
 };
